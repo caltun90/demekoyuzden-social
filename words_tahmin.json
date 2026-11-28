@@ -1,0 +1,742 @@
+{
+"words": [
+{
+"word": "GTA",
+"start": 0.04,
+"end": 0.192
+},
+{
+"word": "6",
+"start": 0.192,
+"end": 0.344
+},
+{
+"word": "neden",
+"start": 0.344,
+"end": 0.605
+},
+{
+"word": "sadece",
+"start": 0.605,
+"end": 0.974
+},
+{
+"word": "otuz",
+"start": 0.974,
+"end": 1.235
+},
+{
+"word": "kare?",
+"start": 1.235,
+"end": 1.496
+},
+{
+"word": "Bakın,",
+"start": 1.704,
+"end": 1.912
+},
+{
+"word": "yeni",
+"start": 2.184,
+"end": 2.538
+},
+{
+"word": "oyunu",
+"start": 2.538,
+"end": 3.041
+},
+{
+"word": "açtın",
+"start": 3.041,
+"end": 3.395
+},
+{
+"word": "ve",
+"start": 3.395,
+"end": 3.602
+},
+{
+"word": "şehir",
+"start": 3.602,
+"end": 3.957
+},
+{
+"word": "capcanlı.",
+"start": 3.957,
+"end": 4.459
+},
+{
+"word": "Arkadaşın",
+"start": 4.667,
+"end": 5.091
+},
+{
+"word": "gülüyor:",
+"start": 5.091,
+"end": 5.419
+},
+{
+"word": "\"Otuz",
+"start": 5.763,
+"end": 6.062
+},
+{
+"word": "kare",
+"start": 6.062,
+"end": 6.361
+},
+{
+"word": "mi?\"",
+"start": 6.361,
+"end": 6.535
+},
+{
+"word": "Sonra",
+"start": 6.743,
+"end": 6.977
+},
+{
+"word": "kahkaha",
+"start": 6.977,
+"end": 7.308
+},
+{
+"word": "atıyor:",
+"start": 7.308,
+"end": 7.639
+},
+{
+"word": "\"Telefonumdaki",
+"start": 7.951,
+"end": 8.701
+},
+{
+"word": "oyun",
+"start": 8.701,
+"end": 8.982
+},
+{
+"word": "bile",
+"start": 8.982,
+"end": 9.264
+},
+{
+"word": "altmış!\"",
+"start": 9.264,
+"end": 9.545
+},
+{
+"word": "En",
+"start": 9.753,
+"end": 9.912
+},
+{
+"word": "sonunda:",
+"start": 9.912,
+"end": 10.297
+},
+{
+"word": "\"Yapamamışlar",
+"start": 10.633,
+"end": 11.256
+},
+{
+"word": "herhalde!\"",
+"start": 11.256,
+"end": 11.648
+},
+{
+"word": "Oysa",
+"start": 11.856,
+"end": 12.24
+},
+{
+"word": "konsol",
+"start": 12.24,
+"end": 12.624
+},
+{
+"word": "her",
+"start": 12.624,
+"end": 12.848
+},
+{
+"word": "kareyi,",
+"start": 12.848,
+"end": 13.392
+},
+{
+"word": "tabak",
+"start": 13.608,
+"end": 13.865
+},
+{
+"word": "hazırlayan",
+"start": 13.865,
+"end": 14.336
+},
+{
+"word": "bir",
+"start": 14.336,
+"end": 14.486
+},
+{
+"word": "aşçı",
+"start": 14.486,
+"end": 14.743
+},
+{
+"word": "gibi",
+"start": 14.743,
+"end": 15.0
+},
+{
+"word": "sıfırdan",
+"start": 15.0,
+"end": 15.365
+},
+{
+"word": "hazırlıyor.",
+"start": 15.365,
+"end": 15.836
+},
+{
+"word": "Saniyede",
+"start": 16.044,
+"end": 16.595
+},
+{
+"word": "otuz",
+"start": 16.595,
+"end": 16.895
+},
+{
+"word": "kare,",
+"start": 16.895,
+"end": 17.196
+},
+{
+"word": "her",
+"start": 17.412,
+"end": 17.572
+},
+{
+"word": "tabak",
+"start": 17.572,
+"end": 17.845
+},
+{
+"word": "için",
+"start": 17.845,
+"end": 18.119
+},
+{
+"word": "otuz",
+"start": 18.119,
+"end": 18.393
+},
+{
+"word": "üç",
+"start": 18.393,
+"end": 18.552
+},
+{
+"word": "milisaniye",
+"start": 18.552,
+"end": 19.168
+},
+{
+"word": "demek.",
+"start": 19.168,
+"end": 19.442
+},
+{
+"word": "Altmış",
+"start": 19.65,
+"end": 19.891
+},
+{
+"word": "karede",
+"start": 19.891,
+"end": 20.231
+},
+{
+"word": "bu",
+"start": 20.231,
+"end": 20.372
+},
+{
+"word": "süre",
+"start": 20.372,
+"end": 20.612
+},
+{
+"word": "yarıya",
+"start": 20.612,
+"end": 20.953
+},
+{
+"word": "iner:",
+"start": 20.953,
+"end": 21.194
+},
+{
+"word": "on",
+"start": 21.41,
+"end": 21.544
+},
+{
+"word": "altı",
+"start": 21.544,
+"end": 21.774
+},
+{
+"word": "milisaniye.",
+"start": 21.774,
+"end": 22.292
+},
+{
+"word": "O",
+"start": 22.5,
+"end": 22.768
+},
+{
+"word": "kısacık",
+"start": 22.768,
+"end": 23.417
+},
+{
+"word": "sürede",
+"start": 23.417,
+"end": 24.067
+},
+{
+"word": "sokaklar,",
+"start": 24.067,
+"end": 24.716
+},
+{
+"word": "arabalar,",
+"start": 24.948,
+"end": 26.244
+},
+{
+"word": "ışık",
+"start": 26.308,
+"end": 26.356
+},
+{
+"word": "ve",
+"start": 26.356,
+"end": 26.384
+},
+{
+"word": "gölge",
+"start": 26.384,
+"end": 26.431
+},
+{
+"word": "yeniden",
+"start": 26.431,
+"end": 26.499
+},
+{
+"word": "hesaplanıyor.",
+"start": 26.499,
+"end": 26.606
+},
+{
+"word": "Rockstar",
+"start": 26.814,
+"end": 27.075
+},
+{
+"word": "da",
+"start": 27.075,
+"end": 27.227
+},
+{
+"word": "otuz",
+"start": 27.227,
+"end": 27.488
+},
+{
+"word": "kareyi",
+"start": 27.488,
+"end": 27.857
+},
+{
+"word": "seçerek",
+"start": 27.857,
+"end": 28.226
+},
+{
+"word": "şehrin",
+"start": 28.226,
+"end": 28.487
+},
+{
+"word": "kalabalığını",
+"start": 28.487,
+"end": 29.182
+},
+{
+"word": "ve",
+"start": 29.182,
+"end": 29.334
+},
+{
+"word": "ayrıntısını",
+"start": 29.334,
+"end": 29.92
+},
+{
+"word": "koruduğunu",
+"start": 29.92,
+"end": 30.507
+},
+{
+"word": "söylüyor.",
+"start": 30.507,
+"end": 30.876
+},
+{
+"word": "Yani",
+"start": 31.084,
+"end": 31.448
+},
+{
+"word": "ya",
+"start": 31.448,
+"end": 31.66
+},
+{
+"word": "az",
+"start": 31.66,
+"end": 31.873
+},
+{
+"word": "ama",
+"start": 31.873,
+"end": 32.236
+},
+{
+"word": "dolu",
+"start": 32.236,
+"end": 32.6
+},
+{
+"word": "tabaklar,",
+"start": 32.6,
+"end": 33.116
+},
+{
+"word": "ya",
+"start": 33.436,
+"end": 33.622
+},
+{
+"word": "çok",
+"start": 33.622,
+"end": 33.808
+},
+{
+"word": "ama",
+"start": 33.808,
+"end": 34.127
+},
+{
+"word": "yarım",
+"start": 34.127,
+"end": 34.445
+},
+{
+"word": "tabaklar.",
+"start": 34.445,
+"end": 34.897
+},
+{
+"word": "Bedeli",
+"start": 35.105,
+"end": 35.425
+},
+{
+"word": "de",
+"start": 35.425,
+"end": 35.557
+},
+{
+"word": "var:",
+"start": 35.557,
+"end": 35.689
+},
+{
+"word": "tuşa",
+"start": 35.969,
+"end": 36.214
+},
+{
+"word": "basınca",
+"start": 36.214,
+"end": 36.561
+},
+{
+"word": "tepki",
+"start": 36.561,
+"end": 36.806
+},
+{
+"word": "biraz",
+"start": 36.806,
+"end": 37.051
+},
+{
+"word": "daha",
+"start": 37.051,
+"end": 37.296
+},
+{
+"word": "geç",
+"start": 37.296,
+"end": 37.438
+},
+{
+"word": "geliyor.",
+"start": 37.438,
+"end": 37.785
+},
+{
+"word": "Üstelik",
+"start": 37.993,
+"end": 38.386
+},
+{
+"word": "önceki",
+"start": 38.386,
+"end": 38.779
+},
+{
+"word": "ana",
+"start": 38.779,
+"end": 39.056
+},
+{
+"word": "GTA",
+"start": 39.056,
+"end": 39.217
+},
+{
+"word": "oyunları",
+"start": 39.217,
+"end": 39.725
+},
+{
+"word": "da",
+"start": 39.725,
+"end": 39.887
+},
+{
+"word": "konsollara",
+"start": 39.887,
+"end": 40.395
+},
+{
+"word": "otuz",
+"start": 40.395,
+"end": 40.672
+},
+{
+"word": "kareyle",
+"start": 40.672,
+"end": 41.065
+},
+{
+"word": "çıkmıştı.",
+"start": 41.065,
+"end": 41.457
+},
+{
+"word": "Çoğu",
+"start": 41.665,
+"end": 41.924
+},
+{
+"word": "sinema",
+"start": 41.924,
+"end": 42.292
+},
+{
+"word": "filmi",
+"start": 42.292,
+"end": 42.551
+},
+{
+"word": "ise",
+"start": 42.551,
+"end": 42.811
+},
+{
+"word": "hâlâ",
+"start": 42.811,
+"end": 43.07
+},
+{
+"word": "saniyede",
+"start": 43.07,
+"end": 43.546
+},
+{
+"word": "yirmi",
+"start": 43.546,
+"end": 43.805
+},
+{
+"word": "dört",
+"start": 43.805,
+"end": 43.956
+},
+{
+"word": "kare.",
+"start": 43.956,
+"end": 44.216
+},
+{
+"word": "Arkadaşın",
+"start": 44.424,
+"end": 44.915
+},
+{
+"word": "bir",
+"start": 44.915,
+"end": 45.071
+},
+{
+"word": "an",
+"start": 45.071,
+"end": 45.228
+},
+{
+"word": "susuyor,",
+"start": 45.228,
+"end": 45.608
+},
+{
+"word": "sonra",
+"start": 45.904,
+"end": 46.121
+},
+{
+"word": "yine",
+"start": 46.121,
+"end": 46.339
+},
+{
+"word": "soruyor:",
+"start": 46.339,
+"end": 46.648
+},
+{
+"word": "\"Peki",
+"start": 47.136,
+"end": 47.41
+},
+{
+"word": "neden",
+"start": 47.41,
+"end": 47.684
+},
+{
+"word": "sadece",
+"start": 47.684,
+"end": 48.073
+},
+{
+"word": "otuz",
+"start": 48.073,
+"end": 48.347
+},
+{
+"word": "kare?\"",
+"start": 48.347,
+"end": 48.621
+}
+],
+"lines": [
+{
+"text": "GTA 6 neden sadece otuz kare?",
+"start": 0.04,
+"end": 1.496
+},
+{
+"text": "Bakın, yeni oyunu açtın ve şehir capcanlı.",
+"start": 1.704,
+"end": 4.459
+},
+{
+"text": "Arkadaşın gülüyor: \"Otuz kare mi?\"",
+"start": 4.667,
+"end": 6.535
+},
+{
+"text": "Sonra kahkaha atıyor: \"Telefonumdaki oyun bile altmış!\"",
+"start": 6.743,
+"end": 9.545
+},
+{
+"text": "En sonunda: \"Yapamamışlar herhalde!\"",
+"start": 9.753,
+"end": 11.648
+},
+{
+"text": "Oysa konsol her kareyi, tabak hazırlayan bir aşçı gibi sıfırdan hazırlıyor.",
+"start": 11.856,
+"end": 15.836
+},
+{
+"text": "Saniyede otuz kare, her tabak için otuz üç milisaniye demek.",
+"start": 16.044,
+"end": 19.442
+},
+{
+"text": "Altmış karede bu süre yarıya iner: on altı milisaniye.",
+"start": 19.65,
+"end": 22.292
+},
+{
+"text": "O kısacık sürede sokaklar, arabalar, ışık ve gölge yeniden hesaplanıyor.",
+"start": 22.5,
+"end": 26.606
+},
+{
+"text": "Rockstar da otuz kareyi seçerek şehrin kalabalığını ve ayrıntısını koruduğunu söylüyor.",
+"start": 26.814,
+"end": 30.876
+},
+{
+"text": "Yani ya az ama dolu tabaklar, ya çok ama yarım tabaklar.",
+"start": 31.084,
+"end": 34.897
+},
+{
+"text": "Bedeli de var: tuşa basınca tepki biraz daha geç geliyor.",
+"start": 35.105,
+"end": 37.785
+},
+{
+"text": "Üstelik önceki ana GTA oyunları da konsollara otuz kareyle çıkmıştı.",
+"start": 37.993,
+"end": 41.457
+},
+{
+"text": "Çoğu sinema filmi ise hâlâ saniyede yirmi dört kare.",
+"start": 41.665,
+"end": 44.216
+},
+{
+"text": "Arkadaşın bir an susuyor, sonra yine soruyor: \"Peki neden sadece otuz kare?\"",
+"start": 44.424,
+"end": 48.621
+}
+],
+"duration": 48.829
+}

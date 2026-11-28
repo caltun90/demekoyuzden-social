@@ -1,0 +1,16 @@
+WhisperX hizalama (tr, ses: voice.ogg): 132 kelime, 15/15 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 1.34 sn
+00 tamam  skor 0.54  ort. fark 0.09 sn  en büyük 0.13 sn | GTA 6 neden sadece otuz kare?
+01 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.19 sn | Bakın, yeni oyunu açtın ve şehir capcanlı.
+02 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.31 sn | Arkadaşın gülüyor: "Otuz kare mi?"
+03 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.14 sn | Sonra kahkaha atıyor: "Telefonumdaki oyun bile altmış!"
+04 tamam  skor 0.77  ort. fark 0.11 sn  en büyük 0.33 sn | En sonunda: "Yapamamışlar herhalde!"
+05 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.19 sn | Oysa konsol her kareyi, tabak hazırlayan bir aşçı gibi sıfırdan hazırlıyor.
+06 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.14 sn | Saniyede otuz kare, her tabak için otuz üç milisaniye demek.
+07 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.22 sn | Altmış karede bu süre yarıya iner: on altı milisaniye.
+08 tamam  skor 0.92  ort. fark 0.63 sn  en büyük 1.34 sn | O kısacık sürede sokaklar, arabalar, ışık ve gölge yeniden hesaplanıyor.
+09 tamam  skor 0.86  ort. fark 0.22 sn  en büyük 0.34 sn | Rockstar da otuz kareyi seçerek şehrin kalabalığını ve ayrıntısını koruduğunu söylüyor.
+10 tamam  skor 0.93  ort. fark 0.17 sn  en büyük 0.41 sn | Yani ya az ama dolu tabaklar, ya çok ama yarım tabaklar.
+11 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.07 sn | Bedeli de var: tuşa basınca tepki biraz daha geç geliyor.
+12 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.33 sn | Üstelik önceki ana GTA oyunları da konsollara otuz kareyle çıkmıştı.
+13 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.14 sn | Çoğu sinema filmi ise hâlâ saniyede yirmi dört kare.
+14 tamam  skor 0.87  ort. fark 0.07 sn  en büyük 0.44 sn | Arkadaşın bir an susuyor, sonra yine soruyor: "Peki neden sadece otuz kare?"
