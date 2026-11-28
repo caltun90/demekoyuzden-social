@@ -1,0 +1,717 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.04,
+"end": 0.097
+},
+{
+"word": "araba",
+"start": 0.097,
+"end": 0.236
+},
+{
+"word": "Avrupalı",
+"start": 0.236,
+"end": 0.415
+},
+{
+"word": "mı,",
+"start": 0.415,
+"end": 0.472
+},
+{
+"word": "değil",
+"start": 0.576,
+"end": 1.141
+},
+{
+"word": "mi?",
+"start": 1.141,
+"end": 1.47
+},
+{
+"word": "Bakın,",
+"start": 1.678,
+"end": 2.062
+},
+{
+"word": "Kocaeli'de",
+"start": 2.262,
+"end": 2.81
+},
+{
+"word": "elektrikli",
+"start": 2.81,
+"end": 3.256
+},
+{
+"word": "araba",
+"start": 3.256,
+"end": 3.601
+},
+{
+"word": "yapıyorsun",
+"start": 3.601,
+"end": 4.048
+},
+{
+"word": "ve",
+"start": 4.048,
+"end": 4.19
+},
+{
+"word": "araba",
+"start": 4.19,
+"end": 4.535
+},
+{
+"word": "Almanya'ya",
+"start": 4.535,
+"end": 4.981
+},
+{
+"word": "gidiyor.",
+"start": 4.981,
+"end": 5.326
+},
+{
+"word": "Sınırdaki",
+"start": 5.534,
+"end": 6.031
+},
+{
+"word": "memur",
+"start": 6.031,
+"end": 6.302
+},
+{
+"word": "bakıyor:",
+"start": 6.302,
+"end": 6.686
+},
+{
+"word": "\"Gümrük",
+"start": 6.95,
+"end": 7.198
+},
+{
+"word": "vergisi",
+"start": 7.198,
+"end": 7.549
+},
+{
+"word": "yok,",
+"start": 7.549,
+"end": 7.694
+},
+{
+"word": "buyur",
+"start": 7.846,
+"end": 8.16
+},
+{
+"word": "geç!\"",
+"start": 8.16,
+"end": 8.343
+},
+{
+"word": "Bayide",
+"start": 8.551,
+"end": 8.937
+},
+{
+"word": "bir",
+"start": 8.937,
+"end": 9.096
+},
+{
+"word": "Alman",
+"start": 9.096,
+"end": 9.368
+},
+{
+"word": "arabayı",
+"start": 9.368,
+"end": 9.867
+},
+{
+"word": "kendi",
+"start": 9.867,
+"end": 10.139
+},
+{
+"word": "parasıyla",
+"start": 10.139,
+"end": 10.638
+},
+{
+"word": "alıyor;",
+"start": 10.638,
+"end": 11.023
+},
+{
+"word": "memur",
+"start": 11.247,
+"end": 11.497
+},
+{
+"word": "yine",
+"start": 11.497,
+"end": 11.747
+},
+{
+"word": "\"Sorun",
+"start": 11.747,
+"end": 11.998
+},
+{
+"word": "yok!\"",
+"start": 11.998,
+"end": 12.143
+},
+{
+"word": "diyor.",
+"start": 12.143,
+"end": 12.394
+},
+{
+"word": "Sonra",
+"start": 12.602,
+"end": 12.848
+},
+{
+"word": "belediye",
+"start": 12.848,
+"end": 13.299
+},
+{
+"word": "aynı",
+"start": 13.299,
+"end": 13.545
+},
+{
+"word": "arabayı",
+"start": 13.545,
+"end": 13.996
+},
+{
+"word": "devlet",
+"start": 13.996,
+"end": 14.242
+},
+{
+"word": "parasıyla",
+"start": 14.242,
+"end": 14.693
+},
+{
+"word": "almak",
+"start": 14.693,
+"end": 14.939
+},
+{
+"word": "istiyor.",
+"start": 14.939,
+"end": 15.287
+},
+{
+"word": "Memur",
+"start": 15.495,
+"end": 15.775
+},
+{
+"word": "birden",
+"start": 15.775,
+"end": 16.055
+},
+{
+"word": "bağırıyor:",
+"start": 16.055,
+"end": 16.567
+},
+{
+"word": "\"Dur!",
+"start": 16.831,
+"end": 16.991
+},
+{
+"word": "Bu",
+"start": 16.991,
+"end": 17.151
+},
+{
+"word": "Avrupa",
+"start": 17.151,
+"end": 17.54
+},
+{
+"word": "malı",
+"start": 17.54,
+"end": 17.814
+},
+{
+"word": "değil!\"",
+"start": 17.814,
+"end": 18.088
+},
+{
+"word": "Çünkü",
+"start": 18.296,
+"end": 18.591
+},
+{
+"word": "otuz",
+"start": 18.591,
+"end": 18.886
+},
+{
+"word": "yıldır",
+"start": 18.886,
+"end": 19.18
+},
+{
+"word": "Gümrük",
+"start": 19.18,
+"end": 19.475
+},
+{
+"word": "Birliği",
+"start": 19.475,
+"end": 19.892
+},
+{
+"word": "var;",
+"start": 19.892,
+"end": 20.064
+},
+{
+"word": "vergi",
+"start": 20.296,
+"end": 20.542
+},
+{
+"word": "kapısı",
+"start": 20.542,
+"end": 20.889
+},
+{
+"word": "açık.",
+"start": 20.889,
+"end": 21.135
+},
+{
+"word": "Ama",
+"start": 21.343,
+"end": 21.652
+},
+{
+"word": "AB'nin",
+"start": 21.652,
+"end": 21.961
+},
+{
+"word": "yeni",
+"start": 21.961,
+"end": 22.27
+},
+{
+"word": "\"Made",
+"start": 22.27,
+"end": 22.579
+},
+{
+"word": "in",
+"start": 22.579,
+"end": 22.759
+},
+{
+"word": "Europe\"",
+"start": 22.759,
+"end": 23.326
+},
+{
+"word": "planında",
+"start": 23.326,
+"end": 23.764
+},
+{
+"word": "devlet",
+"start": 23.764,
+"end": 24.073
+},
+{
+"word": "desteği",
+"start": 24.073,
+"end": 24.511
+},
+{
+"word": "ve",
+"start": 24.511,
+"end": 24.691
+},
+{
+"word": "kamu",
+"start": 24.691,
+"end": 25.0
+},
+{
+"word": "alımları,",
+"start": 25.0,
+"end": 25.567
+},
+{
+"word": "Avrupa'da",
+"start": 25.767,
+"end": 26.112
+},
+{
+"word": "yapılan",
+"start": 26.112,
+"end": 26.38
+},
+{
+"word": "arabalara",
+"start": 26.38,
+"end": 26.804
+},
+{
+"word": "ayrılıyor.",
+"start": 26.804,
+"end": 27.15
+},
+{
+"word": "Son",
+"start": 27.358,
+"end": 27.508
+},
+{
+"word": "uzlaşma",
+"start": 27.508,
+"end": 27.872
+},
+{
+"word": "taslağında",
+"start": 27.872,
+"end": 28.343
+},
+{
+"word": "İngiltere'ye",
+"start": 28.343,
+"end": 28.921
+},
+{
+"word": "kapı",
+"start": 28.921,
+"end": 29.178
+},
+{
+"word": "açıldı,",
+"start": 29.178,
+"end": 29.542
+},
+{
+"word": "Türkiye",
+"start": 29.926,
+"end": 30.239
+},
+{
+"word": "dışarıda",
+"start": 30.239,
+"end": 30.644
+},
+{
+"word": "kaldı.",
+"start": 30.644,
+"end": 30.865
+},
+{
+"word": "AB'nin",
+"start": 31.073,
+"end": 31.447
+},
+{
+"word": "amacı,",
+"start": 31.447,
+"end": 31.977
+},
+{
+"word": "fabrikalarını",
+"start": 32.153,
+"end": 32.824
+},
+{
+"word": "Çin'e",
+"start": 32.824,
+"end": 33.075
+},
+{
+"word": "karşı",
+"start": 33.075,
+"end": 33.327
+},
+{
+"word": "korumak.",
+"start": 33.327,
+"end": 33.684
+},
+{
+"word": "Ford,",
+"start": 33.892,
+"end": 34.42
+},
+{
+"word": "Toyota",
+"start": 34.572,
+"end": 34.907
+},
+{
+"word": "ve",
+"start": 34.907,
+"end": 35.045
+},
+{
+"word": "Hyundai",
+"start": 35.045,
+"end": 35.381
+},
+{
+"word": "ise",
+"start": 35.381,
+"end": 35.617
+},
+{
+"word": "uyarıyor:",
+"start": 35.617,
+"end": 36.052
+},
+{
+"word": "Türkiye",
+"start": 36.452,
+"end": 36.815
+},
+{
+"word": "de",
+"start": 36.815,
+"end": 36.965
+},
+{
+"word": "bu",
+"start": 36.965,
+"end": 37.115
+},
+{
+"word": "üretim",
+"start": 37.115,
+"end": 37.478
+},
+{
+"word": "zincirinin",
+"start": 37.478,
+"end": 37.949
+},
+{
+"word": "parçası.",
+"start": 37.949,
+"end": 38.312
+},
+{
+"word": "Tıpkı",
+"start": 38.52,
+"end": 38.8
+},
+{
+"word": "kapısından",
+"start": 38.8,
+"end": 39.313
+},
+{
+"word": "rahatça",
+"start": 39.313,
+"end": 39.709
+},
+{
+"word": "girdiğin",
+"start": 39.709,
+"end": 40.105
+},
+{
+"word": "ama",
+"start": 40.105,
+"end": 40.385
+},
+{
+"word": "indirim",
+"start": 40.385,
+"end": 40.781
+},
+{
+"word": "kartının",
+"start": 40.781,
+"end": 41.177
+},
+{
+"word": "geçmediği",
+"start": 41.177,
+"end": 41.69
+},
+{
+"word": "bir",
+"start": 41.69,
+"end": 41.853
+},
+{
+"word": "market",
+"start": 41.853,
+"end": 42.133
+},
+{
+"word": "gibi.",
+"start": 42.133,
+"end": 42.413
+},
+{
+"word": "Karar",
+"start": 42.621,
+"end": 42.837
+},
+{
+"word": "henüz",
+"start": 42.837,
+"end": 43.053
+},
+{
+"word": "kesin",
+"start": 43.053,
+"end": 43.269
+},
+{
+"word": "değil,",
+"start": 43.269,
+"end": 43.485
+},
+{
+"word": "pazarlık",
+"start": 43.757,
+"end": 44.058
+},
+{
+"word": "sürüyor.",
+"start": 44.058,
+"end": 44.36
+},
+{
+"word": "Peki",
+"start": 44.568,
+"end": 44.732
+},
+{
+"word": "bu",
+"start": 44.732,
+"end": 44.827
+},
+{
+"word": "araba",
+"start": 44.827,
+"end": 45.058
+},
+{
+"word": "şimdi",
+"start": 45.058,
+"end": 45.222
+},
+{
+"word": "Avrupalı",
+"start": 45.222,
+"end": 45.521
+},
+{
+"word": "mı,",
+"start": 45.521,
+"end": 45.616
+},
+{
+"word": "değil",
+"start": 45.752,
+"end": 46.381
+},
+{
+"word": "mi?",
+"start": 46.381,
+"end": 46.748
+}
+],
+"lines": [
+{
+"text": "Bu araba Avrupalı mı, değil mi?",
+"start": 0.04,
+"end": 1.47
+},
+{
+"text": "Bakın, Kocaeli'de elektrikli araba yapıyorsun ve araba Almanya'ya gidiyor.",
+"start": 1.678,
+"end": 5.326
+},
+{
+"text": "Sınırdaki memur bakıyor: \"Gümrük vergisi yok, buyur geç!\"",
+"start": 5.534,
+"end": 8.343
+},
+{
+"text": "Bayide bir Alman arabayı kendi parasıyla alıyor; memur yine \"Sorun yok!\" diyor.",
+"start": 8.551,
+"end": 12.394
+},
+{
+"text": "Sonra belediye aynı arabayı devlet parasıyla almak istiyor.",
+"start": 12.602,
+"end": 15.287
+},
+{
+"text": "Memur birden bağırıyor: \"Dur! Bu Avrupa malı değil!\"",
+"start": 15.495,
+"end": 18.088
+},
+{
+"text": "Çünkü otuz yıldır Gümrük Birliği var; vergi kapısı açık.",
+"start": 18.296,
+"end": 21.135
+},
+{
+"text": "Ama AB'nin yeni \"Made in Europe\" planında devlet desteği ve kamu alımları, Avrupa'da yapılan arabalara ayrılıyor.",
+"start": 21.343,
+"end": 27.15
+},
+{
+"text": "Son uzlaşma taslağında İngiltere'ye kapı açıldı, Türkiye dışarıda kaldı.",
+"start": 27.358,
+"end": 30.865
+},
+{
+"text": "AB'nin amacı, fabrikalarını Çin'e karşı korumak.",
+"start": 31.073,
+"end": 33.684
+},
+{
+"text": "Ford, Toyota ve Hyundai ise uyarıyor: Türkiye de bu üretim zincirinin parçası.",
+"start": 33.892,
+"end": 38.312
+},
+{
+"text": "Tıpkı kapısından rahatça girdiğin ama indirim kartının geçmediği bir market gibi.",
+"start": 38.52,
+"end": 42.413
+},
+{
+"text": "Karar henüz kesin değil, pazarlık sürüyor.",
+"start": 42.621,
+"end": 44.36
+},
+{
+"text": "Peki bu araba şimdi Avrupalı mı, değil mi?",
+"start": 44.568,
+"end": 46.748
+}
+],
+"duration": 46.956
+}
