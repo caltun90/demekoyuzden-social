@@ -508,7 +508,7 @@ const SHOTS = {
     hero: { pos: [HEROF.x + .45, 1.55, 1.7], look: [HEROF.x + .25, 1.5, HEROF.z], fov: 38 },
     pat: { pos: [PAT.x - .35, 1.55, 1.7], look: [PAT.x - .15, 1.5, PAT.z], fov: 38 },
     two: { pos: [.2, 1.5, 3.0], look: [.2, 1.3, -.4], fov: 42 },
-    car: { pos: [1.0, .95, 1.5], look: [.3, .75, -.85], fov: 40 },
+    car: { pos: [.5, 1.2, 2.4], look: [.2, 1.02, -.8], fov: 48 },
   },
   sin: {
     wide: { pos: [1.4, 1.6, 4.4], look: [.5, 1.0, -.6], fov: 46 },
@@ -540,7 +540,7 @@ const PLAN = [
   [13, 'fab', 'wide', 'w'], [15, 'fab', 'hero', 'g'], [16, 'fab', 'two', 'w'], [18, 'fab', 'wide', 'g'], [19, 'sin', 'gate'],
   // 2. Made in Europe
   [20, 'top', 'wide'], [21, 'top', 'ab', 'g'], [22, 'top', 'table', 'w'], [23, 'seh', 'bel'], [25, 'seh', 'wide', 'g'], [26, 'seh', 'bel', 'w'], [27, 'fab', 'car'], [28, 'fab', 'two', 'g'],
-  [29, 'top', 'table'], [30, 'top', 'de', 'w'], [31, 'top', 'wide', 'w'], [32, 'top', 'door', 'g'], [33, 'seh', 'bel'],
+  [29, 'top', 'table'], [30, 'top', 'wide', 'g'], [31, 'top', 'wide', 'w'], [32, 'top', 'door', 'g'], [33, 'seh', 'bel'],
   // 3. Kapı nasıl kapandı
   [34, 'top', 'wide'], [35, 'top', 'table', 'g'], [36, 'top', 'fr', 'w'], [37, 'top', 'door', 'w'], [38, 'top', 'wide', 'g'], [39, 'top', 'door', 'w'], [40, 'top', 'ab', 'w'], [41, 'top', 'table', 'g'],
   [42, 'top', 'door', 'w'], [43, 'sin', 'gate'],
@@ -549,7 +549,7 @@ const PLAN = [
   [56, 'top', 'table', 'w'], [57, 'top', 'de', 'w'], [58, 'seh', 'wide'],
   // 5. Bizi nasıl etkiler
   [59, 'fab', 'hero'], [60, 'sin', 'wide'], [61, 'sin', 'gate', 'g'], [62, 'seh', 'bayi'], [63, 'seh', 'heroB', 'w'], [64, 'seh', 'heroB', 'g', { fov: 34 }],
-  [65, 'seh', 'bel', 'w'], [66, 'seh', 'mem', 'w'], [67, 'fab', 'car'], [69, 'seh', 'bayi'], [71, 'seh', 'bayi', 'g', { pos: [.6, 1.6, 4.2], look: [.6, 1.15, -.9] }], [72, 'seh', 'heroB', 'w'],
+  [65, 'seh', 'bel', 'w'], [66, 'seh', 'mem', 'w'], [67, 'fab', 'car', undefined, { pos: [-.05, 1.2, 2.4], look: [-.35, 1.02, -.8] }], [69, 'seh', 'bayi', undefined, { pos: [.6, 1.6, 4.2], look: [.6, 1.15, -.9] }], [71, 'seh', 'bayi', 'g', { pos: [.45, 1.55, 3.6], look: [.45, 1.15, -.9] }], [72, 'seh', 'heroB', 'w'],
   [73, 'fab', 'wide'], [74, 'fab', 'pat', 'g'], [75, 'fab', 'two', 'w'], [76, 'fab', 'pat', 'w'], [77, 'fab', 'hero'], [79, 'fab', 'two', 'w'], [80, 'fab', 'hero', 'w'],
   [81, 'seh', 'heroB'], [82, 'seh', 'bayi', 'g'], [83, 'fab', 'wide'], [84, 'fab', 'wide', 'g', { pos: [0, 1.9, 6.0], look: [0, 1.1, -1] }],
   // 6. Sırada ne var
@@ -749,7 +749,7 @@ export function frame(t, ctx) {
         if (inL(t, 2) || inL(t, 33) || inL(t, 58) || inL(t, 95, 96) || inL(t, 67, 68)) kp = { ...kp, expr: 'smug', lid: .35, brow: .2, look: -.3, armL: [16, 10], armR: [16, 10] };
         K.show(); K.place(MEMC2.x + (1 - k) * 1.2, hop, MEMC2.z, cam, tint()); K.draw({ ...kp, lit: -1, shade: COOL, rim: { color: WARM, a: .42 } }); K.castFrom(LAMPC);
         if (inL(t, 66) && t > WI(66, -3)) popCard(dyn.stop, WI(66, -3), t, V(MEMC2.x, 1.6, MEMC2.z).addScaledVector(RT, -.36).addScaledVector(UP, .38), .6);
-        if (inL(t, 2) && t > WI(2, -3)) popCard(dyn.stamp, WI(2, -3), t, V(CARC1 + .15, 1.05, CZ + .5), .7, false);
+        if (inL(t, 2) && t > WI(2, -3)) popCard(dyn.stamp, WI(2, -3), t, V(CARC1 + .4, 1.25, CZ + 1.15), 1.2, false);
       }
     }
     // ---- the rival gets the subsidy (chapter 5)
@@ -811,7 +811,7 @@ export function frame(t, ctx) {
       if (!(closed && hz2 < -2.5)) { H.show(); H.place(hx2, 0, hz2, cam, tint()); H.draw({ ...hp, lit: -1, shade: COOL, rim: { color: WARM, a: .38 } }); H.castFrom(LAMPT); }
     }
     // ---- cards
-    if (inL(t, 30) && t > WI(30, 3)) popCard(dyn.ev, WI(30, 3), t, V(400.95, 2.3, -1.6), .9);
+    if (inL(t, 30) && t > WI(30, 3)) popCard(dyn.ev, WI(30, 3), t, V(400.4, 2.45, -1.6), 1.8);
     if (inL(t, 40, 41)) popCard(dyn.paper, LS(40) + .2, t, V(400.25, 1.25, -1.45), .9, false);
     if (inL(t, 87, 92)) { const sw = Math.sin((t - LS(87)) * 2.6) * .9; dyn.scale.userData.set(sw); popCard(dyn.scale, LS(87), t, V(400, 2.35, -1.6), 1.0, false); }
     const f = inL(t, 36) || inL(t, 55) ? V(399, 1.5, DEL.z) : inL(t, 30) || inL(t, 57) ? V(401, 1.5, DEL.z) : (inL(t, 37) || inL(t, 39) || inL(t, 42) || inL(t, 51) || inL(t, 90)) ? V(400 + DOOR.x, 1.4, DOOR.z) : V(400, 1.4, -1.4);
