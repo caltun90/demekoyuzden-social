@@ -1,0 +1,101 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1051 kelime, 100/100 satır ölçüldü, tahminle ortalama fark 0.30 sn, en büyük 2.72 sn
+00 tamam  skor 0.86  ort. fark 0.33 sn  en büyük 0.69 sn | Bu araba Avrupalı mı, değil mi?
+01 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.17 sn | Bakın, Kocaeli'de yapılan bir elektrikli araba, Almanya'ya tek kuruş gümrük vergisi ödemeden giriyor.
+02 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.48 sn | Ama Avrupa Birliği'nin yeni bir planına göre aynı araba "Avrupa malı" sayılmayabilir.
+03 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.09 sn | Bu videoda dört soruya cevap arıyoruz.
+04 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.09 sn | Gümrük Birliği ne işe yarıyor, yeni plan ne istiyor, Türkiye neden dışarıda kaldı ve bütün bunlar bizi nasıl etkiler?
+05 tamam  skor 0.91  ort. fark 0.10 sn  en büyük 0.20 sn | Hikâye bin dokuz yüz doksan beşin son gününe gidiyor.
+06 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.13 sn | O gün Türkiye ile Avrupa Birliği arasındaki Gümrük Birliği yürürlüğe girdi.
+07 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.19 sn | Bunun anlamı basit: Sanayi ürünleri iki taraf arasında gümrük vergisi ve kota olmadan dolaşıyor.
+08 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.22 sn | Bu sayede Türkiye'de yapılan bir araba, Avrupa'da yapılan bir arabayla aynı vergi şartlarında yarışabiliyor.
+09 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.22 sn | Yani bir fabrika ister Bursa'da ister Kocaeli'de olsun, ürününü Avrupa'ya vergisiz satabiliyor.
+10 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.11 sn | Dünyanın otomobil devleri de tam bunu yaptı.
+11 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.10 sn | Ford, Toyota, Hyundai, Renault ve Fiat, Avrupa'ya satılan arabaların bir kısmını Türkiye'de üretiyor.
+12 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.18 sn | Örneğin Avrupa'nın en çok satan hafif ticari araçlarından Transit Custom, Kocaeli'de üretiliyor.
+13 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.10 sn | Sonuçta otomotiv, Türkiye'nin en çok ihracat yapan sektörü oldu.
+14 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.18 sn | İki bin yirmi beşte otomotiv ihracatı kırk bir buçuk milyar dolarla rekor kırdı.
+15 tamam  skor 0.84  ort. fark 0.16 sn  en büyük 0.36 sn | Bu ihracatın yaklaşık dörtte üçü Avrupa Birliği ülkelerine gitti.
+16 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.10 sn | Üstelik bunun tamamı araba da değil.
+17 tamam  skor 0.89  ort. fark 0.32 sn  en büyük 0.97 sn | Parça üreten fabrikalar, yani yan sanayi, bu ihracatın yaklaşık yüzde otuz sekizini tek başına yapıyor.
+18 tamam  skor 0.89  ort. fark 0.91 sn  en büyük 2.00 sn | Kısacası Türkiye, Avrupa'nın otomobil fabrikasının bir parçası gibi çalışıyor.
+19 tamam  skor 0.89  ort. fark 1.67 sn  en büyük 2.72 sn | Kapı otuz yıldır açık; ama şimdi o kapının yanına yeni bir tabela asılıyor.
+20 tamam  skor 0.73  ort. fark 0.43 sn  en büyük 0.92 sn | İki bin yirmi altının Mart ayında Avrupa Komisyonu, Sanayi Hızlandırıcı Yasa adında bir öneri yayımladı.
+21 tamam  skor 0.88  ort. fark 0.60 sn  en büyük 0.99 sn | Kamuoyundaki adıyla "Made in Europe", yani "Avrupa malı" planı.
+22 tamam  skor 0.91  ort. fark 0.98 sn  en büyük 2.07 sn | Planın hedefi, sanayinin Avrupa ekonomisindeki payını iki bin otuz beşe kadar yüzde yirmiye çıkarmak.
+23 tamam  skor 0.92  ort. fark 0.18 sn  en büyük 0.44 sn | Bunun için basit bir kural koyuyor: Devletin parası öncelikle Avrupa'da üretilen ürünlere gitsin.
+24 tamam  skor 0.92  ort. fark 0.22 sn  en büyük 0.32 sn | Bu kural her alışverişi kapsamıyor.
+25 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.24 sn | Yalnızca kamunun parasıyla yapılan alımları ve devletin verdiği destekleri kapsıyor.
+26 tamam  skor 0.88  ort. fark 0.13 sn  en büyük 0.31 sn | Belediyelerin ve bakanlıkların ihaleleri, elektrikli araç alana verilen teşvikler ve şirket araçlarına verilen destekler gibi.
+27 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.29 sn | Elektrikli arabalar için şartlar daha da net.
+28 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.29 sn | Taslağa göre araba Avrupa'da monte edilmeli ve batarya dışındaki parçalarının değerinin yüzde yetmişi Avrupa'dan gelmeli.
+29 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.12 sn | Peki Avrupa bunu neden yapıyor?
+30 tamam  skor 0.88  ort. fark 0.19 sn  en büyük 0.29 sn | Çünkü Avrupa, Çin'den gelen ucuz elektrikli arabalar karşısında kendi fabrikalarını korumak istiyor.
+31 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.23 sn | Ve işin ilginç yanı şu: Mart ayındaki ilk taslakta Türkiye içerideydi.
+32 tamam  skor 0.90  ort. fark 0.59 sn  en büyük 1.31 sn | Komisyon, Gümrük Birliği'ni tanıyıp Türkiye'de üretilen malları kamu alımlarında Avrupa malı gibi saymayı önermişti.
+33 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.13 sn | Yani mesele vergi değil; mesele, Avrupa'daki kamu parasının hangi fabrikaya gideceği.
+34 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.10 sn | Sonbaharda tablo değişti.
+35 tamam  skor 0.86  ort. fark 0.61 sn  en büyük 1.13 sn | Ekim ayında Fransa ve Almanya, otomobiller için kendi ortak önerilerini masaya koydu.
+36 tamam  skor 0.90  ort. fark 0.48 sn  en büyük 1.04 sn | Bu öneriye göre otomobilde "Avrupa malı" sayılmak için araba, Avrupa Birliği'nde ya da birkaç Avrupalı ortakta üretilmeliydi.
+37 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.16 sn | Bu ortakların en önemlisi İngiltere'ydi.
+38 tamam  skor 0.92  ort. fark 0.20 sn  en büyük 0.66 sn | İngiltere'ye bir şartla kapı açıldı: Çin'den gelen elektrikli arabalara karşı Avrupa'nınkine benzer önlemler alması.
+39 tamam  skor 0.87  ort. fark 0.54 sn  en büyük 0.84 sn | Türkiye ise Japonya ve Güney Kore ile birlikte bu düzenlemenin dışında kaldı.
+40 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.14 sn | Kasım sonunda, Avrupa Birliği Konseyi'nin dönem başkanı İrlanda'nın uzlaşma taslağı ortaya çıktı.
+41 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.31 sn | Financial Times'ın aktardığına göre bu taslakta da İngiltere şartlı olarak içeride, Türkiye ise dışarıda.
+42 tamam  skor 0.87  ort. fark 1.04 sn  en büyük 1.46 sn | Kısacası otuz yıllık gümrük ortağı, yeni kuralda kapının dışında kaldı.
+43 tamam  skor 0.77  ort. fark 0.31 sn  en büyük 0.58 sn | Gümrük kapısı açık duruyor; ama teşvik kapısı Türkiye'de üretilen arabaya kapanabilir.
+44 tamam  skor 0.89  ort. fark 1.26 sn  en büyük 2.71 sn | Bu karara en sert itirazlardan biri, beklenmedik bir yerden geldi: Avrupalı otomobil şirketlerinden.
+45 tamam  skor 0.84  ort. fark 0.14 sn  en büyük 0.37 sn | Ford'un Avrupa Başkanı Jim Baumbick, Kocaeli'de üretilen Transit'i örnek gösterdi.
+46 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.32 sn | Baumbick'e göre aracın parçaları Avrupa'nın dört bir yanından geliyor; ama son montaj Türkiye'de olduğu için araç kapsam dışında kalabiliyor.
+47 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.24 sn | Ford, Türkiye'ye iyi niyetle yatırım yaptıklarını ve bunun için geriye dönük cezalandırılmamaları gerektiğini söylüyor.
+48 tamam  skor 0.90  ort. fark 0.65 sn  en büyük 1.65 sn | Toyota, "Avrupa'da üretim" yerine "Avrupa ile üretim" anlayışını öneriyor.
+49 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.21 sn | Hyundai ise üretimi başka yere kaydırmanın maliyetleri, sonunda da araba fiyatlarını artırabileceği uyarısını yaptı.
+50 tamam  skor 0.85  ort. fark 0.11 sn  en büyük 0.22 sn | Avrupa otomobil üreticilerinin birliği de Türkiye ve Fas'taki mevcut yatırımların korunmasını istedi.
+51 tamam  skor 0.93  ort. fark 0.10 sn  en büyük 0.24 sn | Türkiye tarafında Ticaret Bakanı Ömer Bolat, Türkiye'nin eşit ortak olarak görülmesini istiyor.
+52 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.20 sn | Bolat'a göre Türkiye'yi dışarıda bırakmak, Avrupa otomotivine de zarar verir.
+53 tamam  skor 0.84  ort. fark 1.13 sn  en büyük 2.36 sn | Türk otomotiv dernekleri de ortak bir bildiriyle, Türkiye'de üretilen araç ve parçaların Avrupa menşeli sayılmasını istedi.
+54 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.16 sn | Diğer tarafta ise kuralın sıkı tutulmasını isteyenler var.
+55 tamam  skor 0.91  ort. fark 0.87 sn  en büyük 2.10 sn | Fransa başından beri, yalnızca Avrupa Birliği'ni kapsayan daha sıkı bir yaklaşımı savundu.
+56 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.22 sn | Bu görüşe göre kamu parasıyla desteklenen her araba gerçekten Avrupa'da üretilmeli ki Avrupa'daki fabrikalar ve işler korunsun.
+57 tamam  skor 0.87  ort. fark 0.19 sn  en büyük 0.30 sn | Almanya ise İngiltere gibi ortakların da kapsama alınmasını istedi.
+58 tamam  skor 0.86  ort. fark 0.66 sn  en büyük 1.39 sn | Tartışmanın özü şu: Avrupa, "Avrupa malı" sınırını nereye çizecek?
+59 tamam  skor 0.82  ort. fark 0.11 sn  en büyük 0.25 sn | Gelelim asıl soruya: Bütün bunlar bizi nasıl etkiler?
+60 tamam  skor 0.84  ort. fark 0.58 sn  en büyük 0.84 sn | Önce değişmeyen şeyi söyleyelim.
+61 tamam  skor 0.90  ort. fark 0.19 sn  en büyük 0.58 sn | Gümrük Birliği yerinde duruyor; Türkiye'de üretilen arabalar Avrupa'ya yine vergisiz satılabilecek.
+62 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.23 sn | Avrupa'da kendi parasıyla araba alan bir müşteri için de doğrudan bir şey değişmiyor.
+63 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.17 sn | Değişen şey, kamu parasının devreye girdiği yerler.
+64 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.25 sn | Tıpkı kapısından rahatça girdiğin ama indirim kartının geçmediği bir market gibi.
+65 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.03 sn | Birincisi, kamu ihaleleri.
+66 tamam  skor 0.87  ort. fark 0.53 sn  en büyük 1.13 sn | Kural yürürlüğe girerse, bir belediye ya da bir kamu kurumu elektrikli araç alırken, Türkiye'de üretilen araç bu ihalede zorlanabilir.
+67 tamam  skor 0.89  ort. fark 0.24 sn  en büyük 0.35 sn | Bu özellikle Avrupa'ya elektrikli ticari araç satan fabrikalar için önemli.
+68 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.31 sn | Mesela elektrikli Transit Custom'ın dünyadaki tek üretim yeri Kocaeli.
+69 tamam  skor 0.76  ort. fark 0.04 sn  en büyük 0.05 sn | İkincisi, teşvikler.
+70 tamam  skor 0.92  ort. fark 0.65 sn  en büyük 0.99 sn | Almanya gibi ülkeler, elektrikli araç alanlara devlet desteği veriyor ya da vermeye hazırlanıyor.
+71 tamam  skor 0.87  ort. fark 1.13 sn  en büyük 2.22 sn | Kurallar son taslaktaki gibi kalırsa, Togg gibi Türkiye'de üretilen elektrikli arabalar bu teşviklerde geride kalabilir.
+72 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.29 sn | Teşvik alan bir rakibin yanında, teşviksiz kalan araba müşteriye daha pahalı gelir.
+73 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.13 sn | Üçüncüsü ve belki en önemlisi, yeni yatırımlar.
+74 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.25 sn | Otomobil şirketleri, yeni modellerini hangi fabrikada üreteceklerine yıllar önceden karar veriyor.
+75 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.19 sn | Türkiye'de üretilen elektrikli araç Avrupa'daki teşvik ve ihalelerden yararlanamazsa, yeni modelin başka bir ülkeye gitmesi kolaylaşabilir.
+76 tamam  skor 0.91  ort. fark 0.29 sn  en büyük 0.42 sn | Ford da Türk yetkilileri de bunun yeni yatırımları durdurabileceği uyarısını yapıyor.
+77 tamam  skor 0.92  ort. fark 0.01 sn  en büyük 0.02 sn | Dördüncüsü, yan sanayi.
+78 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.13 sn | Türkiye'de üretilen parçalar, Avrupa'da monte edilen arabalara da gidiyor.
+79 tamam  skor 0.89  ort. fark 1.02 sn  en büyük 2.01 sn | Bu parçalar "Avrupa parçası" sayılmazsa, Avrupalı üretici yüzde yetmiş şartını tutturmak için başka bir tedarikçiye yönelebilir.
+80 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.20 sn | Hatırlarsan, otomotiv ihracatının yaklaşık yüzde otuz sekizi bu parçalardan geliyor.
+81 tamam  skor 0.85  ort. fark 0.21 sn  en büyük 0.41 sn | Peki Türkiye'de araba alan biri için ne değişir?
+82 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.18 sn | Doğrudan bir şey değişmiyor; çünkü bu kural Avrupa'nın kendi kamu parasıyla ilgili.
+83 tamam  skor 0.91  ort. fark 0.75 sn  en büyük 1.38 sn | Ama otomotiv bu kadar büyük bir ihracat kalemi olunca, fabrikalardaki her karar işlere ve ekonomiye yansıyor.
+84 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.25 sn | Yani etki bir gecede gelmez; asıl soru, gelecekteki elektrikli araç yatırımlarının nereye gideceği.
+85 tamam  skor 0.83  ort. fark 0.07 sn  en büyük 0.15 sn | Peki karar kesinleşti mi?
+86 tamam  skor 0.87  ort. fark 0.02 sn  en büyük 0.03 sn | Hayır, henüz değil.
+87 tamam  skor 0.87  ort. fark 0.27 sn  en büyük 0.37 sn | Avrupa Birliği'nde bir yasa için hem üye ülkelerin hem de Avrupa Parlamentosu'nun anlaşması gerekiyor.
+88 tamam  skor 0.95  ort. fark 0.09 sn  en büyük 0.17 sn | Üye ülkelerin bakanları üç Aralık'ta konuyu yeniden görüşecek.
+89 tamam  skor 0.86  ort. fark 0.18 sn  en büyük 0.27 sn | Ardından Parlamento'yla pazarlık başlayacak.
+90 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.40 sn | Türkiye ve Türkiye'de fabrikası olan şirketler, kapsama alınmak için görüşmelerini sürdürüyor.
+91 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.13 sn | Yani sonuç hâlâ değişebilir.
+92 tamam  skor 0.90  ort. fark 0.44 sn  en büyük 0.64 sn | Avrupa ya "Avrupa'da üretim" çizgisinde kalacak ya da Toyota'nın önerdiği gibi "Avrupa ile üretim" anlayışına yaklaşacak.
+93 tamam  skor 0.69  ort. fark 0.02 sn  en büyük 0.02 sn | Özetleyelim.
+94 tamam  skor 0.84  ort. fark 0.16 sn  en büyük 0.31 sn | Gümrük Birliği sayesinde Türkiye'de yapılan araba Avrupa'ya vergisiz giriyor.
+95 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.21 sn | Ama yeni plan, kamu parasını Avrupa'da yapılan arabalara ayırıyor.
+96 tamam  skor 0.92  ort. fark 0.07 sn  en büyük 0.21 sn | Bu yüzden aynı araba sınırda Avrupalı gibi geçiyor; ihalede ve teşvikte ise yabancı sayılabiliyor.
+97 tamam  skor 0.85  ort. fark 0.11 sn  en büyük 0.23 sn | Sence Avrupa bu sınırı nereye çizmeli?
+98 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.06 sn | Yorumlarda buluşalım.
+99 tamam  skor 0.88  ort. fark 0.11 sn  en büyük 0.20 sn | Bir sonraki videoda görüşmek üzere!
