@@ -1,0 +1,618 @@
+{
+"text": "Peki ortadakiler? Ekmek ve domates çoktan gitmiş. Bunun adı seri kolum etkisi. Bir listenin başını ve sonunu ortasından çok daha iyi hatırlıyoruz. 1962'de psikolog Bennett Murdoch öğrencilere 10 ile 40 kelime arası listeler okudu. Sonra hatırladıklarını yazmalarını istedi. Sonuç her seferinde aynı şekli çizdi. Başta yüksek, ortada çukur, sonda yine yüksek. Tıpkı bir U harfi gibi. Peki neden iki uç? 1966'da Murray Glanzer ve Anita Kunis bunu ayırmanın yolunu buldu. Listeyi okuduktan sonra katılımcılara 30 saniye boyunca sayı saydırdılar. Sondaki kelimelerin avantajı tamamen kayboldu. Baştakiler ise yerinde kaldı. Yani son kelimeler henüz kısa süreli bellekte duruyor ve en ufak meşguliyette uçup gidiyor.",
+"words": [
+{
+"word": "Peki",
+"start": 0.071,
+"end": 0.351,
+"score": 0.868
+},
+{
+"word": "ortadakiler?",
+"start": 0.411,
+"end": 1.032,
+"score": 0.931
+},
+{
+"word": "Ekmek",
+"start": 1.632,
+"end": 1.973,
+"score": 0.954
+},
+{
+"word": "ve",
+"start": 1.993,
+"end": 2.073,
+"score": 0.998
+},
+{
+"word": "domates",
+"start": 2.113,
+"end": 2.493,
+"score": 0.904
+},
+{
+"word": "çoktan",
+"start": 2.513,
+"end": 2.873,
+"score": 0.94
+},
+{
+"word": "gitmiş.",
+"start": 2.913,
+"end": 3.294,
+"score": 0.993
+},
+{
+"word": "Bunun",
+"start": 3.734,
+"end": 3.974,
+"score": 0.856
+},
+{
+"word": "adı",
+"start": 4.014,
+"end": 4.195,
+"score": 0.934
+},
+{
+"word": "seri",
+"start": 4.215,
+"end": 4.515,
+"score": 0.777
+},
+{
+"word": "kolum",
+"start": 4.535,
+"end": 4.775,
+"score": 0.934
+},
+{
+"word": "etkisi.",
+"start": 4.835,
+"end": 5.195,
+"score": 0.866
+},
+{
+"word": "Bir",
+"start": 5.916,
+"end": 6.076,
+"score": 0.833
+},
+{
+"word": "listenin",
+"start": 6.096,
+"end": 6.497,
+"score": 0.935
+},
+{
+"word": "başını",
+"start": 6.537,
+"end": 6.937,
+"score": 0.906
+},
+{
+"word": "ve",
+"start": 6.957,
+"end": 7.057,
+"score": 0.746
+},
+{
+"word": "sonunu",
+"start": 7.117,
+"end": 7.497,
+"score": 0.916
+},
+{
+"word": "ortasından",
+"start": 7.617,
+"end": 8.238,
+"score": 0.927
+},
+{
+"word": "çok",
+"start": 8.278,
+"end": 8.538,
+"score": 0.824
+},
+{
+"word": "daha",
+"start": 8.578,
+"end": 8.778,
+"score": 0.897
+},
+{
+"word": "iyi",
+"start": 8.839,
+"end": 8.999,
+"score": 0.447
+},
+{
+"word": "hatırlıyoruz.",
+"start": 9.019,
+"end": 10.68,
+"score": 0.767
+},
+{
+"word": "1962'de",
+"start": 10.7,
+"end": 11.221,
+"score": 0.825
+},
+{
+"word": "psikolog",
+"start": 11.261,
+"end": 11.741,
+"score": 0.887
+},
+{
+"word": "Bennett",
+"start": 11.781,
+"end": 12.041,
+"score": 0.639
+},
+{
+"word": "Murdoch",
+"start": 12.101,
+"end": 12.482,
+"score": 0.68
+},
+{
+"word": "öğrencilere",
+"start": 12.622,
+"end": 13.182,
+"score": 0.948
+},
+{
+"word": "10",
+"start": 13.342,
+"end": 13.462,
+"score": 0.998
+},
+{
+"word": "ile",
+"start": 13.502,
+"end": 13.663,
+"score": 0.917
+},
+{
+"word": "40",
+"start": 13.823,
+"end": 13.923,
+"score": 0.752
+},
+{
+"word": "kelime",
+"start": 13.963,
+"end": 14.203,
+"score": 0.829
+},
+{
+"word": "arası",
+"start": 14.243,
+"end": 14.463,
+"score": 0.816
+},
+{
+"word": "listeler",
+"start": 14.503,
+"end": 14.884,
+"score": 0.972
+},
+{
+"word": "okudu.",
+"start": 14.904,
+"end": 15.184,
+"score": 0.976
+},
+{
+"word": "Sonra",
+"start": 15.744,
+"end": 16.025,
+"score": 0.741
+},
+{
+"word": "hatırladıklarını",
+"start": 16.045,
+"end": 16.725,
+"score": 0.937
+},
+{
+"word": "yazmalarını",
+"start": 16.765,
+"end": 17.326,
+"score": 0.918
+},
+{
+"word": "istedi.",
+"start": 17.346,
+"end": 17.686,
+"score": 0.976
+},
+{
+"word": "Sonuç",
+"start": 18.186,
+"end": 18.567,
+"score": 0.836
+},
+{
+"word": "her",
+"start": 18.647,
+"end": 18.847,
+"score": 0.967
+},
+{
+"word": "seferinde",
+"start": 18.907,
+"end": 19.388,
+"score": 0.985
+},
+{
+"word": "aynı",
+"start": 19.448,
+"end": 19.588,
+"score": 0.877
+},
+{
+"word": "şekli",
+"start": 19.608,
+"end": 19.868,
+"score": 0.98
+},
+{
+"word": "çizdi.",
+"start": 19.908,
+"end": 20.208,
+"score": 0.944
+},
+{
+"word": "Başta",
+"start": 20.729,
+"end": 21.029,
+"score": 0.883
+},
+{
+"word": "yüksek,",
+"start": 21.049,
+"end": 21.469,
+"score": 0.991
+},
+{
+"word": "ortada",
+"start": 21.83,
+"end": 22.17,
+"score": 0.92
+},
+{
+"word": "çukur,",
+"start": 22.21,
+"end": 22.59,
+"score": 0.957
+},
+{
+"word": "sonda",
+"start": 22.89,
+"end": 23.271,
+"score": 0.899
+},
+{
+"word": "yine",
+"start": 23.331,
+"end": 23.571,
+"score": 0.976
+},
+{
+"word": "yüksek.",
+"start": 23.591,
+"end": 23.991,
+"score": 0.994
+},
+{
+"word": "Tıpkı",
+"start": 24.252,
+"end": 24.512,
+"score": 0.961
+},
+{
+"word": "bir",
+"start": 24.532,
+"end": 24.632,
+"score": 0.724
+},
+{
+"word": "U",
+"start": 24.692,
+"end": 24.792,
+"score": 0.787
+},
+{
+"word": "harfi",
+"start": 24.812,
+"end": 25.092,
+"score": 0.961
+},
+{
+"word": "gibi.",
+"start": 25.112,
+"end": 25.313,
+"score": 0.809
+},
+{
+"word": "Peki",
+"start": 26.095,
+"end": 26.275,
+"score": 0.984
+},
+{
+"word": "neden",
+"start": 26.315,
+"end": 26.596,
+"score": 0.829
+},
+{
+"word": "iki",
+"start": 26.616,
+"end": 26.796,
+"score": 0.757
+},
+{
+"word": "uç?",
+"start": 26.856,
+"end": 27.838,
+"score": 0.977
+},
+{
+"word": "1966'da",
+"start": 27.898,
+"end": 28.799,
+"score": 0.736
+},
+{
+"word": "Murray",
+"start": 28.859,
+"end": 29.079,
+"score": 0.509
+},
+{
+"word": "Glanzer",
+"start": 29.099,
+"end": 29.54,
+"score": 0.871
+},
+{
+"word": "ve",
+"start": 29.58,
+"end": 29.66,
+"score": 0.999
+},
+{
+"word": "Anita",
+"start": 29.72,
+"end": 29.961,
+"score": 0.823
+},
+{
+"word": "Kunis",
+"start": 29.981,
+"end": 30.341,
+"score": 0.852
+},
+{
+"word": "bunu",
+"start": 30.381,
+"end": 30.521,
+"score": 0.834
+},
+{
+"word": "ayırmanın",
+"start": 30.582,
+"end": 31.002,
+"score": 0.776
+},
+{
+"word": "yolunu",
+"start": 31.042,
+"end": 31.283,
+"score": 0.976
+},
+{
+"word": "buldu.",
+"start": 31.323,
+"end": 31.603,
+"score": 0.991
+},
+{
+"word": "Listeyi",
+"start": 32.104,
+"end": 32.464,
+"score": 0.875
+},
+{
+"word": "okuduktan",
+"start": 32.484,
+"end": 32.945,
+"score": 0.838
+},
+{
+"word": "sonra",
+"start": 32.985,
+"end": 33.205,
+"score": 0.812
+},
+{
+"word": "katılımcılara",
+"start": 33.225,
+"end": 33.886,
+"score": 0.963
+},
+{
+"word": "30",
+"start": 33.986,
+"end": 34.227,
+"score": 0.824
+},
+{
+"word": "saniye",
+"start": 34.267,
+"end": 34.627,
+"score": 0.949
+},
+{
+"word": "boyunca",
+"start": 34.667,
+"end": 34.968,
+"score": 0.998
+},
+{
+"word": "sayı",
+"start": 35.008,
+"end": 35.248,
+"score": 0.912
+},
+{
+"word": "saydırdılar.",
+"start": 35.268,
+"end": 35.889,
+"score": 0.896
+},
+{
+"word": "Sondaki",
+"start": 36.35,
+"end": 36.69,
+"score": 0.98
+},
+{
+"word": "kelimelerin",
+"start": 36.71,
+"end": 37.191,
+"score": 0.856
+},
+{
+"word": "avantajı",
+"start": 37.211,
+"end": 37.612,
+"score": 0.971
+},
+{
+"word": "tamamen",
+"start": 37.652,
+"end": 38.213,
+"score": 0.931
+},
+{
+"word": "kayboldu.",
+"start": 38.253,
+"end": 38.773,
+"score": 0.973
+},
+{
+"word": "Baştakiler",
+"start": 39.194,
+"end": 39.735,
+"score": 0.943
+},
+{
+"word": "ise",
+"start": 39.775,
+"end": 39.895,
+"score": 0.64
+},
+{
+"word": "yerinde",
+"start": 39.935,
+"end": 40.256,
+"score": 0.926
+},
+{
+"word": "kaldı.",
+"start": 40.296,
+"end": 40.616,
+"score": 0.998
+},
+{
+"word": "Yani",
+"start": 41.197,
+"end": 41.437,
+"score": 0.827
+},
+{
+"word": "son",
+"start": 41.497,
+"end": 41.738,
+"score": 0.869
+},
+{
+"word": "kelimeler",
+"start": 41.758,
+"end": 42.238,
+"score": 0.998
+},
+{
+"word": "henüz",
+"start": 42.298,
+"end": 42.579,
+"score": 0.983
+},
+{
+"word": "kısa",
+"start": 42.619,
+"end": 42.879,
+"score": 0.83
+},
+{
+"word": "süreli",
+"start": 42.919,
+"end": 43.18,
+"score": 0.978
+},
+{
+"word": "bellekte",
+"start": 43.2,
+"end": 43.62,
+"score": 0.961
+},
+{
+"word": "duruyor",
+"start": 43.66,
+"end": 44.041,
+"score": 0.857
+},
+{
+"word": "ve",
+"start": 44.321,
+"end": 44.402,
+"score": 0.996
+},
+{
+"word": "en",
+"start": 44.522,
+"end": 44.622,
+"score": 0.815
+},
+{
+"word": "ufak",
+"start": 44.682,
+"end": 44.922,
+"score": 0.842
+},
+{
+"word": "meşguliyette",
+"start": 44.962,
+"end": 45.663,
+"score": 0.853
+},
+{
+"word": "uçup",
+"start": 45.743,
+"end": 46.024,
+"score": 0.998
+},
+{
+"word": "gidiyor.",
+"start": 46.064,
+"end": 46.424,
+"score": 0.961
+}
+],
+"duration": 46.800625
+}

@@ -197,6 +197,75 @@ def cmd_check(D):
         print(f'{i:02d} {flag} {r:.2f} | {got}')
     print('sorunlu satır:', bad, '(sorunlu satırın lines/NN.wav dosyasını silip tts ile yeniden üret)')
 
+_BIR = 'sıfır bir iki üç dört beş altı yedi sekiz dokuz'.split()
+_ON = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan']
+def _sayi(n):
+    n = int(n); out = []
+    if n >= 1000: out += ([] if n // 1000 == 1 else [_sayi(n // 1000)]) + ['bin']; n %= 1000
+    if n >= 100: out += ([] if n // 100 == 1 else [_BIR[n // 100]]) + ['yüz']; n %= 100
+    if n >= 10: out.append(_ON[n // 10]); n %= 10
+    if n: out.append(_BIR[n])
+    return ' '.join(out) or 'sıfır'
+def _tok(s):
+    s = s.replace('%', ' yüzde ').replace('I', 'ı').replace('İ', 'i').lower()
+    s = re.sub(r'\d+', lambda m: ' ' + _sayi(m.group()) + ' ', s)
+    return re.sub(r'[^a-zçğıöşüâîûéè ]', ' ', s).split()
+
+def cmd_kes(D):
+    """Uzun video: take'leri WhisperX dökümüyle (tools/dokum.py, Actions) satırlara keser. voice/take<NNN>.wav ilk satırı NNN
+    olan bloktur; voice/takes/take<NNN>.json içindeki gerçek kelime saatleri say.txt ile eşlenir, her satır kendi ilk
+    kelimesinin başından son kelimesinin sonuna kesilir (sınır iki satır arasındaki en derin sessizliğe oturur). Blok
+    sonunda senaryoda olmayan konuşma (TTS doğaçlaması) atılır ve raporda yazılır."""
+    from difflib import SequenceMatcher
+    L, S = lines_of(D); V = os.path.join(D, 'voice'); C = os.path.join(V, 'lines'); os.makedirs(C, exist_ok=True)
+    starts = sorted(int(re.search(r'take(\d+)\.wav$', f).group(1)) for f in os.listdir(V) if re.match(r'take\d+\.wav$', f))
+    if not starts: raise SystemExit('voice/take*.wav yok')
+    rep, weak = [], 0
+    for n, a0 in enumerate(starts):
+        a1 = starts[n + 1] if n + 1 < len(starts) else len(L)
+        x, sr = sf.read(os.path.join(V, f'take{a0:03d}.wav'), dtype='float32')
+        if x.ndim > 1: x = x.mean(1)
+        J = json.load(open(os.path.join(V, 'takes', f'take{a0:03d}.json'), encoding='utf-8'))
+        hw = [w for w in J['words'] if w.get('start') is not None and w.get('end') is not None]
+        htok, hidx = [], []                                   # whisper words -> tokens (a number becomes several tokens)
+        for k, w in enumerate(hw):
+            for tk in _tok(w['word']): htok.append(tk); hidx.append(k)
+        stok, sline = [], []
+        for i in range(a0, a1):
+            for tk in _tok(S[i]): stok.append(tk); sline.append(i)
+        sm = SequenceMatcher(None, stok, htok, autojunk=False)
+        first, last, got = {}, {}, {i: 0 for i in range(a0, a1)}
+        for blk in sm.get_matching_blocks():
+            for q in range(blk.size):
+                li, wk = sline[blk.a + q], hidx[blk.b + q]; got[li] += 1
+                first[li] = min(first.get(li, 1e9), hw[wk]['start']); last[li] = max(last.get(li, -1), hw[wk]['end'])
+        # lines with no match: interpolate between neighbours
+        ids = list(range(a0, a1))
+        for i in ids:
+            if i in first: continue
+            prv = max([j for j in ids if j < i and j in last], default=None); nxt = min([j for j in ids if j > i and j in first], default=None)
+            lo = last[prv] if prv is not None else 0.0; hi = first[nxt] if nxt is not None else len(x) / sr
+            first[i], last[i] = lo + .05, max(lo + .1, hi - .05)
+        gaps = silences(x, sr, .04)
+        def cut_between(e, s):                                 # the longest silence between one line's end and the next line's start
+            # (wav2vec2 often stretches a word's end into the following pause, and digits are aligned badly: look back 0.5 s)
+            c = [g for g in gaps if e - .5 <= (g[0] + g[1]) / 2 <= s + .1]
+            if c: g = max(c, key=lambda g: g[1] - g[0]); return (g[0] + g[1]) / 2
+            return (e + s) / 2
+        cuts = [max(0.0, first[ids[0]] - .12)]
+        for i, j in zip(ids[:-1], ids[1:]): cuts.append(cut_between(last[i], first[j]))
+        end = min(len(x) / sr, last[ids[-1]] + .18); cuts.append(end)
+        extra = ' '.join(w['word'] for w in hw if w['start'] > last[ids[-1]] + .05)
+        for k, i in enumerate(ids):
+            seg = x[int(cuts[k] * sr):int(cuts[k + 1] * sr)]
+            sf.write(os.path.join(C, f'{i:02d}.wav'), seg, sr)
+            r = got[i] / max(1, len(_tok(S[i])))
+            weak += r < .7
+            rep.append(f'{i:03d} {"tamam" if r >= .7 else "ZAYIF"} {r:.2f} {cuts[k + 1] - cuts[k]:.2f} sn | {S[i]}')
+        if extra: rep.append(f'    take{a0:03d} sonunda atılan doğaçlama: {extra}')
+    open(os.path.join(V, 'kes.txt'), 'w', encoding='utf-8').write('\n'.join(rep) + '\n')
+    print('\n'.join(rep)); print('zayıf satır:', weak, '(ZAYIF satırı dinle ya da tts ile yeniden üret)')
+
 if __name__ == '__main__':
     c, D = sys.argv[1], sys.argv[2]
-    {'tts': lambda: cmd_tts(D, sys.argv[3]), 'build': lambda: cmd_build(D), 'check': lambda: cmd_check(D)}[c]()
+    {'tts': lambda: cmd_tts(D, sys.argv[3]), 'build': lambda: cmd_build(D), 'check': lambda: cmd_check(D), 'kes': lambda: cmd_kes(D)}[c]()

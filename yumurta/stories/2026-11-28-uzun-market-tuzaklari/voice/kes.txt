@@ -1,0 +1,140 @@
+000 tamam 1.00 2.02 sn | Bedava kelimesi beynini kandırıyor.
+001 tamam 1.00 2.32 sn | Markete sadece süt almaya giriyorsun.
+002 tamam 1.00 2.26 sn | Kasadan iki poşetle çıkıyorsun.
+003 tamam 0.91 4.62 sn | Listedeki ekmeği unutmuşsun, ama sepette hiç planlamadığın bir sürü şey var.
+004 tamam 1.00 2.26 sn | Market müdürü kasada bıyık altından gülüyor.
+005 tamam 1.00 1.64 sn | Bu senin dikkatsizliğin değil.
+006 tamam 1.00 2.96 sn | Beyninin kullandığı birkaç kestirme yolun sonucu.
+007 tamam 1.00 3.68 sn | Bu videoda markette beyninin sana kurduğu beş tuzağı göreceğiz.
+008 tamam 1.00 3.03 sn | Evden çıktığın andan kasaya kadar, adım adım.
+009 tamam 1.00 4.34 sn | Bir kuruşluk farkın insanların kararını nasıl tersine çevirdiğini de göreceğiz.
+010 tamam 1.00 1.22 sn | Hazırsan çıkalım.
+011 tamam 1.00 2.70 sn | Evden çıkmadan önce listeyi aklından geçiriyorsun.
+012 tamam 1.00 3.96 sn | Süt, yumurta, ekmek, domates, peynir, deterjan, muz.
+013 tamam 0.83 2.16 sn | Markete varınca sütü ve muzu hatırlıyorsun.
+014 tamam 1.00 1.29 sn | Peki ortadakiler?
+015 tamam 1.00 2.22 sn | Ekmek ve domates çoktan gitmiş.
+016 tamam 0.80 2.04 sn | Bunun adı seri konum etkisi.
+017 tamam 1.00 4.90 sn | Bir listenin başını ve sonunu, ortasından çok daha iyi hatırlıyoruz.
+018 tamam 0.81 4.99 sn | Bin dokuz yüz altmış ikide psikolog Benit Mördok, öğrencilere on ile kırk kelime arası listeler okudu.
+019 tamam 1.00 2.48 sn | Sonra hatırladıklarını yazmalarını istedi.
+020 tamam 1.00 6.17 sn | Sonuç her seferinde aynı şekli çizdi: başta yüksek, ortada çukur, sonda yine yüksek.
+021 tamam 1.00 1.62 sn | Tıpkı bir U harfi gibi.
+022 tamam 1.00 1.67 sn | Peki neden iki uç?
+023 tamam 0.71 4.44 sn | Bin dokuz yüz altmış altıda Möri Glanzır ve Anita Kunitz bunu ayırmanın yolunu buldu.
+024 tamam 1.00 4.24 sn | Listeyi okuduktan sonra katılımcılara otuz saniye boyunca sayı saydırdılar.
+025 tamam 1.00 2.91 sn | Sondaki kelimelerin avantajı tamamen kayboldu.
+026 tamam 1.00 1.90 sn | Baştakiler ise yerinde kaldı.
+027 tamam 1.00 5.73 sn | Yani son kelimeler henüz kısa süreli bellekte duruyor ve en ufak meşguliyette uçup gidiyor.
+028 tamam 1.00 3.66 sn | İlk kelimeler ise en çok tekrar edildiği için kalıcı belleğe yerleşiyor.
+029 tamam 1.00 4.82 sn | Ortadakiler ikisinden de yararlanamıyor: ne yeterince tekrar ediliyor, ne de taze kalıyor.
+030 tamam 1.00 3.63 sn | Bir toplantıda da çoğu zaman ilk ve son konuşanı daha iyi hatırlarız.
+031 tamam 1.00 1.78 sn | Bu neden önemli?
+032 tamam 1.00 3.04 sn | Kafanda liste tutuyorsan en önemli şeyi başa koy.
+033 tamam 1.00 1.91 sn | Ya da en iyisi, yaz.
+034 tamam 1.00 1.44 sn | Markete girdin.
+035 tamam 1.00 1.85 sn | İlk rafta bir kahve makinesi duruyor.
+036 tamam 1.00 3.91 sn | Üstü çizili fiyat bin iki yüz lira, altında yedi yüz lira.
+037 tamam 1.00 1.88 sn | Yedi yüz lira birden ucuz görünüyor.
+038 tamam 1.00 4.44 sn | Oysa beş dakika önce bu makineye ne kadar vereceğini hiç düşünmemiştin.
+039 tamam 1.00 2.31 sn | Müdür rafın arkasından göz kırpıyor.
+040 tamam 1.00 1.58 sn | Bunun adı çapa etkisi.
+041 tamam 1.00 3.95 sn | İlk gördüğün sayı, sonraki bütün tahminlerini kendine doğru çekiyor.
+042 ZAYIF 0.57 4.88 sn | Bin dokuz yüz yetmiş dörtte Eymos Tıverski ve Daniyel Kaneman insanlara bir çark çevirtti.
+043 tamam 0.82 4.32 sn | Çark gizlice ayarlanmıştı: ya on sayısında, ya da altmış beşte duruyordu.
+044 tamam 1.00 5.02 sn | Sonra şunu sordular: Birleşmiş Milletler'deki ülkelerin yüzde kaçı Afrika'dan?
+045 tamam 0.75 3.52 sn | Çarkta on görenlerin ortanca tahmini yüzde yirmi beşti.
+046 tamam 1.00 1.78 sn | Altmış beş görenlerinki yüzde kırk beş.
+047 tamam 0.89 3.73 sn | Çarkın soruyla hiçbir ilgisi yoktu ve bunu herkes görebiliyordu.
+048 tamam 1.00 2.72 sn | Yine de o sayı herkesin aklına takıldı.
+049 tamam 0.80 5.55 sn | İki bin üçte Den Erayli ve ekibi, öğrencilere sosyal güvenlik numaralarının son iki hanesini yazdırdı.
+050 tamam 1.00 3.96 sn | Sonra aynı öğrencilerle şarap, klavye gibi ürünler için açık artırma yaptı.
+051 tamam 1.00 4.08 sn | Son iki hanesi büyük olanlar, aynı ürünlere çok daha yüksek teklif verdi.
+052 tamam 1.00 3.35 sn | Sonraki bazı tekrarlarda bu etki daha küçük çıktı.
+053 tamam 1.00 1.17 sn | Peki neden?
+054 tamam 1.00 4.27 sn | Beyin bir sayıdan başlayıp ayar yapıyor, ama ayarı yarıda bırakıyor.
+055 tamam 1.00 2.30 sn | Çapadan yeterince uzaklaşamıyoruz.
+056 tamam 1.00 1.05 sn | Bu neden önemli?
+057 tamam 1.00 2.33 sn | Üstü çizili fiyat bir çapa olabilir.
+058 tamam 1.00 3.12 sn | Önce kendine sor: bu ürüne ben kaç verirdim?
+059 tamam 1.00 3.84 sn | Biraz ileride kocaman bir afiş: bir alana bir bedava!
+060 tamam 1.00 1.88 sn | Sepete iki şampuan giriyor.
+061 tamam 1.00 1.88 sn | Oysa evde daha yarım şişe var.
+062 tamam 1.00 1.99 sn | Bunun adı sıfır fiyat etkisi.
+063 tamam 1.00 2.05 sn | Bedava, sadece ucuz demek değil.
+064 tamam 1.00 2.34 sn | Beynin için bambaşka bir kategori.
+065 ZAYIF 0.64 5.16 sn | İki bin yedide Kristina Şampanye, Nina Mazar ve Den Erayli bunu çikolatayla test etti.
+066 tamam 0.81 5.53 sn | Masada iki çikolata vardı: kaliteli bir trüf on beş sente, sıradan küçük bir çikolata bir sente.
+067 tamam 0.75 3.21 sn | Çikolata alanların yüzde yetmiş üçü kaliteli trüfü seçti.
+068 tamam 1.00 2.37 sn | Mantıklı, çünkü fiyat farkına değer.
+069 tamam 1.00 3.74 sn | Bu bir anket değildi, gerçek parayla yapılan gerçek bir alışverişti.
+070 tamam 0.88 2.56 sn | Sonra iki fiyattan da tam bir sent düşürdüler.
+071 tamam 0.75 2.89 sn | Trüf on dört sent oldu, küçük çikolata bedava.
+072 tamam 1.00 1.81 sn | Aradaki fark yine aynıydı.
+073 tamam 0.91 4.46 sn | Ama tablo tersine döndü: şimdi yüzde altmış dokuzu bedava olanı aldı.
+074 tamam 1.00 1.73 sn | Müdür ellerini ovuşturuyor.
+075 tamam 1.00 1.13 sn | Peki neden?
+076 tamam 1.00 4.38 sn | Araştırmacılara göre bedava bir şeyin kaybettirecek bir yanı yokmuş gibi geliyor.
+077 tamam 1.00 4.85 sn | Yanlış seçim korkusu kayboluyor ve bedava, olduğundan daha değerli görünüyor.
+078 tamam 0.92 4.14 sn | Ücretsiz kargo için sepete hiç istemediğin bir ürün eklemen de bu yüzden.
+079 tamam 1.00 1.57 sn | Bu neden önemli?
+080 tamam 1.00 4.48 sn | Bedava gördüğünde kendine sor: bu bedava olmasaydı da ister miydim?
+081 tamam 1.00 4.25 sn | Raf arasında küçük, kırmızı bir etiket: stokta son iki ürün!
+082 tamam 1.00 1.66 sn | Elin bir an önce uzanıyor.
+083 tamam 1.00 1.46 sn | Bunun adı kıtlık etkisi.
+084 tamam 1.00 6.19 sn | Azalan ya da elimizden alınacak gibi görünen şey, gözümüze daha değerli görünüyor.
+085 tamam 0.79 4.27 sn | Bin dokuz yüz yetmiş beşte Stivın Vörçel ve ekibi bunu bir kavanoz kurabiyeyle ölçtü.
+086 tamam 1.00 3.83 sn | Kimine on kurabiyelik bir kavanoz verdiler, kimine iki kurabiyelik.
+087 tamam 1.00 2.99 sn | Sonra kurabiyenin ne kadar çekici olduğunu sordular.
+088 tamam 1.00 4.45 sn | İki kurabiyelik kavanozdan tadanlar, aynı kurabiyeyi daha çekici buldu.
+089 tamam 1.00 4.73 sn | Kurabiyeler tamamen aynıydı; tek fark, kavanozda kaç tane kaldığıydı.
+090 tamam 0.93 6.41 sn | En ilginç grup şuydu: onların kavanozunda önce on kurabiye vardı, sonra gözlerinin önünde ikiye indi.
+091 tamam 1.00 2.39 sn | En yüksek puanı bu kurabiyeler aldı.
+092 tamam 0.86 3.59 sn | Hele azalmanın sebebi, başkalarının onları çok istemesiyse.
+093 tamam 1.00 1.29 sn | Peki neden?
+094 tamam 1.00 4.53 sn | Birincisi, az kalan şey bize başkalarının da onu istediğini fısıldıyor.
+095 tamam 0.71 2.56 sn | İkincisi, psikolog Cek Brem'in tepki kuramı.
+096 tamam 1.00 5.27 sn | Bir seçenek elimizden alınacak gibi olunca, içimizde onu geri istemek için bir direnç doğuyor.
+097 tamam 1.00 3.05 sn | Yasak olanın daha tatlı gelmesi de buradan.
+098 tamam 1.00 1.46 sn | Bu neden önemli?
+099 tamam 1.00 3.55 sn | Son iki ürün yazısı bir bilgi değil, bir baskı olabilir.
+100 tamam 1.00 1.82 sn | Almadan önce bir nefes al.
+101 tamam 1.00 1.98 sn | Ve son durak, kasa.
+102 tamam 1.00 1.38 sn | Önünde dört kişi var.
+103 tamam 1.00 1.23 sn | Saate bakıyorsun.
+104 tamam 1.00 1.47 sn | Sonra bir daha bakıyorsun.
+105 tamam 1.00 1.65 sn | Zaman sanki durmuş.
+106 tamam 1.00 2.18 sn | Bunun adı bekleme psikolojisi.
+107 tamam 1.00 3.13 sn | Beklediğin süre saatte değil, kafanda ölçülüyor.
+108 tamam 0.80 6.89 sn | Bin dokuz yüz seksen beşte Harvırd İşletme Okulu'nda ders veren Deyvid Meystır, kuyruklar üzerine çok alıntılanan bir makale yazdı.
+109 tamam 1.00 4.64 sn | İlk kuralı şuydu: boş geçen bekleme, dolu geçen beklemeden daha uzun gelir.
+110 tamam 1.00 5.69 sn | Bir başkası: ne kadar süreceğini bilmediğin bekleme, süresi belli olandan daha uzun gelir.
+111 tamam 1.00 2.07 sn | Bir de kuyruk seçme sorunu var.
+112 tamam 0.83 4.62 sn | Üç kasa aynı hızdaysa, seninkinin en hızlısı olma ihtimali sadece üçte bir.
+113 tamam 1.00 3.08 sn | Yani çoğu zaman başka bir kuyruk daha hızlı ilerler.
+114 tamam 0.77 3.76 sn | Nüyork Taymz'ın iki bin on ikide anlattığı bir örnek bunu iyi gösteriyor.
+115 tamam 0.78 3.93 sn | Hyustın'daki bir havalimanında yolcular bavul beklemekten şikâyet ediyordu.
+116 tamam 0.86 3.66 sn | Bekleme sekiz dakikaya indirilmişti, ama şikâyetler bitmedi.
+117 tamam 1.00 3.73 sn | Yolcular bir dakika yürüyor, yedi dakika boş boş bekliyordu.
+118 tamam 1.00 2.05 sn | Havalimanı bu kez yolu uzattı.
+119 tamam 1.00 3.86 sn | Uçakları uzak kapılara, bavulları en uzaktaki banda yönlendirdi.
+120 tamam 1.00 2.60 sn | Yolcular altı kat fazla yürüdü.
+121 tamam 0.83 2.80 sn | Habere göre şikâyetler neredeyse sıfıra indi.
+122 tamam 1.00 3.20 sn | Toplam süre aynıydı; değişen, boş geçen süreydi.
+123 tamam 0.93 5.20 sn | Bu bir haberden gelen örnek, bilimsel bir deney değil, ama Meystır'ın kuralıyla birebir örtüşüyor.
+124 tamam 1.00 1.27 sn | Peki neden?
+125 tamam 1.00 6.09 sn | Dikkatin zamanın akışına dönünce, beyin geçen her anı daha çok fark ediyor ve süre uzamış gibi geliyor.
+126 tamam 1.00 1.17 sn | Bu neden önemli?
+127 tamam 1.00 4.39 sn | Kuyrukta aklını bir şeyle meşgul edersen, aynı bekleme daha kısa gelir.
+128 tamam 1.00 1.94 sn | Ve alışveriş bitti.
+129 tamam 1.00 1.85 sn | Beş durak, beş tuzak.
+130 tamam 1.00 8.73 sn | Ortası unutulan liste, aklına takılan ilk fiyat, karşı konulmaz bedava, son iki ürün ve bitmeyen kuyruk.
+131 tamam 1.00 1.62 sn | Hiçbiri bir arıza değil.
+132 tamam 0.75 2.90 sn | Beynin hızlı karar vermek için kestirme yollar kullanıyor.
+133 tamam 1.00 2.60 sn | Market de bu kestirmeleri çok iyi biliyor.
+134 tamam 1.00 5.15 sn | Bir dahaki alışverişte bu tuzaklardan birini fark edersen, durup bir saniye düşünmen yeter.
+135 tamam 1.00 3.31 sn | Başta dediğimiz gibi, bedava kelimesi beynini kandırıyor.
+136 tamam 1.00 1.50 sn | Ama artık bunu biliyorsun.
+137 tamam 1.00 1.98 sn | Senin başına en çok hangisi geliyor?
+138 tamam 1.00 0.94 sn | Yorumlara yaz.
+139 tamam 1.00 1.59 sn | Bir sonraki videoda görüşmek üzere!
