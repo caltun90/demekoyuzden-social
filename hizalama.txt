@@ -1,0 +1,141 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1042 kelime, 140/140 satır ölçüldü, tahminle ortalama fark 0.23 sn, en büyük 2.68 sn
+00 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.09 sn | Bedava kelimesi beynini kandırıyor.
+01 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.15 sn | Markete sadece süt almaya giriyorsun.
+02 tamam  skor 0.91  ort. fark 0.19 sn  en büyük 0.31 sn | Kasadan iki poşetle çıkıyorsun.
+03 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.15 sn | Listedeki ekmeği unutmuşsun, ama sepette hiç planlamadığın bir sürü şey var.
+04 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.13 sn | Market müdürü kasada bıyık altından gülüyor.
+05 tamam  skor 0.87  ort. fark 0.02 sn  en büyük 0.04 sn | Bu senin dikkatsizliğin değil.
+06 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.07 sn | Beyninin kullandığı birkaç kestirme yolun sonucu.
+07 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.10 sn | Bu videoda markette beyninin sana kurduğu beş tuzağı göreceğiz.
+08 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.07 sn | Evden çıktığın andan kasaya kadar, adım adım.
+09 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.28 sn | Bir kuruşluk farkın insanların kararını nasıl tersine çevirdiğini de göreceğiz.
+10 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.05 sn | Hazırsan çıkalım.
+11 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.12 sn | Evden çıkmadan önce listeyi aklından geçiriyorsun.
+12 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.05 sn | Süt, yumurta, ekmek, domates, peynir, deterjan, muz.
+13 tamam  skor 0.85  ort. fark 0.08 sn  en büyük 0.13 sn | Markete varınca sütü ve muzu hatırlıyorsun.
+14 tamam  skor 0.86  ort. fark 0.07 sn  en büyük 0.08 sn | Peki ortadakiler?
+15 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.13 sn | Ekmek ve domates çoktan gitmiş.
+16 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.20 sn | Bunun adı seri konum etkisi.
+17 tamam  skor 0.88  ort. fark 1.20 sn  en büyük 2.38 sn | Bir listenin başını ve sonunu, ortasından çok daha iyi hatırlıyoruz.
+18 tamam  skor 0.75  ort. fark 0.58 sn  en büyük 1.36 sn | 1962'de psikolog Bennet Murdock, öğrencilere on ile kırk kelime arası listeler okudu.
+19 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.26 sn | Sonra hatırladıklarını yazmalarını istedi.
+20 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.24 sn | Sonuç her seferinde aynı şekli çizdi: başta yüksek, ortada çukur, sonda yine yüksek.
+21 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.04 sn | Tıpkı bir U harfi gibi.
+22 tamam  skor 0.76  ort. fark 0.07 sn  en büyük 0.12 sn | Peki neden iki uç?
+23 tamam  skor 0.84  ort. fark 0.63 sn  en büyük 1.12 sn | 1966'da Murray Glanzer ve Anita Cunitz bunu ayırmanın yolunu buldu.
+24 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.22 sn | Listeyi okuduktan sonra katılımcılara otuz saniye boyunca sayı saydırdılar.
+25 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.30 sn | Sondaki kelimelerin avantajı tamamen kayboldu.
+26 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.14 sn | Baştakiler ise yerinde kaldı.
+27 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.26 sn | Yani son kelimeler henüz kısa süreli bellekte duruyor ve en ufak meşguliyette uçup gidiyor.
+28 tamam  skor 0.85  ort. fark 0.08 sn  en büyük 0.27 sn | İlk kelimeler ise en çok tekrar edildiği için kalıcı belleğe yerleşiyor.
+29 tamam  skor 0.93  ort. fark 1.33 sn  en büyük 2.14 sn | Ortadakiler ikisinden de yararlanamıyor: ne yeterince tekrar ediliyor, ne de taze kalıyor.
+30 tamam  skor 0.79  ort. fark 0.25 sn  en büyük 0.50 sn | Bir toplantıda da çoğu zaman ilk ve son konuşanı daha iyi hatırlarız.
+31 tamam  skor 0.80  ort. fark 0.73 sn  en büyük 0.97 sn | Bu neden önemli?
+32 tamam  skor 0.82  ort. fark 0.46 sn  en büyük 0.60 sn | Kafanda liste tutuyorsan en önemli şeyi başa koy.
+33 tamam  skor 0.80  ort. fark 0.73 sn  en büyük 0.87 sn | Ya da en iyisi, yaz.
+34 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.04 sn | Markete girdin.
+35 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.15 sn | İlk rafta bir kahve makinesi duruyor.
+36 tamam  skor 0.92  ort. fark 0.27 sn  en büyük 0.78 sn | Üstü çizili fiyat bin iki yüz lira, altında yedi yüz lira.
+37 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.08 sn | Yedi yüz lira birden ucuz görünüyor.
+38 tamam  skor 0.87  ort. fark 0.35 sn  en büyük 0.59 sn | Oysa beş dakika önce bu makineye ne kadar vereceğini hiç düşünmemiştin.
+39 tamam  skor 0.95  ort. fark 0.03 sn  en büyük 0.06 sn | Müdür rafın arkasından göz kırpıyor.
+40 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.08 sn | Bunun adı çapa etkisi.
+41 tamam  skor 0.89  ort. fark 0.41 sn  en büyük 0.78 sn | İlk gördüğün sayı, sonraki bütün tahminlerini kendine doğru çekiyor.
+42 tamam  skor 0.87  ort. fark 0.57 sn  en büyük 1.18 sn | 1974'te Amos Tversky ve Daniel Kahneman insanlara bir çark çevirtti.
+43 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.23 sn | Çark gizlice ayarlanmıştı: ya on sayısında, ya da altmış beşte duruyordu.
+44 tamam  skor 0.86  ort. fark 0.15 sn  en büyük 0.52 sn | Sonra şunu sordular: Birleşmiş Milletler'deki ülkelerin yüzde kaçı Afrika'dan?
+45 tamam  skor 0.89  ort. fark 0.25 sn  en büyük 0.67 sn | Çarkta on görenlerin ortanca tahmini yüzde yirmi beşti.
+46 tamam  skor 0.83  ort. fark 0.11 sn  en büyük 0.17 sn | Altmış beş görenlerinki yüzde kırk beş.
+47 tamam  skor 0.91  ort. fark 0.10 sn  en büyük 0.19 sn | Çarkın soruyla hiçbir ilgisi yoktu ve bunu herkes görebiliyordu.
+48 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.11 sn | Yine de o sayı herkesin aklına takıldı.
+49 tamam  skor 0.90  ort. fark 0.57 sn  en büyük 1.36 sn | 2003'te Dan Ariely ve ekibi, öğrencilere sosyal güvenlik numaralarının son iki hanesini yazdırdı.
+50 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.12 sn | Sonra aynı öğrencilerle şarap, klavye gibi ürünler için açık artırma yaptı.
+51 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.12 sn | Son iki hanesi büyük olanlar, aynı ürünlere çok daha yüksek teklif verdi.
+52 tamam  skor 0.86  ort. fark 0.15 sn  en büyük 0.32 sn | Sonraki bazı tekrarlarda bu etki daha küçük çıktı.
+53 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.06 sn | Peki neden?
+54 tamam  skor 0.87  ort. fark 0.07 sn  en büyük 0.13 sn | Beyin bir sayıdan başlayıp ayar yapıyor, ama ayarı yarıda bırakıyor.
+55 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.16 sn | Çapadan yeterince uzaklaşamıyoruz.
+56 tamam  skor 0.85  ort. fark 0.11 sn  en büyük 0.19 sn | Bu neden önemli?
+57 tamam  skor 0.86  ort. fark 0.23 sn  en büyük 0.38 sn | Üstü çizili fiyat bir çapa olabilir.
+58 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.11 sn | Önce kendine sor: bu ürüne ben kaç verirdim?
+59 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.07 sn | Biraz ileride kocaman bir afiş: bir alana bir bedava!
+60 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.08 sn | Sepete iki şampuan giriyor.
+61 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.08 sn | Oysa evde daha yarım şişe var.
+62 tamam  skor 0.76  ort. fark 0.04 sn  en büyük 0.09 sn | Bunun adı sıfır fiyat etkisi.
+63 tamam  skor 0.88  ort. fark 0.48 sn  en büyük 0.94 sn | Bedava, sadece ucuz demek değil.
+64 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.06 sn | Beynin için bambaşka bir kategori.
+65 tamam  skor 0.84  ort. fark 1.24 sn  en büyük 2.68 sn | 2007'de Kristina Shampanier, Nina Mazar ve Dan Ariely bunu çikolatayla test etti.
+66 tamam  skor 0.83  ort. fark 0.14 sn  en büyük 0.34 sn | Masada iki çikolata vardı: kaliteli bir trüf on beş sente, sıradan küçük bir çikolata bir sente.
+67 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.34 sn | Çikolata alanların yüzde yetmiş üçü kaliteli trüfü seçti.
+68 tamam  skor 0.88  ort. fark 0.10 sn  en büyük 0.23 sn | Mantıklı, çünkü fiyat farkına değer.
+69 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.30 sn | Bu bir anket değildi, gerçek parayla yapılan gerçek bir alışverişti.
+70 tamam  skor 0.91  ort. fark 0.12 sn  en büyük 0.26 sn | Sonra iki fiyattan da tam bir sent düşürdüler.
+71 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Trüf on dört sent oldu, küçük çikolata bedava.
+72 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.08 sn | Aradaki fark yine aynıydı.
+73 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.11 sn | Ama tablo tersine döndü: şimdi yüzde altmış dokuzu bedava olanı aldı.
+74 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.04 sn | Müdür ellerini ovuşturuyor.
+75 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.06 sn | Peki neden?
+76 tamam  skor 0.89  ort. fark 0.20 sn  en büyük 0.36 sn | Araştırmacılara göre bedava bir şeyin kaybettirecek bir yanı yokmuş gibi geliyor.
+77 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.37 sn | Yanlış seçim korkusu kayboluyor ve bedava, olduğundan daha değerli görünüyor.
+78 tamam  skor 0.85  ort. fark 0.26 sn  en büyük 0.42 sn | Ücretsiz kargo için sepete hiç istemediğin bir ürün eklemen de bu yüzden.
+79 tamam  skor 0.97  ort. fark 0.01 sn  en büyük 0.02 sn | Bu neden önemli?
+80 tamam  skor 0.77  ort. fark 0.12 sn  en büyük 0.40 sn | Bedava gördüğünde kendine sor: bu bedava olmasaydı da ister miydim?
+81 tamam  skor 0.79  ort. fark 0.06 sn  en büyük 0.19 sn | Raf arasında küçük, kırmızı bir etiket: stokta son iki ürün!
+82 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.07 sn | Elin bir an önce uzanıyor.
+83 tamam  skor 0.78  ort. fark 0.05 sn  en büyük 0.12 sn | Bunun adı kıtlık etkisi.
+84 tamam  skor 0.94  ort. fark 1.11 sn  en büyük 2.18 sn | Azalan ya da elimizden alınacak gibi görünen şey, gözümüze daha değerli görünüyor.
+85 tamam  skor 0.58  ort. fark 0.32 sn  en büyük 0.59 sn | 1975'te Stephen Worchel ve ekibi bunu bir kavanoz kurabiyeyle ölçtü.
+86 tamam  skor 0.94  ort. fark 0.11 sn  en büyük 0.26 sn | Kimine on kurabiyelik bir kavanoz verdiler, kimine iki kurabiyelik.
+87 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.16 sn | Sonra kurabiyenin ne kadar çekici olduğunu sordular.
+88 tamam  skor 0.87  ort. fark 0.07 sn  en büyük 0.26 sn | İki kurabiyelik kavanozdan tadanlar, aynı kurabiyeyi daha çekici buldu.
+89 tamam  skor 0.91  ort. fark 0.03 sn  en büyük 0.06 sn | Kurabiyeler tamamen aynıydı; tek fark, kavanozda kaç tane kaldığıydı.
+90 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.30 sn | En ilginç grup şuydu: onların kavanozunda önce on kurabiye vardı, sonra gözlerinin önünde ikiye indi.
+91 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.16 sn | En yüksek puanı bu kurabiyeler aldı.
+92 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.13 sn | Hele azalmanın sebebi, başkalarının onları çok istemesiyse.
+93 tamam  skor 0.88  ort. fark 0.01 sn  en büyük 0.02 sn | Peki neden?
+94 tamam  skor 0.94  ort. fark 0.15 sn  en büyük 0.27 sn | Birincisi, az kalan şey bize başkalarının da onu istediğini fısıldıyor.
+95 tamam  skor 0.63  ort. fark 0.23 sn  en büyük 0.38 sn | İkincisi, psikolog Jack Brehm'in tepki kuramı.
+96 tamam  skor 0.85  ort. fark 1.42 sn  en büyük 2.29 sn | Bir seçenek elimizden alınacak gibi olunca, içimizde onu geri istemek için bir direnç doğuyor.
+97 tamam  skor 0.91  ort. fark 0.42 sn  en büyük 0.76 sn | Yasak olanın daha tatlı gelmesi de buradan.
+98 tamam  skor 0.89  ort. fark 0.02 sn  en büyük 0.02 sn | Bu neden önemli?
+99 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.22 sn | Son iki ürün yazısı bir bilgi değil, bir baskı olabilir.
+100 tamam  skor 0.83  ort. fark 0.04 sn  en büyük 0.09 sn | Almadan önce bir nefes al.
+101 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.10 sn | Ve son durak, kasa.
+102 tamam  skor 0.84  ort. fark 0.03 sn  en büyük 0.05 sn | Önünde dört kişi var.
+103 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.02 sn | Saate bakıyorsun.
+104 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.05 sn | Sonra bir daha bakıyorsun.
+105 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.11 sn | Zaman sanki durmuş.
+106 tamam  skor 0.91  ort. fark 0.01 sn  en büyük 0.03 sn | Bunun adı bekleme psikolojisi.
+107 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.06 sn | Beklediğin süre saatte değil, kafanda ölçülüyor.
+108 tamam  skor 0.90  ort. fark 0.27 sn  en büyük 0.91 sn | 1985'te Harvard İşletme Okulu'nda ders veren David Maister, kuyruklar üzerine çok alıntılanan bir makale yazdı.
+109 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.49 sn | İlk kuralı şuydu: boş geçen bekleme, dolu geçen beklemeden daha uzun gelir.
+110 tamam  skor 0.90  ort. fark 0.12 sn  en büyük 0.64 sn | Bir başkası: ne kadar süreceğini bilmediğin bekleme, süresi belli olandan daha uzun gelir.
+111 tamam  skor 0.94  ort. fark 0.03 sn  en büyük 0.05 sn | Bir de kuyruk seçme sorunu var.
+112 tamam  skor 0.87  ort. fark 0.46 sn  en büyük 1.03 sn | Üç kasa aynı hızdaysa, seninkinin en hızlısı olma ihtimali sadece üçte bir.
+113 tamam  skor 0.84  ort. fark 0.14 sn  en büyük 0.26 sn | Yani çoğu zaman başka bir kuyruk daha hızlı ilerler.
+114 tamam  skor 0.80  ort. fark 0.20 sn  en büyük 0.48 sn | New York Times'ın 2012'de anlattığı bir örnek bunu iyi gösteriyor.
+115 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.12 sn | Houston'daki bir havalimanında yolcular bavul beklemekten şikâyet ediyordu.
+116 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.13 sn | Bekleme sekiz dakikaya indirilmişti, ama şikâyetler bitmedi.
+117 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.08 sn | Yolcular bir dakika yürüyor, yedi dakika boş boş bekliyordu.
+118 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.10 sn | Havalimanı bu kez yolu uzattı.
+119 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.12 sn | Uçakları uzak kapılara, bavulları en uzaktaki banda yönlendirdi.
+120 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.16 sn | Yolcular altı kat fazla yürüdü.
+121 tamam  skor 0.84  ort. fark 0.03 sn  en büyük 0.10 sn | Habere göre şikâyetler neredeyse sıfıra indi.
+122 tamam  skor 0.92  ort. fark 0.48 sn  en büyük 1.08 sn | Toplam süre aynıydı; değişen, boş geçen süreydi.
+123 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.08 sn | Bu bir haberden gelen örnek, bilimsel bir deney değil, ama Maister'ın kuralıyla birebir örtüşüyor.
+124 tamam  skor 0.85  ort. fark 0.05 sn  en büyük 0.07 sn | Peki neden?
+125 tamam  skor 0.87  ort. fark 1.05 sn  en büyük 2.14 sn | Dikkatin zamanın akışına dönünce, beyin geçen her anı daha çok fark ediyor ve süre uzamış gibi geliyor.
+126 tamam  skor 0.94  ort. fark 0.02 sn  en büyük 0.03 sn | Bu neden önemli?
+127 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.17 sn | Kuyrukta aklını bir şeyle meşgul edersen, aynı bekleme daha kısa gelir.
+128 tamam  skor 0.87  ort. fark 0.09 sn  en büyük 0.22 sn | Ve alışveriş bitti.
+129 tamam  skor 0.96  ort. fark 0.02 sn  en büyük 0.04 sn | Beş durak, beş tuzak.
+130 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.33 sn | Ortası unutulan liste, aklına takılan ilk fiyat, karşı konulmaz bedava, son iki ürün ve bitmeyen kuyruk.
+131 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.05 sn | Hiçbiri bir arıza değil.
+132 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.07 sn | Beynin hızlı karar vermek için kestirme yollar kullanıyor.
+133 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.23 sn | Market de bu kestirmeleri çok iyi biliyor.
+134 tamam  skor 0.84  ort. fark 0.25 sn  en büyük 0.48 sn | Bir dahaki alışverişte bu tuzaklardan birini fark edersen, durup bir saniye düşünmen yeter.
+135 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.09 sn | Başta dediğimiz gibi, bedava kelimesi beynini kandırıyor.
+136 tamam  skor 0.95  ort. fark 0.14 sn  en büyük 0.18 sn | Ama artık bunu biliyorsun.
+137 tamam  skor 0.91  ort. fark 0.03 sn  en büyük 0.06 sn | Senin başına en çok hangisi geliyor?
+138 tamam  skor 0.84  ort. fark 0.06 sn  en büyük 0.10 sn | Yorumlara yaz.
+139 tamam  skor 0.82  ort. fark 0.02 sn  en büyük 0.06 sn | Bir sonraki videoda görüşmek üzere!
