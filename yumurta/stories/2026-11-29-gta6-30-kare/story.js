@@ -385,10 +385,10 @@ export function frame(t, ctx) {
     F.show(); F.place(FRI.x, 0, FRI.z, cam, tint()); F.draw({ ...fp, lit: -1, shade: COOL, rim: { color: WARM, a: .4 } }); F.castFrom(LAMPS);
     // ---- cards
     if (inHook && t > A('otuz')) popCard(dyn.c30, A('otuz'), t, V(.25, 1.75, -2.2), .9);
-    if (L3 && t > A('otuz', 2)) popCard(dyn.c30q, A('otuz', 2), t, headAt(FRI.x, FRI.z, -.34, .42), .55);
-    if (L4 && t > A('altmış!"') - .15) popCard(dyn.phone, A('altmış!"') - .15, t, headAt(FRI.x, FRI.z, -.32, .32), .62);
+    if (L3 && t > A('otuz', 2)) popCard(dyn.c30q, A('otuz', 2), t, headAt(FRI.x, FRI.z, -.24, .4), .48);
+    if (L4 && t > A('altmış!"') - .15) popCard(dyn.phone, A('altmış!"') - .15, t, headAt(FRI.x, FRI.z, -.25, .2), .5);
     if (L12 && t > A('tuşa')) popCard(dyn.lag, A('tuşa'), t, headAt(HERO.x, HERO.z, 0, .72), .6);
-    if (L13 && t > A('önceki')) popCard(dyn.old, A('önceki'), t, V(0, 2.35, -1.8), 1.0);
+    if (L13 && t > A('önceki')) popCard(dyn.old, A('önceki'), t, V(0, 2.2, -1.6), 1.35);
     if (L14 && t > A('sinema')) popCard(dyn.film, A('sinema'), t, V(0, 1.5, -2.25), 1.0);
     if (loop && t > A('kare', 4)) popCard(dyn.q, A('kare', 4), t, V(.05, 2.25, -1.6), 1.1);
     const f = (t > W('sadece') && t < W('kare?')) || L14 ? TV : L3 || L4 || L15 ? V(FRI.x, 1.5, FRI.z) : V(HERO.x, 1.5, HERO.z);
