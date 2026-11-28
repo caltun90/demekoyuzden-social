@@ -1,0 +1,335 @@
+{
+ "DUR": 473.1666666666667,
+ "cues": [
+  {
+   "t": 0,
+   "type": "rise",
+   "dur": 0.3
+  },
+  {
+   "t": 0.607,
+   "type": "boom"
+  },
+  {
+   "t": 1.878,
+   "type": "whoosh"
+  },
+  {
+   "t": 7.48,
+   "type": "whoosh"
+  },
+  {
+   "t": 12.868,
+   "type": "whoosh"
+  },
+  {
+   "t": 23.398,
+   "type": "whoosh"
+  },
+  {
+   "t": 30.388,
+   "type": "whoosh"
+  },
+  {
+   "t": 35.905,
+   "type": "whoosh"
+  },
+  {
+   "t": 41.354,
+   "type": "whoosh"
+  },
+  {
+   "t": 49.877,
+   "type": "whoosh"
+  },
+  {
+   "t": 56.378,
+   "type": "whoosh"
+  },
+  {
+   "t": 61.858,
+   "type": "whoosh"
+  },
+  {
+   "t": 73.883,
+   "type": "whoosh"
+  },
+  {
+   "t": 86.552,
+   "type": "whoosh"
+  },
+  {
+   "t": 93.153,
+   "type": "whoosh"
+  },
+  {
+   "t": 103.111,
+   "type": "whoosh"
+  },
+  {
+   "t": 109.046,
+   "type": "whoosh"
+  },
+  {
+   "t": 122.127,
+   "type": "whoosh"
+  },
+  {
+   "t": 129.365,
+   "type": "whoosh"
+  },
+  {
+   "t": 138.978,
+   "type": "whoosh"
+  },
+  {
+   "t": 141.238,
+   "type": "whoosh"
+  },
+  {
+   "t": 147.216,
+   "type": "whoosh"
+  },
+  {
+   "t": 158.637,
+   "type": "whoosh"
+  },
+  {
+   "t": 165.618,
+   "type": "whoosh"
+  },
+  {
+   "t": 172.522,
+   "type": "whoosh"
+  },
+  {
+   "t": 179.552,
+   "type": "whoosh"
+  },
+  {
+   "t": 189.556,
+   "type": "whoosh"
+  },
+  {
+   "t": 193.952,
+   "type": "whoosh"
+  },
+  {
+   "t": 206.482,
+   "type": "whoosh"
+  },
+  {
+   "t": 211.145,
+   "type": "whoosh"
+  },
+  {
+   "t": 218.167,
+   "type": "whoosh"
+  },
+  {
+   "t": 224.243,
+   "type": "whoosh"
+  },
+  {
+   "t": 236.212,
+   "type": "whoosh"
+  },
+  {
+   "t": 242.398,
+   "type": "whoosh"
+  },
+  {
+   "t": 259.868,
+   "type": "whoosh"
+  },
+  {
+   "t": 276.78,
+   "type": "whoosh"
+  },
+  {
+   "t": 280.301,
+   "type": "whoosh"
+  },
+  {
+   "t": 285.592,
+   "type": "whoosh"
+  },
+  {
+   "t": 293.179,
+   "type": "whoosh"
+  },
+  {
+   "t": 297.239,
+   "type": "whoosh"
+  },
+  {
+   "t": 303.198,
+   "type": "whoosh"
+  },
+  {
+   "t": 307.046,
+   "type": "whoosh"
+  },
+  {
+   "t": 314.497,
+   "type": "whoosh"
+  },
+  {
+   "t": 318.759,
+   "type": "whoosh"
+  },
+  {
+   "t": 325.743,
+   "type": "whoosh"
+  },
+  {
+   "t": 327.503,
+   "type": "whoosh"
+  },
+  {
+   "t": 334.643,
+   "type": "whoosh"
+  },
+  {
+   "t": 342.882,
+   "type": "whoosh"
+  },
+  {
+   "t": 355.959,
+   "type": "whoosh"
+  },
+  {
+   "t": 360.288,
+   "type": "whoosh"
+  },
+  {
+   "t": 368.598,
+   "type": "whoosh"
+  },
+  {
+   "t": 375.886,
+   "type": "whoosh"
+  },
+  {
+   "t": 380.39,
+   "type": "whoosh"
+  },
+  {
+   "t": 386.006,
+   "type": "whoosh"
+  },
+  {
+   "t": 393.591,
+   "type": "whoosh"
+  },
+  {
+   "t": 398.552,
+   "type": "whoosh"
+  },
+  {
+   "t": 406.155,
+   "type": "whoosh"
+  },
+  {
+   "t": 420.339,
+   "type": "whoosh"
+  },
+  {
+   "t": 422.249,
+   "type": "whoosh"
+  },
+  {
+   "t": 423.906,
+   "type": "whoosh"
+  },
+  {
+   "t": 435.84,
+   "type": "whoosh"
+  },
+  {
+   "t": 440.879,
+   "type": "whoosh"
+  },
+  {
+   "t": 451.523,
+   "type": "whoosh"
+  },
+  {
+   "t": 452.786,
+   "type": "whoosh"
+  },
+  {
+   "t": 456.726,
+   "type": "whoosh"
+  },
+  {
+   "t": 466.463,
+   "type": "whoosh"
+  },
+  {
+   "t": 22.448,
+   "type": "shimmer"
+  },
+  {
+   "t": 92.203,
+   "type": "shimmer"
+  },
+  {
+   "t": 164.668,
+   "type": "shimmer"
+  },
+  {
+   "t": 217.217,
+   "type": "shimmer"
+  },
+  {
+   "t": 302.248,
+   "type": "shimmer"
+  },
+  {
+   "t": 419.389,
+   "type": "shimmer"
+  },
+  {
+   "t": 82.389,
+   "type": "lock"
+  },
+  {
+   "t": 158.937,
+   "type": "lock"
+  },
+  {
+   "t": 211.445,
+   "type": "lock"
+  },
+  {
+   "t": 297.539,
+   "type": "lock"
+  },
+  {
+   "t": 412.742,
+   "type": "lock"
+  },
+  {
+   "t": 29.809,
+   "type": "scrape",
+   "dur": 0.5
+  },
+  {
+   "t": 193.273,
+   "type": "boom"
+  },
+  {
+   "t": 210.125,
+   "type": "boom"
+  },
+  {
+   "t": 332.983,
+   "type": "boom"
+  },
+  {
+   "t": 89.711,
+   "type": "lock"
+  }
+ ]
+}
