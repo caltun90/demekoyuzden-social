@@ -125,6 +125,9 @@ def cmd_build(D):
     vow = r'[aeiouy]+' if lang_en else r'[aeıioöuüâîû]'
     syl = lambda w: max(1, len(re.findall(vow, w.lower())))
     L, _ = lines_of(D); C = os.path.join(D, 'voice', 'lines')
+    # isteğe bağlı voice/ara.json: {"<satır no>": saniye} o satırdan sonra ek sessizlik (uzun videoda bölüm başlığı kartı için);
+    # değer bitmiş videodaki saniyedir (tempo hesaba katılır)
+    ap = os.path.join(D, 'voice', 'ara.json'); ARA = {int(k): float(v) for k, v in json.load(open(ap)).items()} if os.path.exists(ap) else {}
     W, out, T, sr0, LS = [], [], .05, None, []
     for i, line in enumerate(L):
         x, sr = sf.read(os.path.join(C, f'{i:02d}.wav'), dtype='float32')
@@ -151,7 +154,7 @@ def cmd_build(D):
         if not out: out.append(np.zeros(int(.05 * sr), np.float32))
         LS.append({'text': line, 'start': T, 'end': T + len(x) / sr})
         out.append(x); T += len(x) / sr
-        gap = .26 if re.search(r'[.?!]["”]?$', line) else .16
+        gap = (.26 if re.search(r'[.?!]["”]?$', line) else .16) + ARA.get(i, 0) * tempo
         out.append(np.zeros(int(gap * sr), np.float32)); T += gap
     y = np.concatenate(out); sf.write('/tmp/_y.wav', y, sr0)
     V = os.path.join(D, 'voice')
