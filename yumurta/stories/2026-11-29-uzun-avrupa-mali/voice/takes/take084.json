@@ -1,0 +1,744 @@
+{
+"text": "Yani etki bir gecede gelmez. Asıl soru gelecekteki elektrikli araç yatırımlarının nereye gideceği? Peki karar kesinleşti mi? Hayır, henüz değil. Avrupa Birliği'nde bir yasa için hem üye ülkelerin hem de Avrupa Parlamentosu'nun anlaşması gerekiyor. Üye ülkelerin bakanları 3 Aralık'ta konuyu yeniden görüşecek. Ardından parlamentoyla pazarlık başlayacak. Türkiye ve Türkiye'de fabrikası olan şirketler kapsama alınmak için görüşmelerini sürdürüyor. Yani sonuç hala değişebilir. Avrupa ya Avrupa'da üretim çizgisinde kalacak ya da Toyota'nın önerdiği gibi Avrupa ile üretim anlayışına yaklaşacak. Özetleyelim, Gümrük Birliği sayesinde Türkiye'de yapılan araba Avrupa'ya vergisiz giriyor. Ama yeni plan, kamu parasını Avrupa'da yapılan arabalara ayırıyor. Bu yüzden aynı araba sınırda Avrupalı gibi geçiyor, ihalede ve teşvikte ise yabancı sayılabiliyor. Sence Avrupa bu sınırı nereye çizmeli? Yorumlarda buluşalım. Bir sonraki videoda görüşmek üzere.",
+"words": [
+{
+"word": "Yani",
+"start": 0.031,
+"end": 0.251,
+"score": 0.826
+},
+{
+"word": "etki",
+"start": 0.371,
+"end": 0.632,
+"score": 0.897
+},
+{
+"word": "bir",
+"start": 0.752,
+"end": 0.852,
+"score": 0.837
+},
+{
+"word": "gecede",
+"start": 0.872,
+"end": 1.192,
+"score": 0.993
+},
+{
+"word": "gelmez.",
+"start": 1.212,
+"end": 1.653,
+"score": 0.995
+},
+{
+"word": "Asıl",
+"start": 2.393,
+"end": 2.614,
+"score": 0.846
+},
+{
+"word": "soru",
+"start": 2.654,
+"end": 2.934,
+"score": 0.936
+},
+{
+"word": "gelecekteki",
+"start": 3.134,
+"end": 3.775,
+"score": 0.919
+},
+{
+"word": "elektrikli",
+"start": 3.875,
+"end": 4.355,
+"score": 0.869
+},
+{
+"word": "araç",
+"start": 4.415,
+"end": 4.636,
+"score": 0.874
+},
+{
+"word": "yatırımlarının",
+"start": 4.656,
+"end": 5.216,
+"score": 0.842
+},
+{
+"word": "nereye",
+"start": 5.276,
+"end": 5.536,
+"score": 0.849
+},
+{
+"word": "gideceği?",
+"start": 5.556,
+"end": 5.897,
+"score": 0.724
+},
+{
+"word": "Peki",
+"start": 6.517,
+"end": 6.798,
+"score": 0.881
+},
+{
+"word": "karar",
+"start": 6.998,
+"end": 7.238,
+"score": 0.845
+},
+{
+"word": "kesinleşti",
+"start": 7.278,
+"end": 7.779,
+"score": 0.945
+},
+{
+"word": "mi?",
+"start": 7.799,
+"end": 7.939,
+"score": 0.971
+},
+{
+"word": "Hayır,",
+"start": 8.559,
+"end": 8.78,
+"score": 0.798
+},
+{
+"word": "henüz",
+"start": 8.98,
+"end": 9.22,
+"score": 0.844
+},
+{
+"word": "değil.",
+"start": 9.24,
+"end": 9.42,
+"score": 0.916
+},
+{
+"word": "Avrupa",
+"start": 10.081,
+"end": 10.361,
+"score": 0.819
+},
+{
+"word": "Birliği'nde",
+"start": 10.401,
+"end": 10.882,
+"score": 0.777
+},
+{
+"word": "bir",
+"start": 10.942,
+"end": 11.042,
+"score": 0.826
+},
+{
+"word": "yasa",
+"start": 11.082,
+"end": 11.342,
+"score": 0.908
+},
+{
+"word": "için",
+"start": 11.382,
+"end": 11.582,
+"score": 0.967
+},
+{
+"word": "hem",
+"start": 11.662,
+"end": 11.863,
+"score": 0.924
+},
+{
+"word": "üye",
+"start": 11.983,
+"end": 12.143,
+"score": 0.99
+},
+{
+"word": "ülkelerin",
+"start": 12.183,
+"end": 12.703,
+"score": 0.854
+},
+{
+"word": "hem",
+"start": 12.864,
+"end": 13.004,
+"score": 0.901
+},
+{
+"word": "de",
+"start": 13.044,
+"end": 13.124,
+"score": 0.999
+},
+{
+"word": "Avrupa",
+"start": 13.224,
+"end": 13.524,
+"score": 0.947
+},
+{
+"word": "Parlamentosu'nun",
+"start": 13.564,
+"end": 14.265,
+"score": 0.849
+},
+{
+"word": "anlaşması",
+"start": 14.285,
+"end": 14.725,
+"score": 0.909
+},
+{
+"word": "gerekiyor.",
+"start": 14.745,
+"end": 15.126,
+"score": 0.901
+},
+{
+"word": "Üye",
+"start": 15.805,
+"end": 15.945,
+"score": 0.888
+},
+{
+"word": "ülkelerin",
+"start": 16.005,
+"end": 16.426,
+"score": 0.995
+},
+{
+"word": "bakanları",
+"start": 16.466,
+"end": 17.006,
+"score": 0.869
+},
+{
+"word": "3",
+"start": 17.307,
+"end": 17.447,
+"score": 0.743
+},
+{
+"word": "Aralık'ta",
+"start": 17.487,
+"end": 17.867,
+"score": 0.903
+},
+{
+"word": "konuyu",
+"start": 17.907,
+"end": 18.268,
+"score": 0.824
+},
+{
+"word": "yeniden",
+"start": 18.288,
+"end": 18.628,
+"score": 0.935
+},
+{
+"word": "görüşecek.",
+"start": 18.648,
+"end": 19.148,
+"score": 0.874
+},
+{
+"word": "Ardından",
+"start": 19.609,
+"end": 19.989,
+"score": 0.915
+},
+{
+"word": "parlamentoyla",
+"start": 20.089,
+"end": 20.67,
+"score": 0.708
+},
+{
+"word": "pazarlık",
+"start": 20.69,
+"end": 21.07,
+"score": 0.763
+},
+{
+"word": "başlayacak.",
+"start": 21.11,
+"end": 21.591,
+"score": 0.852
+},
+{
+"word": "Türkiye",
+"start": 22.231,
+"end": 22.712,
+"score": 0.944
+},
+{
+"word": "ve",
+"start": 22.792,
+"end": 22.932,
+"score": 0.831
+},
+{
+"word": "Türkiye'de",
+"start": 23.032,
+"end": 23.373,
+"score": 0.904
+},
+{
+"word": "fabrikası",
+"start": 23.393,
+"end": 23.853,
+"score": 0.859
+},
+{
+"word": "olan",
+"start": 23.893,
+"end": 24.073,
+"score": 0.834
+},
+{
+"word": "şirketler",
+"start": 24.093,
+"end": 24.674,
+"score": 0.884
+},
+{
+"word": "kapsama",
+"start": 24.894,
+"end": 25.355,
+"score": 0.888
+},
+{
+"word": "alınmak",
+"start": 25.375,
+"end": 25.695,
+"score": 0.984
+},
+{
+"word": "için",
+"start": 25.735,
+"end": 25.915,
+"score": 0.906
+},
+{
+"word": "görüşmelerini",
+"start": 25.955,
+"end": 26.516,
+"score": 0.878
+},
+{
+"word": "sürdürüyor.",
+"start": 26.556,
+"end": 26.976,
+"score": 0.95
+},
+{
+"word": "Yani",
+"start": 27.457,
+"end": 27.677,
+"score": 0.848
+},
+{
+"word": "sonuç",
+"start": 27.777,
+"end": 28.077,
+"score": 0.922
+},
+{
+"word": "hala",
+"start": 28.137,
+"end": 28.418,
+"score": 0.866
+},
+{
+"word": "değişebilir.",
+"start": 28.438,
+"end": 28.958,
+"score": 0.877
+},
+{
+"word": "Avrupa",
+"start": 29.719,
+"end": 30.119,
+"score": 0.89
+},
+{
+"word": "ya",
+"start": 30.38,
+"end": 30.5,
+"score": 0.967
+},
+{
+"word": "Avrupa'da",
+"start": 30.7,
+"end": 31.2,
+"score": 0.888
+},
+{
+"word": "üretim",
+"start": 31.24,
+"end": 31.541,
+"score": 0.843
+},
+{
+"word": "çizgisinde",
+"start": 31.581,
+"end": 32.041,
+"score": 0.936
+},
+{
+"word": "kalacak",
+"start": 32.081,
+"end": 32.502,
+"score": 0.959
+},
+{
+"word": "ya",
+"start": 32.782,
+"end": 32.862,
+"score": 0.924
+},
+{
+"word": "da",
+"start": 32.902,
+"end": 33.022,
+"score": 0.999
+},
+{
+"word": "Toyota'nın",
+"start": 33.222,
+"end": 33.683,
+"score": 0.662
+},
+{
+"word": "önerdiği",
+"start": 33.703,
+"end": 34.083,
+"score": 0.802
+},
+{
+"word": "gibi",
+"start": 34.123,
+"end": 34.343,
+"score": 0.997
+},
+{
+"word": "Avrupa",
+"start": 34.744,
+"end": 35.124,
+"score": 0.916
+},
+{
+"word": "ile",
+"start": 35.164,
+"end": 35.304,
+"score": 0.792
+},
+{
+"word": "üretim",
+"start": 35.364,
+"end": 35.665,
+"score": 0.909
+},
+{
+"word": "anlayışına",
+"start": 35.865,
+"end": 36.245,
+"score": 0.884
+},
+{
+"word": "yaklaşacak.",
+"start": 36.265,
+"end": 36.746,
+"score": 0.891
+},
+{
+"word": "Özetleyelim,",
+"start": 37.753,
+"end": 38.233,
+"score": 0.7
+},
+{
+"word": "Gümrük",
+"start": 38.853,
+"end": 39.113,
+"score": 0.944
+},
+{
+"word": "Birliği",
+"start": 39.153,
+"end": 39.413,
+"score": 0.62
+},
+{
+"word": "sayesinde",
+"start": 39.433,
+"end": 39.974,
+"score": 0.875
+},
+{
+"word": "Türkiye'de",
+"start": 40.034,
+"end": 40.394,
+"score": 0.949
+},
+{
+"word": "yapılan",
+"start": 40.434,
+"end": 40.714,
+"score": 0.952
+},
+{
+"word": "araba",
+"start": 40.754,
+"end": 41.014,
+"score": 0.833
+},
+{
+"word": "Avrupa'ya",
+"start": 41.174,
+"end": 41.594,
+"score": 0.857
+},
+{
+"word": "vergisiz",
+"start": 41.654,
+"end": 42.114,
+"score": 0.918
+},
+{
+"word": "giriyor.",
+"start": 42.154,
+"end": 42.414,
+"score": 0.868
+},
+{
+"word": "Ama",
+"start": 42.914,
+"end": 43.094,
+"score": 0.964
+},
+{
+"word": "yeni",
+"start": 43.254,
+"end": 43.454,
+"score": 0.88
+},
+{
+"word": "plan,",
+"start": 43.474,
+"end": 43.814,
+"score": 0.86
+},
+{
+"word": "kamu",
+"start": 43.994,
+"end": 44.215,
+"score": 0.997
+},
+{
+"word": "parasını",
+"start": 44.255,
+"end": 44.695,
+"score": 0.941
+},
+{
+"word": "Avrupa'da",
+"start": 44.855,
+"end": 45.295,
+"score": 0.926
+},
+{
+"word": "yapılan",
+"start": 45.335,
+"end": 45.635,
+"score": 0.834
+},
+{
+"word": "arabalara",
+"start": 45.655,
+"end": 46.055,
+"score": 0.721
+},
+{
+"word": "ayırıyor.",
+"start": 46.075,
+"end": 46.395,
+"score": 0.867
+},
+{
+"word": "Bu",
+"start": 46.855,
+"end": 46.915,
+"score": 0.999
+},
+{
+"word": "yüzden",
+"start": 46.935,
+"end": 47.175,
+"score": 0.95
+},
+{
+"word": "aynı",
+"start": 47.355,
+"end": 47.575,
+"score": 0.884
+},
+{
+"word": "araba",
+"start": 47.615,
+"end": 47.915,
+"score": 0.944
+},
+{
+"word": "sınırda",
+"start": 48.135,
+"end": 48.536,
+"score": 0.92
+},
+{
+"word": "Avrupalı",
+"start": 48.716,
+"end": 49.156,
+"score": 0.969
+},
+{
+"word": "gibi",
+"start": 49.176,
+"end": 49.336,
+"score": 0.972
+},
+{
+"word": "geçiyor,",
+"start": 49.356,
+"end": 49.776,
+"score": 0.985
+},
+{
+"word": "ihalede",
+"start": 50.116,
+"end": 50.556,
+"score": 0.87
+},
+{
+"word": "ve",
+"start": 50.616,
+"end": 50.696,
+"score": 0.974
+},
+{
+"word": "teşvikte",
+"start": 50.736,
+"end": 51.216,
+"score": 0.931
+},
+{
+"word": "ise",
+"start": 51.236,
+"end": 51.456,
+"score": 0.819
+},
+{
+"word": "yabancı",
+"start": 51.576,
+"end": 51.916,
+"score": 0.87
+},
+{
+"word": "sayılabiliyor.",
+"start": 51.956,
+"end": 52.536,
+"score": 0.98
+},
+{
+"word": "Sence",
+"start": 53.277,
+"end": 53.597,
+"score": 0.906
+},
+{
+"word": "Avrupa",
+"start": 53.797,
+"end": 54.137,
+"score": 0.998
+},
+{
+"word": "bu",
+"start": 54.177,
+"end": 54.277,
+"score": 0.525
+},
+{
+"word": "sınırı",
+"start": 54.297,
+"end": 54.617,
+"score": 0.926
+},
+{
+"word": "nereye",
+"start": 54.657,
+"end": 54.957,
+"score": 0.828
+},
+{
+"word": "çizmeli?",
+"start": 54.977,
+"end": 55.417,
+"score": 0.836
+},
+{
+"word": "Yorumlarda",
+"start": 55.917,
+"end": 56.377,
+"score": 0.92
+},
+{
+"word": "buluşalım.",
+"start": 56.397,
+"end": 56.797,
+"score": 0.948
+},
+{
+"word": "Bir",
+"start": 57.258,
+"end": 57.338,
+"score": 0.83
+},
+{
+"word": "sonraki",
+"start": 57.378,
+"end": 57.658,
+"score": 0.917
+},
+{
+"word": "videoda",
+"start": 57.678,
+"end": 57.998,
+"score": 0.838
+},
+{
+"word": "görüşmek",
+"start": 58.018,
+"end": 58.358,
+"score": 0.994
+},
+{
+"word": "üzere.",
+"start": 58.398,
+"end": 58.618,
+"score": 0.781
+}
+],
+"duration": 59.120625
+}

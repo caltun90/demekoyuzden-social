@@ -1,0 +1,100 @@
+000 tamam 1.00 2.22 sn | Bu araba Avrupalı mı, değil mi?
+001 tamam 0.93 5.97 sn | Bakın, Kocaeli'de yapılan bir elektrikli araba, Almanya'ya tek kuruş gümrük vergisi ödemeden giriyor.
+002 tamam 1.00 5.80 sn | Ama Avrupa Birliği'nin yeni bir planına göre aynı araba "Avrupa malı" sayılmayabilir.
+003 tamam 1.00 2.44 sn | Bu videoda dört soruya cevap arıyoruz.
+004 tamam 1.00 7.05 sn | Gümrük Birliği ne işe yarıyor, yeni plan ne istiyor, Türkiye neden dışarıda kaldı ve bütün bunlar bizi nasıl etkiler?
+005 tamam 0.78 3.31 sn | Hikâye bin dokuz yüz doksan beşin son gününe gidiyor.
+006 tamam 1.00 4.09 sn | O gün Türkiye ile Avrupa Birliği arasındaki Gümrük Birliği yürürlüğe girdi.
+007 tamam 1.00 5.50 sn | Bunun anlamı basit: Sanayi ürünleri iki taraf arasında gümrük vergisi ve kota olmadan dolaşıyor.
+008 tamam 1.00 5.74 sn | Bu sayede Türkiye'de yapılan bir araba, Avrupa'da yapılan bir arabayla aynı vergi şartlarında yarışabiliyor.
+009 tamam 1.00 6.13 sn | Yani bir fabrika ister Bursa'da ister Kocaeli'de olsun, ürününü Avrupa'ya vergisiz satabiliyor.
+010 tamam 1.00 3.09 sn | Dünyanın otomobil devleri de tam bunu yaptı.
+011 tamam 0.87 6.63 sn | Ford, Toyota, Hündai, Reno ve Fiat, Avrupa'ya satılan arabaların bir kısmını Türkiye'de üretiyor.
+012 tamam 0.93 5.90 sn | Örneğin Avrupa'nın en çok satan hafif ticari araçlarından Transit Kastım, Kocaeli'de üretiliyor.
+013 tamam 1.00 4.12 sn | Sonuçta otomotiv, Türkiye'nin en çok ihracat yapan sektörü oldu.
+014 tamam 0.85 4.61 sn | İki bin yirmi beşte otomotiv ihracatı kırk bir buçuk milyar dolarla rekor kırdı.
+015 tamam 0.78 3.91 sn | Bu ihracatın yaklaşık dörtte üçü Avrupa Birliği ülkelerine gitti.
+016 ZAYIF 0.67 2.07 sn | Üstelik bunun tamamı araba da değil.
+017 tamam 0.93 6.31 sn | Parça üreten fabrikalar, yani yan sanayi, bu ihracatın yaklaşık yüzde otuz sekizini tek başına yapıyor.
+018 tamam 1.00 4.87 sn | Kısacası Türkiye, Avrupa'nın otomobil fabrikasının bir parçası gibi çalışıyor.
+019 tamam 1.00 5.08 sn | Kapı otuz yıldır açık; ama şimdi o kapının yanına yeni bir tabela asılıyor.
+020 tamam 0.87 5.59 sn | İki bin yirmi altının Mart ayında Avrupa Komisyonu, Sanayi Hızlandırıcı Yasa adında bir öneri yayımladı.
+021 tamam 0.78 4.45 sn | Kamuoyundaki adıyla "Meyd in Yurop", yani "Avrupa malı" planı.
+022 tamam 0.86 6.21 sn | Planın hedefi, sanayinin Avrupa ekonomisindeki payını iki bin otuz beşe kadar yüzde yirmiye çıkarmak.
+023 tamam 1.00 6.21 sn | Bunun için basit bir kural koyuyor: Devletin parası öncelikle Avrupa'da üretilen ürünlere gitsin.
+024 tamam 1.00 2.21 sn | Bu kural her alışverişi kapsamıyor.
+025 tamam 1.00 4.87 sn | Yalnızca kamunun parasıyla yapılan alımları ve devletin verdiği destekleri kapsıyor.
+026 tamam 1.00 7.36 sn | Belediyelerin ve bakanlıkların ihaleleri, elektrikli araç alana verilen teşvikler ve şirket araçlarına verilen destekler gibi.
+027 tamam 1.00 2.79 sn | Elektrikli arabalar için şartlar daha da net.
+028 tamam 0.88 7.14 sn | Taslağa göre araba Avrupa'da monte edilmeli ve batarya dışındaki parçalarının değerinin yüzde yetmişi Avrupa'dan gelmeli.
+029 tamam 1.00 2.12 sn | Peki Avrupa bunu neden yapıyor?
+030 tamam 1.00 6.30 sn | Çünkü Avrupa, Çin'den gelen ucuz elektrikli arabalar karşısında kendi fabrikalarını korumak istiyor.
+031 tamam 1.00 5.32 sn | Ve işin ilginç yanı şu: Mart ayındaki ilk taslakta Türkiye içerideydi.
+032 tamam 1.00 6.91 sn | Komisyon, Gümrük Birliği'ni tanıyıp Türkiye'de üretilen malları kamu alımlarında Avrupa malı gibi saymayı önermişti.
+033 tamam 1.00 5.64 sn | Yani mesele vergi değil; mesele, Avrupa'daki kamu parasının hangi fabrikaya gideceği.
+034 tamam 1.00 1.95 sn | Sonbaharda tablo değişti.
+035 tamam 1.00 5.22 sn | Ekim ayında Fransa ve Almanya, otomobiller için kendi ortak önerilerini masaya koydu.
+036 tamam 1.00 7.47 sn | Bu öneriye göre otomobilde "Avrupa malı" sayılmak için araba, Avrupa Birliği'nde ya da birkaç Avrupalı ortakta üretilmeliydi.
+037 tamam 1.00 2.29 sn | Bu ortakların en önemlisi İngiltere'ydi.
+038 tamam 1.00 6.77 sn | İngiltere'ye bir şartla kapı açıldı: Çin'den gelen elektrikli arabalara karşı Avrupa'nınkine benzer önlemler alması.
+039 tamam 1.00 5.48 sn | Türkiye ise Japonya ve Güney Kore ile birlikte bu düzenlemenin dışında kaldı.
+040 tamam 1.00 5.94 sn | Kasım sonunda, Avrupa Birliği Konseyi'nin dönem başkanı İrlanda'nın uzlaşma taslağı ortaya çıktı.
+041 tamam 0.87 6.34 sn | Faynenşıl Tayms'ın aktardığına göre bu taslakta da İngiltere şartlı olarak içeride, Türkiye ise dışarıda.
+042 tamam 1.00 4.68 sn | Kısacası otuz yıllık gümrük ortağı, yeni kuralda kapının dışında kaldı.
+043 tamam 1.00 4.22 sn | Gümrük kapısı açık duruyor; ama teşvik kapısı Türkiye'de üretilen arabaya kapanabilir.
+044 tamam 1.00 7.31 sn | Bu karara en sert itirazlardan biri, beklenmedik bir yerden geldi: Avrupalı otomobil şirketlerinden.
+045 tamam 0.77 4.72 sn | Ford'un Avrupa Başkanı Cim Baumbik, Kocaeli'de üretilen Transit'i örnek gösterdi.
+046 tamam 0.95 7.84 sn | Baumbik'e göre aracın parçaları Avrupa'nın dört bir yanından geliyor; ama son montaj Türkiye'de olduğu için araç kapsam dışında kalabiliyor.
+047 tamam 1.00 6.58 sn | Ford, Türkiye'ye iyi niyetle yatırım yaptıklarını ve bunun için geriye dönük cezalandırılmamaları gerektiğini söylüyor.
+048 tamam 1.00 4.75 sn | Toyota, "Avrupa'da üretim" yerine "Avrupa ile üretim" anlayışını öneriyor.
+049 tamam 0.86 7.61 sn | Hündai ise üretimi başka yere kaydırmanın maliyetleri, sonunda da araba fiyatlarını artırabileceği uyarısını yaptı.
+050 tamam 1.00 6.09 sn | Avrupa otomobil üreticilerinin birliği de Türkiye ve Fas'taki mevcut yatırımların korunmasını istedi.
+051 tamam 1.00 5.36 sn | Türkiye tarafında Ticaret Bakanı Ömer Bolat, Türkiye'nin eşit ortak olarak görülmesini istiyor.
+052 tamam 1.00 5.13 sn | Bolat'a göre Türkiye'yi dışarıda bırakmak, Avrupa otomotivine de zarar verir.
+053 tamam 1.00 8.15 sn | Türk otomotiv dernekleri de ortak bir bildiriyle, Türkiye'de üretilen araç ve parçaların Avrupa menşeli sayılmasını istedi.
+054 tamam 0.75 3.87 sn | Diğer tarafta ise kuralın sıkı tutulmasını isteyenler var.
+055 tamam 1.00 5.49 sn | Fransa başından beri, yalnızca Avrupa Birliği'ni kapsayan daha sıkı bir yaklaşımı savundu.
+056 tamam 1.00 7.68 sn | Bu görüşe göre kamu parasıyla desteklenen her araba gerçekten Avrupa'da üretilmeli ki Avrupa'daki fabrikalar ve işler korunsun.
+057 tamam 0.89 3.52 sn | Almanya ise İngiltere gibi ortakların da kapsama alınmasını istedi.
+058 tamam 1.00 4.44 sn | Tartışmanın özü şu: Avrupa, "Avrupa malı" sınırını nereye çizecek?
+059 tamam 1.00 3.48 sn | Gelelim asıl soruya: Bütün bunlar bizi nasıl etkiler?
+060 tamam 1.00 2.15 sn | Önce değişmeyen şeyi söyleyelim.
+061 tamam 0.85 5.85 sn | Gümrük Birliği yerinde duruyor; Türkiye'de üretilen arabalar Avrupa'ya yine vergisiz satılabilecek.
+062 tamam 1.00 4.60 sn | Avrupa'da kendi parasıyla araba alan bir müşteri için de doğrudan bir şey değişmiyor.
+063 tamam 1.00 2.75 sn | Değişen şey, kamu parasının devreye girdiği yerler.
+064 tamam 1.00 4.57 sn | Tıpkı kapısından rahatça girdiğin ama indirim kartının geçmediği bir market gibi.
+065 tamam 1.00 1.79 sn | Birincisi, kamu ihaleleri.
+066 tamam 1.00 7.16 sn | Kural yürürlüğe girerse, bir belediye ya da bir kamu kurumu elektrikli araç alırken, Türkiye'de üretilen araç bu ihalede zorlanabilir.
+067 tamam 1.00 4.41 sn | Bu özellikle Avrupa'ya elektrikli ticari araç satan fabrikalar için önemli.
+068 tamam 0.80 4.01 sn | Mesela elektrikli Transit Kastım'ın dünyadaki tek üretim yeri Kocaeli.
+069 tamam 1.00 1.12 sn | İkincisi, teşvikler.
+070 tamam 1.00 4.99 sn | Almanya gibi ülkeler, elektrikli araç alanlara devlet desteği veriyor ya da vermeye hazırlanıyor.
+071 tamam 1.00 6.61 sn | Kurallar son taslaktaki gibi kalırsa, Tog gibi Türkiye'de üretilen elektrikli arabalar bu teşviklerde geride kalabilir.
+072 tamam 1.00 4.40 sn | Teşvik alan bir rakibin yanında, teşviksiz kalan araba müşteriye daha pahalı gelir.
+073 tamam 1.00 2.97 sn | Üçüncüsü ve belki en önemlisi, yeni yatırımlar.
+074 tamam 1.00 5.40 sn | Otomobil şirketleri, yeni modellerini hangi fabrikada üreteceklerine yıllar önceden karar veriyor.
+075 tamam 1.00 7.53 sn | Türkiye'de üretilen elektrikli araç Avrupa'daki teşvik ve ihalelerden yararlanamazsa, yeni modelin başka bir ülkeye gitmesi kolaylaşabilir.
+076 tamam 1.00 4.65 sn | Ford da Türk yetkilileri de bunun yeni yatırımları durdurabileceği uyarısını yapıyor.
+077 tamam 1.00 1.73 sn | Dördüncüsü, yan sanayi.
+078 tamam 1.00 3.58 sn | Türkiye'de üretilen parçalar, Avrupa'da monte edilen arabalara da gidiyor.
+079 tamam 0.94 7.77 sn | Bu parçalar "Avrupa parçası" sayılmazsa, Avrupalı üretici yüzde yetmiş şartını tutturmak için başka bir tedarikçiye yönelebilir.
+080 tamam 0.90 5.01 sn | Hatırlarsan, otomotiv ihracatının yaklaşık yüzde otuz sekizi bu parçalardan geliyor.
+081 tamam 1.00 3.08 sn | Peki Türkiye'de araba alan biri için ne değişir?
+082 tamam 1.00 4.59 sn | Doğrudan bir şey değişmiyor; çünkü bu kural Avrupa'nın kendi kamu parasıyla ilgili.
+083 tamam 1.00 6.50 sn | Ama otomotiv bu kadar büyük bir ihracat kalemi olunca, fabrikalardaki her karar işlere ve ekonomiye yansıyor.
+084 tamam 1.00 6.21 sn | Yani etki bir gecede gelmez; asıl soru, gelecekteki elektrikli araç yatırımlarının nereye gideceği.
+085 tamam 1.00 2.04 sn | Peki karar kesinleşti mi?
+086 tamam 1.00 1.45 sn | Hayır, henüz değil.
+087 tamam 1.00 5.74 sn | Avrupa Birliği'nde bir yasa için hem üye ülkelerin hem de Avrupa Parlamentosu'nun anlaşması gerekiyor.
+088 tamam 1.00 3.88 sn | Üye ülkelerin bakanları üç Aralık'ta konuyu yeniden görüşecek.
+089 ZAYIF 0.60 2.57 sn | Ardından Parlamento ile pazarlık başlayacak.
+090 tamam 1.00 5.32 sn | Türkiye ve Türkiye'de fabrikası olan şirketler, kapsama alınmak için görüşmelerini sürdürüyor.
+091 tamam 0.75 2.05 sn | Yani sonuç hâlâ değişebilir.
+092 tamam 1.00 7.99 sn | Avrupa ya "Avrupa'da üretim" çizgisinde kalacak ya da Toyota'nın önerdiği gibi "Avrupa ile üretim" anlayışına yaklaşacak.
+093 tamam 1.00 1.31 sn | Özetleyelim.
+094 tamam 1.00 4.10 sn | Gümrük Birliği sayesinde Türkiye'de yapılan araba Avrupa'ya vergisiz giriyor.
+095 tamam 1.00 3.97 sn | Ama yeni plan, kamu parasını Avrupa'da yapılan arabalara ayırıyor.
+096 tamam 1.00 6.29 sn | Bu yüzden aynı araba sınırda Avrupalı gibi geçiyor; ihalede ve teşvikte ise yabancı sayılabiliyor.
+097 tamam 1.00 2.77 sn | Sence Avrupa bu sınırı nereye çizmeli?
+098 tamam 1.00 1.34 sn | Yorumlarda buluşalım.
+099 tamam 1.00 1.78 sn | Bir sonraki videoda görüşmek üzere!
