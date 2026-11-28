@@ -260,7 +260,7 @@ const SHOT = {
   wide: { pos: [0, 1.6, 4.0], look: [0, 1.25, -.9], fov: 56 },
   kit: { pos: [200, 1.55, 2.7], look: [200, 1.35, -1.3], fov: 52 },
   cook: { pos: [200.1, 1.65, .9], look: [200, 1.68, -1.85], fov: 46 },
-  plate: { pos: [200.05, 1.55, .75], look: [200, 1.15, -1.05], fov: 46 },
+  plate: { pos: [200.05, 1.6, 1.2], look: [200, 1.2, -1.05], fov: 50 },
 };
 function cameraPath() {
   const t = W;
@@ -321,7 +321,7 @@ export async function setup(ctx) {
   cue(W('O'), 'rise', { dur: .3 }); cue(W('sokaklar,'), 'lock'); cue(W('arabalar,'), 'lock'); cue(W('ışık'), 'lock'); cue(W('gölge'), 'lock');
   cue(W('Rockstar'), 'rise', { dur: .3 }); cue(W('ayrıntısını'), 'shimmer'); cue(W('Yani'), 'rise', { dur: .3 }); cue(W('dolu'), 'lock'); cue(W('yarım'), 'lock');
   cue(W('tuşa'), 'lock'); cue(W('geç'), 'scrape', { dur: .5 }); cue(W('Üstelik'), 'rise', { dur: .3 }); cue(W('otuz', 6), 'lock');
-  cue(W('Çoğu'), 'rise', { dur: .3 }); cue(W('yirmi'), 'shimmer'); cue(W('susuyor,'), 'lock'); cue(W('kare', 4), 'lock');
+  cue(W('Çoğu'), 'rise', { dur: .3 }); cue(W('yirmi'), 'shimmer'); cue(W('susuyor,'), 'lock'); cue(W('kare', 5), 'lock');
 }
 
 export function overlay(g, t, ctx) { kancaYazisi(g, t, ctx.W, ctx.H, 'GTA 6 NEDEN 30 KARE?'); }
@@ -368,7 +368,7 @@ export function frame(t, ctx) {
     if (L12) hp = t > A('geç') ? { ...hp, expr: 'worried', brow: .8, look: -.2, sweat: 1 } : { ...hp, expr: 'focused', look: -.2, lid: .3 };
     if (L13) hp = { ...hp, expr: 'smile', look: -.1, lookY: .4, gazeY: 1 };
     if (L14) hp = { ...hp, expr: 'proud', look: -.1 };
-    if (L15) hp = loop && t > A('kare', 4) ? { ...hp, expr: 'smug', look: .5, lid: .4, armL: [16, 10], armR: [58, -72] } : { ...hp, expr: 'smug', look: .6, lid: .3 };
+    if (L15) hp = loop && t > A('kare', 5) ? { ...hp, expr: 'smug', look: .5, lid: .4, armL: [16, 10], armR: [58, -72] } : { ...hp, expr: 'smug', look: .6, lid: .3 };
     H.show(); H.place(HERO.x, 0, HERO.z, cam, tint()); H.draw({ ...hp, lit: -1, shade: COOL, rim: { color: WARM, a: .4 } }); H.castFrom(LAMPS);
     const hand = H.hand(-1) || headAt(HERO.x, HERO.z, -.1, -.5);
     if (!L13 && !L14) popCard(dyn.pad, -1, t, hand.clone().add(V(.12, .02, .05)), .9, false);
@@ -381,16 +381,16 @@ export function frame(t, ctx) {
     if (L5) fp = { ...fp, expr: 'laugh', laughMarks: 1, mouth: .6 + .4 * Math.abs(Math.sin(t * 15)), lean: -14 + Math.sin(t * 15) * 4, bob: -Math.abs(Math.sin(t * 15)) * 14, armL: [28, -100], armR: [28, -100], ...(talk('sonunda:', 'herhalde!"') ? { mouth: Math.max(.5, flap(env, t)) } : {}) };
     if (L12 || L13 || L14) fp = { ...fp, expr: L14 ? 'surprised' : 'smug', look: -.5, lid: L14 ? 0 : .3, brow: L14 ? .9 : .2, mouth: L14 ? .4 : 0 };
     if (L15) fp = t < A('"Peki') ? { ...fp, expr: t > A('susuyor,') ? 'surprised' : 'focused', look: -.5, brow: .7, mouth: t > A('susuyor,') ? .25 : 0, armL: [148, -128] }
-      : (t > A('"Peki') - .04 && t < A('kare', 4) + .3) ? { ...fp, expr: 'smug', mouth: flap(env, t), look: -.5, lid: .2, brow: .6, armR: [104, 28 + 10 * Math.sin(t * 12)] } : { ...fp, expr: 'grin', look: -.5, armR: [104, 30] };
+      : (t > A('"Peki') - .04 && t < A('kare', 5) + .3) ? { ...fp, expr: 'smug', mouth: flap(env, t), look: -.5, lid: .2, brow: .6, armR: [104, 28 + 10 * Math.sin(t * 12)] } : { ...fp, expr: 'grin', look: -.5, armR: [104, 30] };
     F.show(); F.place(FRI.x, 0, FRI.z, cam, tint()); F.draw({ ...fp, lit: -1, shade: COOL, rim: { color: WARM, a: .4 } }); F.castFrom(LAMPS);
     // ---- cards
     if (inHook && t > A('otuz')) popCard(dyn.c30, A('otuz'), t, V(.25, 1.75, -2.2), .9);
     if (L3 && t > A('otuz', 2)) popCard(dyn.c30q, A('otuz', 2), t, headAt(FRI.x, FRI.z, -.24, .4), .48);
-    if (L4 && t > A('altmış!"') - .15) popCard(dyn.phone, A('altmış!"') - .15, t, headAt(FRI.x, FRI.z, -.25, .2), .5);
-    if (L12 && t > A('tuşa')) popCard(dyn.lag, A('tuşa'), t, headAt(HERO.x, HERO.z, 0, .72), .6);
+    if (L4 && t > A('altmış!"') - .15) popCard(dyn.phone, A('altmış!"') - .15, t, headAt(FRI.x, FRI.z, -.17, .22), .45);
+    if (L12 && t > A('tuşa')) popCard(dyn.lag, A('tuşa'), t, headAt(HERO.x, HERO.z, .1, .6), .5);
     if (L13 && t > A('önceki')) popCard(dyn.old, A('önceki'), t, V(0, 2.2, -1.6), 1.35);
     if (L14 && t > A('sinema')) popCard(dyn.film, A('sinema'), t, V(0, 1.5, -2.25), 1.0);
-    if (loop && t > A('kare', 4)) popCard(dyn.q, A('kare', 4), t, V(.05, 2.25, -1.6), 1.1);
+    if (loop && t > A('kare', 5)) popCard(dyn.q, A('kare', 5), t, V(.05, 2.25, -1.6), 1.1);
     const f = (t > W('sadece') && t < W('kare?')) || L14 ? TV : L3 || L4 || L15 ? V(FRI.x, 1.5, FRI.z) : V(HERO.x, 1.5, HERO.z);
     look = { focus: cam.position.distanceTo(f), coc: 4, range: 3, sat: 1.22, lift: [.085, .085, .15], bloom: .85, vignette: .22 };
   } else {
@@ -410,12 +410,12 @@ export function frame(t, ctx) {
     // plates: one being filled
     const n = L6 ? (t > A('sıfırdan') ? 2 : 0) : L7 ? 3 : L8 ? 2 : L9 ? 1 + [['sokaklar,'], ['arabalar,'], ['ışık'], ['gölge']].filter(([w]) => t > A(w)).length + (t > A('gölge') + .3 ? 1 : 0) : 6;
     if (!L11 && (t > A('sıfırdan') || !L6)) { dyn.plate.userData.set(n); popCard(dyn.plate, L6 ? A('sıfırdan') : -1, t, V(200, 1.3, -.95), L10 ? 1.1 : .9, false); }
-    if (L7 || L8) { const ms = L7 ? 33 : 16, sp = L7 ? 6 : 13; dyn.watch.userData.set(ms, ((t * sp) % 6.283)); popCard(dyn.watch, L7 ? A('otuz', 4) - .1 : A('Altmış', 2), t, L7 ? V(200.55, 1.95, -.95) : ch(.4, .5), L7 ? .75 : .6, !L7); }
-    if (L9) [['sokaklar,', -.32], ['arabalar,', -.11], ['ışık', .11], ['gölge', .32]].forEach(([w, dx], i) => {
+    if (L7 || L8) { const ms = L7 ? 33 : 16, sp = L7 ? 6 : 13; dyn.watch.userData.set(ms, ((t * sp) % 6.283)); popCard(dyn.watch, L7 ? A('otuz', 4) - .1 : A('Altmış', 2), t, L7 ? V(200.36, 1.7, -.95) : ch(.4, .5), L7 ? .55 : .6, !L7); }
+    if (L9) [['sokaklar,', -.24], ['arabalar,', -.08], ['ışık', .08], ['gölge', .24]].forEach(([w, dx], i) => {
       if (t < A(w)) return; const fly = ramp(t, A(w), A(w) + .35);
-      if (fly < 1) { popCard(dyn.icons[i], A(w), t, V(200 + dx, 1.9 - fly * .55, -.95), .7 * (1 - .5 * fly), false); }
+      if (fly < 1) { popCard(dyn.icons[i], A(w), t, V(200 + dx, 1.72 - fly * .45, -.95), .6 * (1 - .5 * fly), false); }
     });
-    if (L11) popCard(dyn.cmp, A('Yani') + .05, t, V(200, 1.85, -.95), 1.0, false);
+    if (L11) popCard(dyn.cmp, A('Yani') + .05, t, V(200, 2.42, -1.1), 1.05, false);
     const f = L8 ? V(200, 1.6, COOK.z) : V(200, 1.25, -1.0);
     look = { focus: cam.position.distanceTo(f), coc: 4, range: 3, sat: 1.22, lift: [.085, .085, .15], bloom: .85, vignette: .22 };
   }
