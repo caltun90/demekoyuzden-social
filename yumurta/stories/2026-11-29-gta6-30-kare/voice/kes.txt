@@ -1,0 +1,15 @@
+000 ZAYIF 0.62 2.31 sn | Ge Te A altı neden sadece otuz kare?
+001 tamam 1.00 3.88 sn | Bakın, yeni oyunu açtın ve şehir capcanlı.
+002 tamam 1.00 2.74 sn | Arkadaşın gülüyor: "Otuz kare mi?"
+003 tamam 1.00 3.88 sn | Sonra kahkaha atıyor: "Telefonumdaki oyun bile altmış!"
+004 tamam 1.00 2.73 sn | En sonunda: "Yapamamışlar herhalde!"
+005 tamam 1.00 5.45 sn | Oysa konsol her kareyi, tabak hazırlayan bir aşçı gibi sıfırdan hazırlıyor.
+006 tamam 1.00 4.55 sn | Saniyede otuz kare, her tabak için otuz üç milisaniye demek.
+007 tamam 1.00 3.73 sn | Altmış karede bu süre yarıya iner: on altı milisaniye.
+008 tamam 1.00 5.46 sn | O kısacık sürede sokaklar, arabalar, ışık ve gölge yeniden hesaplanıyor.
+009 tamam 0.91 5.31 sn | Rokstar da otuz kareyi seçerek şehrin kalabalığını ve ayrıntısını koruduğunu söylüyor.
+010 tamam 1.00 5.13 sn | Yani ya az ama dolu tabaklar, ya çok ama yarım tabaklar.
+011 tamam 1.00 3.82 sn | Bedeli de var: tuşa basınca tepki biraz daha geç geliyor.
+012 ZAYIF 0.67 4.67 sn | Üstelik önceki ana Ge Te A oyunları da konsollara otuz kareyle çıkmıştı.
+013 tamam 0.89 3.59 sn | Çoğu sinema filmi ise hâlâ saniyede yirmi dört kare.
+014 tamam 1.00 5.62 sn | Arkadaşın bir an susuyor, sonra yine soruyor: "Peki neden sadece otuz kare?"
