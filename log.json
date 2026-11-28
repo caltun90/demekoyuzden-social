@@ -658,5 +658,24 @@
       "Sanayi Gazetesi ve Yeni Şafak, Kasım 2026 (yatırım ve teşvik uyarıları)"
     ],
     "cem_istedi": true
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "avrupa-mali-uzun",
+    "tur": "uzun",
+    "baslik": "Türkiye'de Yapılan Araba Neden 'Avrupa Malı' Sayılmayabilir? Made in Europe ve Bize Etkisi",
+    "kaynaklar": [
+      "Avrupa Komisyonu (Sanayi Hızlandırıcı Yasa, 4 Mart 2026; AB-Türkiye Gümrük Birliği)",
+      "Crowell; GMF; Clifford Chance (kamu alımı ve elektrikli araç şartları)",
+      "Financial Times (just-auto ve Cumhuriyet aktarımı)",
+      "AA; Habertürk; Sanayi Gazetesi (Ford, Toyota, Hyundai)",
+      "ACEA görüş belgesi, 1 Temmuz 2026",
+      "Hürriyet Daily News (ilk taslak, Bakan Bolat)",
+      "OİB 2025; OİB, OSD, TAYSAD ortak bildirisi",
+      "Ford Otosan (E-Transit Custom)"
+    ],
+    "yatay_youtube": "hzDjigsSfyE",
+    "stil": "yumurta",
+    "cem_istedi": true
   }
 ]
