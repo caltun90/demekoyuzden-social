@@ -2,10 +2,34 @@
 
 **YUMURTA STİLİ (Cem, 24 Kasım 2026; bu dosyadaki çizim, ses ve render adımlarının yerine geçer).** Uzun videolar da artık
 `yumurta/` motoruyla, 3B dünyada komik yumurta kafalı karakterlerle üretilir (Cem: "bundan sonraki tüm çöp adam
-animasyonlarını bu şekilde yap"). `uzun.py`, `ses.py`, `realign.py`, `render.py` ARTIK KULLANILMAZ. Yöntem `yumurta/README.md`:
-- Hikâye klasörü `yumurta/stories/<YYYY-MM-DD>-uzun-<slug>/`, story.js başında `export const ASPECT = '16:9';` (1920x1080).
-- `voice/script.txt` 1050-1350 kelime, her satır tek cümle. Ses: `python3 tools/ses.py tts <klasör> Achird` (20 satırlık bloklar, video başına 6-8 istek; kotaya dikkat), `check`, `build --tempo 1.15`.
-- Bölümler: her bölüm ayrı bir set (oda, sokak, laboratuvar, mutfak...); bölüm başlığı, kaynak kartı ("Yazar, yıl, kurum") ve "BU NEDEN ÖNEMLİ?" kartı `overlay(g, t, ctx)` içinde 2B yazı olarak çizilir, kelimeye bağlanır.
+animasyonlarını bu şekilde yap"). `uzun.py`, `ses.py` (uzun/), `realign.py`, `render.py` ARTIK KULLANILMAZ; eski motora
+düşmek YASAK (28 Kasım 2026: görev push edemediği için eski motora düştü, altyazı sesin önüne geçti).
+Push ya da GitHub Actions olmuyorsa video üretilmez, Cem'e bildirilir.
+Örnek: `yumurta/stories/2026-11-28-uzun-market-tuzaklari/` (7:50, 4 set, 140 satır; set, kamera planı, düşünce balonu,
+kaynak/grafik/"BU NEDEN ÖNEMLİ?" katmanı hazır; yeni videoda kopyalayıp konuya göre yeniden kur).
+
+Akış (yumurta/README.md ile birlikte oku):
+1. Klasör `yumurta/stories/<YYYY-MM-DD>-uzun-<slug>/`, story.js başında `export const ASPECT = '16:9';`.
+2. `voice/script.txt` 1000-1300 kelime, her satır TEK cümle; `voice/say.txt` aynı satırlar, yıllar ve yabancı adlar okunuşuyla.
+   `voice/ara.json`: bölüm sonlarına ek sessizlik (ör. {"10": 2.0, "33": 2.0}; değer bitmiş videodaki saniye).
+3. Ses (blok blok, satır satır üretme: kota): `python3 tools/ses.py tts <klasör> Achird --grup 28` (5-6 istek).
+   `gemini-3.1-flash-tts-preview` bazen SAFETY verip boş döner; o blok için `--model gemini-3.8-flash-tts --stil ""`.
+   3.8 modeli blok sonuna KENDİ cümlelerini ekleyebilir (28 Kasım'da 18 cümle ekledi): bu yüzden 4. adım şart.
+4. Satır kesimi (WhisperX, Cem 28 Kasım 2026, her uzun videoda): `voice/take*.wav` dosyalarını
+   `ffmpeg -i takeNNN.wav -ac 1 -ar 16000 -c:a libopus -b:a 48k voice/takes/takeNNN.ogg` ile çevir, ogg'ları commit edip push et,
+   `gh api -X POST repos/<owner>/<repo>/actions/workflows/dokum.yml/dispatches -f ref=main -f 'inputs[klasor]=yumurta/stories/<ad>'`
+   (8-12 dk), bitince `git fetch -q --depth 1 origin dokum/<ad>` ve take*.json'ları voice/takes/ altına al, sonra
+   `python3 tools/ses.py kes <klasör>`: her satırı gerçek kelime saatlerinden keser, doğaçlamayı atar, `voice/kes.txt` raporu.
+   ZAYIF satır yabancı ad ya da rakam yüzünden olabilir; süresi makulse sorun değil. Sessizliğe ve harf oranına göre bölme
+   (ses.py tts'in kendi bölmesi) ve Gemini ile parça dökümü GÜVENİLMEZ: model metni parçalara kaydırarak dağıtıyor.
+5. `python3 tools/ses.py build <klasör> --tempo 1.0 --kanca 1.12` (3.8 modeli zaten hızlı; hız 2,2-2,6 kelime/sn, süre 7-10 dk).
+6. `hizala.yml` (yumurta/README.md 3b) ZORUNLU: 140/140 satır ölçülmeli. Ölçülen words.json commit edilir.
+7. Sahneler: satır ve kelimeye bağlı (`LS(i)`, `LE(i)`, `WI(i, k)` örnekteki gibi, script.txt'ten satır başı kelime sayısı).
+   Kaynak kartı, isim kartı, grafik ve "BU NEDEN ÖNEMLİ?" `overlay()` içinde; altyazı yüzde 86'da, kartlar yüzde 73'ün üstünde.
+   Gerçek araştırmacı çizilmez; deneylerde yalnızca katılımcılar.
+8. Kare kontrolü `node render.mjs <ad> --stills=... --scale=0.5` (her bölümden 4-6 kare), sonra `--cues`, `muzik.yml`, `mix.py`.
+9. Render: `yumurta-render.yml` `inputs[parts]=20`, `inputs[crf]=22`, `inputs[dal]=render/uzun`; 100 MB üstü video parça parça
+   gelir (yumurta/README.md 7). Süre ~60-90 dk.
 - Render: Actions `parts=20`, `crf=22`. Kapak: bitmiş videonun en komik karesinden ffmpeg ile 1280x720 kare + `kapak.py` yazıları.
 - Takvim, konu seçimi, içerik formatı, kanca, kaynak ve yükleme kuralları aşağıda olduğu gibi geçerli.
 
