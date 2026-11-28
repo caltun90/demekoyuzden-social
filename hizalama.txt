@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 139 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.32 sn, en büyük 2.64 sn
+00 tamam  skor 0.94  ort. fark 0.04 sn  en büyük 0.09 sn | Vergisiz giriyor, ama neyi kaybediyor?
+01 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.30 sn | Bakın, Kocaeli'de yaptığın elektrikli araba Avrupa'da bir bayide satışta.
+02 tamam  skor 0.87  ort. fark 0.19 sn  en büyük 0.45 sn | Bir müşteri onu kendi parasıyla alıyor; Gümrük Birliği sayesinde vergi de yok, sorun da yok.
+03 tamam  skor 0.92  ort. fark 1.72 sn  en büyük 2.64 sn | Ama AB'nin yeni planı son taslaktaki gibi kalırsa, yandaki rakibe devlet teşviki çıkıyor, sana çıkmıyor.
+04 tamam  skor 0.90  ort. fark 0.22 sn  en büyük 0.37 sn | Sonra belediye elektrikli araç ihalesi açıyor; senin araban kapıda takılıyor.
+05 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.15 sn | Üçüncü darbe en sessizi: şirket, yeni elektrikli modelini hangi fabrikada üreteceğine karar veriyor.
+06 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.16 sn | Teşvik ve ihale avantajı olan fabrika öne geçiyor.
+07 tamam  skor 0.90  ort. fark 0.16 sn  en büyük 0.34 sn | Çünkü "Made in Europe" planı vergiyi değil, kamu parasını hedefliyor.
+08 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.20 sn | Son taslakta İngiltere şartlı olarak içeride, Türkiye dışarıda.
+09 tamam  skor 0.92  ort. fark 0.25 sn  en büyük 0.37 sn | Tıpkı kapısından rahatça girdiğin ama indirim kartının geçmediği bir market gibi.
+10 tamam  skor 0.88  ort. fark 0.23 sn  en büyük 0.46 sn | Üstelik otomotiv ihracatının yaklaşık yüzde otuz sekizini parça üreten yan sanayi yapıyor; parçaları Avrupa parçası sayılmazsa o da etkilenebilir.
+11 tamam  skor 0.94  ort. fark 0.18 sn  en büyük 0.42 sn | Karar henüz kesin değil; bakanlar üç Aralık'ta yeniden görüşecek.
+12 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.07 sn | Peki bu araba vergisiz giriyorsa, neyi kaybediyor?

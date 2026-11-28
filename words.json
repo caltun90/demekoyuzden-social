@@ -1,0 +1,768 @@
+{
+"words": [
+{
+"word": "Vergisiz",
+"start": 0.08,
+"end": 0.422
+},
+{
+"word": "giriyor,",
+"start": 0.463,
+"end": 0.744
+},
+{
+"word": "ama",
+"start": 0.925,
+"end": 1.066
+},
+{
+"word": "neyi",
+"start": 1.126,
+"end": 1.308
+},
+{
+"word": "kaybediyor?",
+"start": 1.348,
+"end": 1.77
+},
+{
+"word": "Bakın,",
+"start": 2.34,
+"end": 2.541
+},
+{
+"word": "Kocaeli'de",
+"start": 2.862,
+"end": 3.303
+},
+{
+"word": "yaptığın",
+"start": 3.323,
+"end": 3.644
+},
+{
+"word": "elektrikli",
+"start": 3.745,
+"end": 4.186
+},
+{
+"word": "araba",
+"start": 4.226,
+"end": 4.447
+},
+{
+"word": "Avrupa'da",
+"start": 4.708,
+"end": 5.089
+},
+{
+"word": "bir",
+"start": 5.129,
+"end": 5.209
+},
+{
+"word": "bayide",
+"start": 5.249,
+"end": 5.59
+},
+{
+"word": "satışta.",
+"start": 5.611,
+"end": 5.992
+},
+{
+"word": "Bir",
+"start": 6.22,
+"end": 6.301
+},
+{
+"word": "müşteri",
+"start": 6.321,
+"end": 6.642
+},
+{
+"word": "onu",
+"start": 6.682,
+"end": 6.802
+},
+{
+"word": "kendi",
+"start": 6.822,
+"end": 7.043
+},
+{
+"word": "parasıyla",
+"start": 7.063,
+"end": 7.425
+},
+{
+"word": "alıyor;",
+"start": 7.445,
+"end": 7.645
+},
+{
+"word": "Gümrük",
+"start": 8.007,
+"end": 8.227
+},
+{
+"word": "Birliği",
+"start": 8.247,
+"end": 8.448
+},
+{
+"word": "sayesinde",
+"start": 8.468,
+"end": 8.89
+},
+{
+"word": "vergi",
+"start": 8.93,
+"end": 9.191
+},
+{
+"word": "de",
+"start": 9.211,
+"end": 9.291
+},
+{
+"word": "yok,",
+"start": 9.311,
+"end": 9.492
+},
+{
+"word": "sorun",
+"start": 9.532,
+"end": 9.753
+},
+{
+"word": "da",
+"start": 9.773,
+"end": 9.833
+},
+{
+"word": "yok.",
+"start": 9.853,
+"end": 10.014
+},
+{
+"word": "Ama",
+"start": 10.884,
+"end": 11.024
+},
+{
+"word": "AB'nin",
+"start": 11.224,
+"end": 11.625
+},
+{
+"word": "yeni",
+"start": 11.665,
+"end": 11.885
+},
+{
+"word": "planı",
+"start": 11.905,
+"end": 12.226
+},
+{
+"word": "son",
+"start": 12.286,
+"end": 12.446
+},
+{
+"word": "taslaktaki",
+"start": 12.486,
+"end": 12.947
+},
+{
+"word": "gibi",
+"start": 12.967,
+"end": 13.107
+},
+{
+"word": "kalırsa,",
+"start": 13.147,
+"end": 13.548
+},
+{
+"word": "yandaki",
+"start": 13.828,
+"end": 14.189
+},
+{
+"word": "rakibe",
+"start": 14.229,
+"end": 14.529
+},
+{
+"word": "devlet",
+"start": 14.589,
+"end": 14.85
+},
+{
+"word": "teşviki",
+"start": 14.89,
+"end": 15.23
+},
+{
+"word": "çıkıyor,",
+"start": 15.25,
+"end": 15.611
+},
+{
+"word": "sana",
+"start": 15.711,
+"end": 15.911
+},
+{
+"word": "çıkmıyor.",
+"start": 15.951,
+"end": 16.312
+},
+{
+"word": "Sonra",
+"start": 16.903,
+"end": 17.144
+},
+{
+"word": "belediye",
+"start": 17.184,
+"end": 17.547
+},
+{
+"word": "elektrikli",
+"start": 17.647,
+"end": 18.05
+},
+{
+"word": "araç",
+"start": 18.07,
+"end": 18.251
+},
+{
+"word": "ihalesi",
+"start": 18.291,
+"end": 18.614
+},
+{
+"word": "açıyor;",
+"start": 18.634,
+"end": 18.915
+},
+{
+"word": "senin",
+"start": 19.217,
+"end": 19.459
+},
+{
+"word": "araban",
+"start": 19.499,
+"end": 19.721
+},
+{
+"word": "kapıda",
+"start": 19.761,
+"end": 19.982
+},
+{
+"word": "takılıyor.",
+"start": 20.022,
+"end": 20.344
+},
+{
+"word": "Üçüncü",
+"start": 20.573,
+"end": 20.874
+},
+{
+"word": "darbe",
+"start": 20.894,
+"end": 21.174
+},
+{
+"word": "en",
+"start": 21.274,
+"end": 21.394
+},
+{
+"word": "sessizi:",
+"start": 21.434,
+"end": 21.815
+},
+{
+"word": "şirket,",
+"start": 22.275,
+"end": 22.656
+},
+{
+"word": "yeni",
+"start": 22.736,
+"end": 22.936
+},
+{
+"word": "elektrikli",
+"start": 23.017,
+"end": 23.437
+},
+{
+"word": "modelini",
+"start": 23.457,
+"end": 23.778
+},
+{
+"word": "hangi",
+"start": 23.858,
+"end": 24.078
+},
+{
+"word": "fabrikada",
+"start": 24.118,
+"end": 24.458
+},
+{
+"word": "üreteceğine",
+"start": 24.499,
+"end": 24.919
+},
+{
+"word": "karar",
+"start": 24.959,
+"end": 25.2
+},
+{
+"word": "veriyor.",
+"start": 25.22,
+"end": 25.46
+},
+{
+"word": "Teşvik",
+"start": 25.689,
+"end": 26.032
+},
+{
+"word": "ve",
+"start": 26.052,
+"end": 26.153
+},
+{
+"word": "ihale",
+"start": 26.233,
+"end": 26.536
+},
+{
+"word": "avantajı",
+"start": 26.576,
+"end": 26.919
+},
+{
+"word": "olan",
+"start": 26.96,
+"end": 27.121
+},
+{
+"word": "fabrika",
+"start": 27.141,
+"end": 27.484
+},
+{
+"word": "öne",
+"start": 27.605,
+"end": 27.726
+},
+{
+"word": "geçiyor.",
+"start": 27.767,
+"end": 28.049
+},
+{
+"word": "Çünkü",
+"start": 28.56,
+"end": 28.761
+},
+{
+"word": "\"Made",
+"start": 28.781,
+"end": 29.163
+},
+{
+"word": "in",
+"start": 29.183,
+"end": 29.264
+},
+{
+"word": "Europe\"",
+"start": 29.324,
+"end": 29.586
+},
+{
+"word": "planı",
+"start": 29.626,
+"end": 29.927
+},
+{
+"word": "vergiyi",
+"start": 29.988,
+"end": 30.33
+},
+{
+"word": "değil,",
+"start": 30.37,
+"end": 30.611
+},
+{
+"word": "kamu",
+"start": 30.691,
+"end": 30.872
+},
+{
+"word": "parasını",
+"start": 30.913,
+"end": 31.214
+},
+{
+"word": "hedefliyor.",
+"start": 31.234,
+"end": 31.616
+},
+{
+"word": "Son",
+"start": 31.866,
+"end": 32.027
+},
+{
+"word": "taslakta",
+"start": 32.067,
+"end": 32.469
+},
+{
+"word": "İngiltere",
+"start": 32.57,
+"end": 32.912
+},
+{
+"word": "şartlı",
+"start": 32.952,
+"end": 33.254
+},
+{
+"word": "olarak",
+"start": 33.294,
+"end": 33.515
+},
+{
+"word": "içeride,",
+"start": 33.535,
+"end": 33.958
+},
+{
+"word": "Türkiye",
+"start": 33.978,
+"end": 34.4
+},
+{
+"word": "dışarıda.",
+"start": 34.421,
+"end": 34.823
+},
+{
+"word": "Tıpkı",
+"start": 35.634,
+"end": 35.854
+},
+{
+"word": "kapısından",
+"start": 35.934,
+"end": 36.395
+},
+{
+"word": "rahatça",
+"start": 36.455,
+"end": 36.776
+},
+{
+"word": "girdiğin",
+"start": 36.796,
+"end": 37.136
+},
+{
+"word": "ama",
+"start": 37.176,
+"end": 37.297
+},
+{
+"word": "indirim",
+"start": 37.437,
+"end": 37.717
+},
+{
+"word": "kartının",
+"start": 37.757,
+"end": 38.098
+},
+{
+"word": "geçmediği",
+"start": 38.138,
+"end": 38.519
+},
+{
+"word": "bir",
+"start": 38.539,
+"end": 38.619
+},
+{
+"word": "market",
+"start": 38.659,
+"end": 38.94
+},
+{
+"word": "gibi.",
+"start": 38.96,
+"end": 39.1
+},
+{
+"word": "Üstelik",
+"start": 39.789,
+"end": 40.109
+},
+{
+"word": "otomotiv",
+"start": 40.169,
+"end": 40.53
+},
+{
+"word": "ihracatının",
+"start": 40.57,
+"end": 41.091
+},
+{
+"word": "yaklaşık",
+"start": 41.131,
+"end": 41.491
+},
+{
+"word": "yüzde",
+"start": 41.531,
+"end": 41.771
+},
+{
+"word": "otuz",
+"start": 41.852,
+"end": 42.032
+},
+{
+"word": "sekizini",
+"start": 42.072,
+"end": 42.432
+},
+{
+"word": "parça",
+"start": 42.512,
+"end": 42.793
+},
+{
+"word": "üreten",
+"start": 42.813,
+"end": 43.093
+},
+{
+"word": "yan",
+"start": 43.153,
+"end": 43.274
+},
+{
+"word": "sanayi",
+"start": 43.314,
+"end": 43.634
+},
+{
+"word": "yapıyor;",
+"start": 43.654,
+"end": 43.914
+},
+{
+"word": "parçaları",
+"start": 44.295,
+"end": 44.675
+},
+{
+"word": "Avrupa",
+"start": 44.796,
+"end": 45.056
+},
+{
+"word": "parçası",
+"start": 45.096,
+"end": 45.416
+},
+{
+"word": "sayılmazsa",
+"start": 45.457,
+"end": 46.017
+},
+{
+"word": "o",
+"start": 46.117,
+"end": 46.157
+},
+{
+"word": "da",
+"start": 46.178,
+"end": 46.258
+},
+{
+"word": "etkilenebilir.",
+"start": 46.298,
+"end": 46.778
+},
+{
+"word": "Karar",
+"start": 47.81,
+"end": 48.032
+},
+{
+"word": "henüz",
+"start": 48.052,
+"end": 48.273
+},
+{
+"word": "kesin",
+"start": 48.313,
+"end": 48.515
+},
+{
+"word": "değil;",
+"start": 48.555,
+"end": 48.736
+},
+{
+"word": "bakanlar",
+"start": 48.937,
+"end": 49.3
+},
+{
+"word": "üç",
+"start": 49.38,
+"end": 49.481
+},
+{
+"word": "Aralık'ta",
+"start": 49.501,
+"end": 49.803
+},
+{
+"word": "yeniden",
+"start": 49.823,
+"end": 50.105
+},
+{
+"word": "görüşecek.",
+"start": 50.125,
+"end": 50.548
+},
+{
+"word": "Peki",
+"start": 50.717,
+"end": 50.898
+},
+{
+"word": "bu",
+"start": 50.999,
+"end": 51.1
+},
+{
+"word": "araba",
+"start": 51.16,
+"end": 51.402
+},
+{
+"word": "vergisiz",
+"start": 51.443,
+"end": 51.866
+},
+{
+"word": "giriyorsa,",
+"start": 51.906,
+"end": 52.35
+},
+{
+"word": "neyi",
+"start": 52.491,
+"end": 52.673
+},
+{
+"word": "kaybediyor?",
+"start": 52.713,
+"end": 53.197
+}
+],
+"lines": [
+{
+"text": "Vergisiz giriyor, ama neyi kaybediyor?",
+"start": 0.04,
+"end": 1.831
+},
+{
+"text": "Bakın, Kocaeli'de yaptığın elektrikli araba Avrupa'da bir bayide satışta.",
+"start": 2.039,
+"end": 5.992
+},
+{
+"text": "Bir müşteri onu kendi parasıyla alıyor; Gümrük Birliği sayesinde vergi de yok, sorun da yok.",
+"start": 6.2,
+"end": 10.335
+},
+{
+"text": "Ama AB'nin yeni planı son taslaktaki gibi kalırsa, yandaki rakibe devlet teşviki çıkıyor, sana çıkmıyor.",
+"start": 10.543,
+"end": 16.352
+},
+{
+"text": "Sonra belediye elektrikli araç ihalesi açıyor; senin araban kapıda takılıyor.",
+"start": 16.56,
+"end": 20.345
+},
+{
+"text": "Üçüncü darbe en sessizi: şirket, yeni elektrikli modelini hangi fabrikada üreteceğine karar veriyor.",
+"start": 20.553,
+"end": 25.48
+},
+{
+"text": "Teşvik ve ihale avantajı olan fabrika öne geçiyor.",
+"start": 25.688,
+"end": 28.05
+},
+{
+"text": "Çünkü \"Made in Europe\" planı vergiyi değil, kamu parasını hedefliyor.",
+"start": 28.258,
+"end": 31.637
+},
+{
+"text": "Son taslakta İngiltere şartlı olarak içeride, Türkiye dışarıda.",
+"start": 31.845,
+"end": 35.105
+},
+{
+"text": "Tıpkı kapısından rahatça girdiğin ama indirim kartının geçmediği bir market gibi.",
+"start": 35.313,
+"end": 39.12
+},
+{
+"text": "Üstelik otomotiv ihracatının yaklaşık yüzde otuz sekizini parça üreten yan sanayi yapıyor; parçaları Avrupa parçası sayılmazsa o da etkilenebilir.",
+"start": 39.328,
+"end": 47.179
+},
+{
+"text": "Karar henüz kesin değil; bakanlar üç Aralık'ta yeniden görüşecek.",
+"start": 47.387,
+"end": 50.508
+},
+{
+"text": "Peki bu araba vergisiz giriyorsa, neyi kaybediyor?",
+"start": 50.716,
+"end": 53.117
+}
+],
+"duration": 53.325,
+"hizalama": "whisperx-tr"
+}
