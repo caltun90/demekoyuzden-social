@@ -1,0 +1,786 @@
+{
+"text": "GTA 6 neden sadece 30 kare? Bakın yeni oyunu açtın ve şehir capcanlı. Arkadaşın gülüyor. 30 kare mi? Sonra kahkaha atıyor. Telefonumdaki oyun bile 60. En sonunda yapamamışlar herhalde. Oysa konsol her kareyi tabak hazırlayan bir aşçı gibi sıfırdan hazırlıyor. Saniyede 30 kare her tabak için 33 milisaniye demek. 60 karede bu süre yarıya iner, 16 milisaniye. O kısacık sürede sokaklar, arabalar, ışık ve gölge yeniden hesaplanıyor. Rockstar da 30 kareyi seçerek şehrin kalabalığını ve ayrıntısını koruduğunu söylüyor. Yani ya az ama dolu tabaklar ya çok ama yarım tabaklar. Bedeli de var. Tuşa basınca tepki biraz daha geç geliyor. Üstelik önceki ana GTA oyunları da konsollara 30 kare ile çıkmıştı. Çoğu sinema filmi ise hala saniyede 24 kare. Arkadaşın bir an susuyor sonra yine soruyor. Peki neden sadece 30 kare?",
+"words": [
+{
+"word": "GTA",
+"start": 0.351,
+"end": 1.212,
+"score": 0.911
+},
+{
+"word": "6",
+"start": 1.432,
+"end": 1.532,
+"score": 0.949
+},
+{
+"word": "neden",
+"start": 1.912,
+"end": 2.212,
+"score": 0.898
+},
+{
+"word": "sadece",
+"start": 2.252,
+"end": 2.713,
+"score": 0.955
+},
+{
+"word": "30",
+"start": 2.913,
+"end": 3.033,
+"score": 0.905
+},
+{
+"word": "kare?",
+"start": 3.073,
+"end": 3.373,
+"score": 0.908
+},
+{
+"word": "Bakın",
+"start": 3.913,
+"end": 4.173,
+"score": 0.911
+},
+{
+"word": "yeni",
+"start": 4.514,
+"end": 4.794,
+"score": 0.989
+},
+{
+"word": "oyunu",
+"start": 4.874,
+"end": 5.154,
+"score": 0.999
+},
+{
+"word": "açtın",
+"start": 5.314,
+"end": 5.774,
+"score": 0.983
+},
+{
+"word": "ve",
+"start": 5.974,
+"end": 6.075,
+"score": 1.0
+},
+{
+"word": "şehir",
+"start": 6.175,
+"end": 6.595,
+"score": 0.91
+},
+{
+"word": "capcanlı.",
+"start": 6.675,
+"end": 7.295,
+"score": 0.948
+},
+{
+"word": "Arkadaşın",
+"start": 7.796,
+"end": 8.276,
+"score": 0.923
+},
+{
+"word": "gülüyor.",
+"start": 8.316,
+"end": 8.716,
+"score": 0.976
+},
+{
+"word": "30",
+"start": 9.356,
+"end": 9.477,
+"score": 0.982
+},
+{
+"word": "kare",
+"start": 9.537,
+"end": 9.817,
+"score": 0.994
+},
+{
+"word": "mi?",
+"start": 9.837,
+"end": 10.037,
+"score": 0.91
+},
+{
+"word": "Sonra",
+"start": 10.497,
+"end": 10.777,
+"score": 0.806
+},
+{
+"word": "kahkaha",
+"start": 10.817,
+"end": 11.178,
+"score": 0.708
+},
+{
+"word": "atıyor.",
+"start": 11.198,
+"end": 11.598,
+"score": 0.97
+},
+{
+"word": "Telefonumdaki",
+"start": 11.938,
+"end": 12.698,
+"score": 0.911
+},
+{
+"word": "oyun",
+"start": 12.799,
+"end": 13.079,
+"score": 0.913
+},
+{
+"word": "bile",
+"start": 13.119,
+"end": 13.319,
+"score": 0.858
+},
+{
+"word": "60.",
+"start": 13.419,
+"end": 13.879,
+"score": 0.863
+},
+{
+"word": "En",
+"start": 14.379,
+"end": 14.5,
+"score": 0.661
+},
+{
+"word": "sonunda",
+"start": 14.54,
+"end": 14.98,
+"score": 0.971
+},
+{
+"word": "yapamamışlar",
+"start": 15.46,
+"end": 16.201,
+"score": 0.928
+},
+{
+"word": "herhalde.",
+"start": 16.221,
+"end": 16.601,
+"score": 0.678
+},
+{
+"word": "Oysa",
+"start": 17.141,
+"end": 17.461,
+"score": 0.894
+},
+{
+"word": "konsol",
+"start": 17.521,
+"end": 18.062,
+"score": 0.922
+},
+{
+"word": "her",
+"start": 18.262,
+"end": 18.542,
+"score": 0.809
+},
+{
+"word": "kareyi",
+"start": 18.582,
+"end": 19.043,
+"score": 0.894
+},
+{
+"word": "tabak",
+"start": 19.283,
+"end": 19.583,
+"score": 0.936
+},
+{
+"word": "hazırlayan",
+"start": 19.603,
+"end": 20.104,
+"score": 0.924
+},
+{
+"word": "bir",
+"start": 20.164,
+"end": 20.264,
+"score": 0.701
+},
+{
+"word": "aşçı",
+"start": 20.384,
+"end": 20.724,
+"score": 0.963
+},
+{
+"word": "gibi",
+"start": 20.764,
+"end": 20.964,
+"score": 0.928
+},
+{
+"word": "sıfırdan",
+"start": 21.024,
+"end": 21.525,
+"score": 0.821
+},
+{
+"word": "hazırlıyor.",
+"start": 21.545,
+"end": 22.045,
+"score": 0.808
+},
+{
+"word": "Saniyede",
+"start": 22.626,
+"end": 23.166,
+"score": 0.846
+},
+{
+"word": "30",
+"start": 23.286,
+"end": 23.567,
+"score": 0.874
+},
+{
+"word": "kare",
+"start": 23.627,
+"end": 23.907,
+"score": 0.952
+},
+{
+"word": "her",
+"start": 24.167,
+"end": 24.367,
+"score": 0.96
+},
+{
+"word": "tabak",
+"start": 24.427,
+"end": 24.708,
+"score": 0.929
+},
+{
+"word": "için",
+"start": 24.728,
+"end": 24.928,
+"score": 0.888
+},
+{
+"word": "33",
+"start": 25.268,
+"end": 25.388,
+"score": 0.855
+},
+{
+"word": "milisaniye",
+"start": 25.628,
+"end": 26.289,
+"score": 0.887
+},
+{
+"word": "demek.",
+"start": 26.329,
+"end": 26.669,
+"score": 0.944
+},
+{
+"word": "60",
+"start": 27.21,
+"end": 27.55,
+"score": 0.666
+},
+{
+"word": "karede",
+"start": 27.59,
+"end": 27.87,
+"score": 0.955
+},
+{
+"word": "bu",
+"start": 27.91,
+"end": 28.01,
+"score": 0.996
+},
+{
+"word": "süre",
+"start": 28.03,
+"end": 28.271,
+"score": 0.963
+},
+{
+"word": "yarıya",
+"start": 28.311,
+"end": 28.631,
+"score": 0.826
+},
+{
+"word": "iner,",
+"start": 28.671,
+"end": 29.372,
+"score": 0.954
+},
+{
+"word": "16",
+"start": 29.432,
+"end": 29.612,
+"score": 0.83
+},
+{
+"word": "milisaniye.",
+"start": 29.652,
+"end": 30.292,
+"score": 0.91
+},
+{
+"word": "O",
+"start": 30.933,
+"end": 31.013,
+"score": 0.841
+},
+{
+"word": "kısacık",
+"start": 31.133,
+"end": 31.573,
+"score": 0.972
+},
+{
+"word": "sürede",
+"start": 31.613,
+"end": 31.954,
+"score": 0.946
+},
+{
+"word": "sokaklar,",
+"start": 31.994,
+"end": 32.734,
+"score": 0.931
+},
+{
+"word": "arabalar,",
+"start": 32.875,
+"end": 33.455,
+"score": 0.968
+},
+{
+"word": "ışık",
+"start": 33.775,
+"end": 34.076,
+"score": 0.915
+},
+{
+"word": "ve",
+"start": 34.116,
+"end": 34.196,
+"score": 0.999
+},
+{
+"word": "gölge",
+"start": 34.256,
+"end": 34.676,
+"score": 0.901
+},
+{
+"word": "yeniden",
+"start": 34.736,
+"end": 35.136,
+"score": 0.978
+},
+{
+"word": "hesaplanıyor.",
+"start": 35.156,
+"end": 35.777,
+"score": 0.901
+},
+{
+"word": "Rockstar",
+"start": 36.377,
+"end": 36.838,
+"score": 0.738
+},
+{
+"word": "da",
+"start": 36.878,
+"end": 36.958,
+"score": 0.999
+},
+{
+"word": "30",
+"start": 37.058,
+"end": 37.298,
+"score": 0.643
+},
+{
+"word": "kareyi",
+"start": 37.338,
+"end": 37.599,
+"score": 0.894
+},
+{
+"word": "seçerek",
+"start": 37.619,
+"end": 38.039,
+"score": 0.952
+},
+{
+"word": "şehrin",
+"start": 38.159,
+"end": 38.519,
+"score": 0.89
+},
+{
+"word": "kalabalığını",
+"start": 38.579,
+"end": 39.28,
+"score": 0.863
+},
+{
+"word": "ve",
+"start": 39.32,
+"end": 39.42,
+"score": 0.962
+},
+{
+"word": "ayrıntısını",
+"start": 39.56,
+"end": 40.161,
+"score": 0.934
+},
+{
+"word": "koruduğunu",
+"start": 40.201,
+"end": 40.681,
+"score": 0.86
+},
+{
+"word": "söylüyor.",
+"start": 40.721,
+"end": 41.162,
+"score": 0.826
+},
+{
+"word": "Yani",
+"start": 41.762,
+"end": 42.042,
+"score": 0.832
+},
+{
+"word": "ya",
+"start": 42.322,
+"end": 42.443,
+"score": 0.898
+},
+{
+"word": "az",
+"start": 42.683,
+"end": 42.903,
+"score": 0.914
+},
+{
+"word": "ama",
+"start": 43.043,
+"end": 43.203,
+"score": 0.895
+},
+{
+"word": "dolu",
+"start": 43.283,
+"end": 43.483,
+"score": 0.907
+},
+{
+"word": "tabaklar",
+"start": 43.523,
+"end": 44.064,
+"score": 0.968
+},
+{
+"word": "ya",
+"start": 44.464,
+"end": 44.564,
+"score": 0.998
+},
+{
+"word": "çok",
+"start": 44.704,
+"end": 45.064,
+"score": 0.962
+},
+{
+"word": "ama",
+"start": 45.184,
+"end": 45.364,
+"score": 0.923
+},
+{
+"word": "yarım",
+"start": 45.424,
+"end": 45.685,
+"score": 0.963
+},
+{
+"word": "tabaklar.",
+"start": 45.725,
+"end": 46.225,
+"score": 0.925
+},
+{
+"word": "Bedeli",
+"start": 46.785,
+"end": 47.106,
+"score": 0.913
+},
+{
+"word": "de",
+"start": 47.126,
+"end": 47.206,
+"score": 0.99
+},
+{
+"word": "var.",
+"start": 47.246,
+"end": 47.426,
+"score": 0.858
+},
+{
+"word": "Tuşa",
+"start": 47.786,
+"end": 48.026,
+"score": 0.917
+},
+{
+"word": "basınca",
+"start": 48.066,
+"end": 48.426,
+"score": 0.996
+},
+{
+"word": "tepki",
+"start": 48.486,
+"end": 48.827,
+"score": 0.853
+},
+{
+"word": "biraz",
+"start": 48.887,
+"end": 49.167,
+"score": 0.895
+},
+{
+"word": "daha",
+"start": 49.207,
+"end": 49.367,
+"score": 0.998
+},
+{
+"word": "geç",
+"start": 49.407,
+"end": 49.647,
+"score": 0.994
+},
+{
+"word": "geliyor.",
+"start": 49.667,
+"end": 50.028,
+"score": 0.848
+},
+{
+"word": "Üstelik",
+"start": 50.628,
+"end": 50.968,
+"score": 0.876
+},
+{
+"word": "önceki",
+"start": 51.108,
+"end": 51.468,
+"score": 0.977
+},
+{
+"word": "ana",
+"start": 51.609,
+"end": 51.769,
+"score": 0.995
+},
+{
+"word": "GTA",
+"start": 51.809,
+"end": 52.269,
+"score": 0.856
+},
+{
+"word": "oyunları",
+"start": 52.329,
+"end": 52.729,
+"score": 0.864
+},
+{
+"word": "da",
+"start": 52.749,
+"end": 52.829,
+"score": 0.844
+},
+{
+"word": "konsollara",
+"start": 52.869,
+"end": 53.45,
+"score": 0.957
+},
+{
+"word": "30",
+"start": 53.69,
+"end": 53.79,
+"score": 1.0
+},
+{
+"word": "kare",
+"start": 53.85,
+"end": 54.01,
+"score": 0.902
+},
+{
+"word": "ile",
+"start": 54.05,
+"end": 54.17,
+"score": 0.774
+},
+{
+"word": "çıkmıştı.",
+"start": 54.21,
+"end": 54.691,
+"score": 0.963
+},
+{
+"word": "Çoğu",
+"start": 55.311,
+"end": 55.531,
+"score": 0.805
+},
+{
+"word": "sinema",
+"start": 55.571,
+"end": 55.871,
+"score": 0.923
+},
+{
+"word": "filmi",
+"start": 55.911,
+"end": 56.152,
+"score": 0.966
+},
+{
+"word": "ise",
+"start": 56.192,
+"end": 56.392,
+"score": 0.886
+},
+{
+"word": "hala",
+"start": 56.432,
+"end": 56.812,
+"score": 0.798
+},
+{
+"word": "saniyede",
+"start": 56.852,
+"end": 57.412,
+"score": 0.896
+},
+{
+"word": "24",
+"start": 57.833,
+"end": 57.993,
+"score": 0.801
+},
+{
+"word": "kare.",
+"start": 58.033,
+"end": 58.873,
+"score": 0.957
+},
+{
+"word": "Arkadaşın",
+"start": 58.913,
+"end": 59.374,
+"score": 0.987
+},
+{
+"word": "bir",
+"start": 59.474,
+"end": 59.594,
+"score": 0.628
+},
+{
+"word": "an",
+"start": 59.634,
+"end": 59.734,
+"score": 0.825
+},
+{
+"word": "susuyor",
+"start": 59.794,
+"end": 60.354,
+"score": 0.866
+},
+{
+"word": "sonra",
+"start": 60.735,
+"end": 61.035,
+"score": 0.888
+},
+{
+"word": "yine",
+"start": 61.075,
+"end": 61.255,
+"score": 0.956
+},
+{
+"word": "soruyor.",
+"start": 61.275,
+"end": 61.655,
+"score": 0.816
+},
+{
+"word": "Peki",
+"start": 62.236,
+"end": 62.516,
+"score": 0.85
+},
+{
+"word": "neden",
+"start": 62.616,
+"end": 62.936,
+"score": 0.937
+},
+{
+"word": "sadece",
+"start": 62.976,
+"end": 63.416,
+"score": 0.915
+},
+{
+"word": "30",
+"start": 63.636,
+"end": 63.757,
+"score": 0.956
+},
+{
+"word": "kare?",
+"start": 63.797,
+"end": 64.017,
+"score": 0.777
+}
+],
+"duration": 64.68
+}
