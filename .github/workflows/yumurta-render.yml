@@ -87,6 +87,8 @@ jobs:
           cat list.txt
           ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy silent.mp4
           MIX=yumurta/stories/${{ inputs.story }}/audio/mix.wav
+          # uzun video: 90 MB'lık wav yerine audio/mix.m4a (AAC) commit edilir
+          [ -f "$MIX" ] || MIX=yumurta/stories/${{ inputs.story }}/audio/mix.m4a
           mkdir -p final
           if [ -f "$MIX" ]; then
             ffmpeg -y -loglevel error -i silent.mp4 -i "$MIX" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -af "loudnorm=I=-14:TP=-1.5:LRA=11" -shortest -movflags +faststart "final/${{ inputs.story }}.mp4"
