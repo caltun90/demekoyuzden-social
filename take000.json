@@ -1,0 +1,1752 @@
+{
+"text": "Bu araba Avrupalı mı değil mi? Bakın, Kocaeri'de yapılan bir elektrikli araba, Almanya'ya tek kuruş gümrük vergisi ödemeden giriyor. Ama Avrupa Birliği'nin yeni bir planına göre aynı araba Avrupa malı sayılmayabilir. Bu videoda dört soruya cevap arıyoruz. Gümrük Birliği ne işe yarıyor? Yeni plan ne istiyor? Türkiye neden dışarıda kaldı ve bütün bunlar bizi nasıl etkiler? Hikaye 1995'in son gününe gidiyor. O gün Türkiye ile Avrupa Birliği arasındaki gümrük birliği yürürlüğe girdi. Bunun anlamı basit. Sanayi ürünleri iki taraf arasında gümrük vergisi ve kota olmadan dolaşıyor. Bu sayede Türkiye'de yapılan bir araba, Avrupa'da yapılan bir arabayla aynı vergi şartlarında yarışabiliyor. Yani bir fabrika ister Bursa'da, ister Kocaeli'de olsun ürününü Avrupa'ya vergisiz satabiliyor. Dünyanın otomobil devleri de tam bunu yaptı. Ford, Toyota, Hyundai, Renault ve Fiat Avrupa'ya satılan arabaların bir kısmını Türkiye'de üretiyor. Örneğin Avrupa'nın en çok satan hafif ticari araçlarından Transit Custom Kocaeli'de üretiliyor. Sonuçta otomotiv Türkiye'nin en çok ihracat yapan sektörü oldu. 2025'te otomotiv ihracatı 41,5 milyar dolarla rekor kırdı. Bu ihracatın yaklaşık 4'te 3'ü Avrupa Birliği ülkelerine gitti. Üstelik bunun tamamı arabada değil. Parça üreten fabrikalar yani yan sanayi bu ihracatın yaklaşık %38'ini tek başına yapıyor. Kısacası Türkiye Avrupa'nın otomobil fabrikasının bir parçası gibi çalışıyor. Kapı 30 yıldır açık ama şimdi o kapının yanına yeni bir tabela asılıyor. 2026'nın Mart ayında Avrupa Komisyonu Sanayi Hızlandırıcı Yasa adında bir öneri yayınladı. Kamuoyundaki adıyla Made in Europe yani Avrupa Malı planı. Planın hedefi sanayinin Avrupa ekonomisindeki payını 2035'e kadar %20'ye çıkarmak. Bunun için basit bir kural koyuyor. Devletin parası öncelikle Avrupa'da üretilen ürünlere gitsin. Bu kural her alışverişi kapsamıyor. Yalnızca kamunun parasıyla yapılan alımları ve devletin verdiği destekleri kapsıyor. Belediyelerin ve bakanlıkların ihaleleri, elektrikli araç alana verilen teşvikler ve şirket araçlarına verilen destekler gibi. Elektrikli arabalar için şartlar daha da net.",
+"words": [
+{
+"word": "Bu",
+"start": 0.031,
+"end": 0.091,
+"score": 0.5
+},
+{
+"word": "araba",
+"start": 0.131,
+"end": 0.471,
+"score": 0.891
+},
+{
+"word": "Avrupalı",
+"start": 0.631,
+"end": 1.111,
+"score": 0.928
+},
+{
+"word": "mı",
+"start": 1.151,
+"end": 1.331,
+"score": 0.599
+},
+{
+"word": "değil",
+"start": 1.371,
+"end": 1.651,
+"score": 0.92
+},
+{
+"word": "mi?",
+"start": 1.691,
+"end": 1.811,
+"score": 0.954
+},
+{
+"word": "Bakın,",
+"start": 2.652,
+"end": 2.892,
+"score": 0.78
+},
+{
+"word": "Kocaeri'de",
+"start": 3.112,
+"end": 3.632,
+"score": 0.782
+},
+{
+"word": "yapılan",
+"start": 3.652,
+"end": 3.992,
+"score": 0.897
+},
+{
+"word": "bir",
+"start": 4.032,
+"end": 4.112,
+"score": 0.8
+},
+{
+"word": "elektrikli",
+"start": 4.152,
+"end": 4.652,
+"score": 0.887
+},
+{
+"word": "araba,",
+"start": 4.692,
+"end": 5.032,
+"score": 0.943
+},
+{
+"word": "Almanya'ya",
+"start": 5.272,
+"end": 5.812,
+"score": 0.766
+},
+{
+"word": "tek",
+"start": 5.872,
+"end": 6.032,
+"score": 1.0
+},
+{
+"word": "kuruş",
+"start": 6.092,
+"end": 6.352,
+"score": 0.929
+},
+{
+"word": "gümrük",
+"start": 6.392,
+"end": 6.632,
+"score": 0.988
+},
+{
+"word": "vergisi",
+"start": 6.672,
+"end": 7.073,
+"score": 0.928
+},
+{
+"word": "ödemeden",
+"start": 7.173,
+"end": 7.613,
+"score": 0.922
+},
+{
+"word": "giriyor.",
+"start": 7.633,
+"end": 7.953,
+"score": 0.901
+},
+{
+"word": "Ama",
+"start": 8.493,
+"end": 8.653,
+"score": 1.0
+},
+{
+"word": "Avrupa",
+"start": 8.833,
+"end": 9.133,
+"score": 0.838
+},
+{
+"word": "Birliği'nin",
+"start": 9.173,
+"end": 9.593,
+"score": 0.789
+},
+{
+"word": "yeni",
+"start": 9.633,
+"end": 9.813,
+"score": 0.901
+},
+{
+"word": "bir",
+"start": 9.833,
+"end": 9.933,
+"score": 0.75
+},
+{
+"word": "planına",
+"start": 9.973,
+"end": 10.313,
+"score": 0.867
+},
+{
+"word": "göre",
+"start": 10.353,
+"end": 10.573,
+"score": 1.0
+},
+{
+"word": "aynı",
+"start": 10.893,
+"end": 11.173,
+"score": 0.906
+},
+{
+"word": "araba",
+"start": 11.213,
+"end": 11.574,
+"score": 0.844
+},
+{
+"word": "Avrupa",
+"start": 11.974,
+"end": 12.334,
+"score": 0.964
+},
+{
+"word": "malı",
+"start": 12.394,
+"end": 12.654,
+"score": 0.788
+},
+{
+"word": "sayılmayabilir.",
+"start": 12.774,
+"end": 13.594,
+"score": 0.947
+},
+{
+"word": "Bu",
+"start": 14.394,
+"end": 14.454,
+"score": 1.0
+},
+{
+"word": "videoda",
+"start": 14.494,
+"end": 14.854,
+"score": 0.893
+},
+{
+"word": "dört",
+"start": 14.914,
+"end": 15.134,
+"score": 0.892
+},
+{
+"word": "soruya",
+"start": 15.194,
+"end": 15.454,
+"score": 0.922
+},
+{
+"word": "cevap",
+"start": 15.494,
+"end": 15.754,
+"score": 0.94
+},
+{
+"word": "arıyoruz.",
+"start": 15.814,
+"end": 16.195,
+"score": 0.861
+},
+{
+"word": "Gümrük",
+"start": 16.675,
+"end": 16.935,
+"score": 0.994
+},
+{
+"word": "Birliği",
+"start": 16.975,
+"end": 17.295,
+"score": 0.883
+},
+{
+"word": "ne",
+"start": 17.355,
+"end": 17.435,
+"score": 0.95
+},
+{
+"word": "işe",
+"start": 17.475,
+"end": 17.655,
+"score": 0.936
+},
+{
+"word": "yarıyor?",
+"start": 17.675,
+"end": 18.115,
+"score": 0.971
+},
+{
+"word": "Yeni",
+"start": 18.435,
+"end": 18.635,
+"score": 0.946
+},
+{
+"word": "plan",
+"start": 18.675,
+"end": 18.955,
+"score": 0.917
+},
+{
+"word": "ne",
+"start": 19.055,
+"end": 19.155,
+"score": 0.918
+},
+{
+"word": "istiyor?",
+"start": 19.175,
+"end": 19.635,
+"score": 0.897
+},
+{
+"word": "Türkiye",
+"start": 19.995,
+"end": 20.315,
+"score": 0.849
+},
+{
+"word": "neden",
+"start": 20.355,
+"end": 20.595,
+"score": 0.828
+},
+{
+"word": "dışarıda",
+"start": 20.635,
+"end": 21.036,
+"score": 0.803
+},
+{
+"word": "kaldı",
+"start": 21.076,
+"end": 21.336,
+"score": 0.963
+},
+{
+"word": "ve",
+"start": 21.376,
+"end": 21.456,
+"score": 0.998
+},
+{
+"word": "bütün",
+"start": 21.496,
+"end": 21.736,
+"score": 0.862
+},
+{
+"word": "bunlar",
+"start": 21.776,
+"end": 22.036,
+"score": 0.824
+},
+{
+"word": "bizi",
+"start": 22.056,
+"end": 22.276,
+"score": 0.946
+},
+{
+"word": "nasıl",
+"start": 22.316,
+"end": 22.516,
+"score": 0.9
+},
+{
+"word": "etkiler?",
+"start": 22.536,
+"end": 22.876,
+"score": 0.792
+},
+{
+"word": "Hikaye",
+"start": 24.03,
+"end": 24.73,
+"score": 0.726
+},
+{
+"word": "1995'in",
+"start": 24.79,
+"end": 25.731,
+"score": 0.85
+},
+{
+"word": "son",
+"start": 25.791,
+"end": 25.971,
+"score": 0.999
+},
+{
+"word": "gününe",
+"start": 26.011,
+"end": 26.271,
+"score": 0.91
+},
+{
+"word": "gidiyor.",
+"start": 26.291,
+"end": 27.052,
+"score": 0.947
+},
+{
+"word": "O",
+"start": 27.092,
+"end": 27.132,
+"score": 0.966
+},
+{
+"word": "gün",
+"start": 27.172,
+"end": 27.332,
+"score": 0.9
+},
+{
+"word": "Türkiye",
+"start": 27.432,
+"end": 27.792,
+"score": 0.8
+},
+{
+"word": "ile",
+"start": 27.832,
+"end": 27.972,
+"score": 0.932
+},
+{
+"word": "Avrupa",
+"start": 28.052,
+"end": 28.332,
+"score": 0.756
+},
+{
+"word": "Birliği",
+"start": 28.372,
+"end": 28.612,
+"score": 0.869
+},
+{
+"word": "arasındaki",
+"start": 28.652,
+"end": 29.133,
+"score": 0.892
+},
+{
+"word": "gümrük",
+"start": 29.193,
+"end": 29.513,
+"score": 0.998
+},
+{
+"word": "birliği",
+"start": 29.553,
+"end": 29.873,
+"score": 0.848
+},
+{
+"word": "yürürlüğe",
+"start": 29.913,
+"end": 30.353,
+"score": 0.824
+},
+{
+"word": "girdi.",
+"start": 30.373,
+"end": 30.674,
+"score": 0.951
+},
+{
+"word": "Bunun",
+"start": 31.094,
+"end": 31.314,
+"score": 0.834
+},
+{
+"word": "anlamı",
+"start": 31.354,
+"end": 31.634,
+"score": 0.98
+},
+{
+"word": "basit.",
+"start": 31.654,
+"end": 32.014,
+"score": 0.975
+},
+{
+"word": "Sanayi",
+"start": 32.374,
+"end": 32.735,
+"score": 0.612
+},
+{
+"word": "ürünleri",
+"start": 32.775,
+"end": 33.155,
+"score": 0.934
+},
+{
+"word": "iki",
+"start": 33.195,
+"end": 33.335,
+"score": 0.886
+},
+{
+"word": "taraf",
+"start": 33.375,
+"end": 33.615,
+"score": 0.939
+},
+{
+"word": "arasında",
+"start": 33.655,
+"end": 34.015,
+"score": 0.814
+},
+{
+"word": "gümrük",
+"start": 34.035,
+"end": 34.316,
+"score": 0.997
+},
+{
+"word": "vergisi",
+"start": 34.356,
+"end": 34.696,
+"score": 0.955
+},
+{
+"word": "ve",
+"start": 34.716,
+"end": 34.816,
+"score": 0.873
+},
+{
+"word": "kota",
+"start": 34.856,
+"end": 35.116,
+"score": 0.895
+},
+{
+"word": "olmadan",
+"start": 35.216,
+"end": 35.616,
+"score": 0.986
+},
+{
+"word": "dolaşıyor.",
+"start": 35.656,
+"end": 36.116,
+"score": 0.883
+},
+{
+"word": "Bu",
+"start": 36.677,
+"end": 36.737,
+"score": 0.864
+},
+{
+"word": "sayede",
+"start": 36.757,
+"end": 37.137,
+"score": 0.795
+},
+{
+"word": "Türkiye'de",
+"start": 37.177,
+"end": 37.577,
+"score": 0.848
+},
+{
+"word": "yapılan",
+"start": 37.597,
+"end": 37.877,
+"score": 0.975
+},
+{
+"word": "bir",
+"start": 37.917,
+"end": 38.018,
+"score": 0.896
+},
+{
+"word": "araba,",
+"start": 38.058,
+"end": 38.358,
+"score": 0.987
+},
+{
+"word": "Avrupa'da",
+"start": 38.698,
+"end": 39.098,
+"score": 0.871
+},
+{
+"word": "yapılan",
+"start": 39.118,
+"end": 39.418,
+"score": 0.88
+},
+{
+"word": "bir",
+"start": 39.438,
+"end": 39.538,
+"score": 0.972
+},
+{
+"word": "arabayla",
+"start": 39.578,
+"end": 40.019,
+"score": 0.938
+},
+{
+"word": "aynı",
+"start": 40.199,
+"end": 40.419,
+"score": 0.955
+},
+{
+"word": "vergi",
+"start": 40.439,
+"end": 40.719,
+"score": 0.9
+},
+{
+"word": "şartlarında",
+"start": 40.739,
+"end": 41.219,
+"score": 0.956
+},
+{
+"word": "yarışabiliyor.",
+"start": 41.259,
+"end": 41.86,
+"score": 0.93
+},
+{
+"word": "Yani",
+"start": 42.42,
+"end": 42.58,
+"score": 0.996
+},
+{
+"word": "bir",
+"start": 42.62,
+"end": 42.7,
+"score": 0.872
+},
+{
+"word": "fabrika",
+"start": 42.72,
+"end": 43.12,
+"score": 0.9
+},
+{
+"word": "ister",
+"start": 43.22,
+"end": 43.56,
+"score": 0.85
+},
+{
+"word": "Bursa'da,",
+"start": 43.601,
+"end": 44.081,
+"score": 0.904
+},
+{
+"word": "ister",
+"start": 44.341,
+"end": 44.601,
+"score": 0.886
+},
+{
+"word": "Kocaeli'de",
+"start": 44.641,
+"end": 45.121,
+"score": 0.813
+},
+{
+"word": "olsun",
+"start": 45.161,
+"end": 45.441,
+"score": 0.905
+},
+{
+"word": "ürününü",
+"start": 45.742,
+"end": 46.122,
+"score": 0.952
+},
+{
+"word": "Avrupa'ya",
+"start": 46.262,
+"end": 46.722,
+"score": 0.915
+},
+{
+"word": "vergisiz",
+"start": 46.782,
+"end": 47.242,
+"score": 0.895
+},
+{
+"word": "satabiliyor.",
+"start": 47.302,
+"end": 47.863,
+"score": 0.891
+},
+{
+"word": "Dünyanın",
+"start": 48.668,
+"end": 49.128,
+"score": 0.863
+},
+{
+"word": "otomobil",
+"start": 49.208,
+"end": 49.648,
+"score": 0.927
+},
+{
+"word": "devleri",
+"start": 49.688,
+"end": 50.048,
+"score": 0.856
+},
+{
+"word": "de",
+"start": 50.068,
+"end": 50.188,
+"score": 0.992
+},
+{
+"word": "tam",
+"start": 50.389,
+"end": 50.549,
+"score": 0.885
+},
+{
+"word": "bunu",
+"start": 50.569,
+"end": 50.729,
+"score": 0.761
+},
+{
+"word": "yaptı.",
+"start": 50.749,
+"end": 51.049,
+"score": 0.996
+},
+{
+"word": "Ford,",
+"start": 51.669,
+"end": 52.049,
+"score": 0.755
+},
+{
+"word": "Toyota,",
+"start": 52.289,
+"end": 52.849,
+"score": 0.884
+},
+{
+"word": "Hyundai,",
+"start": 53.049,
+"end": 53.729,
+"score": 0.696
+},
+{
+"word": "Renault",
+"start": 53.91,
+"end": 54.21,
+"score": 0.392
+},
+{
+"word": "ve",
+"start": 54.23,
+"end": 54.37,
+"score": 0.877
+},
+{
+"word": "Fiat",
+"start": 54.45,
+"end": 54.81,
+"score": 0.933
+},
+{
+"word": "Avrupa'ya",
+"start": 55.11,
+"end": 55.47,
+"score": 0.986
+},
+{
+"word": "satılan",
+"start": 55.51,
+"end": 55.83,
+"score": 0.874
+},
+{
+"word": "arabaların",
+"start": 55.87,
+"end": 56.31,
+"score": 0.832
+},
+{
+"word": "bir",
+"start": 56.35,
+"end": 56.45,
+"score": 0.992
+},
+{
+"word": "kısmını",
+"start": 56.49,
+"end": 56.87,
+"score": 0.929
+},
+{
+"word": "Türkiye'de",
+"start": 56.89,
+"end": 57.331,
+"score": 0.795
+},
+{
+"word": "üretiyor.",
+"start": 57.351,
+"end": 57.751,
+"score": 0.819
+},
+{
+"word": "Örneğin",
+"start": 58.271,
+"end": 58.531,
+"score": 0.822
+},
+{
+"word": "Avrupa'nın",
+"start": 58.691,
+"end": 59.171,
+"score": 0.885
+},
+{
+"word": "en",
+"start": 59.291,
+"end": 59.411,
+"score": 0.698
+},
+{
+"word": "çok",
+"start": 59.451,
+"end": 59.631,
+"score": 0.974
+},
+{
+"word": "satan",
+"start": 59.671,
+"end": 59.911,
+"score": 0.992
+},
+{
+"word": "hafif",
+"start": 59.951,
+"end": 60.171,
+"score": 0.933
+},
+{
+"word": "ticari",
+"start": 60.191,
+"end": 60.612,
+"score": 0.856
+},
+{
+"word": "araçlarından",
+"start": 60.652,
+"end": 61.292,
+"score": 0.839
+},
+{
+"word": "Transit",
+"start": 61.332,
+"end": 61.732,
+"score": 0.835
+},
+{
+"word": "Custom",
+"start": 61.792,
+"end": 62.172,
+"score": 0.786
+},
+{
+"word": "Kocaeli'de",
+"start": 62.452,
+"end": 62.952,
+"score": 0.774
+},
+{
+"word": "üretiliyor.",
+"start": 62.992,
+"end": 63.452,
+"score": 0.91
+},
+{
+"word": "Sonuçta",
+"start": 64.333,
+"end": 64.753,
+"score": 0.905
+},
+{
+"word": "otomotiv",
+"start": 64.873,
+"end": 65.373,
+"score": 0.891
+},
+{
+"word": "Türkiye'nin",
+"start": 65.453,
+"end": 65.893,
+"score": 0.817
+},
+{
+"word": "en",
+"start": 66.033,
+"end": 66.153,
+"score": 0.885
+},
+{
+"word": "çok",
+"start": 66.173,
+"end": 66.353,
+"score": 0.857
+},
+{
+"word": "ihracat",
+"start": 66.393,
+"end": 66.833,
+"score": 0.867
+},
+{
+"word": "yapan",
+"start": 66.853,
+"end": 67.093,
+"score": 0.909
+},
+{
+"word": "sektörü",
+"start": 67.113,
+"end": 67.494,
+"score": 0.999
+},
+{
+"word": "oldu.",
+"start": 67.554,
+"end": 68.414,
+"score": 0.793
+},
+{
+"word": "2025'te",
+"start": 68.514,
+"end": 69.074,
+"score": 0.761
+},
+{
+"word": "otomotiv",
+"start": 69.154,
+"end": 69.594,
+"score": 0.749
+},
+{
+"word": "ihracatı",
+"start": 69.614,
+"end": 70.174,
+"score": 0.896
+},
+{
+"word": "41,5",
+"start": 70.594,
+"end": 70.915,
+"score": 0.672
+},
+{
+"word": "milyar",
+"start": 70.935,
+"end": 71.235,
+"score": 0.918
+},
+{
+"word": "dolarla",
+"start": 71.275,
+"end": 71.655,
+"score": 0.904
+},
+{
+"word": "rekor",
+"start": 71.675,
+"end": 72.015,
+"score": 0.842
+},
+{
+"word": "kırdı.",
+"start": 72.035,
+"end": 72.335,
+"score": 0.845
+},
+{
+"word": "Bu",
+"start": 72.91,
+"end": 72.97,
+"score": 0.999
+},
+{
+"word": "ihracatın",
+"start": 73.03,
+"end": 73.611,
+"score": 0.847
+},
+{
+"word": "yaklaşık",
+"start": 73.631,
+"end": 74.071,
+"score": 0.891
+},
+{
+"word": "4'te",
+"start": 74.191,
+"end": 74.552,
+"score": 0.808
+},
+{
+"word": "3'ü",
+"start": 74.612,
+"end": 74.832,
+"score": 0.814
+},
+{
+"word": "Avrupa",
+"start": 74.892,
+"end": 75.173,
+"score": 0.788
+},
+{
+"word": "Birliği",
+"start": 75.193,
+"end": 75.413,
+"score": 0.44
+},
+{
+"word": "ülkelerine",
+"start": 75.433,
+"end": 75.873,
+"score": 0.884
+},
+{
+"word": "gitti.",
+"start": 75.913,
+"end": 76.174,
+"score": 0.91
+},
+{
+"word": "Üstelik",
+"start": 76.874,
+"end": 77.175,
+"score": 0.99
+},
+{
+"word": "bunun",
+"start": 77.195,
+"end": 77.355,
+"score": 0.935
+},
+{
+"word": "tamamı",
+"start": 77.435,
+"end": 77.795,
+"score": 0.947
+},
+{
+"word": "arabada",
+"start": 77.835,
+"end": 78.136,
+"score": 0.939
+},
+{
+"word": "değil.",
+"start": 78.176,
+"end": 78.416,
+"score": 0.88
+},
+{
+"word": "Parça",
+"start": 78.816,
+"end": 79.097,
+"score": 0.74
+},
+{
+"word": "üreten",
+"start": 79.137,
+"end": 79.417,
+"score": 0.861
+},
+{
+"word": "fabrikalar",
+"start": 79.477,
+"end": 80.018,
+"score": 0.962
+},
+{
+"word": "yani",
+"start": 80.278,
+"end": 80.498,
+"score": 0.71
+},
+{
+"word": "yan",
+"start": 80.558,
+"end": 80.779,
+"score": 0.971
+},
+{
+"word": "sanayi",
+"start": 80.819,
+"end": 81.319,
+"score": 0.864
+},
+{
+"word": "bu",
+"start": 81.419,
+"end": 81.539,
+"score": 0.846
+},
+{
+"word": "ihracatın",
+"start": 81.579,
+"end": 82.18,
+"score": 0.811
+},
+{
+"word": "yaklaşık",
+"start": 82.22,
+"end": 82.681,
+"score": 0.909
+},
+{
+"word": "%38'ini",
+"start": 82.741,
+"end": 83.802,
+"score": 0.767
+},
+{
+"word": "tek",
+"start": 83.822,
+"end": 83.982,
+"score": 0.999
+},
+{
+"word": "başına",
+"start": 84.022,
+"end": 84.302,
+"score": 0.942
+},
+{
+"word": "yapıyor.",
+"start": 84.342,
+"end": 84.623,
+"score": 0.929
+},
+{
+"word": "Kısacası",
+"start": 85.203,
+"end": 85.604,
+"score": 0.971
+},
+{
+"word": "Türkiye",
+"start": 85.644,
+"end": 86.044,
+"score": 0.942
+},
+{
+"word": "Avrupa'nın",
+"start": 86.204,
+"end": 86.705,
+"score": 0.841
+},
+{
+"word": "otomobil",
+"start": 86.865,
+"end": 87.306,
+"score": 0.929
+},
+{
+"word": "fabrikasının",
+"start": 87.346,
+"end": 88.026,
+"score": 0.918
+},
+{
+"word": "bir",
+"start": 88.087,
+"end": 88.207,
+"score": 0.83
+},
+{
+"word": "parçası",
+"start": 88.267,
+"end": 88.707,
+"score": 0.975
+},
+{
+"word": "gibi",
+"start": 88.747,
+"end": 88.887,
+"score": 0.822
+},
+{
+"word": "çalışıyor.",
+"start": 88.907,
+"end": 89.348,
+"score": 0.9
+},
+{
+"word": "Kapı",
+"start": 90.203,
+"end": 90.423,
+"score": 0.858
+},
+{
+"word": "30",
+"start": 90.583,
+"end": 90.683,
+"score": 0.938
+},
+{
+"word": "yıldır",
+"start": 90.723,
+"end": 90.943,
+"score": 0.887
+},
+{
+"word": "açık",
+"start": 90.963,
+"end": 91.183,
+"score": 1.0
+},
+{
+"word": "ama",
+"start": 91.704,
+"end": 91.824,
+"score": 0.962
+},
+{
+"word": "şimdi",
+"start": 91.844,
+"end": 92.104,
+"score": 0.923
+},
+{
+"word": "o",
+"start": 92.144,
+"end": 92.184,
+"score": 0.997
+},
+{
+"word": "kapının",
+"start": 92.224,
+"end": 92.504,
+"score": 0.929
+},
+{
+"word": "yanına",
+"start": 92.524,
+"end": 92.824,
+"score": 0.925
+},
+{
+"word": "yeni",
+"start": 92.944,
+"end": 93.124,
+"score": 0.912
+},
+{
+"word": "bir",
+"start": 93.144,
+"end": 93.224,
+"score": 0.851
+},
+{
+"word": "tabela",
+"start": 93.264,
+"end": 93.564,
+"score": 0.655
+},
+{
+"word": "asılıyor.",
+"start": 93.604,
+"end": 94.825,
+"score": 0.9
+},
+{
+"word": "2026'nın",
+"start": 94.885,
+"end": 95.445,
+"score": 0.737
+},
+{
+"word": "Mart",
+"start": 95.485,
+"end": 95.745,
+"score": 0.923
+},
+{
+"word": "ayında",
+"start": 95.785,
+"end": 96.125,
+"score": 0.883
+},
+{
+"word": "Avrupa",
+"start": 96.366,
+"end": 96.646,
+"score": 0.939
+},
+{
+"word": "Komisyonu",
+"start": 96.686,
+"end": 97.206,
+"score": 0.846
+},
+{
+"word": "Sanayi",
+"start": 97.366,
+"end": 97.846,
+"score": 0.895
+},
+{
+"word": "Hızlandırıcı",
+"start": 97.866,
+"end": 98.546,
+"score": 0.935
+},
+{
+"word": "Yasa",
+"start": 98.586,
+"end": 98.867,
+"score": 0.998
+},
+{
+"word": "adında",
+"start": 99.047,
+"end": 99.307,
+"score": 0.983
+},
+{
+"word": "bir",
+"start": 99.327,
+"end": 99.427,
+"score": 0.745
+},
+{
+"word": "öneri",
+"start": 99.487,
+"end": 99.767,
+"score": 0.835
+},
+{
+"word": "yayınladı.",
+"start": 99.787,
+"end": 100.187,
+"score": 0.806
+},
+{
+"word": "Kamuoyundaki",
+"start": 100.707,
+"end": 101.328,
+"score": 0.912
+},
+{
+"word": "adıyla",
+"start": 101.368,
+"end": 101.788,
+"score": 0.811
+},
+{
+"word": "Made",
+"start": 102.028,
+"end": 102.268,
+"score": 0.756
+},
+{
+"word": "in",
+"start": 102.328,
+"end": 102.428,
+"score": 0.935
+},
+{
+"word": "Europe",
+"start": 102.488,
+"end": 102.748,
+"score": 0.494
+},
+{
+"word": "yani",
+"start": 102.988,
+"end": 103.268,
+"score": 0.888
+},
+{
+"word": "Avrupa",
+"start": 103.428,
+"end": 103.769,
+"score": 0.964
+},
+{
+"word": "Malı",
+"start": 103.829,
+"end": 104.049,
+"score": 0.908
+},
+{
+"word": "planı.",
+"start": 104.209,
+"end": 104.489,
+"score": 0.816
+},
+{
+"word": "Planın",
+"start": 105.309,
+"end": 105.589,
+"score": 0.971
+},
+{
+"word": "hedefi",
+"start": 105.609,
+"end": 105.969,
+"score": 0.859
+},
+{
+"word": "sanayinin",
+"start": 106.13,
+"end": 106.67,
+"score": 0.858
+},
+{
+"word": "Avrupa",
+"start": 106.83,
+"end": 107.13,
+"score": 0.895
+},
+{
+"word": "ekonomisindeki",
+"start": 107.17,
+"end": 107.77,
+"score": 0.78
+},
+{
+"word": "payını",
+"start": 107.81,
+"end": 108.13,
+"score": 0.959
+},
+{
+"word": "2035'e",
+"start": 108.39,
+"end": 109.011,
+"score": 0.619
+},
+{
+"word": "kadar",
+"start": 109.051,
+"end": 109.311,
+"score": 0.998
+},
+{
+"word": "%20'ye",
+"start": 109.391,
+"end": 110.011,
+"score": 0.739
+},
+{
+"word": "çıkarmak.",
+"start": 110.031,
+"end": 110.551,
+"score": 0.934
+},
+{
+"word": "Bunun",
+"start": 111.692,
+"end": 111.952,
+"score": 0.836
+},
+{
+"word": "için",
+"start": 111.972,
+"end": 112.172,
+"score": 0.823
+},
+{
+"word": "basit",
+"start": 112.212,
+"end": 112.452,
+"score": 0.88
+},
+{
+"word": "bir",
+"start": 112.492,
+"end": 112.572,
+"score": 0.847
+},
+{
+"word": "kural",
+"start": 112.592,
+"end": 112.852,
+"score": 0.795
+},
+{
+"word": "koyuyor.",
+"start": 112.892,
+"end": 113.272,
+"score": 0.866
+},
+{
+"word": "Devletin",
+"start": 113.733,
+"end": 114.173,
+"score": 0.886
+},
+{
+"word": "parası",
+"start": 114.213,
+"end": 114.533,
+"score": 0.903
+},
+{
+"word": "öncelikle",
+"start": 114.613,
+"end": 115.153,
+"score": 0.957
+},
+{
+"word": "Avrupa'da",
+"start": 115.353,
+"end": 115.773,
+"score": 0.92
+},
+{
+"word": "üretilen",
+"start": 115.813,
+"end": 116.194,
+"score": 0.916
+},
+{
+"word": "ürünlere",
+"start": 116.234,
+"end": 116.594,
+"score": 0.964
+},
+{
+"word": "gitsin.",
+"start": 116.614,
+"end": 116.894,
+"score": 0.807
+},
+{
+"word": "Bu",
+"start": 117.757,
+"end": 117.817,
+"score": 1.0
+},
+{
+"word": "kural",
+"start": 117.857,
+"end": 118.137,
+"score": 0.839
+},
+{
+"word": "her",
+"start": 118.197,
+"end": 118.297,
+"score": 1.0
+},
+{
+"word": "alışverişi",
+"start": 118.337,
+"end": 118.797,
+"score": 0.906
+},
+{
+"word": "kapsamıyor.",
+"start": 118.817,
+"end": 119.358,
+"score": 0.909
+},
+{
+"word": "Yalnızca",
+"start": 119.698,
+"end": 120.198,
+"score": 0.845
+},
+{
+"word": "kamunun",
+"start": 120.258,
+"end": 120.618,
+"score": 0.99
+},
+{
+"word": "parasıyla",
+"start": 120.658,
+"end": 121.078,
+"score": 0.857
+},
+{
+"word": "yapılan",
+"start": 121.098,
+"end": 121.378,
+"score": 0.884
+},
+{
+"word": "alımları",
+"start": 121.398,
+"end": 121.858,
+"score": 0.884
+},
+{
+"word": "ve",
+"start": 122.159,
+"end": 122.259,
+"score": 0.996
+},
+{
+"word": "devletin",
+"start": 122.319,
+"end": 122.779,
+"score": 0.926
+},
+{
+"word": "verdiği",
+"start": 122.819,
+"end": 123.139,
+"score": 0.858
+},
+{
+"word": "destekleri",
+"start": 123.159,
+"end": 123.639,
+"score": 0.903
+},
+{
+"word": "kapsıyor.",
+"start": 123.679,
+"end": 124.099,
+"score": 0.879
+},
+{
+"word": "Belediyelerin",
+"start": 124.679,
+"end": 125.3,
+"score": 0.98
+},
+{
+"word": "ve",
+"start": 125.34,
+"end": 125.44,
+"score": 0.828
+},
+{
+"word": "bakanlıkların",
+"start": 125.48,
+"end": 126.14,
+"score": 0.862
+},
+{
+"word": "ihaleleri,",
+"start": 126.18,
+"end": 126.76,
+"score": 0.918
+},
+{
+"word": "elektrikli",
+"start": 127.18,
+"end": 127.741,
+"score": 0.794
+},
+{
+"word": "araç",
+"start": 127.781,
+"end": 127.981,
+"score": 0.779
+},
+{
+"word": "alana",
+"start": 128.021,
+"end": 128.241,
+"score": 0.794
+},
+{
+"word": "verilen",
+"start": 128.261,
+"end": 128.561,
+"score": 0.963
+},
+{
+"word": "teşvikler",
+"start": 128.601,
+"end": 129.181,
+"score": 0.933
+},
+{
+"word": "ve",
+"start": 129.381,
+"end": 129.481,
+"score": 0.95
+},
+{
+"word": "şirket",
+"start": 129.501,
+"end": 129.861,
+"score": 0.864
+},
+{
+"word": "araçlarına",
+"start": 129.901,
+"end": 130.341,
+"score": 0.916
+},
+{
+"word": "verilen",
+"start": 130.361,
+"end": 130.662,
+"score": 0.985
+},
+{
+"word": "destekler",
+"start": 130.702,
+"end": 131.182,
+"score": 0.906
+},
+{
+"word": "gibi.",
+"start": 131.222,
+"end": 131.402,
+"score": 0.838
+},
+{
+"word": "Elektrikli",
+"start": 132.142,
+"end": 132.642,
+"score": 0.802
+},
+{
+"word": "arabalar",
+"start": 132.682,
+"end": 133.022,
+"score": 0.862
+},
+{
+"word": "için",
+"start": 133.042,
+"end": 133.162,
+"score": 0.752
+},
+{
+"word": "şartlar",
+"start": 133.202,
+"end": 133.683,
+"score": 0.863
+},
+{
+"word": "daha",
+"start": 133.903,
+"end": 134.103,
+"score": 0.785
+},
+{
+"word": "da",
+"start": 134.123,
+"end": 134.203,
+"score": 0.75
+},
+{
+"word": "net.",
+"start": 134.243,
+"end": 134.363,
+"score": 0.741
+}
+],
+"duration": 134.780625
+}
