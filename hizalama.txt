@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 111 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.13 sn, en büyük 0.51 sn
+00 tamam  skor 0.84  ort. fark 0.06 sn  en büyük 0.08 sn | Eski eşyanı neden satamıyorsun?
+01 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.14 sn | Bakın, bit pazarında tezgâh açıyorsun: ilk müşteri eski kupana bakıyor.
+02 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.29 sn | Sen iki yüz lira diyorsun, adam gülüyor: "Yirmi eder!"
+03 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.28 sn | Eski bisikletine iki bin diyorsun: adam kahkahayı basıyor.
+04 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.26 sn | Sıra kırık kulaklığına geliyor: "Bu satılık değil!" diye bağrına basıyorsun.
+05 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.26 sn | Çünkü bir şey senin olduğu an, beynin ona daha yüksek fiyat biçiyor.
+06 tamam  skor 0.87  ort. fark 0.21 sn  en büyük 0.39 sn | Bir deneyde öğrencilerin yarısına rastgele kupa verildi.
+07 tamam  skor 0.94  ort. fark 0.08 sn  en büyük 0.22 sn | Kupa sahipleri, diğerlerinin vermeye razı olduğu paranın yaklaşık iki katını istedi.
+08 tamam  skor 0.91  ort. fark 0.23 sn  en büyük 0.32 sn | Oysa kupa birkaç dakika önce ellerine geçmişti.
+09 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.36 sn | Buna sahiplik etkisi deniyor: elindekini kaybetmek, aynısını kazanmaktan daha çok acıtıyor.
+10 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.26 sn | Tıpkı sıradan bir taşın, cebine girince uğurlu taşın olması gibi.
+11 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.26 sn | Yani kupan değerlenmedi, sadece senin oldu.
+12 tamam  skor 0.89  ort. fark 0.33 sn  en büyük 0.51 sn | Akşam hepsini toplayıp eve geri götürüyorsun.

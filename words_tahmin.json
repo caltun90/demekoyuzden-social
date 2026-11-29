@@ -1,0 +1,627 @@
+{
+"words": [
+{
+"word": "Eski",
+"start": 0.042,
+"end": 0.315
+},
+{
+"word": "eşyanı",
+"start": 0.315,
+"end": 0.701
+},
+{
+"word": "neden",
+"start": 0.701,
+"end": 0.973
+},
+{
+"word": "satamıyorsun?",
+"start": 0.973,
+"end": 1.586
+},
+{
+"word": "Bakın,",
+"start": 1.806,
+"end": 1.976
+},
+{
+"word": "bit",
+"start": 2.289,
+"end": 2.423
+},
+{
+"word": "pazarında",
+"start": 2.423,
+"end": 2.843
+},
+{
+"word": "tezgâh",
+"start": 2.843,
+"end": 3.072
+},
+{
+"word": "açıyorsun:",
+"start": 3.072,
+"end": 3.493
+},
+{
+"word": "ilk",
+"start": 3.967,
+"end": 4.115
+},
+{
+"word": "müşteri",
+"start": 4.115,
+"end": 4.474
+},
+{
+"word": "eski",
+"start": 4.474,
+"end": 4.728
+},
+{
+"word": "kupana",
+"start": 4.728,
+"end": 5.087
+},
+{
+"word": "bakıyor.",
+"start": 5.087,
+"end": 5.446
+},
+{
+"word": "Sen",
+"start": 5.666,
+"end": 5.84
+},
+{
+"word": "iki",
+"start": 5.84,
+"end": 6.137
+},
+{
+"word": "yüz",
+"start": 6.137,
+"end": 6.311
+},
+{
+"word": "lira",
+"start": 6.311,
+"end": 6.609
+},
+{
+"word": "diyorsun,",
+"start": 6.609,
+"end": 7.031
+},
+{
+"word": "adam",
+"start": 7.293,
+"end": 7.528
+},
+{
+"word": "gülüyor:",
+"start": 7.528,
+"end": 7.861
+},
+{
+"word": "\"Yirmi",
+"start": 8.175,
+"end": 8.543
+},
+{
+"word": "eder!\"",
+"start": 8.543,
+"end": 8.911
+},
+{
+"word": "Eski",
+"start": 9.132,
+"end": 9.404
+},
+{
+"word": "bisikletine",
+"start": 9.404,
+"end": 10.017
+},
+{
+"word": "iki",
+"start": 10.017,
+"end": 10.29
+},
+{
+"word": "bin",
+"start": 10.29,
+"end": 10.449
+},
+{
+"word": "diyorsun:",
+"start": 10.449,
+"end": 10.835
+},
+{
+"word": "adam",
+"start": 11.098,
+"end": 11.372
+},
+{
+"word": "kahkahayı",
+"start": 11.372,
+"end": 11.876
+},
+{
+"word": "basıyor.",
+"start": 11.876,
+"end": 12.265
+},
+{
+"word": "Sıra",
+"start": 12.486,
+"end": 12.788
+},
+{
+"word": "kırık",
+"start": 12.788,
+"end": 13.09
+},
+{
+"word": "kulaklığına",
+"start": 13.09,
+"end": 13.77
+},
+{
+"word": "geliyor:",
+"start": 13.77,
+"end": 14.198
+},
+{
+"word": "\"Bu",
+"start": 14.52,
+"end": 14.681
+},
+{
+"word": "satılık",
+"start": 14.681,
+"end": 15.071
+},
+{
+"word": "değil!\"",
+"start": 15.071,
+"end": 15.347
+},
+{
+"word": "diye",
+"start": 15.347,
+"end": 15.623
+},
+{
+"word": "bağrına",
+"start": 15.623,
+"end": 16.013
+},
+{
+"word": "basıyorsun.",
+"start": 16.013,
+"end": 16.519
+},
+{
+"word": "Çünkü",
+"start": 16.739,
+"end": 17.067
+},
+{
+"word": "bir",
+"start": 17.067,
+"end": 17.258
+},
+{
+"word": "şey",
+"start": 17.258,
+"end": 17.45
+},
+{
+"word": "senin",
+"start": 17.45,
+"end": 17.778
+},
+{
+"word": "olduğu",
+"start": 17.778,
+"end": 18.243
+},
+{
+"word": "an,",
+"start": 18.243,
+"end": 18.434
+},
+{
+"word": "beynin",
+"start": 18.663,
+"end": 18.937
+},
+{
+"word": "ona",
+"start": 18.937,
+"end": 19.211
+},
+{
+"word": "daha",
+"start": 19.211,
+"end": 19.485
+},
+{
+"word": "yüksek",
+"start": 19.485,
+"end": 19.759
+},
+{
+"word": "fiyat",
+"start": 19.759,
+"end": 20.032
+},
+{
+"word": "biçiyor.",
+"start": 20.032,
+"end": 20.421
+},
+{
+"word": "Bir",
+"start": 20.641,
+"end": 20.815
+},
+{
+"word": "deneyde",
+"start": 20.815,
+"end": 21.238
+},
+{
+"word": "öğrencilerin",
+"start": 21.238,
+"end": 21.909
+},
+{
+"word": "yarısına",
+"start": 21.909,
+"end": 22.456
+},
+{
+"word": "rastgele",
+"start": 22.456,
+"end": 22.878
+},
+{
+"word": "kupa",
+"start": 22.878,
+"end": 23.177
+},
+{
+"word": "verildi.",
+"start": 23.177,
+"end": 23.599
+},
+{
+"word": "Kupa",
+"start": 23.819,
+"end": 24.166
+},
+{
+"word": "sahipleri,",
+"start": 24.166,
+"end": 24.803
+},
+{
+"word": "diğerlerinin",
+"start": 25.065,
+"end": 25.677
+},
+{
+"word": "vermeye",
+"start": 25.677,
+"end": 26.063
+},
+{
+"word": "razı",
+"start": 26.063,
+"end": 26.335
+},
+{
+"word": "olduğu",
+"start": 26.335,
+"end": 26.72
+},
+{
+"word": "paranın",
+"start": 26.72,
+"end": 27.106
+},
+{
+"word": "yaklaşık",
+"start": 27.106,
+"end": 27.491
+},
+{
+"word": "iki",
+"start": 27.491,
+"end": 27.763
+},
+{
+"word": "katını",
+"start": 27.763,
+"end": 28.149
+},
+{
+"word": "istedi.",
+"start": 28.149,
+"end": 28.534
+},
+{
+"word": "Oysa",
+"start": 28.755,
+"end": 29.044
+},
+{
+"word": "kupa",
+"start": 29.044,
+"end": 29.334
+},
+{
+"word": "birkaç",
+"start": 29.334,
+"end": 29.624
+},
+{
+"word": "dakika",
+"start": 29.624,
+"end": 30.034
+},
+{
+"word": "önce",
+"start": 30.034,
+"end": 30.324
+},
+{
+"word": "ellerine",
+"start": 30.324,
+"end": 30.855
+},
+{
+"word": "geçmişti.",
+"start": 30.855,
+"end": 31.265
+},
+{
+"word": "Buna",
+"start": 31.485,
+"end": 31.793
+},
+{
+"word": "sahiplik",
+"start": 31.793,
+"end": 32.23
+},
+{
+"word": "etkisi",
+"start": 32.23,
+"end": 32.667
+},
+{
+"word": "deniyor:",
+"start": 32.667,
+"end": 33.104
+},
+{
+"word": "elindekini",
+"start": 33.587,
+"end": 34.195
+},
+{
+"word": "kaybetmek,",
+"start": 34.195,
+"end": 34.578
+},
+{
+"word": "aynısını",
+"start": 34.909,
+"end": 35.396
+},
+{
+"word": "kazanmaktan",
+"start": 35.396,
+"end": 35.883
+},
+{
+"word": "daha",
+"start": 35.883,
+"end": 36.149
+},
+{
+"word": "çok",
+"start": 36.149,
+"end": 36.304
+},
+{
+"word": "acıtıyor.",
+"start": 36.304,
+"end": 36.791
+},
+{
+"word": "Tıpkı",
+"start": 37.012,
+"end": 37.374
+},
+{
+"word": "sıradan",
+"start": 37.374,
+"end": 37.887
+},
+{
+"word": "bir",
+"start": 37.887,
+"end": 38.098
+},
+{
+"word": "taşın,",
+"start": 38.098,
+"end": 38.461
+},
+{
+"word": "cebine",
+"start": 38.639,
+"end": 39.049
+},
+{
+"word": "girince",
+"start": 39.049,
+"end": 39.458
+},
+{
+"word": "uğurlu",
+"start": 39.458,
+"end": 39.868
+},
+{
+"word": "taşın",
+"start": 39.868,
+"end": 40.158
+},
+{
+"word": "olması",
+"start": 40.158,
+"end": 40.567
+},
+{
+"word": "gibi.",
+"start": 40.567,
+"end": 40.857
+},
+{
+"word": "Yani",
+"start": 41.077,
+"end": 41.402
+},
+{
+"word": "kupan",
+"start": 41.402,
+"end": 41.727
+},
+{
+"word": "değerlenmedi,",
+"start": 41.727,
+"end": 42.458
+},
+{
+"word": "sadece",
+"start": 42.806,
+"end": 43.234
+},
+{
+"word": "senin",
+"start": 43.234,
+"end": 43.537
+},
+{
+"word": "oldu.",
+"start": 43.537,
+"end": 43.839
+},
+{
+"word": "Akşam",
+"start": 44.06,
+"end": 44.359
+},
+{
+"word": "hepsini",
+"start": 44.359,
+"end": 44.784
+},
+{
+"word": "toplayıp",
+"start": 44.784,
+"end": 45.208
+},
+{
+"word": "eve",
+"start": 45.208,
+"end": 45.508
+},
+{
+"word": "geri",
+"start": 45.508,
+"end": 45.807
+},
+{
+"word": "götürüyorsun.",
+"start": 45.807,
+"end": 46.481
+}
+],
+"lines": [
+{
+"text": "Eski eşyanı neden satamıyorsun?",
+"start": 0.042,
+"end": 1.586
+},
+{
+"text": "Bakın, bit pazarında tezgâh açıyorsun: ilk müşteri eski kupana bakıyor.",
+"start": 1.806,
+"end": 5.446
+},
+{
+"text": "Sen iki yüz lira diyorsun, adam gülüyor: \"Yirmi eder!\"",
+"start": 5.666,
+"end": 8.911
+},
+{
+"text": "Eski bisikletine iki bin diyorsun: adam kahkahayı basıyor.",
+"start": 9.132,
+"end": 12.265
+},
+{
+"text": "Sıra kırık kulaklığına geliyor: \"Bu satılık değil!\" diye bağrına basıyorsun.",
+"start": 12.486,
+"end": 16.519
+},
+{
+"text": "Çünkü bir şey senin olduğu an, beynin ona daha yüksek fiyat biçiyor.",
+"start": 16.739,
+"end": 20.421
+},
+{
+"text": "Bir deneyde öğrencilerin yarısına rastgele kupa verildi.",
+"start": 20.641,
+"end": 23.599
+},
+{
+"text": "Kupa sahipleri, diğerlerinin vermeye razı olduğu paranın yaklaşık iki katını istedi.",
+"start": 23.819,
+"end": 28.534
+},
+{
+"text": "Oysa kupa birkaç dakika önce ellerine geçmişti.",
+"start": 28.755,
+"end": 31.265
+},
+{
+"text": "Buna sahiplik etkisi deniyor: elindekini kaybetmek, aynısını kazanmaktan daha çok acıtıyor.",
+"start": 31.485,
+"end": 36.791
+},
+{
+"text": "Tıpkı sıradan bir taşın, cebine girince uğurlu taşın olması gibi.",
+"start": 37.012,
+"end": 40.857
+},
+{
+"text": "Yani kupan değerlenmedi, sadece senin oldu.",
+"start": 41.077,
+"end": 43.839
+},
+{
+"text": "Akşam hepsini toplayıp eve geri götürüyorsun.",
+"start": 44.06,
+"end": 46.481
+}
+],
+"duration": 46.701
+}
