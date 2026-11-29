@@ -1,0 +1,453 @@
+{
+"words": [
+{
+"word": "Ağlayınca",
+"start": 0.081,
+"end": 0.445
+},
+{
+"word": "burnun",
+"start": 0.465,
+"end": 0.708
+},
+{
+"word": "neden",
+"start": 0.749,
+"end": 0.951
+},
+{
+"word": "akar?",
+"start": 0.971,
+"end": 1.173
+},
+{
+"word": "Bakın,",
+"start": 1.799,
+"end": 2.02
+},
+{
+"word": "koltukta",
+"start": 2.301,
+"end": 2.682
+},
+{
+"word": "hüzünlü",
+"start": 2.702,
+"end": 3.003
+},
+{
+"word": "bir",
+"start": 3.023,
+"end": 3.104
+},
+{
+"word": "film",
+"start": 3.124,
+"end": 3.304
+},
+{
+"word": "izliyorsun:",
+"start": 3.344,
+"end": 3.706
+},
+{
+"word": "bir",
+"start": 4.107,
+"end": 4.167
+},
+{
+"word": "damla",
+"start": 4.187,
+"end": 4.428
+},
+{
+"word": "yaş,",
+"start": 4.468,
+"end": 4.749
+},
+{
+"word": "burnunu",
+"start": 5.09,
+"end": 5.351
+},
+{
+"word": "çekiyorsun.",
+"start": 5.371,
+"end": 5.853
+},
+{
+"word": "Anneannen",
+"start": 6.157,
+"end": 6.539
+},
+{
+"word": "mendil",
+"start": 6.559,
+"end": 6.801
+},
+{
+"word": "uzatıyor:",
+"start": 6.841,
+"end": 7.163
+},
+{
+"word": "\"Üşütmüşsün",
+"start": 7.606,
+"end": 8.049
+},
+{
+"word": "sen!\"",
+"start": 8.069,
+"end": 8.25
+},
+{
+"word": "Film",
+"start": 8.755,
+"end": 8.936
+},
+{
+"word": "acıklılaşıyor:",
+"start": 9.016,
+"end": 9.719
+},
+{
+"word": "yaşlar",
+"start": 10.0,
+"end": 10.322
+},
+{
+"word": "çoğalıyor,",
+"start": 10.342,
+"end": 10.904
+},
+{
+"word": "burnun",
+"start": 10.944,
+"end": 11.286
+},
+{
+"word": "musluk",
+"start": 11.386,
+"end": 11.728
+},
+{
+"word": "gibi.",
+"start": 11.788,
+"end": 11.948
+},
+{
+"word": "Finalde",
+"start": 12.495,
+"end": 12.898
+},
+{
+"word": "hüngür",
+"start": 12.958,
+"end": 13.321
+},
+{
+"word": "hüngür",
+"start": 13.361,
+"end": 13.583
+},
+{
+"word": "ağlıyorsun:",
+"start": 13.623,
+"end": 14.026
+},
+{
+"word": "mendil",
+"start": 14.267,
+"end": 14.55
+},
+{
+"word": "kutusu",
+"start": 14.59,
+"end": 14.872
+},
+{
+"word": "bitiyor!",
+"start": 14.892,
+"end": 15.234
+},
+{
+"word": "Çünkü",
+"start": 15.799,
+"end": 16.019
+},
+{
+"word": "burnundan",
+"start": 16.079,
+"end": 16.5
+},
+{
+"word": "akan",
+"start": 16.52,
+"end": 16.721
+},
+{
+"word": "şeyin",
+"start": 16.761,
+"end": 16.961
+},
+{
+"word": "çoğu",
+"start": 17.001,
+"end": 17.322
+},
+{
+"word": "gözyaşı:",
+"start": 17.462,
+"end": 17.923
+},
+{
+"word": "göz",
+"start": 18.364,
+"end": 18.524
+},
+{
+"word": "kapağının",
+"start": 18.564,
+"end": 18.905
+},
+{
+"word": "köşesindeki",
+"start": 18.925,
+"end": 19.426
+},
+{
+"word": "minik",
+"start": 19.486,
+"end": 19.727
+},
+{
+"word": "delikten",
+"start": 19.767,
+"end": 20.107
+},
+{
+"word": "bir",
+"start": 20.147,
+"end": 20.268
+},
+{
+"word": "kanalla",
+"start": 20.308,
+"end": 20.709
+},
+{
+"word": "burnuna",
+"start": 20.749,
+"end": 21.069
+},
+{
+"word": "iniyor.",
+"start": 21.089,
+"end": 21.33
+},
+{
+"word": "Tıpkı",
+"start": 21.553,
+"end": 21.775
+},
+{
+"word": "lavabonun",
+"start": 21.835,
+"end": 22.177
+},
+{
+"word": "gideri",
+"start": 22.217,
+"end": 22.478
+},
+{
+"word": "gibi:",
+"start": 22.498,
+"end": 22.679
+},
+{
+"word": "fazla",
+"start": 23.001,
+"end": 23.242
+},
+{
+"word": "su",
+"start": 23.282,
+"end": 23.383
+},
+{
+"word": "oradan",
+"start": 23.403,
+"end": 23.644
+},
+{
+"word": "boşalır.",
+"start": 23.664,
+"end": 23.945
+},
+{
+"word": "Bu",
+"start": 24.552,
+"end": 24.633
+},
+{
+"word": "gider",
+"start": 24.653,
+"end": 24.915
+},
+{
+"word": "hep",
+"start": 24.975,
+"end": 25.136
+},
+{
+"word": "çalışır;",
+"start": 25.156,
+"end": 25.519
+},
+{
+"word": "ağlayınca",
+"start": 25.922,
+"end": 26.304
+},
+{
+"word": "içinden",
+"start": 26.345,
+"end": 26.667
+},
+{
+"word": "sel",
+"start": 26.727,
+"end": 26.989
+},
+{
+"word": "geçer.",
+"start": 27.029,
+"end": 27.291
+},
+{
+"word": "Yani",
+"start": 27.858,
+"end": 28.04
+},
+{
+"word": "üşütmedin:",
+"start": 28.1,
+"end": 28.503
+},
+{
+"word": "gözlerin",
+"start": 28.907,
+"end": 29.29
+},
+{
+"word": "burnundan",
+"start": 29.37,
+"end": 29.794
+},
+{
+"word": "da",
+"start": 29.834,
+"end": 29.935
+},
+{
+"word": "ağlıyor.",
+"start": 29.995,
+"end": 30.237
+},
+{
+"word": "Sonra",
+"start": 30.482,
+"end": 30.764
+},
+{
+"word": "yeni",
+"start": 30.845,
+"end": 31.026
+},
+{
+"word": "film",
+"start": 31.046,
+"end": 31.187
+},
+{
+"word": "başlıyor",
+"start": 31.228,
+"end": 31.691
+},
+{
+"word": "ve",
+"start": 31.853,
+"end": 31.933
+},
+{
+"word": "burnun",
+"start": 31.994,
+"end": 32.296
+},
+{
+"word": "yine",
+"start": 32.336,
+"end": 32.558
+},
+{
+"word": "akıyor.",
+"start": 32.598,
+"end": 32.881
+}
+],
+"lines": [
+{
+"text": "Ağlayınca burnun neden akar?",
+"start": 0.039,
+"end": 1.235
+},
+{
+"text": "Bakın, koltukta hüzünlü bir film izliyorsun: bir damla yaş, burnunu çekiyorsun.",
+"start": 1.438,
+"end": 5.913
+},
+{
+"text": "Anneannen mendil uzatıyor: \"Üşütmüşsün sen!\"",
+"start": 6.116,
+"end": 8.19
+},
+{
+"text": "Film acıklılaşıyor: yaşlar çoğalıyor, burnun musluk gibi.",
+"start": 8.393,
+"end": 11.989
+},
+{
+"text": "Finalde hüngür hüngür ağlıyorsun: mendil kutusu bitiyor!",
+"start": 12.192,
+"end": 15.235
+},
+{
+"text": "Çünkü burnundan akan şeyin çoğu gözyaşı: göz kapağının köşesindeki minik delikten bir kanalla burnuna iniyor.",
+"start": 15.438,
+"end": 21.35
+},
+{
+"text": "Tıpkı lavabonun gideri gibi: fazla su oradan boşalır.",
+"start": 21.553,
+"end": 23.986
+},
+{
+"text": "Bu gider hep çalışır; ağlayınca içinden sel geçer.",
+"start": 24.189,
+"end": 27.332
+},
+{
+"text": "Yani üşütmedin: gözlerin burnundan da ağlıyor.",
+"start": 27.535,
+"end": 30.258
+},
+{
+"text": "Sonra yeni film başlıyor ve burnun yine akıyor.",
+"start": 30.461,
+"end": 32.841
+}
+],
+"duration": 33.044,
+"hizalama": "whisperx-tr"
+}
