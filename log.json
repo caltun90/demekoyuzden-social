@@ -695,5 +695,22 @@
       "Well+Good, 3 Sneaky Reasons Your Nose Runs When You Cry (gözyaşı mukusu sulandırır): https://www.wellandgood.com/health/nose-run-when-cry",
       "KidsHealth (Nemours), Why Do Eyes Water? (gözyaşı kanalları buruna açılır): https://kidshealth.org/en/kids/eyes-water.html"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "sahiplik-etkisi",
+    "konu": "Elimize aldığımız şeyi bırakmak neden zor gelir? Sahiplik etkisi (bir şey bizim olunca ona daha yüksek değer biçeriz; deneyde öğrencilerin yarısına rastgele kupa verildi, kupa sahiplerinin istediği fiyat diğerlerinin ödemeye razı olduğunun yaklaşık iki katıydı; en yaygın açıklama kayıptan kaçınma). Yumurta stili.",
+    "baslik": "Eski eşyanı neden bir türlü satamıyorsun?",
+    "sure_sn": 47,
+    "iskelet": "v1",
+    "efektler": [
+      "parilti"
+    ],
+    "muzik": "Upbeat loop (mistermender, CC0)",
+    "kaynaklar": [
+      "Kahneman, Knetsch ve Thaler (1990), Experimental Tests of the Endowment Effect and the Coase Theorem, Journal of Political Economy 98(6), 1325-1348 (kupalar öğrencilerin yarısına rastgele verildi; ortanca satış fiyatı ortanca alış fiyatının yaklaşık iki katı): https://doi.org/10.1086/261737",
+      "Kahneman, Knetsch ve Thaler (1991), Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias, Journal of Economic Perspectives 5(1), 193-206 (kayıptan kaçınma açıklaması): https://doi.org/10.1257/jep.5.1.193",
+      "Thaler (1980), Toward a positive theory of consumer choice, Journal of Economic Behavior and Organization 1(1), 39-60 (sahiplik etkisi teriminin ilk kullanımı)"
+    ]
   }
 ]
