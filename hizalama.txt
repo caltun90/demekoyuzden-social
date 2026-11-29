@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 76 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.34 sn
+00 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.14 sn | Termos sıcağı nasıl tutar?
+01 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.16 sn | Bakın, ısı üç yolla kaçar: dokunarak, havayla ve ışınımla.
+02 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.30 sn | Bardağı çevirince altından tıpa çıkıyor.
+03 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.07 sn | Isı en çok ağızdan kaçar, tıpa bu yolu kapatır.
+04 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.09 sn | Peki ya yanlardan?
+05 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.26 sn | Parçalarını ayırınca sır görünüyor: iç içe iki şişe.
+06 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.32 sn | İki şişe yalnızca ağızda birleşir, aradaki hava çekilmiştir.
+07 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.24 sn | Hava olmayınca ısıyı taşıyacak neredeyse hiçbir şey kalmaz.
+08 tamam  skor 0.86  ort. fark 0.22 sn  en büyük 0.34 sn | Parlak yüzey de ışınımı ayna gibi geri yansıtır.
+09 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.17 sn | Aynı hile soğuk ayranı da soğuk tutar.
+10 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.24 sn | Yani termos ısıtmaz, sadece ısının kaçışını yavaşlatır.

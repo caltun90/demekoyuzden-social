@@ -1,0 +1,443 @@
+{
+"words": [
+{
+"word": "Termos",
+"start": 0.02,
+"end": 0.426
+},
+{
+"word": "sıcağı",
+"start": 0.508,
+"end": 0.832
+},
+{
+"word": "nasıl",
+"start": 0.873,
+"end": 1.117
+},
+{
+"word": "tutar?",
+"start": 1.137,
+"end": 1.401
+},
+{
+"word": "Bakın,",
+"start": 1.721,
+"end": 1.962
+},
+{
+"word": "ısı",
+"start": 2.204,
+"end": 2.405
+},
+{
+"word": "üç",
+"start": 2.546,
+"end": 2.686
+},
+{
+"word": "yolla",
+"start": 2.707,
+"end": 2.928
+},
+{
+"word": "kaçar:",
+"start": 2.968,
+"end": 3.27
+},
+{
+"word": "dokunarak,",
+"start": 3.572,
+"end": 4.075
+},
+{
+"word": "havayla",
+"start": 4.276,
+"end": 4.759
+},
+{
+"word": "ve",
+"start": 4.879,
+"end": 4.98
+},
+{
+"word": "ışınımla.",
+"start": 5.101,
+"end": 5.564
+},
+{
+"word": "Bardağı",
+"start": 6.082,
+"end": 6.363
+},
+{
+"word": "çevirince",
+"start": 6.403,
+"end": 6.844
+},
+{
+"word": "altından",
+"start": 7.044,
+"end": 7.405
+},
+{
+"word": "tıpa",
+"start": 7.445,
+"end": 7.666
+},
+{
+"word": "çıkıyor.",
+"start": 7.686,
+"end": 7.987
+},
+{
+"word": "Isı",
+"start": 8.264,
+"end": 8.445
+},
+{
+"word": "en",
+"start": 8.546,
+"end": 8.646
+},
+{
+"word": "çok",
+"start": 8.666,
+"end": 8.828
+},
+{
+"word": "ağızdan",
+"start": 8.928,
+"end": 9.271
+},
+{
+"word": "kaçar,",
+"start": 9.291,
+"end": 9.573
+},
+{
+"word": "tıpa",
+"start": 9.814,
+"end": 9.996
+},
+{
+"word": "bu",
+"start": 10.016,
+"end": 10.096
+},
+{
+"word": "yolu",
+"start": 10.117,
+"end": 10.278
+},
+{
+"word": "kapatır.",
+"start": 10.298,
+"end": 10.6
+},
+{
+"word": "Peki",
+"start": 10.879,
+"end": 11.101
+},
+{
+"word": "ya",
+"start": 11.141,
+"end": 11.262
+},
+{
+"word": "yanlardan?",
+"start": 11.323,
+"end": 11.808
+},
+{
+"word": "Parçalarını",
+"start": 12.348,
+"end": 12.832
+},
+{
+"word": "ayırınca",
+"start": 12.933,
+"end": 13.295
+},
+{
+"word": "sır",
+"start": 13.335,
+"end": 13.557
+},
+{
+"word": "görünüyor:",
+"start": 13.597,
+"end": 14.0
+},
+{
+"word": "iç",
+"start": 14.322,
+"end": 14.423
+},
+{
+"word": "içe",
+"start": 14.463,
+"end": 14.625
+},
+{
+"word": "iki",
+"start": 14.725,
+"end": 14.866
+},
+{
+"word": "şişe.",
+"start": 14.907,
+"end": 15.128
+},
+{
+"word": "İki",
+"start": 15.708,
+"end": 15.808
+},
+{
+"word": "şişe",
+"start": 15.828,
+"end": 16.05
+},
+{
+"word": "yalnızca",
+"start": 16.11,
+"end": 16.613
+},
+{
+"word": "ağızda",
+"start": 16.653,
+"end": 17.036
+},
+{
+"word": "birleşir,",
+"start": 17.056,
+"end": 17.479
+},
+{
+"word": "aradaki",
+"start": 17.499,
+"end": 18.042
+},
+{
+"word": "hava",
+"start": 18.082,
+"end": 18.243
+},
+{
+"word": "çekilmiştir.",
+"start": 18.284,
+"end": 18.807
+},
+{
+"word": "Hava",
+"start": 19.346,
+"end": 19.527
+},
+{
+"word": "olmayınca",
+"start": 19.587,
+"end": 20.048
+},
+{
+"word": "ısıyı",
+"start": 20.209,
+"end": 20.45
+},
+{
+"word": "taşıyacak",
+"start": 20.49,
+"end": 20.871
+},
+{
+"word": "neredeyse",
+"start": 20.931,
+"end": 21.353
+},
+{
+"word": "hiçbir",
+"start": 21.433,
+"end": 21.714
+},
+{
+"word": "şey",
+"start": 21.734,
+"end": 21.874
+},
+{
+"word": "kalmaz.",
+"start": 21.894,
+"end": 22.316
+},
+{
+"word": "Parlak",
+"start": 22.835,
+"end": 23.136
+},
+{
+"word": "yüzey",
+"start": 23.176,
+"end": 23.377
+},
+{
+"word": "de",
+"start": 23.417,
+"end": 23.517
+},
+{
+"word": "ışınımı",
+"start": 23.618,
+"end": 23.939
+},
+{
+"word": "ayna",
+"start": 24.059,
+"end": 24.3
+},
+{
+"word": "gibi",
+"start": 24.32,
+"end": 24.481
+},
+{
+"word": "geri",
+"start": 24.541,
+"end": 24.702
+},
+{
+"word": "yansıtır.",
+"start": 24.722,
+"end": 25.083
+},
+{
+"word": "Aynı",
+"start": 25.441,
+"end": 25.643
+},
+{
+"word": "hile",
+"start": 25.663,
+"end": 25.905
+},
+{
+"word": "soğuk",
+"start": 26.026,
+"end": 26.309
+},
+{
+"word": "ayranı",
+"start": 26.369,
+"end": 26.611
+},
+{
+"word": "da",
+"start": 26.652,
+"end": 26.712
+},
+{
+"word": "soğuk",
+"start": 26.732,
+"end": 26.975
+},
+{
+"word": "tutar.",
+"start": 27.015,
+"end": 27.237
+},
+{
+"word": "Yani",
+"start": 27.757,
+"end": 27.958
+},
+{
+"word": "termos",
+"start": 28.058,
+"end": 28.42
+},
+{
+"word": "ısıtmaz,",
+"start": 28.48,
+"end": 28.922
+},
+{
+"word": "sadece",
+"start": 29.123,
+"end": 29.465
+},
+{
+"word": "ısının",
+"start": 29.566,
+"end": 29.847
+},
+{
+"word": "kaçışını",
+"start": 29.907,
+"end": 30.289
+},
+{
+"word": "yavaşlatır.",
+"start": 30.309,
+"end": 30.772
+}
+],
+"lines": [
+{
+"text": "Termos sıcağı nasıl tutar?",
+"start": 0.042,
+"end": 1.463
+},
+{
+"text": "Bakın, ısı üç yolla kaçar: dokunarak, havayla ve ışınımla.",
+"start": 1.68,
+"end": 5.564
+},
+{
+"text": "Bardağı çevirince altından tıpa çıkıyor.",
+"start": 5.781,
+"end": 8.027
+},
+{
+"text": "Isı en çok ağızdan kaçar, tıpa bu yolu kapatır.",
+"start": 8.243,
+"end": 10.681
+},
+{
+"text": "Peki ya yanlardan?",
+"start": 10.898,
+"end": 11.869
+},
+{
+"text": "Parçalarını ayırınca sır görünüyor: iç içe iki şişe.",
+"start": 12.086,
+"end": 15.169
+},
+{
+"text": "İki şişe yalnızca ağızda birleşir, aradaki hava çekilmiştir.",
+"start": 15.385,
+"end": 18.888
+},
+{
+"text": "Hava olmayınca ısıyı taşıyacak neredeyse hiçbir şey kalmaz.",
+"start": 19.105,
+"end": 22.316
+},
+{
+"text": "Parlak yüzey de ışınımı ayna gibi geri yansıtır.",
+"start": 22.533,
+"end": 25.164
+},
+{
+"text": "Aynı hile soğuk ayranı da soğuk tutar.",
+"start": 25.38,
+"end": 27.298
+},
+{
+"text": "Yani termos ısıtmaz, sadece ısının kaçışını yavaşlatır.",
+"start": 27.515,
+"end": 30.792
+}
+],
+"duration": 31.008,
+"hizalama": "whisperx-tr"
+}
