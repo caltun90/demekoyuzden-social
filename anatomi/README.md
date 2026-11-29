@@ -58,4 +58,4 @@ node anatomi/skill/scripts/new-project.mjs /tmp/ic-<slug>      # şablonu kopyal
   buraya yazılır; sonraki çalışma önce onu tamamlar.
 
 ## Öğrenilenler
-- Termos (2026-11-29): içi boş silindir kabuk dışbükey çıtalarla kurulur (dışta yay, içte kiriş; `sector()` örneği hikâyenin `anatomi/geometry.mjs` dosyasında), patlatmada çıtalar yalnızca yatayda (z=0) kaymalı yoksa üstteki halkaya geçer; render iki işlemde (`--from/--to`, aynı `out/blur`) 32 sn film için 27 dk sürdü; `birlestir.py` altyazı bitişi 0,02 sn erken alındı (art arda iki kelime tek karede üst üste biniyordu).
+- Termos (2026-11-29): Buffer YouTube'a günde en fazla 2 gönderi kabul ediyor (`LimitReachedError`), günlük iki Short varken 16:00 Short'u YouTube'a gidemedi (TikTok ve Instagram gitti); içi boş silindir kabuk dışbükey çıtalarla kurulur (dışta yay, içte kiriş; `sector()` örneği hikâyenin `anatomi/geometry.mjs` dosyasında), patlatmada çıtalar yalnızca yatayda (z=0) kaymalı yoksa üstteki halkaya geçer; render iki işlemde (`--from/--to`, aynı `out/blur`) 32 sn film için 27 dk sürdü; `birlestir.py` altyazı bitişi 0,02 sn erken alındı (art arda iki kelime tek karede üst üste biniyordu).

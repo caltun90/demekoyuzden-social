@@ -712,5 +712,25 @@
       "Kahneman, Knetsch ve Thaler (1991), Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias, Journal of Economic Perspectives 5(1), 193-206 (kayıptan kaçınma açıklaması): https://doi.org/10.1257/jep.5.1.193",
       "Thaler (1980), Toward a positive theory of consumer choice, Journal of Economic Behavior and Organization 1(1), 39-60 (sahiplik etkisi teriminin ilk kullanımı)"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "ic-termos",
+    "konu": "İçi Nasıl? Termos sıcağı nasıl tutar? (iç içe iki şişe yalnızca ağızda birleşir, aradaki hava çekilmiştir: vakum dokunma ve hava yoluyla ısı geçişini keser, parlak yüzey ışınımı geri yansıtır, ısı en çok ağızdan/tıpadan kaçar; aynı termos soğuğu da korur). Anatomy-reveal filmi.",
+    "baslik": "Termos çayı saatlerce nasıl sıcak tutar?",
+    "sure_sn": 32,
+    "muzik": "Tropical beach - Cinematic Beach Tropical Music Waves Drum Synth Nature Mastered.wav (szegvari, CC0)",
+    "platformlar": {
+      "tiktok": "2026-11-29 16:00",
+      "instagram": "2026-11-29 16:00",
+      "youtube": "planlanamadı: Buffer günlük YouTube sınırı (2) dolu"
+    },
+    "kaynaklar": [
+      "Wikipedia, Vacuum flask (iki şişe boyunda birleşir; vakum iletim ve taşınımı azaltır; gümüş kaplama ışınımı azaltır; ısının çoğu boyun ve ağızdan geçer): https://en.wikipedia.org/wiki/Vacuum_flask",
+      "Explain that Stuff, Vacuum flasks (vakum iletimi, tıpa taşınımı önler; yansıtıcı katman ışınımı geri yansıtır; ısı çoğunlukla tıpadan kaçar; soğuk içecekte de çalışır): https://www.explainthatstuff.com/vacuumflasks.html",
+      "HowStuffWorks, How Thermoses Work (atom olmayınca iletim ve taşınım kalmaz; ayna gibi gümüş kaplama; en büyük kayıp kapak): https://home.howstuffworks.com/thermos.htm",
+      "Royal Institution, James Dewar's vacuum flask (cam şişeler iç içe, boyunda kapalı, arada kısmi vakum; 1892): https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask"
+    ],
+    "tur": "ic-nasil"
   }
 ]
