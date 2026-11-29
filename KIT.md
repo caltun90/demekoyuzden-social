@@ -17,16 +17,32 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
 - Karakterler komik ve abartılı olur; Cem'in beğendiği örnek `yumurta/stories/dus-fikri` içindeki patron (büyük kafa,
   bıyık, düğmeli ceket, kahkaha ve sinsi bakış). Her videoda en az bir böyle "komik yan karakter" (patron, komşu,
   öğretmen, anne, garson...) olur; anlatılan kişi izleyicinin kendisidir ("sen").
-- Kanca yazısı: ilk 2 saniye kuralındaki "en fazla 5 kelimelik dev kanca yazısı" `yumurta/lib/kanca.js` ile çizilir
-  (`export function overlay(g, t, ctx) { kancaYazisi(g, t, ctx.W, ctx.H, 'KISA SORU?'); }`). Seri etiketi
-  ("1 DAKİKADA PSİKOLOJİ") ve video boyu duran `HOOK` satırı bu stilde YOK.
+- YENİ GÖRÜNÜM (Cem, 29 Kasım 2026; örnek videoyu izleyip "işle" dedi). Rakip bir kanalda patlayan videolara bakıldı:
+  farkı konu türü, kapak ve konuya özel dünya yapıyor. Bundan sonra her Short'ta:
+  - KAPAK YAZISI `yumurta/lib/kapak.js` ile (eski `kanca.js` artık kullanılmaz): üç katlı başlık, konunun anahtar kelimesi
+    DEV, sorunun geri kalanı altında küçük. HEPSİ KÜÇÜK HARF (Cem: "kapakta büyük harf kullanma, hepsi küçük harf olsun");
+    kapak.js metni kendisi tr-TR küçük harfe çevirir. Örnek: `kapakYazisi(g, t, ctx.W, ctx.H, { dev: 'venedik', alt: 'suyun üstünde nasıl duruyor?' })`,
+    gerekirse `ust: 'sokakların altından'` gibi kısa bir giriş satırı. Dev kelime tek kelime ve konuyu tek başına anlatır
+    (yer adı, organ, nesne: venedik, dubai, kapadokya, saçlar). Yazı yüz ve ana nesneyle çakışıyorsa `y: .55` ile aşağı alınır;
+    o zaman kanca altyazısı story.js `overlay` içinde yüzde 46,5'e çizilir ve motorun altyazısı kanca bitene kadar kapatılır
+    (`captions: t > hookEnd`; örnek `yumurta/stories/2026-11-30-venedik`).
+  - KONUYA ÖZEL DÜNYA: her video konunun geçtiği yerde kurulur (Venedik'te kanal, köprü, kubbe, gondolcu; Dubai'de çöl ve
+    kum gemisi; uyku konusunda yatak odası). Önceki iki videonun setini aynen tekrar etme; aynı mor iç mekân arka arkaya gelmez.
+  - KESİT SAHNESİ: konunun içi varsa (temel, boru, toprak altı, beden içi, makine) en az bir planda kesit görünümüyle
+    içini göster (örnek: suyun altındaki kazık ormanı). Kapak için en iyi kare çoğunlukla budur.
+  - Kapak karesi "bu ne şimdi?" dedirtir: dev kelime + konunun en tuhaf görüntüsü. Kaynak, sayı gibi kartlar ekran
+    yüksekliğinin yüzde 45-65'inde, altyazının (yüzde 70) üstünde durur.
+  - Rakip kanalların konu ve kapaklarını birebir kopyalama, kendi açımızla anlat.
+  - Yer konularında görev talimatındaki senaryo iskeleti aynen geçerli: "sen" oraya giden ziyaretçidir ("Venedik'te bir
+    gondoldasın..."), komik yan karakter oranın yerlisidir (gondolcu, komşu, işçi).
 - KAPAK GÜVENLİ ALANI (Cem, 24 Kasım 2026: "Kapak fotoğrafı tam görünmüyor. Bundan sonrakileri sığacak şekilde ayarla").
   Instagram ve TikTok profil ızgarası dikey kapağın yalnızca ortadaki 3:4 bölümünü gösterir: üstten ve alttan yüzde 12,5
-  kesilir. İlk karede (kapak) kanca yazısının tamamı, yüz ve ana nesne ekran yüksekliğinin yüzde 15-85 aralığında durur.
-  `kanca.js` yazıyı artık yüzde 20'den başlatır (iki satır yaklaşık yüzde 17-29); `y` değerini 0,18'in altına indirme.
-  İlk karedeki kafa, şapka ve kartlar yüzde 30'un altında başlasın ki yazıyla üst üste binmesin; gerekirse açılış
-  planında kamerayı biraz geri çek. Kare kontrolünde ilk kareyi 3:4'e kırpıp ayrıca aç:
+  kesilir. İlk karede (kapak) kapak yazısının tamamı, yüz ve ana nesne ekran yüksekliğinin yüzde 15-85 aralığında durur.
+  `kapak.js` yazıyı varsayılan olarak yüzde 17'den başlatır; `y` değerini 0,15'in altına, alt satırın bitişini 0,85'in
+  altına indirme. Kafa, şapka ve kartlar yazıyla üst üste binmesin; gerekirse açılış planında kamerayı geri çek ya da
+  yazıyı aşağı al. Kare kontrolünde ilk kareyi 3:4'e kırpıp ayrıca aç:
   `ffmpeg -i kare.png -vf "crop=iw:iw*4/3" kapak.png`. Yazı kesiliyorsa ya da yüze biniyorsa düzelt, sonra render'a gönder.
+  Seri etiketi ("1 DAKİKADA PSİKOLOJİ") ve video boyu duran `HOOK` satırı bu stilde YOK.
 - Ses: Achird, `gemini-3.1-flash-tts-preview`, `ses.py tts` (senaryo tek istekte okunur, satırlara bölünür),
   `ses.py check` (sorunlu satır yeniden üretilir), `ses.py build --tempo 1.2-1.3 --kanca 1.1`. Günlük ses kotası
   10 istek: iki Short için yeter; gereksiz tekrar yapma.
@@ -41,7 +57,8 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
 ## Kararlar (Cem)
 - YATAY KOPYA YOK (Cem, 2026-11-19: "Shorts olarak attığın videoları yatay olarak atmana gerek yok bi daha").
   Günlük 1 dakikalık Türkçe videoların yatay sürümü YouTube'a ya da başka hiçbir yere YÜKLENMEZ, depoya da konmaz.
-  Günlük görevde `yt_upload.py` çalıştırılmaz; görev talimatında yatay yükleme adımı (ör. "6. YATAY VİDEO") varsa o adım atlanır.
+  Günlük görevde yatay video için `yt_upload.py` çalıştırılmaz; görev talimatında yatay yükleme adımı (ör. "6. YATAY VİDEO") varsa o adım atlanır.
+  (Tek istisna dikey Short'tur: Buffer'ın günlük YouTube sınırı doluysa dikey video "Paylaşım" bölümündeki gibi doğrudan yüklenir.)
   Sebep: kanala günde 6-7 video gidince YouTube'un günlük yükleme sınırı doluyor ve Short'lar Buffer'da
   "The daily posting limit for this channel has been reached" hatasıyla düşüyor (2026-11-19 12:00 Short'u bu yüzden gitmedi).
   Bu kural bu dosyadaki ve görev talimatındaki yatay video maddelerinin hepsinden önce gelir.
@@ -63,9 +80,16 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
   yatay dosya yalnızca "That's Why" İngilizce sürümünde depoya konur, Türkçe günlük videolarda depoya konmaz ve yüklenmez.
 - Yatay düzen: dikey sahne çizimi solda (dikey koordinatlarda y 280-1260), sağda etiket + `TITLE` + büyük altyazı.
   Sahne çizimleri y 280-1260 dışına taşmamalı.
-- Dil Türkçe. Kanal yalnızca psikoloji ve gündelik bilim; tarih, dil gibi başka tür video yok (Cem, 2026-11-13).
-  Konular "Esnemek neden bulaşıcı?" gibi herkesin kendi yaşadığı, akılda kalan sorular olsun.
-  Her video tek bir niş soru ve izleyene "demek o yüzden!" dedirtmeli.
+- Dil Türkçe. KONU DÜZENİ (Cem, 29 Kasım 2026; eski "yalnızca psikoloji ve gündelik bilim" kuralının yerine):
+  - 12:00 Short'u: dünyadaki tuhaf yerler ve mühendislik (şehirler, yapılar, makineler, doğanın tuhaf işleri).
+    Örnek: Venedik suyun üstünde nasıl duruyor?, Dubai çölün ortasında neden kum satın alıyor?
+  - 19:00 Short'u: herkesin derdi; çok kişinin kendinde gördüğü beden ve yaşam soruları (kellik, beyaz saç, yemekten
+    sonra uyku gibi). Tıbbi tavsiye ve teşhis yok, yalnızca "neden olur".
+  - Konular karışık olur, tek tipe sıkışmaz; ölçüt çok kişinin merak etmesi ve kapağı görünce "bu ne şimdi?" demesi
+    (Cem: "kellik gibi çoğu erkeğin dikkatini çekebilecek, başta görünce acaba burada ne anlatmak istemiş diyebileceğim").
+    Yer konuları tarihe değebilir (Kapadokya yeraltı şehri gibi); asıl soru "nasıl/neden böyle" olmalı, tarih anlatısı değil.
+    Siyaset, savaş, ölüm ve felaket anlatısı yok.
+  Her video tek bir soru ve izleyene "demek o yüzden!" dedirtmeli.
 - Görsel: krem zemin, el çizimi çizgi adam, mercan/turkuaz/sarı vurgu, büyük altyazı, üstte seri etiketi.
 - Seri etiketi büyük (dikey 46 punto, yatay 40). Telefonda küçük kalmasın; küçültme.
 - KAPAK: videonun ilk karesi kapaktır. İlk 0,45 sn (ses başlamadan) sahne 1'in en çarpıcı anı + dev kanca sorusu görünür
@@ -150,6 +174,11 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
   - Çıktı tek satır JSON: `id`, `url`, `privacy`, `publishAt`. Betik hata verirse bir kez daha dene; yine olmazsa Cem'e hata metnini bildir.
   - Ağ: `oauth2.googleapis.com` ve `www.googleapis.com` izinli siteler listesinde olmalı.
   - YouTube kanala 24 saatte yüklenebilecek video sayısını sınırlar; Short'lar da bu sınıra sayılır. Gereksiz yükleme yapma.
+- BUFFER'IN YOUTUBE SINIRI GÜNDE 2 (29 Kasım 2026'da API'den okundu). Planlamadan önce bak:
+  `{ dailyPostingLimits(input:{channelIds:["<youtube kanal>"], date:"<gün>T12:00:00+03:00"}) { isAtLimit limit scheduled sent } }`.
+  O gün YouTube'da 2 gönderi (planlı + gönderilmiş) zaten varsa Short'u Buffer'dan YouTube'a verme; dikey videoyu yukarıdaki
+  `yt_upload.py` komutuyla aynı saate `--publish-at` ile doğrudan YouTube'a yükle (dikey ve 60 sn altı olduğu için Short olur),
+  sonra yapay zeka etiketini ekle. TikTok ve Instagram yine Buffer'dan gider. 30 Kasım 12:00 Venedik Short'u böyle yüklendi.
 - Claude'a bağlı Buffer bağlayıcısı engrowapp hesabına aittir (Engrow, Pofu Kids); bu kanal için kullanılmaz.
 - Buffer dosya yüklemesi kabul etmez; video açık bir https adresinde durmalı (bu deponun raw adresi).
 - Kapak: Instagram ve TikTok gönderisinde video varlığına `metadata: { thumbnailOffset: 200 }` ver (ilk kare = kapak).
@@ -215,16 +244,26 @@ Türkçe videoların işi bittikten sonra aynı çalışmada yapılır (Cem, 202
 
 ## Konu havuzu
 Yapıldı: Kapı eşiği etkisi (pilot, psikoloji); Zeigarnik etkisi (psikoloji); Gökyüzü neden mavi, gün batımı neden kırmızı? (bilim); Sahne ışığı etkisi (psikoloji); Esnemek neden bulaşıcı? (bilim); Dilimin ucunda hissi (psikoloji); Klavyede harfler neden alfabetik sırada değil? (tarih); Bir kelimeyi çok tekrarlayınca neden anlamsızlaşır? (psikoloji); Arabada telefona bakınca neden midemiz bulanır? (bilim); Söyleyeceğin şey araya başka konu girince neden aklından uçar? (psikoloji); Kan neden tutar? Kan görünce neden başımız döner? (bilim); Gözümüz neden dalar? (psikoloji); Meyveyi yıkayınca pestisit gider mi? (bilim, Cem istedi); Şarkı neden dile dolanır? (psikoloji); Kendimizi neden gıdıklayamayız? (bilim); Yeni öğrendiğin şeyi neden her yerde görmeye başlarsın? (psikoloji); Kendi sesimiz kayıtta neden yabancı gelir? (bilim); Burç yorumları neden hep tutar gibi gelir? Barnum etkisi (psikoloji); Bir canlı ölünce hücreleri de hemen ölür mü? Ksenobotlar ve antrobotlar (bilim, Cem istedi); Soğan doğrarken neden ağlarız? (bilim); Bulutlarda neden yüz görürüz? Pareidolia (psikoloji); Parmaklarımız suda neden buruşur? (bilim); Kendi yaptığımız şeyi neden daha çok severiz? IKEA etkisi (psikoloji); Uykuya dalarken neden düşer gibi sıçrarız? Hipnik sıçrama (bilim); Nane neden serinletir, acı biber neden yakar? (bilim); Dönüş yolu neden gidişten kısa gelir? Dönüş yolu etkisi (psikoloji); Hıçkırık neden tutar? (bilim); Kalabalıkta adını duyunca neden hemen dönersin? Kokteyl partisi etkisi (psikoloji); Soğuk içecek neden başımızı ağrıtır? Beyin donması (bilim); Aynı şarkıyı dinledikçe neden daha çok severiz? Salt maruz kalma etkisi (psikoloji); Güneşe çıkınca neden hapşırırız? Fotik hapşırma refleksi (bilim); Fiyatlar neden 9,99 ile biter? Sol basamak etkisi (psikoloji); Dirseğimizi çarpınca neden elektrik çarpmış gibi olur? Ulnar sinir (bilim); Listenin ortasını neden unuturuz? Seri konum etkisi (psikoloji); Karnımız neden guruldar? Borborigmi (bilim); Fotoğrafını çektiğimiz şeyi neden daha az hatırlarız? Fotoğraf çekme etkisi (psikoloji); Soğukta tüylerimiz neden diken diken olur? (bilim, yumurta stili); İlk duyduğumuz fiyat neden aklımıza takılır? Çapa etkisi (psikoloji, yumurta stili); Yağmurdan sonra toprak neden kokar? (bilim, yumurta stili); Beklerken zaman neden geçmek bilmez? (psikoloji, yumurta stili); Kendi evimizin kokusunu neden almayız? (bilim, yumurta stili); Bedava olunca ihtiyacımız olmayan şeyi neden alırız? Sıfır fiyat etkisi (psikoloji, yumurta stili); Uzun süre oturunca ayağımız neden uyuşur? (bilim, yumurta stili); Yasak olan şeyi neden daha çok isteriz? Tepkisellik (psikoloji, yumurta stili); Deniz kabuğunu kulağımıza tutunca neden deniz sesi duyarız? (bilim, yumurta stili); Yeni tanıştığımız kişinin adını neden hemen unuturuz? Fırıncı paradoksu (psikoloji, yumurta stili); Türkiye'de yapılan araba neden 'Avrupa malı' sayılmayabilir? (gündem, Cem istedi, yumurta stili); GTA 6 neden 60 değil de 30 kare? (gündem, Cem istedi, yumurta stili); Türkiye'de yapılan araba vergisiz giriyorsa neyi kaybediyor? Made in Europe'un etkileri (gündem, Cem istedi, yumurta stili); Ağlayınca burnumuz neden akar? (bilim, yumurta stili); Elimize aldığımız şeyi bırakmak neden zor gelir? Sahiplik etkisi (psikoloji, yumurta stili).
-Sırada (bu sırayla, bir psikoloji bir bilim):
-1. Gök gürültüsü neden şimşekten sonra gelir? (bilim)
-2. Sıcak havada yol neden ıslak gibi görünür? Serap (bilim)
-3. Telefonumuz titremediği halde neden titredi sanırız? Hayalet titreşim (psikoloji)
-4. Kendi yazım hatamızı neden göremeyiz? (psikoloji)
-5. Kendi etrafımızda dönünce başımız neden döner? (bilim)
-6. Pahalı olan neden daha lezzetli gelir? (psikoloji)
-7. Tabağa sürten çatalın sesi neden içimizi gıcıklar? (bilim)
-Liste hiç bitmesin: "Sırada" 4 konunun altına inince aynı dengeyle (bir psikoloji, bir bilim) en az 6 yeni konu ekle. Tarih ve dil konusu ekleme.
-Konu seçme ölçütü (Cem onayladı, 2026-11-13; kalıcı):
-- Herkesin kendi yaşadığı, gündelik bir şey olsun (esnemek, gıdıklanmak, dile dolanan şarkı gibi). Başlık kısa bir "neden" sorusu olsun.
-- Cevabı tek cümleyle anlatılabilsin ve izleyene "demek o yüzden!" dedirtsin. Etki adları (Barnum, IKEA) başlıkta değil, cevabın içinde geçsin.
-- Sağlam kaynağı olsun; tartışmalı ya da tekrarlanamamış bulgu, tıbbi tavsiye ve "Yapıldı" listesindekilerin benzeri olmasın.
+Planlandı (yeni görünümün ilk videosu, Claude 29 Kasım'da üretti): Venedik suyun üstünde nasıl duruyor? (yer, 30 Kasım 12:00). Yeniden üretme.
+30 KASIM 2026 NOTU: o günün 12:00 dilimi DOLUDUR. Venedik TikTok ve Instagram'a Buffer'dan, YouTube'a (Buffer'ın günde 2 sınırı yüzünden)
+yt_upload.py ile doğrudan 12:00'ye planlandı; Buffer'da YouTube 12:00 boş görünse de o dilime video ekleme. 30 Kasım'da yalnızca 19:00 Short'u üretilir.
+Sırada (Cem 29 Kasım 2026'da onayladı; 12:00 dilimine "Yerler" listesinden, 19:00 dilimine "Dertler" listesinden sıradaki konu):
+Yerler ve mühendislik (12:00):
+1. Dubai çölün ortasında neden kum satın alıyor?
+2. Kapadokya'da insanlar neden yerin altına şehir kurdu?
+3. Amsterdam'da evler neden öne eğik?
+4. Burj Khalifa'nın tepesi neden boş?
+Herkesin derdi (19:00):
+1. Sabahları neden daha uzunuz?
+2. Yemekten sonra neden uykumuz gelir?
+3. Saçlar neden beyazlar?
+Eski listeden kalanlar (Gök gürültüsü neden şimşekten sonra gelir?, Serap, Hayalet titreşim, Kendi yazım hatamızı neden göremeyiz?,
+Dönünce başımız neden döner?, Pahalı olan neden daha lezzetli gelir?, Çatal sesi neden gıcıklar?) yalnızca 19:00 listesi biterse ve
+"herkesin derdi" ölçütüne uyuyorsa kullanılır.
+Liste hiç bitmesin: bir liste 2 konunun altına inince o türden en az 4 yeni konu ekle (Cem'in örnekleri: kellik gibi geniş kitleye dokunan
+beden soruları; tuhaf şehirler, yapılar, makineler). Konu seçme ölçütü (Cem, 29 Kasım 2026; 13 Kasım ölçütünün yerine):
+- Çok kişinin merak edeceği, kapağı görünce "bu ne şimdi?" dedirten bir soru. Başlık kısa bir "neden/nasıl" sorusu olsun.
+- Cevabı tek cümleyle anlatılabilsin ve izleyene "demek o yüzden!" dedirtsin. Etki adları başlıkta değil, cevabın içinde geçsin.
+- Görselleştirilebilsin: konuya özel bir dünya ve tercihen içini gösteren bir kesit sahnesi kurulabilsin.
+- Sağlam kaynağı olsun (iki güvenilir kaynak); tartışmalı bulgu, tıbbi tavsiye, siyaset, savaş, ölüm ve felaket anlatısı ve "Yapıldı"
+  listesindekilerin benzeri olmasın. Rakip kanalların konusunu birebir tekrarlama.
