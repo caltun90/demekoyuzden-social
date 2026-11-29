@@ -324,7 +324,7 @@ export function frame(t, ctx) {
   if (t > A('milyondan') - .15 && t < A('Komşu')) {
     const u = backOut(Math.min(1, (t - A('milyondan') + .15) / .45));
     dyn.milyon.visible = true; dyn.milyon.scale.setScalar(Math.max(.05, u) * .45 * fit(cam, 40));
-    dyn.milyon.position.copy(cam.position).add(V(0, -2.35 * fit(cam, 40), -11).applyQuaternion(cam.quaternion));
+    dyn.milyon.position.copy(cam.position).add(V(0, -.5 * fit(cam, 40), -11).applyQuaternion(cam.quaternion));
   }
   if (t > A('mantar') - .1 && t < A('Tıpkı')) {
     const u = backOut(Math.min(1, (t - A('mantar') + .1) / .45)), sad = t > A('Çamurun') + .3;
