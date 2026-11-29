@@ -1,0 +1,5 @@
+// kit/turn.mjs içindeki T3_MATERIALS listesine eklenen malzeme (signal rampasının tonu 188°e çevrildi)
+  teal: {
+    light: ["#61b0bc", "#72bbc6", "#84c8d2", "#48848d", "#52939d", "#57a4b0", "#61b0bc", "#97d3dc", "#72bbc6", "#1c4046", "#3b7078", "#5a969f", "#85b9c2", "#1c4046", "#000000", "#57a4b0", "#97d3dc", "#40757d", "#1c4046"],
+    dark: ["#13282b", "#193337", "#2c565c", "#0f2022", "#14292d", "#1a363a", "#214247", "#3e747c", "#2c565c", "#98d3dd", "#59939c", "#31585e", "#1d373b", "#bde3e9", "#ffffff", "#193337", "#3e747c", "#0a181a", "#98d3dd"],
+  },

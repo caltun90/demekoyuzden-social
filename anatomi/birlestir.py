@@ -28,7 +28,7 @@ def groups(words):                                   # captions.js groupWords il
         else:
             out.append({'text': w['word'], 'start': w['start'], 'end': w['end']}); i += 1
     for k, c in enumerate(out):
-        c['until'] = out[k + 1]['start'] if k + 1 < len(out) else c['end'] + .4
+        c['until'] = out[k + 1]['start'] - .02 if k + 1 < len(out) else c['end'] + .4   # sonraki altyazı .02 erken başlar: üst üste binmesin
     return out
 
 def ass(words, kanca):

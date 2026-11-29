@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Alt,Poppins,90,&H00FFFFFF,&H00FFFFFF,&H001C0C14,&H8C140A06,-1,0,0,0,100,100,0,0,1,9,3,5,60,60,0,1
+Style: Kanca,Poppins,112,&H005AE1FF,&H005AE1FF,&H001C0C14,&H8C140A06,-1,0,0,0,100,100,0,0,1,12,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.40,Kanca,,0,0,0,,{\pos(540,384)\fs112\fad(0,400)\t(0,120,\fscx100\fscy100)\fscx108\fscy108}TERMOS SICAĞI
+Dialogue: 1,0:00:00.00,0:00:02.40,Kanca,,0,0,0,,{\pos(540,509)\fs112\fad(0,400)\t(0,120,\fscx100\fscy100)\fscx108\fscy108}NASIL TUTAR?
+Dialogue: 0,0:00:02.40,0:00:02.69,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ısı üç
+Dialogue: 0,0:00:02.69,0:00:02.95,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}yolla
+Dialogue: 0,0:00:02.95,0:00:03.55,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}kaçar:
+Dialogue: 0,0:00:03.55,0:00:04.26,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}dokunarak,
+Dialogue: 0,0:00:04.26,0:00:04.86,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}havayla
+Dialogue: 0,0:00:04.86,0:00:06.06,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ve ışınımla.
+Dialogue: 0,0:00:06.06,0:00:06.38,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Bardağı
+Dialogue: 0,0:00:06.38,0:00:07.02,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}çevirince
+Dialogue: 0,0:00:07.02,0:00:07.43,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}altından
+Dialogue: 0,0:00:07.43,0:00:07.67,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}tıpa
+Dialogue: 0,0:00:07.67,0:00:08.24,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}çıkıyor.
+Dialogue: 0,0:00:08.24,0:00:08.65,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Isı en
+Dialogue: 0,0:00:08.65,0:00:09.27,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}çok ağızdan
+Dialogue: 0,0:00:09.27,0:00:09.79,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}kaçar,
+Dialogue: 0,0:00:09.79,0:00:10.00,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}tıpa
+Dialogue: 0,0:00:10.00,0:00:10.28,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}bu yolu
+Dialogue: 0,0:00:10.28,0:00:10.86,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}kapatır.
+Dialogue: 0,0:00:10.86,0:00:11.12,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Peki
+Dialogue: 0,0:00:11.12,0:00:12.33,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ya yanlardan?
+Dialogue: 0,0:00:12.33,0:00:12.91,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Parçalarını
+Dialogue: 0,0:00:12.91,0:00:13.32,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ayırınca
+Dialogue: 0,0:00:13.32,0:00:14.30,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}sır görünüyor:
+Dialogue: 0,0:00:14.30,0:00:14.71,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}iç içe
+Dialogue: 0,0:00:14.71,0:00:15.69,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}iki şişe.
+Dialogue: 0,0:00:15.69,0:00:16.09,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}İki şişe
+Dialogue: 0,0:00:16.09,0:00:16.63,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}yalnızca
+Dialogue: 0,0:00:16.63,0:00:17.04,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ağızda
+Dialogue: 0,0:00:17.04,0:00:17.48,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}birleşir,
+Dialogue: 0,0:00:17.48,0:00:18.06,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}aradaki
+Dialogue: 0,0:00:18.06,0:00:18.26,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}hava
+Dialogue: 0,0:00:18.26,0:00:19.33,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}çekilmiştir.
+Dialogue: 0,0:00:19.33,0:00:19.57,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Hava
+Dialogue: 0,0:00:19.57,0:00:20.19,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}olmayınca
+Dialogue: 0,0:00:20.19,0:00:20.47,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ısıyı
+Dialogue: 0,0:00:20.47,0:00:20.91,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}taşıyacak
+Dialogue: 0,0:00:20.91,0:00:21.41,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}neredeyse
+Dialogue: 0,0:00:21.41,0:00:21.71,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}hiçbir
+Dialogue: 0,0:00:21.71,0:00:22.82,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}şey kalmaz.
+Dialogue: 0,0:00:22.82,0:00:23.16,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Parlak
+Dialogue: 0,0:00:23.16,0:00:23.40,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}yüzey
+Dialogue: 0,0:00:23.40,0:00:24.04,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}de ışınımı
+Dialogue: 0,0:00:24.04,0:00:24.30,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ayna
+Dialogue: 0,0:00:24.30,0:00:24.52,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}gibi
+Dialogue: 0,0:00:24.52,0:00:24.70,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}geri
+Dialogue: 0,0:00:24.70,0:00:25.42,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}yansıtır.
+Dialogue: 0,0:00:25.42,0:00:25.64,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Aynı
+Dialogue: 0,0:00:25.64,0:00:26.01,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}hile
+Dialogue: 0,0:00:26.01,0:00:26.35,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}soğuk
+Dialogue: 0,0:00:26.35,0:00:26.63,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ayranı
+Dialogue: 0,0:00:26.63,0:00:27.00,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}da soğuk
+Dialogue: 0,0:00:27.00,0:00:27.74,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}tutar.
+Dialogue: 0,0:00:27.74,0:00:28.04,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}Yani
+Dialogue: 0,0:00:28.04,0:00:28.46,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}termos
+Dialogue: 0,0:00:28.46,0:00:29.10,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ısıtmaz,
+Dialogue: 0,0:00:29.10,0:00:29.55,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}sadece
+Dialogue: 0,0:00:29.55,0:00:29.89,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}ısının
+Dialogue: 0,0:00:29.89,0:00:30.29,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}kaçışını
+Dialogue: 0,0:00:30.29,0:00:31.17,Alt,,0,0,0,,{\pos(540,1536)\fscx106\fscy106\t(0,70,\fscx100\fscy100)}yavaşlatır.
