@@ -732,5 +732,27 @@
       "Royal Institution, James Dewar's vacuum flask (cam şişeler iç içe, boyunda kapalı, arada kısmi vakum; 1892): https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask"
     ],
     "tur": "ic-nasil"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "venedik",
+    "dilim": "12:00",
+    "konu_turu": "yerler ve mühendislik",
+    "konu": "Venedik suyun üstünde nasıl duruyor? (şehir suyun ve altındaki çamurun içine çakılmış milyonlarca ağaç kazığının üstünde durur; Santa Maria della Salute kilisesinin altında bir milyondan fazla kazık var; tahtayı çürüten mantar ve bakteri oksijen ister, çamurun dibinde oksijen neredeyse yok). Yeni görünümün ilk videosu: konuya özel dünya, kesit sahnesi, küçük harfli dev kelime kapak.",
+    "baslik": "Venedik suyun üstünde nasıl duruyor?",
+    "sure_sn": 36,
+    "stil": "yumurta, yeni görünüm",
+    "muzik": "Adult lullaby v1 (Poliko, CC0)",
+    "kaynaklar": [
+      "Britannica, How Was Venice Built on Water? (sık ağaç kazıklar çamur ve kile çakılı; oksijen azlığı mantar üremesini engelleyip çürümeyi yavaşlatmış)",
+      "idealista (2025), How Venice was built: the Italian masterpiece of lagoon engineering (oksijensiz çamurda aerobik bakteri ve mantar üreyemez)",
+      "Ancient Origins, Architecture of the Floating (Or Sinking) City (17. yüzyıl kaynağına göre Salute kilisesi için bir milyondan fazla kazık)"
+    ],
+    "platformlar": {
+      "youtube": "jVithUqE_b0, yt_upload.py ile doğrudan, 2026-11-30 12:00 (Buffer YouTube sınırı)",
+      "tiktok": "Buffer 2026-11-30 12:00",
+      "instagram": "Buffer 2026-11-30 12:00"
+    },
+    "not": "Claude 29 Kasım 2026'da Cem'in sohbetinde üretti ve planladı; YouTube yapay zeka etiketi API ile eklenemedi (403 yetki kapsamı), Studio'dan elle işaretlenmeli."
   }
 ]
