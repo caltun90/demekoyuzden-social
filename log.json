@@ -677,5 +677,23 @@
     "yatay_youtube": "hzDjigsSfyE",
     "stil": "yumurta",
     "cem_istedi": true
+  },
+  {
+    "date": "2026-11-29",
+    "slug": "aglayinca-burun",
+    "konu": "Ağlayınca burnumuz neden akar? (burundan akan şeyin çoğu gözyaşıdır: gözyaşı, göz kapağının burun tarafındaki köşesinde duran minik deliklerden gözyaşı kanalına girip burun boşluğuna iner; bu yol hep çalışır, ağlayınca içinden çok daha fazlası geçer ve burundaki mukusu sulandırır). Yumurta stili.",
+    "baslik": "Ağlayınca burnun neden akar?",
+    "sure_sn": 33,
+    "iskelet": "v1",
+    "efektler": [
+      "kivilcim"
+    ],
+    "muzik": "Japan_Koto_Improv_Amateur_Session_3.wav (RutgerMuller, CC0)",
+    "kaynaklar": [
+      "Popular Science, Why Does Crying Make My Nose Run? (gözyaşı punktumlardan kanalcıklara, gözyaşı kesesine ve nazolakrimal kanalla buruna iner; yeni mukus üretilmez, gözyaşı mukusla karışır): https://www.popsci.com/article/science/why-does-crying-make-my-nose-run/",
+      "Mental Floss, Why Your Nose Runs When You Cry (gözyaşı drenaj yolu): https://www.mentalfloss.com/posts/why-your-nose-runs-when-you-cry",
+      "Well+Good, 3 Sneaky Reasons Your Nose Runs When You Cry (gözyaşı mukusu sulandırır): https://www.wellandgood.com/health/nose-run-when-cry",
+      "KidsHealth (Nemours), Why Do Eyes Water? (gözyaşı kanalları buruna açılır): https://kidshealth.org/en/kids/eyes-water.html"
+    ]
   }
 ]
