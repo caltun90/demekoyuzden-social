@@ -206,8 +206,8 @@ function buildSalon(scene) {
   for (const x of [-1.17, 1.07]) { const arm = new THREE.Mesh(new THREE.BoxGeometry(.26, .72, .92), flat(SD)); arm.position.set(x, .36, -1.34); g.add(arm); }
   for (const [x, c] of [[-.95, '#f0c455'], [.86, '#e2463f']]) { const p = new THREE.Mesh(new THREE.BoxGeometry(.34, .34, .12), flat(c)); p.position.set(x, .66, -1.62); p.rotation.z = x < 0 ? .25 : -.25; g.add(p); }
   // one blanket over both laps
-  const bl = new THREE.Mesh(new THREE.BoxGeometry(1.5, .07, .56), painted(tileTex({ a: '#f0a8c0', b: '#fbf0f4', rep: [8, 3] }))); bl.position.set(-.04, .485, -1.16); g.add(bl);
-  const bf = new THREE.Mesh(new THREE.BoxGeometry(1.5, .36, .05), painted(tileTex({ a: '#f0a8c0', b: '#fbf0f4', rep: [8, 2] }))); bf.position.set(-.04, .33, -.875); g.add(bf);
+  const bl = new THREE.Mesh(new THREE.BoxGeometry(1.5, .07, .56), painted(tileTex({ a: '#d87a9c', b: '#f0d0dc', rep: [8, 3] }))); bl.position.set(-.04, .485, -1.16); g.add(bl);
+  const bf = new THREE.Mesh(new THREE.BoxGeometry(1.5, .36, .05), painted(tileTex({ a: '#d87a9c', b: '#f0d0dc', rep: [8, 2] }))); bf.position.set(-.04, .33, -.875); g.add(bf);
   // a bowl of popcorn on the arm
   const bowl = new THREE.Mesh(new THREE.CylinderGeometry(.15, .1, .12, 20), flat('#e2463f')); bowl.position.set(-1.17, .78, -1.2); g.add(bowl);
   for (let i = 0; i < 7; i++) { const pc = new THREE.Mesh(new THREE.SphereGeometry(.04, 8, 6), flat('#fff6c8')); pc.position.set(-1.17 + Math.cos(i * 2.1) * .08, .86 + (i % 2) * .03, -1.2 + Math.sin(i * 2.1) * .08); g.add(pc); }
@@ -355,7 +355,7 @@ export function frame(t, ctx) {
   let hp = { expr: 'neutral', look: .05, armL: [14, 10], armR: [14, 10], blink: bl(1, A('neden'), A('Bakın,'), A('bir', 2), A('Anneannen'), A('Film', 2), A('Finalde'), A('Çünkü'), A('Yani'), A('Sonra')) };
   const cryPose = { expr: 'worried', brow: 1, mouth: .55 + .45 * sob, bob: -sob * 7, armR: [120, 108], look: .05 };
   if (inHook || L9) hp = { ...hp, ...cryPose };
-  if (L1) hp = t < A('bir', 2) ? { ...hp, expr: 'focused', lid: -.1, brow: .6, look: .05 } : t > A('burnunu') ? { ...hp, expr: 'worried', brow: .8, mouth: .1, bob: -Math.max(0, Math.sin((t - A('burnunu')) * 16)) * 5, look: .05 } : { ...hp, expr: 'worried', brow: .8, look: .05 };
+  if (L1) hp = t < A('bir', 2) ? { ...hp, expr: 'worried', brow: .5, look: .05 } : t > A('burnunu') ? { ...hp, expr: 'worried', brow: .8, mouth: .1, bob: -Math.max(0, Math.sin((t - A('burnunu')) * 16)) * 5, look: .05 } : { ...hp, expr: 'worried', brow: .8, look: .05 };
   if (L2) hp = { ...hp, expr: 'worried', brow: .6, look: .45, armR: t > A('uzatıyor:') ? [150, 60] : [14, 10] };
   if (L3) hp = { ...hp, expr: 'worried', brow: 1, mouth: .3 + .2 * Math.abs(Math.sin(t * 8)), look: .05, bob: -Math.abs(Math.sin(t * 8)) * 3 };
   if (L4) hp = { ...hp, ...cryPose, mouth: .6 + .4 * Math.abs(Math.sin(t * 12)), bob: -Math.abs(Math.sin(t * 12)) * 9, armL: [150, 30], armR: [150, 30] };
@@ -377,7 +377,7 @@ export function frame(t, ctx) {
   let np = { expr: 'worried', look: -.5, brow: .4, armL: [16, 10], armR: [16, 10], blink: bl(2, A('Anneannen'), A('sen!"'), A('Film', 2), A('Finalde'), A('bitiyor!'), A('Çünkü'), A('Yani'), A('Sonra')) };
   if (inHook || L9) np = { ...np, expr: 'worried', brow: .9, armL: [120, 40] };
   if (L1) np = { ...np, expr: 'smile', look: 0, lookY: -.2, brow: 0 };
-  if (L2) np = talk('"Üşütmüşsün', 'sen!"') ? { ...np, expr: 'worried', mouth: flap(env, t), brow: 1, armL: [100, 40], armR: [150, 20 + 12 * Math.sin(t * 14)], bob: Math.sin(t * 10) * 2 } : { ...np, expr: 'worried', brow: .7, armL: [112, 46] };
+  if (L2) np = talk('"Üşütmüşsün', 'sen!"') ? { ...np, expr: 'worried', mouth: flap(env, t), brow: 1, armL: [60, 120], armR: [150, 20 + 12 * Math.sin(t * 14)], bob: Math.sin(t * 10) * 2 } : { ...np, expr: 'worried', brow: .7, armL: [60, 120] };
   if (L3) np = { ...np, expr: 'worried', brow: 1, sweat: t > A('çoğalıyor,') ? 1 : 0, armL: [118, 44], armR: [60, -60], bob: Math.sin(t * 12) * 3, mouth: .2 };
   if (L4) np = t > A('bitiyor!') ? { ...np, expr: 'surprised', brow: 1, mouth: .6, sweat: 1, armL: [150, 24], armR: [150, 24], bob: Math.sin(t * 22) * 3 } : { ...np, expr: 'worried', brow: 1, sweat: 1, mouth: .4, armL: [118 + 14 * Math.sin(t * 18), 44], armR: [118 - 14 * Math.sin(t * 18), 44], bob: Math.sin(t * 18) * 5 };
   if (L5 || L6 || L7) np = { ...np, expr: 'surprised', brow: .9, mouth: .12, look: -.4, sweat: 0 };
@@ -388,7 +388,7 @@ export function frame(t, ctx) {
   dyn.bun.position.copy(N.toWorld(-fxN * .6, 62 + bobN, .015)); dyn.glasses.position.copy(N.toWorld(fxN, 190 + bobN + (np.lookY || 0) * 11, .02));
   const nl = N.hand(-1), nr = N.hand(1);
   if ((inHook || L9) && nl) popCard(dyn.boxF, -1, t, nl.clone().add(V(-.02, .1, .03)), .9, false);
-  if (L2 && nl && t < A('uzatıyor:') + .15 && t > A('mendil') - .1) popCard(dyn.tissue2, A('mendil') - .1, t, nl.clone().add(V(-.04, .04, .03)), 1, false);
+  if (L2 && nl && t < A('uzatıyor:') + .15 && t > A('mendil') - .1) popCard(dyn.tissue2, A('mendil') - .1, t, nl.clone().add(V(-.02, .09, .03)), 1, false);
   if (L3 && nl && t > A('çoğalıyor,') + .1) popCard(dyn.thermo, A('çoğalıyor,') + .1, t, nl.clone().add(V(-.08, .08, .03)), 1);
   if (L4 && t < A('mendil', 2) && nr) popCard(dyn.tea, A('Finalde') + .1, t, nr.clone().add(V(.02, .12, .03)), 1, false);
   if (L4 && t >= A('mendil', 2) && nl) { const empty = t > A('bitiyor!'); popCard(empty ? dyn.boxE : dyn.boxF, empty ? A('bitiyor!') : -1, t, nl.clone().add(V(.1, .16 + (empty ? Math.sin(t * 22) * .02 : 0), .03)), 1, empty); }
