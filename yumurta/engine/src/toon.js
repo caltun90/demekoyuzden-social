@@ -132,6 +132,15 @@ function hat(g, kind, w, h, look, lit) {
     g.strokeStyle = PLUM; cap(); g.stroke();
     g.fillStyle = shade(col, .62); g.beginPath(); g.roundRect(-w * .48, -h * .47, w * .96, h * .11, 12); g.fill(); g.stroke();
     g.strokeStyle = shade(col, 1.35); g.lineWidth = 3; g.setLineDash([9, 9]); g.beginPath(); g.moveTo(-w * .42, -h * .415); g.lineTo(w * .42, -h * .415); g.stroke(); g.setLineDash([]);
+  } else if (kind === 'hasir') {                      // a gondolier's straw boater: flat crown, wide brim, coloured ribbon
+    const col = look.hatColor || '#e8c46a', rib = look.ribbon || '#2b3f8f';
+    const brim = () => { g.beginPath(); g.ellipse(0, -h * .5, w * .6, h * .1, 0, 0, 6.29); };
+    g.fillStyle = shade(col, .82); brim(); g.fill(); g.stroke();
+    const crown = () => { g.beginPath(); g.moveTo(-w * .34, -h * .52); g.lineTo(-w * .32, -h * .8); g.quadraticCurveTo(0, -h * .86, w * .32, -h * .8); g.lineTo(w * .34, -h * .52); g.quadraticCurveTo(0, -h * .46, -w * .34, -h * .52); g.closePath(); };
+    shaded(g, crown, { cx: 0, cy: -h * .66, w: w * .68, h: h * .34 }, shade(col, 1.08), shade(col, .74), { lit, blur: 10, push: .12, lift: .1 });
+    g.strokeStyle = PLUM; crown(); g.stroke();
+    g.fillStyle = rib; g.beginPath(); g.moveTo(-w * .335, -h * .55); g.lineTo(-w * .33, -h * .64); g.quadraticCurveTo(0, -h * .6, w * .33, -h * .64); g.lineTo(w * .335, -h * .55); g.quadraticCurveTo(0, -h * .5, -w * .335, -h * .55); g.closePath(); g.fill(); g.stroke();
+    g.strokeStyle = shade(col, .66); g.lineWidth = 2.4; for (let k = 1; k < 4; k++) { g.beginPath(); g.ellipse(0, -h * .5, w * (.36 + k * .06), h * (.06 + k * .01), 0, Math.PI * .05, Math.PI * .95); g.stroke(); }
   } else if (kind === 'cook') {                        // a toque: puffy top, straight band
     const o = -h * .1;
     const puff = () => { g.beginPath(); g.moveTo(-w * .3, o - h * .5); g.bezierCurveTo(-w * .62, o - h * .62, -w * .46, o - h * 1.12, -w * .12, o - h * .98);
@@ -347,6 +356,7 @@ export class Toon {
     under(g, bodyPath, lit, .8);
     shaded(g, bodyPath, bb, cloth, L.clothDark || shade(cloth, .62), { lit, blur: 18, push: .2, lift: .1 });   // the torso's gradient is strong: 1 -> 0.6
     g.save(); bodyPath(); g.clip();
+    if (L.pattern === 'hstripes') { g.save(); g.fillStyle = L.stripe || '#23336e'; for (let y = bodyTop + 26; y < bodyBot; y += 46) g.fillRect(cx - 170, y, 340, 20); g.restore(); }
     if (L.pattern === 'stripes') { g.strokeStyle = shade(cloth, .6); g.lineWidth = 6; g.globalAlpha = .55; for (let x = cx - 160; x < cx + 160; x += 24) { g.beginPath(); g.moveTo(x, bodyTop); g.lineTo(x, bodyBot); g.stroke(); } g.globalAlpha = 1; }
     if (L.trim) {
       g.fillStyle = L.trim; g.fillRect(cx - 10, bodyTop, 20, bodyBot - bodyTop);
