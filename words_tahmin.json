@@ -1,0 +1,507 @@
+{
+"words": [
+{
+"word": "Venedik",
+"start": 0.04,
+"end": 0.38
+},
+{
+"word": "ters",
+"start": 0.38,
+"end": 0.52
+},
+{
+"word": "dönmüş",
+"start": 0.52,
+"end": 0.76
+},
+{
+"word": "bir",
+"start": 0.76,
+"end": 0.9
+},
+{
+"word": "ormanın",
+"start": 0.9,
+"end": 1.24
+},
+{
+"word": "üstünde",
+"start": 1.24,
+"end": 1.58
+},
+{
+"word": "duruyor.",
+"start": 1.58,
+"end": 1.921
+},
+{
+"word": "Burada",
+"start": 2.129,
+"end": 2.551
+},
+{
+"word": "sağlam",
+"start": 2.551,
+"end": 2.849
+},
+{
+"word": "toprak",
+"start": 2.849,
+"end": 3.147
+},
+{
+"word": "yok,",
+"start": 3.147,
+"end": 3.321
+},
+{
+"word": "sadece",
+"start": 3.513,
+"end": 4.009
+},
+{
+"word": "çamur",
+"start": 4.009,
+"end": 4.36
+},
+{
+"word": "var.",
+"start": 4.36,
+"end": 4.564
+},
+{
+"word": "Taş",
+"start": 4.772,
+"end": 4.974
+},
+{
+"word": "bir",
+"start": 4.974,
+"end": 5.175
+},
+{
+"word": "bina",
+"start": 5.175,
+"end": 5.52
+},
+{
+"word": "çamura",
+"start": 5.52,
+"end": 6.009
+},
+{
+"word": "konsa",
+"start": 6.009,
+"end": 6.354
+},
+{
+"word": "yavaş",
+"start": 6.354,
+"end": 6.699
+},
+{
+"word": "yavaş",
+"start": 6.699,
+"end": 7.045
+},
+{
+"word": "batar.",
+"start": 7.045,
+"end": 7.39
+},
+{
+"word": "Bu",
+"start": 7.598,
+"end": 7.781
+},
+{
+"word": "yüzden",
+"start": 7.781,
+"end": 8.095
+},
+{
+"word": "ustalar",
+"start": 8.095,
+"end": 8.539
+},
+{
+"word": "çamura",
+"start": 8.539,
+"end": 8.984
+},
+{
+"word": "milyonlarca",
+"start": 8.984,
+"end": 9.56
+},
+{
+"word": "ağaç",
+"start": 9.56,
+"end": 9.874
+},
+{
+"word": "kazığı",
+"start": 9.874,
+"end": 10.318
+},
+{
+"word": "çaktı.",
+"start": 10.318,
+"end": 10.632
+},
+{
+"word": "Tek",
+"start": 10.84,
+"end": 11.022
+},
+{
+"word": "bir",
+"start": 11.022,
+"end": 11.204
+},
+{
+"word": "kilisenin",
+"start": 11.204,
+"end": 11.776
+},
+{
+"word": "altında",
+"start": 11.776,
+"end": 12.218
+},
+{
+"word": "bir",
+"start": 12.218,
+"end": 12.4
+},
+{
+"word": "milyondan",
+"start": 12.4,
+"end": 12.842
+},
+{
+"word": "fazla",
+"start": 12.842,
+"end": 13.154
+},
+{
+"word": "kazık",
+"start": 13.154,
+"end": 13.466
+},
+{
+"word": "var.",
+"start": 13.466,
+"end": 13.648
+},
+{
+"word": "Komşu",
+"start": 13.856,
+"end": 14.144
+},
+{
+"word": "güldü:",
+"start": 14.144,
+"end": 14.432
+},
+{
+"word": "\"Tahta",
+"start": 14.912,
+"end": 15.186
+},
+{
+"word": "suda",
+"start": 15.186,
+"end": 15.461
+},
+{
+"word": "çürür,",
+"start": 15.461,
+"end": 15.736
+},
+{
+"word": "hepsi",
+"start": 15.904,
+"end": 16.201
+},
+{
+"word": "çökecek!\"",
+"start": 16.201,
+"end": 16.623
+},
+{
+"word": "Ama",
+"start": 16.831,
+"end": 17.231
+},
+{
+"word": "yüzyıllar",
+"start": 17.231,
+"end": 17.798
+},
+{
+"word": "geçti,",
+"start": 17.798,
+"end": 18.199
+},
+{
+"word": "kazıklar",
+"start": 18.439,
+"end": 18.897
+},
+{
+"word": "hâlâ",
+"start": 18.897,
+"end": 19.22
+},
+{
+"word": "yerinde.",
+"start": 19.22,
+"end": 19.678
+},
+{
+"word": "Tahtayı",
+"start": 19.886,
+"end": 20.35
+},
+{
+"word": "çürüten",
+"start": 20.35,
+"end": 20.815
+},
+{
+"word": "şey",
+"start": 20.815,
+"end": 21.006
+},
+{
+"word": "su",
+"start": 21.006,
+"end": 21.198
+},
+{
+"word": "değil,",
+"start": 21.198,
+"end": 21.526
+},
+{
+"word": "mantar",
+"start": 21.822,
+"end": 22.213
+},
+{
+"word": "ve",
+"start": 22.213,
+"end": 22.441
+},
+{
+"word": "bakteri.",
+"start": 22.441,
+"end": 22.996
+},
+{
+"word": "Onların",
+"start": 23.204,
+"end": 23.583
+},
+{
+"word": "yaşamak",
+"start": 23.583,
+"end": 23.962
+},
+{
+"word": "için",
+"start": 23.962,
+"end": 24.23
+},
+{
+"word": "oksijene",
+"start": 24.23,
+"end": 24.721
+},
+{
+"word": "ihtiyacı",
+"start": 24.721,
+"end": 25.212
+},
+{
+"word": "var.",
+"start": 25.212,
+"end": 25.368
+},
+{
+"word": "Çamurun",
+"start": 25.576,
+"end": 26.042
+},
+{
+"word": "dibinde",
+"start": 26.042,
+"end": 26.508
+},
+{
+"word": "ise",
+"start": 26.508,
+"end": 26.837
+},
+{
+"word": "oksijen",
+"start": 26.837,
+"end": 27.303
+},
+{
+"word": "neredeyse",
+"start": 27.303,
+"end": 27.906
+},
+{
+"word": "hiç",
+"start": 27.906,
+"end": 28.098
+},
+{
+"word": "yok.",
+"start": 28.098,
+"end": 28.29
+},
+{
+"word": "Tıpkı",
+"start": 28.498,
+"end": 28.771
+},
+{
+"word": "vakumlu",
+"start": 28.771,
+"end": 29.157
+},
+{
+"word": "paketteki",
+"start": 29.157,
+"end": 29.658
+},
+{
+"word": "yiyeceğin",
+"start": 29.658,
+"end": 30.158
+},
+{
+"word": "bozulmaması",
+"start": 30.158,
+"end": 30.772
+},
+{
+"word": "gibi.",
+"start": 30.772,
+"end": 31.045
+},
+{
+"word": "Yani",
+"start": 31.253,
+"end": 31.525
+},
+{
+"word": "Venedik",
+"start": 31.525,
+"end": 31.91
+},
+{
+"word": "suyun",
+"start": 31.91,
+"end": 32.182
+},
+{
+"word": "değil,",
+"start": 32.182,
+"end": 32.453
+},
+{
+"word": "gizli",
+"start": 32.717,
+"end": 32.96
+},
+{
+"word": "bir",
+"start": 32.96,
+"end": 33.102
+},
+{
+"word": "ormanın",
+"start": 33.102,
+"end": 33.446
+},
+{
+"word": "üstünde",
+"start": 33.446,
+"end": 33.79
+},
+{
+"word": "duruyor.",
+"start": 33.79,
+"end": 34.134
+}
+],
+"lines": [
+{
+"text": "Venedik ters dönmüş bir ormanın üstünde duruyor.",
+"start": 0.04,
+"end": 1.921
+},
+{
+"text": "Burada sağlam toprak yok, sadece çamur var.",
+"start": 2.129,
+"end": 4.564
+},
+{
+"text": "Taş bir bina çamura konsa yavaş yavaş batar.",
+"start": 4.772,
+"end": 7.39
+},
+{
+"text": "Bu yüzden ustalar çamura milyonlarca ağaç kazığı çaktı.",
+"start": 7.598,
+"end": 10.632
+},
+{
+"text": "Tek bir kilisenin altında bir milyondan fazla kazık var.",
+"start": 10.84,
+"end": 13.648
+},
+{
+"text": "Komşu güldü: \"Tahta suda çürür, hepsi çökecek!\"",
+"start": 13.856,
+"end": 16.623
+},
+{
+"text": "Ama yüzyıllar geçti, kazıklar hâlâ yerinde.",
+"start": 16.831,
+"end": 19.678
+},
+{
+"text": "Tahtayı çürüten şey su değil, mantar ve bakteri.",
+"start": 19.886,
+"end": 22.996
+},
+{
+"text": "Onların yaşamak için oksijene ihtiyacı var.",
+"start": 23.204,
+"end": 25.368
+},
+{
+"text": "Çamurun dibinde ise oksijen neredeyse hiç yok.",
+"start": 25.576,
+"end": 28.29
+},
+{
+"text": "Tıpkı vakumlu paketteki yiyeceğin bozulmaması gibi.",
+"start": 28.498,
+"end": 31.045
+},
+{
+"text": "Yani Venedik suyun değil, gizli bir ormanın üstünde duruyor.",
+"start": 31.253,
+"end": 34.134
+}
+],
+"duration": 34.342
+}

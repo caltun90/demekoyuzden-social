@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 88 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.15 sn, en büyük 0.45 sn
+00 tamam  skor 0.88  ort. fark 0.16 sn  en büyük 0.23 sn | Venedik ters dönmüş bir ormanın üstünde duruyor.
+01 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.16 sn | Burada sağlam toprak yok, sadece çamur var.
+02 tamam  skor 0.92  ort. fark 0.18 sn  en büyük 0.32 sn | Taş bir bina çamura konsa yavaş yavaş batar.
+03 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.29 sn | Bu yüzden ustalar çamura milyonlarca ağaç kazığı çaktı.
+04 tamam  skor 0.91  ort. fark 0.12 sn  en büyük 0.32 sn | Tek bir kilisenin altında bir milyondan fazla kazık var.
+05 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.45 sn | Komşu güldü: "Tahta suda çürür, hepsi çökecek!"
+06 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.34 sn | Ama yüzyıllar geçti, kazıklar hâlâ yerinde.
+07 tamam  skor 0.91  ort. fark 0.17 sn  en büyük 0.42 sn | Tahtayı çürüten şey su değil, mantar ve bakteri.
+08 tamam  skor 0.93  ort. fark 0.17 sn  en büyük 0.32 sn | Onların yaşamak için oksijene ihtiyacı var.
+09 tamam  skor 0.87  ort. fark 0.21 sn  en büyük 0.34 sn | Çamurun dibinde ise oksijen neredeyse hiç yok.
+10 tamam  skor 0.87  ort. fark 0.26 sn  en büyük 0.37 sn | Tıpkı vakumlu paketteki yiyeceğin bozulmaması gibi.
+11 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.18 sn | Yani Venedik suyun değil, gizli bir ormanın üstünde duruyor.
