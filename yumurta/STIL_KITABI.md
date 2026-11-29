@@ -37,10 +37,11 @@ Kamera hareketi 10 kare arayla, 41 yakınlaşma adımında faz korelasyonuyla ö
   - 10 videonun 9'unda var.
   - 5'inde hemen ikinci cümlenin başında, kurulumu açmak için kullanılıyor.
   - 3'ünde ikinci kez, açıklamaya geçerken geliyor.
-  - Türkçe karşılığı olarak **"Bakın,"** kullanılacak.
+  - Türkçede bu dönüş HER VİDEODA AYNI SÖZLE VE AYNI YERDE KULLANILMAZ (Cem, 29 Kasım 2026: "Bakın" her videoda ikinci satırdaydı ve
+    kulağa kalıp gibi geliyordu). Kural `README.md` 1. bölüm 2. adımda: "Bakın" en fazla bir kez, çoğu videoda hiç; dönüş sözü değişir ya da hiç olmaz.
 - **Kurgu:**
   1. Kanca
-  2. "You see" + kurulum
+  2. Kurulum (dönüş sözü isteğe bağlı ve her videoda farklı; "Bakın" kalıbı yok)
   3. Biri ona güler veya karşı çıkar (diyalog, tırnak içinde)
   4. 3–4 basamakta tırmanış
   5. Karanlık an

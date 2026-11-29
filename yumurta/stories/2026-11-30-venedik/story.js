@@ -212,13 +212,13 @@ function cameraPath() {
   const t = W, WIDE = { pos: [.2, .9, 12.0], look: [.2, -.5, 0], fov: 60 };
   const keys = [
     { t: 0, ...WIDE, creep: .22, drift: .02 },
-    { t: t('Bakın,') + .25, dur: .3, move: 'whip', pos: [1.25, 1.5, 3.0], look: [-.3, 1.0, -1.8], fov: 46, creep: .3, drift: .03 },
+    { t: t('Burada') + .25, dur: .3, move: 'whip', pos: [1.25, 1.5, 3.0], look: [-.3, 1.0, -1.8], fov: 46, creep: .3, drift: .03 },
     { t: t('Taş') + .15, dur: .3, move: 'whip', pos: [-5.6, 2.2, 19], look: [-5.6, -.8, 0], fov: 50, creep: .25, drift: .03 },
     { t: t('ustalar') + .1, dur: .8, pos: [-5.4, -1.6, 12.5], look: [-5.4, -3.0, 0], fov: 50, creep: .28, drift: .03 },
     { t: t('Tek') + .15, dur: .3, move: 'whip', pos: [1.2, 2.6, -60], look: [1.5, 14, -150], fov: 40, creep: .3, drift: .02 },
     { t: t('Komşu') + .05, dur: .3, move: 'whip', pos: [-1.5, 1.6, 3.4], look: [.9, 1.2, -3.4], fov: 46, creep: .3, drift: .04 },
     { t: t('Ama') + .15, dur: .3, move: 'whip', ...WIDE, creep: .25 },
-    { t: t('Bakın,', 2) + .25, dur: .3, move: 'whip', pos: [5.6, -3.2, 6.2], look: [5.9, -3.9, 0], fov: 46, creep: .3, drift: .03 },
+    { t: t('Tahtayı') + .25, dur: .3, move: 'whip', pos: [5.6, -3.2, 6.2], look: [5.9, -3.9, 0], fov: 46, creep: .3, drift: .03 },
     { t: t('mantar') - .1, dur: 1.2, pos: [6.0, -3.7, 5.8], look: [6.4, -4.4, 0], fov: 46, creep: .2 },
     { t: t('Çamurun') + .1, dur: 1.0, pos: [5.6, -5.0, 5.6], look: [5.9, -5.9, 0], fov: 46, creep: .3 },
     { t: t('Yani') + .25, dur: .4, move: 'whip', pos: [-.4, 1.6, 16.5], look: [-.4, .4, 0], fov: 52, creep: .2, drift: .04 },
@@ -229,7 +229,7 @@ function cameraPath() {
 }
 
 export async function setup(ctx) {
-  W = wordTimes(ctx.words); dyn.groups = groupWords(ctx.words); dyn.hookEnd = W('Bakın,') - .08;
+  W = wordTimes(ctx.words); dyn.groups = groupWords(ctx.words); dyn.hookEnd = W('Burada') - .08;
   DUR = Math.ceil((ctx.words[ctx.words.length - 1].end + .7) * FPS) / FPS;
   const { scene } = ctx;
   scene.background = new THREE.Color('#bfe0f4');
@@ -273,7 +273,7 @@ export async function setup(ctx) {
   });
   dyn.cam = cameraPath();
   const cue = (t, type, extra = {}) => CUES.push({ t: +t.toFixed(3), type, ...extra });
-  cue(W('Bakın,') + .05, 'whoosh'); cue(W('Taş') - .05, 'whoosh'); cue(W('Tek') - .05, 'whoosh'); cue(W('Komşu') - .1, 'whoosh');
+  cue(W('Burada') + .05, 'whoosh'); cue(W('Taş') - .05, 'whoosh'); cue(W('Tek') - .05, 'whoosh'); cue(W('Komşu') - .1, 'whoosh');
   cue(W('çaktı.') + .03, 'boom'); cue(W('güldü:') - .1, 'laugh', { dur: 2 }); cue(W('Yani'), 'whoosh');
 }
 
@@ -306,7 +306,7 @@ export function frame(t, ctx) {
   const row = Math.sin(t * 2.2);
   const insulted = t > A('güldü:') + .3 && t < A('Ama');
   const proud = t > A('Ama') - .1;
-  cast.gond.draw({ expr: insulted ? 'angry' : proud ? 'smug' : t < A('Bakın,') + .3 ? 'surprised' : 'worried', look: insulted ? .7 : -.35, lookY: t < A('Komşu') ? .55 : 0,
+  cast.gond.draw({ expr: insulted ? 'angry' : proud ? 'smug' : t < A('Burada') + .3 ? 'surprised' : 'worried', look: insulted ? .7 : -.35, lookY: t < A('Komşu') ? .55 : 0,
     blink: bl(3, A('güldü:')), armR: [70 + row * 12, 70], armL: [60 + row * 12, 80], bob: -Math.abs(row) * 3, brow: insulted ? -.4 : 0, lit: -1, shade: '#d8e0f4', rim: { color: '#ffd9a0', a: .35 } });
   // kürek: gondolcunun ellerinden suya
   const hand = V(gx - .3, 1.3 + bob, gz - .1), wet = V(gx - 1.05 - row * .12, -.4, gz - .7 + row * .4);

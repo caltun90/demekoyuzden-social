@@ -1,6 +1,6 @@
 ---
 name: yumurta-stili
-description: Make a 30-65 s vertical story Short in the "egg-head" style (flat white egg-head cartoon cards with a plum outline and lidded eyes in a saturated 3D world with black ink lines, visible light sources with bloom and real cast shadows, gliding camera that never stops, whip zooms with motion blur, one-word captions, voice narration with the "You see / Bakın" pivot) using three.js + Canvas 2D + puppeteer frame capture. No Remotion, no Blender. Use when the user asks for a short "in the egg-head style", "yumurta kafa stiliyle" or "like the İs Odası short".
+description: Make a 30-65 s vertical story Short in the "egg-head" style (flat white egg-head cartoon cards with a plum outline and lidded eyes in a saturated 3D world with black ink lines, visible light sources with bloom and real cast shadows, gliding camera that never stops, whip zooms with motion blur, one-word captions, voice narration with a varied setup pivot, never a fixed "Bakın") using three.js + Canvas 2D + puppeteer frame capture. No Remotion, no Blender. Use when the user asks for a short "in the egg-head style", "yumurta kafa stiliyle" or "like the İs Odası short".
 ---
 
 # Egg-head story Short (three.js + Canvas 2D, frame capture)
@@ -32,7 +32,7 @@ Measured style targets: `STIL_KITABI.md` (summary) and `analiz/` (seven reports,
 2. **Topic and facts.** One surprising true story with a physical or social mechanism, plus an everyday analogy that explains it. Write the facts and sources at the top of `stories/<name>/SCRIPT.md`.
 3. **Script.** 30-65 s. Measured pace is 3.7 words/s in English; 2.4-2.9 words/s in Turkish reads the same. Beats:
    1. Paradox hook at 0.0 s.
-   2. "Bakın," + setup.
+   2. Setup. (Demek O Yüzden: no fixed "Bakın," opener; see README.md step 2. Vary the turn word or drop it.)
    3. Someone laughs or objects (a quoted line).
    4. Escalation in 2-3 steps.
    5. Mechanism through an everyday analogy.

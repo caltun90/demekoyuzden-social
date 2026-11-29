@@ -2,453 +2,443 @@
 "words": [
 {
 "word": "Venedik",
-"start": 0.081,
-"end": 0.404
+"start": 0.04,
+"end": 0.38
 },
 {
 "word": "ters",
-"start": 0.485,
-"end": 0.667
+"start": 0.38,
+"end": 0.52
 },
 {
 "word": "dönmüş",
-"start": 0.728,
-"end": 0.95
+"start": 0.52,
+"end": 0.76
 },
 {
 "word": "bir",
-"start": 0.99,
-"end": 1.051
+"start": 0.76,
+"end": 0.9
 },
 {
 "word": "ormanın",
-"start": 1.132,
-"end": 1.415
+"start": 0.9,
+"end": 1.24
 },
 {
 "word": "üstünde",
-"start": 1.435,
-"end": 1.678
+"start": 1.24,
+"end": 1.58
 },
 {
 "word": "duruyor.",
-"start": 1.698,
-"end": 1.92
+"start": 1.58,
+"end": 1.921
 },
 {
-"word": "Bakın,",
+"word": "Burada",
 "start": 2.129,
-"end": 2.35
-},
-{
-"word": "burada",
-"start": 2.611,
-"end": 2.812
+"end": 2.551
 },
 {
 "word": "sağlam",
-"start": 2.832,
-"end": 3.194
+"start": 2.551,
+"end": 2.849
 },
 {
 "word": "toprak",
-"start": 3.234,
-"end": 3.555
+"start": 2.849,
+"end": 3.147
 },
 {
 "word": "yok,",
-"start": 3.615,
-"end": 3.776
+"start": 3.147,
+"end": 3.321
 },
 {
 "word": "sadece",
-"start": 3.997,
-"end": 4.418
+"start": 3.513,
+"end": 4.009
 },
 {
 "word": "çamur",
-"start": 4.458,
-"end": 4.78
+"start": 4.009,
+"end": 4.36
 },
 {
 "word": "var.",
-"start": 4.8,
-"end": 4.94
+"start": 4.36,
+"end": 4.564
 },
 {
 "word": "Taş",
-"start": 5.531,
-"end": 5.712
+"start": 4.772,
+"end": 4.974
 },
 {
 "word": "bir",
-"start": 5.753,
-"end": 5.833
+"start": 4.974,
+"end": 5.175
 },
 {
 "word": "bina",
-"start": 5.853,
-"end": 6.095
+"start": 5.175,
+"end": 5.52
 },
 {
 "word": "çamura",
-"start": 6.155,
-"end": 6.457
+"start": 5.52,
+"end": 6.009
 },
 {
 "word": "konsa",
-"start": 6.477,
-"end": 6.859
+"start": 6.009,
+"end": 6.354
 },
 {
 "word": "yavaş",
-"start": 7.041,
-"end": 7.302
+"start": 6.354,
+"end": 6.699
 },
 {
 "word": "yavaş",
-"start": 7.322,
-"end": 7.503
+"start": 6.699,
+"end": 7.045
 },
 {
 "word": "batar.",
-"start": 7.544,
-"end": 7.765
+"start": 7.045,
+"end": 7.39
 },
 {
 "word": "Bu",
-"start": 8.336,
-"end": 8.416
+"start": 7.598,
+"end": 7.781
 },
 {
 "word": "yüzden",
-"start": 8.436,
-"end": 8.677
+"start": 7.781,
+"end": 8.095
 },
 {
 "word": "ustalar",
-"start": 8.778,
-"end": 9.099
+"start": 8.095,
+"end": 8.539
 },
 {
 "word": "çamura",
-"start": 9.139,
-"end": 9.461
+"start": 8.539,
+"end": 8.984
 },
 {
 "word": "milyonlarca",
-"start": 9.541,
-"end": 10.225
+"start": 8.984,
+"end": 9.56
 },
 {
 "word": "ağaç",
-"start": 10.305,
-"end": 10.506
+"start": 9.56,
+"end": 9.874
 },
 {
 "word": "kazığı",
-"start": 10.526,
-"end": 10.767
+"start": 9.874,
+"end": 10.318
 },
 {
 "word": "çaktı.",
-"start": 10.787,
-"end": 11.048
+"start": 10.318,
+"end": 10.632
 },
 {
 "word": "Tek",
-"start": 11.618,
-"end": 11.738
+"start": 10.84,
+"end": 11.022
 },
 {
 "word": "bir",
-"start": 11.778,
-"end": 11.838
+"start": 11.022,
+"end": 11.204
 },
 {
 "word": "kilisenin",
-"start": 11.859,
-"end": 12.239
+"start": 11.204,
+"end": 11.776
 },
 {
 "word": "altında",
-"start": 12.28,
-"end": 12.6
+"start": 11.776,
+"end": 12.218
 },
 {
 "word": "bir",
-"start": 12.721,
-"end": 12.861
+"start": 12.218,
+"end": 12.4
 },
 {
 "word": "milyondan",
-"start": 12.881,
-"end": 13.342
+"start": 12.4,
+"end": 12.842
 },
 {
 "word": "fazla",
-"start": 13.382,
-"end": 13.643
+"start": 12.842,
+"end": 13.154
 },
 {
 "word": "kazık",
-"start": 13.663,
-"end": 13.883
+"start": 13.154,
+"end": 13.466
 },
 {
 "word": "var.",
-"start": 13.923,
-"end": 14.044
+"start": 13.466,
+"end": 13.648
 },
 {
 "word": "Komşu",
-"start": 14.312,
-"end": 14.593
+"start": 13.856,
+"end": 14.144
 },
 {
 "word": "güldü:",
-"start": 14.633,
-"end": 14.894
+"start": 14.144,
+"end": 14.432
 },
 {
 "word": "\"Tahta",
-"start": 14.914,
-"end": 15.635
+"start": 14.912,
+"end": 15.186
 },
 {
 "word": "suda",
-"start": 15.675,
-"end": 15.856
+"start": 15.186,
+"end": 15.461
 },
 {
 "word": "çürür,",
-"start": 15.876,
-"end": 16.197
+"start": 15.461,
+"end": 15.736
 },
 {
 "word": "hepsi",
-"start": 16.357,
-"end": 16.618
+"start": 15.904,
+"end": 16.201
 },
 {
 "word": "çökecek!\"",
-"start": 16.638,
-"end": 17.059
+"start": 16.201,
+"end": 16.623
 },
 {
 "word": "Ama",
-"start": 17.648,
-"end": 17.768
+"start": 16.831,
+"end": 17.231
 },
 {
 "word": "yüzyıllar",
-"start": 17.808,
-"end": 18.269
+"start": 17.231,
+"end": 17.798
 },
 {
 "word": "geçti,",
-"start": 18.31,
-"end": 18.65
+"start": 17.798,
+"end": 18.199
 },
 {
 "word": "kazıklar",
-"start": 18.891,
-"end": 19.292
+"start": 18.439,
+"end": 18.897
 },
 {
 "word": "hâlâ",
-"start": 19.412,
-"end": 19.753
+"start": 18.897,
+"end": 19.22
 },
 {
 "word": "yerinde.",
-"start": 19.793,
-"end": 20.074
+"start": 19.22,
+"end": 19.678
 },
 {
-"word": "Bakın,",
-"start": 20.724,
-"end": 20.945
-},
-{
-"word": "tahtayı",
-"start": 21.286,
-"end": 21.607
+"word": "Tahtayı",
+"start": 19.886,
+"end": 20.35
 },
 {
 "word": "çürüten",
-"start": 21.627,
-"end": 21.968
+"start": 20.35,
+"end": 20.815
 },
 {
 "word": "şey",
-"start": 21.988,
-"end": 22.129
+"start": 20.815,
+"end": 21.006
 },
 {
 "word": "su",
-"start": 22.189,
-"end": 22.31
+"start": 21.006,
+"end": 21.198
 },
 {
 "word": "değil,",
-"start": 22.35,
-"end": 22.57
+"start": 21.198,
+"end": 21.526
 },
 {
 "word": "mantar",
-"start": 22.872,
-"end": 23.233
+"start": 21.822,
+"end": 22.213
 },
 {
 "word": "ve",
-"start": 23.253,
-"end": 23.333
+"start": 22.213,
+"end": 22.441
 },
 {
 "word": "bakteri.",
-"start": 23.373,
-"end": 23.715
+"start": 22.441,
+"end": 22.996
 },
 {
 "word": "Onların",
-"start": 24.528,
-"end": 24.791
+"start": 23.204,
+"end": 23.583
 },
 {
 "word": "yaşamak",
-"start": 24.832,
-"end": 25.115
+"start": 23.583,
+"end": 23.962
 },
 {
 "word": "için",
-"start": 25.155,
-"end": 25.317
+"start": 23.962,
+"end": 24.23
 },
 {
 "word": "oksijene",
-"start": 25.398,
-"end": 25.802
+"start": 24.23,
+"end": 24.721
 },
 {
 "word": "ihtiyacı",
-"start": 25.822,
-"end": 26.186
+"start": 24.721,
+"end": 25.212
 },
 {
 "word": "var.",
-"start": 26.206,
-"end": 26.307
+"start": 25.212,
+"end": 25.368
 },
 {
 "word": "Çamurun",
-"start": 26.577,
-"end": 26.899
+"start": 25.576,
+"end": 26.042
 },
 {
 "word": "dibinde",
-"start": 26.939,
-"end": 27.24
+"start": 26.042,
+"end": 26.508
 },
 {
 "word": "ise",
-"start": 27.26,
-"end": 27.441
+"start": 26.508,
+"end": 26.837
 },
 {
 "word": "oksijen",
-"start": 27.622,
-"end": 28.004
+"start": 26.837,
+"end": 27.303
 },
 {
 "word": "neredeyse",
-"start": 28.044,
-"end": 28.506
+"start": 27.303,
+"end": 27.906
 },
 {
 "word": "hiç",
-"start": 28.566,
-"end": 28.767
+"start": 27.906,
+"end": 28.098
 },
 {
 "word": "yok.",
-"start": 28.807,
-"end": 28.988
+"start": 28.098,
+"end": 28.29
 },
 {
 "word": "Tıpkı",
-"start": 29.819,
-"end": 30.08
+"start": 28.498,
+"end": 28.771
 },
 {
 "word": "vakumlu",
-"start": 30.14,
-"end": 30.441
+"start": 28.771,
+"end": 29.157
 },
 {
 "word": "paketteki",
-"start": 30.481,
-"end": 30.882
+"start": 29.157,
+"end": 29.658
 },
 {
 "word": "yiyeceğin",
-"start": 30.922,
-"end": 31.263
+"start": 29.658,
+"end": 30.158
 },
 {
 "word": "bozulmaması",
-"start": 31.324,
-"end": 31.825
+"start": 30.158,
+"end": 30.772
 },
 {
 "word": "gibi.",
-"start": 31.865,
-"end": 31.986
+"start": 30.772,
+"end": 31.045
 },
 {
 "word": "Yani",
-"start": 32.275,
-"end": 32.516
+"start": 31.253,
+"end": 31.525
 },
 {
 "word": "Venedik",
-"start": 32.557,
-"end": 32.899
+"start": 31.525,
+"end": 31.91
 },
 {
 "word": "suyun",
-"start": 32.959,
-"end": 33.221
+"start": 31.91,
+"end": 32.182
 },
 {
 "word": "değil,",
-"start": 33.262,
-"end": 33.503
+"start": 32.182,
+"end": 32.453
 },
 {
 "word": "gizli",
-"start": 33.745,
-"end": 34.047
+"start": 32.717,
+"end": 32.96
 },
 {
 "word": "bir",
-"start": 34.067,
-"end": 34.148
+"start": 32.96,
+"end": 33.102
 },
 {
 "word": "ormanın",
-"start": 34.248,
-"end": 34.591
+"start": 33.102,
+"end": 33.446
 },
 {
 "word": "üstünde",
-"start": 34.611,
-"end": 34.893
+"start": 33.446,
+"end": 33.79
 },
 {
 "word": "duruyor.",
-"start": 34.913,
-"end": 35.175
+"start": 33.79,
+"end": 34.134
 }
 ],
 "lines": [
@@ -458,61 +448,60 @@
 "end": 1.921
 },
 {
-"text": "Bakın, burada sağlam toprak yok, sadece çamur var.",
+"text": "Burada sağlam toprak yok, sadece çamur var.",
 "start": 2.129,
-"end": 5.021
+"end": 4.564
 },
 {
 "text": "Taş bir bina çamura konsa yavaş yavaş batar.",
-"start": 5.229,
-"end": 7.846
+"start": 4.772,
+"end": 7.39
 },
 {
 "text": "Bu yüzden ustalar çamura milyonlarca ağaç kazığı çaktı.",
-"start": 8.054,
-"end": 11.089
+"start": 7.598,
+"end": 10.632
 },
 {
 "text": "Tek bir kilisenin altında bir milyondan fazla kazık var.",
-"start": 11.297,
-"end": 14.104
+"start": 10.84,
+"end": 13.648
 },
 {
 "text": "Komşu güldü: \"Tahta suda çürür, hepsi çökecek!\"",
-"start": 14.312,
-"end": 17.079
+"start": 13.856,
+"end": 16.623
 },
 {
 "text": "Ama yüzyıllar geçti, kazıklar hâlâ yerinde.",
-"start": 17.287,
-"end": 20.134
+"start": 16.831,
+"end": 19.678
 },
 {
-"text": "Bakın, tahtayı çürüten şey su değil, mantar ve bakteri.",
-"start": 20.342,
-"end": 23.996
+"text": "Tahtayı çürüten şey su değil, mantar ve bakteri.",
+"start": 19.886,
+"end": 22.996
 },
 {
 "text": "Onların yaşamak için oksijene ihtiyacı var.",
-"start": 24.204,
-"end": 26.369
+"start": 23.204,
+"end": 25.368
 },
 {
 "text": "Çamurun dibinde ise oksijen neredeyse hiç yok.",
-"start": 26.577,
-"end": 29.29
+"start": 25.576,
+"end": 28.29
 },
 {
 "text": "Tıpkı vakumlu paketteki yiyeceğin bozulmaması gibi.",
-"start": 29.498,
-"end": 32.046
+"start": 28.498,
+"end": 31.045
 },
 {
 "text": "Yani Venedik suyun değil, gizli bir ormanın üstünde duruyor.",
-"start": 32.254,
-"end": 35.135
+"start": 31.253,
+"end": 34.134
 }
 ],
-"duration": 35.343,
-"hizalama": "whisperx-tr"
+"duration": 34.342
 }

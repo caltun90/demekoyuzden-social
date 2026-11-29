@@ -33,6 +33,8 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
   - Kapak karesi "bu ne şimdi?" dedirtir: dev kelime + konunun en tuhaf görüntüsü. Kaynak, sayı gibi kartlar ekran
     yüksekliğinin yüzde 45-65'inde, altyazının (yüzde 70) üstünde durur.
   - Rakip kanalların konu ve kapaklarını birebir kopyalama, kendi açımızla anlat.
+  - "BAKIN" KURALI (Cem, 29 Kasım 2026): "Bakın" her videoda ikinci satırda geçiyordu. Artık en fazla bir kez, çoğu videoda hiç;
+    dönüş sözü her videoda değişir ya da hiç olmaz. Ayrıntı `yumurta/README.md` 1. bölüm 2. adım. Uzun videolar ve İçi Nasıl? için de geçerli.
   - Yer konularında görev talimatındaki senaryo iskeleti aynen geçerli: "sen" oraya giden ziyaretçidir ("Venedik'te bir
     gondoldasın..."), komik yan karakter oranın yerlisidir (gondolcu, komşu, işçi).
 - KAPAK GÜVENLİ ALANI (Cem, 24 Kasım 2026: "Kapak fotoğrafı tam görünmüyor. Bundan sonrakileri sığacak şekilde ayarla").

@@ -16,7 +16,7 @@ saniye kancası) burada da geçerlidir. Cem'e yazılan her şey Türkçe, kısa 
 ## 2. Senaryo ve ses (yumurta düzeni)
 - Klasör: `yumurta/stories/<YYYY-MM-DD>-ic-<slug>/`. `voice/script.txt`: 7-11 satır, her satır tek cümle, toplam 30-45 sn.
 - Yapı filmin vuruşlarıyla aynı sırada: kanca (en fazla 8 kelime, 2 sn dolmadan biter, ör. "Termos sıcağı nasıl tutar?")
-  → eşya döner, "Bakın," ile kurulum → 1-2 ayrıntıya yakınlaşma (her biri bir cümle) → özellik çalışır → parçalarına
+  → eşya döner, kurulum (her seferinde "Bakın," ile değil; `yumurta/README.md` 1. bölüm 2. adımdaki "Bakın" kuralı) → 1-2 ayrıntıya yakınlaşma (her biri bir cümle) → özellik çalışır → parçalarına
   ayrılır ve asıl sırrı veren iç parça anlatılır → yeniden birleşir, tek cümlelik son vuruş.
 - Ses: `python3 yumurta/tools/ses.py tts|check|build` (Achird, `yumurta/README.md` adım 3), sonra WhisperX
   (`yumurta/README.md` adım 3b). Film süresi = `words.json` süresi + 0,8 sn.
