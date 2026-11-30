@@ -1,0 +1,672 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.04,
+"end": 0.176
+},
+{
+"word": "sabah,",
+"start": 0.176,
+"end": 0.408
+},
+{
+"word": "dün",
+"start": 0.552,
+"end": 0.698
+},
+{
+"word": "akşamkinden",
+"start": 0.698,
+"end": 1.156
+},
+{
+"word": "daha",
+"start": 1.156,
+"end": 1.405
+},
+{
+"word": "uzunsun.",
+"start": 1.405,
+"end": 1.759
+},
+{
+"word": "Sabah",
+"start": 1.967,
+"end": 2.208
+},
+{
+"word": "kapı",
+"start": 2.208,
+"end": 2.449
+},
+{
+"word": "pervazında",
+"start": 2.449,
+"end": 2.891
+},
+{
+"word": "baban",
+"start": 2.891,
+"end": 3.132
+},
+{
+"word": "boyunu",
+"start": 3.132,
+"end": 3.474
+},
+{
+"word": "ölçüyor:",
+"start": 3.474,
+"end": 3.815
+},
+{
+"word": "\"Bir",
+"start": 4.287,
+"end": 4.461
+},
+{
+"word": "yetmiş",
+"start": 4.461,
+"end": 4.759
+},
+{
+"word": "altı!\"",
+"start": 4.759,
+"end": 5.057
+},
+{
+"word": "Öğlen",
+"start": 5.265,
+"end": 5.511
+},
+{
+"word": "bir",
+"start": 5.511,
+"end": 5.654
+},
+{
+"word": "daha",
+"start": 5.654,
+"end": 5.9
+},
+{
+"word": "ölçüyor:",
+"start": 5.9,
+"end": 6.249
+},
+{
+"word": "çizgi",
+"start": 6.617,
+"end": 6.874
+},
+{
+"word": "bir",
+"start": 6.874,
+"end": 7.024
+},
+{
+"word": "santim",
+"start": 7.024,
+"end": 7.282
+},
+{
+"word": "aşağıda.",
+"start": 7.282,
+"end": 7.754
+},
+{
+"word": "Baban",
+"start": 7.962,
+"end": 8.212
+},
+{
+"word": "cetveli",
+"start": 8.212,
+"end": 8.567
+},
+{
+"word": "suçluyor:",
+"start": 8.567,
+"end": 8.922
+},
+{
+"word": "\"Bu",
+"start": 9.29,
+"end": 9.506
+},
+{
+"word": "bozuk!\"",
+"start": 9.506,
+"end": 9.876
+},
+{
+"word": "Akşam",
+"start": 10.084,
+"end": 10.372
+},
+{
+"word": "yine",
+"start": 10.372,
+"end": 10.66
+},
+{
+"word": "ölçüyor:",
+"start": 10.66,
+"end": 11.068
+},
+{
+"word": "çizgi",
+"start": 11.34,
+"end": 11.588
+},
+{
+"word": "neredeyse",
+"start": 11.588,
+"end": 12.042
+},
+{
+"word": "iki",
+"start": 12.042,
+"end": 12.29
+},
+{
+"word": "santim",
+"start": 12.29,
+"end": 12.538
+},
+{
+"word": "aşağıda.",
+"start": 12.538,
+"end": 12.993
+},
+{
+"word": "Baban",
+"start": 13.201,
+"end": 13.457
+},
+{
+"word": "telaşlanıyor:",
+"start": 13.457,
+"end": 14.033
+},
+{
+"word": "\"Evladım,",
+"start": 14.449,
+"end": 15.009
+},
+{
+"word": "sen",
+"start": 15.097,
+"end": 15.215
+},
+{
+"word": "eriyorsun!\"",
+"start": 15.215,
+"end": 15.588
+},
+{
+"word": "Ertesi",
+"start": 15.796,
+"end": 16.174
+},
+{
+"word": "sabah",
+"start": 16.174,
+"end": 16.442
+},
+{
+"word": "son",
+"start": 16.442,
+"end": 16.597
+},
+{
+"word": "kez",
+"start": 16.597,
+"end": 16.753
+},
+{
+"word": "ölçüyor:",
+"start": 16.753,
+"end": 17.132
+},
+{
+"word": "çizgi",
+"start": 17.612,
+"end": 17.933
+},
+{
+"word": "yine",
+"start": 17.933,
+"end": 18.253
+},
+{
+"word": "en",
+"start": 18.253,
+"end": 18.44
+},
+{
+"word": "tepede!",
+"start": 18.44,
+"end": 18.895
+},
+{
+"word": "Çünkü",
+"start": 19.103,
+"end": 19.128
+},
+{
+"word": "omurganda,",
+"start": 19.128,
+"end": 19.175
+},
+{
+"word": "kemiklerin",
+"start": 19.391,
+"end": 19.773
+},
+{
+"word": "arasında",
+"start": 19.773,
+"end": 20.156
+},
+{
+"word": "su",
+"start": 20.156,
+"end": 20.278
+},
+{
+"word": "dolu,",
+"start": 20.278,
+"end": 20.487
+},
+{
+"word": "jöle",
+"start": 20.583,
+"end": 21.137
+},
+{
+"word": "gibi",
+"start": 21.137,
+"end": 21.691
+},
+{
+"word": "yastıklar",
+"start": 21.691,
+"end": 22.476
+},
+{
+"word": "var.",
+"start": 22.476,
+"end": 22.8
+},
+{
+"word": "Gün",
+"start": 23.008,
+"end": 23.17
+},
+{
+"word": "boyu",
+"start": 23.17,
+"end": 23.449
+},
+{
+"word": "ayaktayken",
+"start": 23.449,
+"end": 23.959
+},
+{
+"word": "vücudunun",
+"start": 23.959,
+"end": 24.47
+},
+{
+"word": "ağırlığı",
+"start": 24.47,
+"end": 24.981
+},
+{
+"word": "bu",
+"start": 24.981,
+"end": 25.143
+},
+{
+"word": "yastıkların",
+"start": 25.143,
+"end": 25.654
+},
+{
+"word": "suyunu",
+"start": 25.654,
+"end": 26.049
+},
+{
+"word": "sıkıp",
+"start": 26.049,
+"end": 26.327
+},
+{
+"word": "çıkarıyor.",
+"start": 26.327,
+"end": 26.838
+},
+{
+"word": "Tıpkı",
+"start": 27.046,
+"end": 27.297
+},
+{
+"word": "ıslak",
+"start": 27.297,
+"end": 27.548
+},
+{
+"word": "bir",
+"start": 27.548,
+"end": 27.694
+},
+{
+"word": "süngere",
+"start": 27.694,
+"end": 28.05
+},
+{
+"word": "bastırmak",
+"start": 28.05,
+"end": 28.405
+},
+{
+"word": "gibi.",
+"start": 28.405,
+"end": 28.656
+},
+{
+"word": "Gece",
+"start": 28.864,
+"end": 29.204
+},
+{
+"word": "uzanınca",
+"start": 29.204,
+"end": 29.826
+},
+{
+"word": "yük",
+"start": 29.826,
+"end": 30.024
+},
+{
+"word": "kalkıyor,",
+"start": 30.024,
+"end": 30.504
+},
+{
+"word": "yastıklar",
+"start": 30.696,
+"end": 31.055
+},
+{
+"word": "suyu",
+"start": 31.055,
+"end": 31.308
+},
+{
+"word": "geri",
+"start": 31.308,
+"end": 31.561
+},
+{
+"word": "emip",
+"start": 31.561,
+"end": 31.814
+},
+{
+"word": "şişiyor.",
+"start": 31.814,
+"end": 32.173
+},
+{
+"word": "Bir",
+"start": 32.381,
+"end": 32.542
+},
+{
+"word": "araştırmada",
+"start": 32.542,
+"end": 33.166
+},
+{
+"word": "sabahla",
+"start": 33.166,
+"end": 33.558
+},
+{
+"word": "akşam",
+"start": 33.558,
+"end": 33.835
+},
+{
+"word": "arasındaki",
+"start": 33.835,
+"end": 34.459
+},
+{
+"word": "fark",
+"start": 34.459,
+"end": 34.62
+},
+{
+"word": "ortalama",
+"start": 34.62,
+"end": 35.128
+},
+{
+"word": "iki",
+"start": 35.128,
+"end": 35.405
+},
+{
+"word": "santime",
+"start": 35.405,
+"end": 35.798
+},
+{
+"word": "yakın",
+"start": 35.798,
+"end": 36.075
+},
+{
+"word": "çıktı.",
+"start": 36.075,
+"end": 36.352
+},
+{
+"word": "Yükün",
+"start": 36.56,
+"end": 36.849
+},
+{
+"word": "hiç",
+"start": 36.849,
+"end": 37.017
+},
+{
+"word": "olmadığı",
+"start": 37.017,
+"end": 37.547
+},
+{
+"word": "uzayda",
+"start": 37.547,
+"end": 37.957
+},
+{
+"word": "astronotların",
+"start": 37.957,
+"end": 38.607
+},
+{
+"word": "boyu",
+"start": 38.607,
+"end": 38.896
+},
+{
+"word": "yüzde",
+"start": 38.896,
+"end": 39.185
+},
+{
+"word": "üçe",
+"start": 39.185,
+"end": 39.474
+},
+{
+"word": "kadar",
+"start": 39.474,
+"end": 39.763
+},
+{
+"word": "uzuyor.",
+"start": 39.763,
+"end": 40.172
+},
+{
+"word": "Yani",
+"start": 40.38,
+"end": 40.6
+},
+{
+"word": "erimiyorsun:",
+"start": 40.6,
+"end": 41.092
+},
+{
+"word": "her",
+"start": 41.436,
+"end": 41.588
+},
+{
+"word": "gece",
+"start": 41.588,
+"end": 41.847
+},
+{
+"word": "yeniden",
+"start": 41.847,
+"end": 42.213
+},
+{
+"word": "doluyorsun.",
+"start": 42.213,
+"end": 42.688
+},
+{
+"word": "Ve",
+"start": 42.896,
+"end": 43.106
+},
+{
+"word": "sabah,",
+"start": 43.106,
+"end": 43.464
+},
+{
+"word": "yine",
+"start": 43.784,
+"end": 44.047
+},
+{
+"word": "akşamkinden",
+"start": 44.047,
+"end": 44.529
+},
+{
+"word": "uzun",
+"start": 44.529,
+"end": 44.792
+},
+{
+"word": "uyanıyorsun.",
+"start": 44.792,
+"end": 45.383
+}
+],
+"lines": [
+{
+"text": "Bu sabah, dün akşamkinden daha uzunsun.",
+"start": 0.04,
+"end": 1.759
+},
+{
+"text": "Sabah kapı pervazında baban boyunu ölçüyor: \"Bir yetmiş altı!\"",
+"start": 1.967,
+"end": 5.057
+},
+{
+"text": "Öğlen bir daha ölçüyor: çizgi bir santim aşağıda.",
+"start": 5.265,
+"end": 7.754
+},
+{
+"text": "Baban cetveli suçluyor: \"Bu bozuk!\"",
+"start": 7.962,
+"end": 9.876
+},
+{
+"text": "Akşam yine ölçüyor: çizgi neredeyse iki santim aşağıda.",
+"start": 10.084,
+"end": 12.993
+},
+{
+"text": "Baban telaşlanıyor: \"Evladım, sen eriyorsun!\"",
+"start": 13.201,
+"end": 15.588
+},
+{
+"text": "Ertesi sabah son kez ölçüyor: çizgi yine en tepede!",
+"start": 15.796,
+"end": 18.895
+},
+{
+"text": "Çünkü omurganda, kemiklerin arasında su dolu, jöle gibi yastıklar var.",
+"start": 19.103,
+"end": 22.8
+},
+{
+"text": "Gün boyu ayaktayken vücudunun ağırlığı bu yastıkların suyunu sıkıp çıkarıyor.",
+"start": 23.008,
+"end": 26.838
+},
+{
+"text": "Tıpkı ıslak bir süngere bastırmak gibi.",
+"start": 27.046,
+"end": 28.656
+},
+{
+"text": "Gece uzanınca yük kalkıyor, yastıklar suyu geri emip şişiyor.",
+"start": 28.864,
+"end": 32.173
+},
+{
+"text": "Bir araştırmada sabahla akşam arasındaki fark ortalama iki santime yakın çıktı.",
+"start": 32.381,
+"end": 36.352
+},
+{
+"text": "Yükün hiç olmadığı uzayda astronotların boyu yüzde üçe kadar uzuyor.",
+"start": 36.56,
+"end": 40.172
+},
+{
+"text": "Yani erimiyorsun: her gece yeniden doluyorsun.",
+"start": 40.38,
+"end": 42.688
+},
+{
+"text": "Ve sabah, yine akşamkinden uzun uyanıyorsun.",
+"start": 42.896,
+"end": 45.383
+}
+],
+"duration": 45.591
+}

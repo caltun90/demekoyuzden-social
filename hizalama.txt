@@ -1,0 +1,16 @@
+WhisperX hizalama (tr, ses: voice.ogg): 118 kelime, 15/15 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 1.21 sn
+00 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.08 sn | Bu sabah, dün akşamkinden daha uzunsun.
+01 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.12 sn | Sabah kapı pervazında baban boyunu ölçüyor: "Bir yetmiş altı!"
+02 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.13 sn | Öğlen bir daha ölçüyor: çizgi bir santim aşağıda.
+03 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.30 sn | Baban cetveli suçluyor: "Bu bozuk!"
+04 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.15 sn | Akşam yine ölçüyor: çizgi neredeyse iki santim aşağıda.
+05 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.25 sn | Baban telaşlanıyor: "Evladım, sen eriyorsun!"
+06 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.17 sn | Ertesi sabah son kez ölçüyor: çizgi yine en tepede!
+07 tamam  skor 0.88  ort. fark 0.77 sn  en büyük 1.21 sn | Çünkü omurganda, kemiklerin arasında su dolu, jöle gibi yastıklar var.
+08 tamam  skor 0.94  ort. fark 0.25 sn  en büyük 0.40 sn | Gün boyu ayaktayken vücudunun ağırlığı bu yastıkların suyunu sıkıp çıkarıyor.
+09 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.16 sn | Tıpkı ıslak bir süngere bastırmak gibi.
+10 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.30 sn | Gece uzanınca yük kalkıyor, yastıklar suyu geri emip şişiyor.
+11 tamam  skor 0.92  ort. fark 0.24 sn  en büyük 0.37 sn | Bir araştırmada sabahla akşam arasındaki fark ortalama iki santime yakın çıktı.
+12 tamam  skor 0.90  ort. fark 0.27 sn  en büyük 0.39 sn | Yükün hiç olmadığı uzayda astronotların boyu yüzde üçe kadar uzuyor.
+13 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.12 sn | Yani erimiyorsun: her gece yeniden doluyorsun.
+14 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.25 sn | Ve sabah, yine akşamkinden uzun uyanıyorsun.
