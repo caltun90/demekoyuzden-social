@@ -1,758 +1,785 @@
 [
-  {
-    "date": "2026-11-12",
-    "slug": "zeigarnik-etkisi",
-    "konu": "Zeigarnik etkisi: yarım kalan iş neden akıldan çıkmaz?",
-    "baslik": "Yarım kalan iş neden aklından çıkmıyor?",
-    "kaynaklar": [
-      "Ghibellini & Meier (2025), Humanities and Social Sciences Communications 12, meta-analiz: https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html",
-      "Masicampo & Baumeister (2011), Journal of Personality and Social Psychology: https://pubmed.ncbi.nlm.nih.gov/21688924/",
-      "Zeigarnik (1927), Psychologische Forschung"
-    ],
-    "yatay_youtube": "YAjvyLTeMRQ"
+ {
+  "date": "2026-11-12",
+  "slug": "zeigarnik-etkisi",
+  "konu": "Zeigarnik etkisi: yarım kalan iş neden akıldan çıkmaz?",
+  "baslik": "Yarım kalan iş neden aklından çıkmıyor?",
+  "kaynaklar": [
+   "Ghibellini & Meier (2025), Humanities and Social Sciences Communications 12, meta-analiz: https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html",
+   "Masicampo & Baumeister (2011), Journal of Personality and Social Psychology: https://pubmed.ncbi.nlm.nih.gov/21688924/",
+   "Zeigarnik (1927), Psychologische Forschung"
+  ],
+  "yatay_youtube": "YAjvyLTeMRQ"
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "gokyuzu-neden-mavi",
+  "konu": "Gökyüzü neden mavi, gün batımı neden kırmızı?",
+  "baslik": "Gökyüzü neden mavi, gün batımı neden kırmızı?",
+  "kaynaklar": [],
+  "yatay_youtube": "p98w8NWhfVE"
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "sahne-isigi-etkisi",
+  "konu": "Sahne ışığı etkisi: neden herkes bize bakıyor sanırız?",
+  "baslik": "Herkes sana bakıyor gibi mi geliyor? Sahne ışığı etkisi",
+  "kaynaklar": [
+   "Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment, Journal of Personality and Social Psychology 78(2), 211-222, doi:10.1037/0022-3514.78.2.211: https://www.kellogg.northwestern.edu/academics-research/research/detail/2000/the-spotlight-effect-in-social-judgment-an-egocentric-bias/",
+   "Colby College CogBlog, The Spotlight Effect (deney özeti): https://web.colby.edu/cogblog/2019/11/26/face-it-you-are-not-that-important-the-spotlight-effect/",
+   "Gilovich, Kruger & Medvec (2002), The spotlight effect revisited, Journal of Experimental Social Psychology 38(1), 93-99"
+  ],
+  "yatay_youtube": "EsNAcSc1BqQ"
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "esnemek-neden-bulasici",
+  "konu": "Esnemek neden bulaşıcı?",
+  "baslik": "Esnemek neden bulaşıcı? Bilim hâlâ tam emin değil",
+  "kaynaklar": [
+   "Provine (1986), Yawning as a stereotyped action pattern and releasing stimulus, Ethology 72(2), 109-122 (5 dakikalık esneme videosu, izleyenlerin %55'i esnedi)",
+   "Norscia & Palagi (2011), Yawn contagion and empathy in Homo sapiens, PLoS ONE 6(12): https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580",
+   "Bartholomew & Cirulli (2014), Individual variation in contagious yawning susceptibility, PLoS ONE 9(3): https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725",
+   "Massen & Gallup (2017), Why contagious yawning does not (yet) equate to empathy, Neuroscience & Biobehavioral Reviews 80",
+   "Brown ve ark. (2017), A neural basis for contagious yawning, Current Biology 27: https://eprints.nottingham.ac.uk/44492",
+   "Anderson & Meno (2003) ve Helt ve ark. (2010): küçük çocuklarda bulaşıcı esneme 4-5 yaşından önce pek görülmüyor"
+  ],
+  "yatay_youtube": "K18psd5S_Po"
+ },
+ {
+  "date": "2026-11-12",
+  "slug": "dilimin-ucunda-hissi",
+  "konu": "Dilimin ucunda hissi: bildiğin kelime neden bir türlü gelmez?",
+  "baslik": "Adı neden dilinin ucunda kalıp bir türlü gelmiyor?",
+  "kaynaklar": [
+   "Brown & McNeill (1966), The \"tip of the tongue\" phenomenon, Journal of Verbal Learning and Verbal Behavior 5(4), 325-337 (az bilinen kelimelerin tanımı; ilk harf ve hece sayısı sık sık doğru tahmin edildi)",
+   "Brown, A. S. (1991), A review of the tip-of-the-tongue experience, Psychological Bulletin 109(2), 204-223 (neredeyse evrensel, haftada yaklaşık bir, yaşla artıyor, özel isimlerde sık, yaklaşık yarısı kısa sürede çözülüyor): https://pubmed.ncbi.nlm.nih.gov/2034750/",
+   "Burke, MacKay, Worthley & Wade (1991), On the tip of the tongue: What causes word finding failures in young and older adults?, Journal of Memory and Language 30(5), 542-579 (anlam ile ses arasındaki bağlantı zayıflıyor; az ve uzun süredir kullanılmayan kelimeler, özel isimler)",
+   "Schwartz & Metcalfe (2011), Tip-of-the-tongue (TOT) states: retrieval, behavior, and experience, Memory & Cognition 39: https://www.columbia.edu/cu/psychology/metcalfe/PDFs/Schwartz_Metcalfe_inPress.pdf"
+  ],
+  "yatay_youtube": "0RaW4-7NBuQ"
+ },
+ {
+  "date": "2026-11-13",
+  "slug": "klavye-neden-karisik",
+  "konu": "Klavyede harfler neden alfabetik sırada değil?",
+  "baslik": "Klavyede harfler neden alfabe sırasında değil?",
+  "kaynaklar": [
+   "Yasuoka & Yasuoka, On the Prehistory of QWERTY, ZINBUN No. 42, 161-174, Kyoto Üniversitesi (ilk kullanıcılar telgrafçılardı; dizilim onların geri bildirimiyle şekillendi): https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/139379/1/42_161.pdf",
+   "Smithsonian Magazine, Fact or Fiction? The Legend of the QWERTY Keyboard (takılan harf kolları anlatısı, Kyoto araştırması, Remington ile yayılma): https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/",
+   "BBC Science Focus, How did QWERTY end up on our keyboards? (ilk patentte alfabetik dizilim; orta sıradaki DFGHJKL eski sıranın izi): https://www.sciencefocus.com/science/how-did-qwerty-end-up-on-our-keyboards",
+   "History of Information, The Sholes & Glidden Type Writer (1868 patenti, Remington sözleşmesi 1873, piyasaya çıkış 1874): https://www.historyofinformation.com/detail.php?id=2134"
+  ],
+  "yatay_youtube": "bJDpAu1jgLI"
+ },
+ {
+  "date": "2026-11-13",
+  "slug": "kelime-neden-tuhaflasir",
+  "konu": "Anlamsal doygunluk: bir kelimeyi çok tekrarlayınca neden anlamsızlaşır?",
+  "baslik": "Bir kelimeyi tekrarlayınca neden anlamsızlaşıyor?",
+  "kaynaklar": [
+   "Severance & Washburn (1907), The loss of associative power in words after long fixation, American Journal of Psychology 18(2), 182-186 (uzun süre bakılan basılı kelime tuhaf ve yabancı görünüyor)",
+   "Lambert & Jakobovits (1960), Verbal satiation and changes in the intensity of meaning, Journal of Experimental Psychology 60, 376-383, doi:10.1037/h0045624",
+   "Jakobovits (1962), doktora tezi, McGill Üniversitesi (\"semantic satiation\" terimi)",
+   "Tian & Huber (2010), Testing an associative account of semantic satiation, Cognitive Psychology 60(4), 267-290 (yorulan şey kelimenin biçimi ile anlamı arasındaki bağ): https://pmc.ncbi.nlm.nih.gov/articles/PMC2882703"
+  ],
+  "yatay_youtube": "kH-i85VPaPA"
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "arabada-mide-bulantisi",
+  "konu": "Araç tutması: arabada telefona bakınca neden midemiz bulanır?",
+  "baslik": "Arabada telefona bakınca miden neden bulanıyor?",
+  "kaynaklar": [
+   "Reason & Brand (1975), Motion Sickness, Academic Press (duyusal çatışma kuramı: iç kulak hareketi bildirir, sabit bir şeye bakan göz bildirmez)",
+   "Rolnick & Lubow (1991), Why is the driver rarely motion sick? The role of controllability in motion sickness, Ergonomics 34(7), 867-879 (22 çift aynı dönüşe maruz kaldı; dönüşü yönetenlerde belirti daha azdı): https://pubmed.ncbi.nlm.nih.gov/1915252/",
+   "Treisman (1977), Motion sickness: an evolutionary hypothesis, Science 197, 493-495 (bulantı için zehirlenme varsayımı; videoda \"bir açıklamaya göre\" diye geçiyor)",
+   "CDC, Motion Sickness (gözün gördüğü hareket iç kulağın hissettiğinden farklı olunca ortaya çıkar)",
+   "Cleveland Clinic, Motion Sickness (kitabı ve telefonu bırakıp uzağa, ufka bakmak)"
+  ],
+  "yayin": "2026-11-14T12:00:00+03:00",
+  "yatay_youtube": "YtCWuaD5rnU"
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "laf-neden-akildan-ucar",
+  "konu": "Çalışma belleği: söyleyeceğin şey araya başka konu girince neden aklından uçar?",
+  "baslik": "Söyleyeceğin şey neden tam o anda aklından uçuyor?",
+  "kaynaklar": [
+   "Peterson & Peterson (1959), Short-term retention of individual verbal items, Journal of Experimental Psychology 58(3), 193-198 (üç harf; geriye sayarak tekrar engellendi; 18 saniye sonra doğru hatırlama %10'un altında): https://www.simplypsychology.org/peterson-peterson.html",
+   "Wessel, Jenkinson, Brittain, Voets, Aziz & Aron (2016), Surprise disrupts cognition via a fronto-basal ganglia suppressive mechanism, Nature Communications 7:11195, doi:10.1038/ncomms11195 (beklenmedik ses akılda tutulan harflerin hatırlanmasını bozdu; hareketi durduran sistemle aynı sinyal): https://pmc.ncbi.nlm.nih.gov/articles/PMC4837448",
+   "UC San Diego News (18 Nisan 2016), Derailed Train of Thought? Brain's Stopping System May Be at Fault (nedensellik için daha çok araştırma gerektiği notu; videoda \"olabilir\" diye geçiyor): https://www.sciencedaily.com/releases/2016/04/160418085326.htm"
+  ],
+  "yayin": "2026-11-15T12:00:00+03:00",
+  "yatay_youtube": "7ssmgzan_w4"
+ },
+ {
+  "date": "2026-11-14",
+  "slug": "kan-neden-tutar",
+  "konu": "Kan tutması: kan görünce neden başımız döner? (vazovagal tepki)",
+  "baslik": "Kan görünce neden başın döner? Kan neden tutar?",
+  "kaynaklar": [
+   "Öst, Sterner & Lindahl (1984), Physiological responses in blood phobics, Behaviour Research and Therapy 22(2), 109-117 (nabız ve tansiyon önce yükseliyor, sonra düşüyor)",
+   "Ritz, Meuret & Ayala (2010), The psychophysiology of blood-injection-injury phobia: looking beyond the diphasic response paradigm, International Journal of Psychophysiology 78(1), 50-67 (iki evreli tepki herkeste görülmüyor; videoda \"bazı insanlarda\" diye geçiyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC3532914",
+   "NeuRA (Neuroscience Research Australia), Fight, flight or ... faint? Why some people pass out when they see blood or feel pain (kan kaybını azaltma varsayımı kesin değil; videoda \"bir açıklamaya göre\" diye geçiyor): https://blog.neura.edu.au/?p=3118",
+   "BMJ Best Practice, Phobias (kan-iğne-yara korkusunda bayılma ve ailede görülme; bu ikinci evre diğer korkularda yaygın değil)"
+  ],
+  "yayin": "2026-11-15T15:00:00+03:00",
+  "yatay_youtube": "Opgv5zpshd0"
+ },
+ {
+  "date": "2026-11-15",
+  "slug": "goz-neden-dalar",
+  "konu": "Zihin gezinmesi: gözümüz neden dalar, boş boş bakarken ne oluyor?",
+  "baslik": "Gözün neden dalar? Boş boş bakarken beyninde ne oluyor?",
+  "kaynaklar": [
+   "Killingsworth & Gilbert (2010), A wandering mind is an unhappy mind, Science 330(6006), 932, doi:10.1126/science.1192439 (2.250 kişi, telefonla rastgele anlarda soruldu; örneklerin %46,9'unda akıl başka yerdeydi): https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/",
+   "Smallwood, Beach, Schooler & Handy (2008), Going AWOL in the brain: mind wandering reduces cortical analysis of external events, Journal of Cognitive Neuroscience 20(3), 458-469 (zihin gezinirken dış olaylara verilen beyin yanıtı zayıflıyor; algısal kopma): https://pubmed.ncbi.nlm.nih.gov/18004943/",
+   "Reichle, Reineberg & Schooler (2010), Eye movements during mindless reading, Psychological Science 21(9), 1300-1310 (okurken dalanlarda göz kelimelerde daha uzun kalıyor; küçük örneklem): https://eprints.soton.ac.uk/348426",
+   "Baird, Smallwood & Schooler (2011), Back to the future: autobiographical planning and the functionality of mind-wandering, Consciousness and Cognition 20(4), 1604-1611 (zihin gezinmesi çoğunlukla geleceğe dönük; videoda \"bir açıklamaya göre\" diye geçiyor): https://pubmed.ncbi.nlm.nih.gov/21917482/"
+  ],
+  "yayin": "2026-11-15T19:00:00+03:00",
+  "yatay_youtube": "OJRitvr5liQ"
+ },
+ {
+  "date": "2026-11-16",
+  "slug": "pestisit-yikama",
+  "konu": "Pestisit: meyveyi yıkayınca ilaç kalıntısı gider mi?",
+  "baslik": "Meyveyi yıkayınca pestisit gider mi?",
+  "kaynaklar": [
+   "Yang, Doherty, Zhao, Kinchla, Clark & He (2017), Effectiveness of commercial and homemade washing agents in removing pesticide residues on and in apples, Journal of Agricultural and Food Chemistry 65(44), 9744-9752, doi:10.1021/acs.jafc.7b03118, Massachusetts Üniversitesi Amherst (thiabendazol ve fosmet, 24 saat; 2 dk musluk suyu daha az etkili; %1 karbonatlı su 12-15 dk ile %80 ve %96; kabuğa işleyen kısım alınamadı): https://pubmed.ncbi.nlm.nih.gov/29067814/",
+   "Phys.org / UMass Amherst haberi (2017), A better way to wash pesticides off apples (thiabendazol yaklaşık 80, fosmet 20 mikrometre derine işledi; hiçbir yöntem tamamen temizlemedi): https://phys.org/news/2017-10-pesticides-apples.html",
+   "FDA, Selecting and Serving Produce Safely (akan suyun altında ovarak yıkama; sabun, deterjan ya da ticari yıkama ürünü önerilmez): https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  ],
+  "yayin": "2026-11-16T12:00:00+03:00",
+  "yatay_youtube": "k2z_TuNLP-Q"
+ },
+ {
+  "date": "2026-11-16",
+  "slug": "kulak-kurdu",
+  "konu": "Kulak kurdu (istemsiz müzik imgesi): şarkı neden dile dolanır?",
+  "baslik": "Şarkı neden dile dolanır, kafandan neden çıkmaz?",
+  "kaynaklar": [
+   "Liikkanen (2012), Musical activities predispose to involuntary musical imagery, Psychology of Music 40(2), 236-256 (Finlandiya, 12.519 kişilik internet anketi; %89,2 en az haftada bir yaşıyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC3908735",
+   "Jakubowski, Finkel, Stewart & Müllensiefen (2017), Dissecting an earworm: melodic features and song popularity predict involuntary musical imagery, Psychology of Aesthetics, Creativity, and the Arts 11(2), 122-135, doi:10.1037/aca0000090 (Goldsmiths, Londra Üniversitesi, 3.000 kişi; daha hızlı tempo, genel ve akılda kalıcı ezgi, sıra dışı sıçrama ya da tekrar): https://research.gold.ac.uk/19405",
+   "Beaman, Powell & Rapley (2015), Want to block earworms from conscious awareness? B(u)y gum!, Quarterly Journal of Experimental Psychology 68(6), 1049-1057, doi:10.1080/17470218.2015.1034142 (Reading Üniversitesi; sakız çiğneyenler şarkıyı yaklaşık üçte bir daha az 'duydu'; açıklama iç sesle tekrarın engellenmesi): https://centaur.reading.ac.uk/40114/",
+   "Williamson & Jakubowski, earworm tanımı (kısa bir parça döngüde tekrar eder) ve Scientific American Mind (2015), How do you solve a problem like an earworm? (fonolojik döngü açıklaması; videoda \"bir açıklamaya göre\" diye geçiyor): https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/"
+  ],
+  "yayin": "2026-11-16T15:00:00+03:00",
+  "yatay_youtube": "rDdNWunoD0o"
+ },
+ {
+  "date": "2026-11-16",
+  "slug": "kendini-gidiklamak",
+  "konu": "Kendimizi neden gıdıklayamayız? (beynin kendi hareketinin duyusal sonucunu tahmin etmesi)",
+  "baslik": "Kendini neden gıdıklayamazsın?",
+  "kaynaklar": [
+   "Blakemore, Wolpert & Frith (1998), Central cancellation of self-produced tickle sensation, Nature Neuroscience 1(7), 635-640 (robotla aynı dokunuş kendinden gelince daha az gıdıklıyor; fMRI'de ikincil somatosensoriyel korteks ve beyincikte daha az etkinlik): https://link.springer.com/article/10.1038/2870",
+   "Blakemore, Frith & Wolpert (1999), Spatio-temporal prediction modulates the perception of self-produced stimuli, Journal of Cognitive Neuroscience 11(5), 551-559 (hareket ile dokunuş arasındaki gecikme ve yön sapması arttıkça gıdıklanma puanı arttı): https://Gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf",
+   "Weiskrantz, Elliott & Darlington (1971), Preliminary observations on tickling oneself, Nature 230, 598-599, doi:10.1038/230598a0 (kendi kendine gıdıklama en zayıf his)",
+   "Wolpert lab, Columbia Üniversitesi, Blakemore, Wolpert & Frith (1999) NeuroImage makalesi (beyincik kendi dokunuşunun sonucunu tahmin ediyor): https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf"
+  ],
+  "yayin": "2026-11-16T19:00:00+03:00",
+  "yatay_youtube": "12n5Qvbb7sI"
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "siklik-yanilsamasi",
+  "konu": "Sıklık yanılsaması: yeni öğrendiğin şeyi neden her yerde görmeye başlarsın?",
+  "baslik": "Yeni öğrendiğin şeyi neden her yerde görmeye başlarsın?",
+  "kaynaklar": [
+   "Zwicky, A. (7 Ağustos 2005), Just between Dr. Language and I, Language Log, Pennsylvania Üniversitesi (\"frequency illusion\" adının ilk kullanımı; seçici dikkatle açıklıyor): http://itre.cis.upenn.edu/~myl/languagelog/archives/002386.html",
+   "Language Log, \"Frequency illusion\" in the OED (Oxford İngilizce Sözlüğü maddesi; ilk tanık Zwicky'nin 2005 yazısı; diğer adı Baader-Meinhof olgusu): https://languagelog.ldc.upenn.edu/nll/?p=42180",
+   "Psychology Today, Frequency Illusion (seçici dikkat ve doğrulama yanlılığının birleşimi; videoda \"ona göre\" diye geçiyor): https://www.psychologytoday.com/ca/basics/frequency-illusion",
+   "Wood & Cowan (1995), The cocktail party phenomenon revisited, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(1), 255-260 (dinlenmeyen kanalda kendi adını duyanlar %34,6; Moray 1959'da %33) ve Röer & Cowan (2021) ön kayıtlı tekrar (%35): https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911"
+  ],
+  "yayin": "2026-11-17T12:00:00+03:00",
+  "yatay_youtube": "Y35PM_J1d8s"
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "kendi-sesimiz-kayitta",
+  "konu": "Kemik iletimi: kendi sesimiz kayıtta neden yabancı gelir?",
+  "baslik": "Kendi sesin kayıtta neden sana yabancı gelir?",
+  "kaynaklar": [
+   "Reinfeldt, Östli, Håkansson & Stenfelt (2010), Hearing one's own voice during phoneme vocalization: transmission by air and bone conduction, Journal of the Acoustical Society of America 128(2), 751-762, doi:10.1121/1.3458855 (kendi sesimizin hava ve kemik yoluyla gelen iki bileşeni var): https://pubmed.ncbi.nlm.nih.gov/20707445/",
+   "Orepic, Kannape, Faivre & Blanke (2023), Bone conduction facilitates self-other voice discrimination, Royal Society Open Science 10(2), 221561 (kayıt, kemik yoluyla gelen bileşeni içermediği için yabancı gelir; başkaları yalnızca hava yolunu duyar): https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504/",
+   "Holzman & Rousey (1966), The voice as a percept, Journal of Personality and Social Psychology 4(1), 79-86, doi:10.1037/h0023518 (kayıttaki sesini duyanlarda rahatsızlık; \"voice confrontation\" deyimi)",
+   "Kimura & Yotsumoto (2018), PLOS ONE (herkes için geçerli tek bir süzgeç yok; bu yüzden videoda \"daha kalın\" değil \"daha dolgun\" deniyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC6019673/"
+  ],
+  "yayin": "2026-11-17T15:00:00+03:00",
+  "yatay_youtube": "vtbY_6O1pgg"
+ },
+ {
+  "date": "2026-11-17",
+  "slug": "barnum-etkisi",
+  "konu": "Barnum (Forer) etkisi: burç yorumları neden hep tutar gibi gelir?",
+  "baslik": "Burç yorumları neden hep seni anlatıyor gibi gelir?",
+  "kaynaklar": [
+   "Forer, B. R. (1949), The fallacy of personal validation: a classroom demonstration of gullibility, Journal of Abnormal and Social Psychology 44(1), 118-123, doi:10.1037/h0059240 (39 öğrenci, herkese aynı metin; ortalama puan 5 üzerinden 4,26; cümleler büyük ölçüde bir burç kitabından)",
+   "Dickson & Kelly (1985), The 'Barnum effect' in personality assessment: a review of the literature, Psychological Reports 57(2), 367-382, doi:10.2466/pr0.1985.57.2.367 (kabul, metnin olumlu olmasına ve kişiye özel sanılmasına bağlı): https://cortecs.org/wp-content/uploads/2014/12/the-barnum-effect-in-personality-assessment-a-review-of-the-literature.pdf",
+   "Meehl, P. E. (1956), Wanted: a good cookbook, American Psychologist 11(6), 263-272 (\"Barnum etkisi\" adı)",
+   "Birnbaum, California State University Fullerton, The Barnum Effect (sınıf gösterimi ve Forer metni): https://psych.fullerton.edu/mbirnbaum/psych101/barnum_demo.htm"
+  ],
+  "yayin": "2026-11-17T19:00:00+03:00",
+  "yatay_youtube": "VecOd2cuLhA"
+ },
+ {
+  "date": "2026-11-18",
+  "slug": "ksenobotlar",
+  "konu": "Ksenobotlar ve antrobotlar: bir canlı ölünce hücreleri de hemen ölür mü?",
+  "baslik": "Bir canlı ölünce hücreleri de hemen ölür mü?",
+  "kaynaklar": [
+   "Kriegman, Blackiston, Levin & Bongard (2020), A scalable pipeline for designing reconfigurable organisms, PNAS 117(4), 1853-1859, doi:10.1073/pnas.1910837117 (kurbağa Xenopus laevis embriyosundan alınan canlı hücreler; kendi kendine hareket; kesilince kendini onarma): https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979",
+   "Gumuskaya ve ark. (2023), Motile living biobots self-construct from adult human somatic progenitor seed cells, Advanced Science; Tufts ve Wyss Enstitüsü duyurusu (yetişkin insan soluk borusu hücreleri, gen değişikliği yok; laboratuvar kabında çizilmiş sinir hücresi tabakasındaki boşlukta yeniden büyüme; mekanizma bilinmiyor): https://wyss.harvard.edu/news/scientists-build-tiny-biological-robots-from-human-cells",
+   "Latil ve ark. (2012), Skeletal muscle stem cells adopt a dormant cell state post mortem and retain regenerative capacity, Nature Communications 3:903, Pasteur Enstitüsü (insanda ölümden 17 gün sonrasına kadar canlı kas kök hücresi): https://www.pasteur.fr/en/whats-new/press-area/press-releases-and-press-kits/dormancy-stem-cells-enables-them-remain-viablemany-days-post-mortem",
+   "Pozhitkov ve ark. (2017), Tracing the dynamics of gene transcripts after organismal death, Open Biology 7:160267 (ölümden sonra saatlerce süren gen etkinliği; yorum tartışmalı, videoda yalnızca 'bazı hücreler saatlerce, hatta günlerce yaşar' deniyor)"
+  ],
+  "yayin": "2026-11-18T12:00:00+03:00",
+  "yatay_youtube": "ZWmthRgjAMc"
+ },
+ {
+  "date": "2026-11-18",
+  "slug": "sogan-neden-aglatir",
+  "konu": "Soğan doğrarken neden ağlarız? (göz yaşartan gaz ve onu üreten enzim)",
+  "baslik": "Soğan doğrarken neden ağlarız?",
+  "kaynaklar": [
+   "Imai, Tsuge, Tomotake ve ark. (2002), An onion enzyme that makes the eyes water, Nature 419, 685, doi:10.1038/419685a (göz yaşartan madde kendiliğinden oluşmuyor; onu daha önce bilinmeyen bir enzim, lakrimatör faktör sentaz üretiyor): https://www.nature.com/articles/419685a",
+   "Scientific American (2013), IgNobels 2013: The Tearless Onion (hücre parçalanınca alliinaz ile kükürtlü öncül karışıyor; ürün propantiyal S-oksit gazı): https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/",
+   "Wu ve ark. (2025), Droplet outbursts from onion cutting, PNAS; Cornell Üniversitesi (kör bıçak dokuyu sıkıştırıp daha çok ve daha hızlı damlacık fışkırtıyor; keskin bıçak ve yavaş kesim damlacığı azaltıyor; videoda 'bir araştırmaya göre' diye geçiyor): https://arxiv.org/abs/2505.06016"
+  ],
+  "yayin": "2026-11-18T15:00:00+03:00",
+  "yatay_youtube": "iGtuWFK-kx0"
+ },
+ {
+  "date": "2026-11-18",
+  "slug": "bulutta-yuz",
+  "konu": "Pareidolia: bulutlarda, prizlerde neden yüz görürüz?",
+  "baslik": "Bulutlarda, prizlerde neden hep yüz görürsün?",
+  "kaynaklar": [
+   "Liu, Li, Feng, Li, Tian & Lee (2014), Seeing Jesus in toast: neural and behavioral correlates of face pareidolia, Cortex 53, 60-77, doi:10.1016/j.cortex.2014.01.013 (yalnızca gürültü içeren görüntüler; katılımcılara yarısında yüz olduğu söylendi; görüntülerin %34'ünde yüz gördüklerini bildirdiler; o anda sağ fusiform yüz alanı etkindi): https://pubmed.ncbi.nlm.nih.gov/24583223/",
+   "Association for Psychological Science, A Closer Look at the Face in Your Toast (aynı çalışmanın özeti, %34,23): https://www.psychologicalscience.org/publications/observer/obsonline/a-closer-look-at-the-face-in-your-toast.html",
+   "Wardle, Taubert, Teichmann & Baker (2020), Rapid and dynamic processing of face pareidolia in the human brain, Nature Communications 11:4518 (nesnelerdeki hayali yüzler ilk birkaç yüz milisaniyede gerçek yüz gibi işleniyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186",
+   "Evrimsel açıklama (yüzü kaçırmanın bedeli yanlış alarmdan büyük) bir varsayım; videoda 'bir açıklamaya göre' diye geçiyor. Bkz. Sydney Üniversitesi / Alais ve ark. (2021), Proceedings of the Royal Society B: https://neurosciencenews.com/face-pareidolia-neuroscience-18885/"
+  ],
+  "yayin": "2026-11-18T19:00:00+03:00",
+  "yatay_youtube": "jfIoHGa_JH0"
+ },
+ {
+  "date": "2026-11-19",
+  "slug": "parmak-suda-burusur",
+  "konu": "Parmaklarımız suda neden buruşur? (sinir sistemi parmak ucundaki damarları daraltır; tutuş açıklaması tartışmalı)",
+  "baslik": "Parmakların suda neden buruşur?",
+  "kaynaklar": [
+   "Kareklas, Nettle & Smulders (2013), Water-induced finger wrinkles improve handling of wet objects, Biology Letters (buruşuk parmakla ıslak bilyeler yaklaşık %12 daha hızlı, kuruda fark yok). Newcastle Üniversitesi duyurusu: https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
+   "Nature News (2013), Science gets a grip on wrinkly fingers (buruşma şişme değil, sinir sistemi kontrolünde damar daralması; sinir hasarında buruşma olmadığı 1930'lardan beri biliniyor): https://www.nature.com/articles/nature.2013.12175",
+   "Haseleu, Omerbašić, Frenzel, Gross & Lewin (2014), Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects, PLoS ONE (aynı sonucu bulamayan deney): https://edoc.mdc-berlin.de/id/eprint/13817/1/13817oa.pdf",
+   "Davis (2021), Water-immersion finger-wrinkling improves grip efficiency in handling wet objects, PLoS ONE, Manchester Metropolitan Üniversitesi (tutuşu destekleyen sonraki bulgu; videoda konu 'hâlâ tartışılıyor' diye geçiyor): https://e-space.mmu.ac.uk/628178"
+  ],
+  "yayin": "2026-11-19T12:00:00+03:00",
+  "yatay_youtube": "S3OagELOx3U"
+ },
+ {
+  "date": "2026-11-19",
+  "slug": "ikea-etkisi",
+  "konu": "IKEA etkisi: kendi yaptığımız şeyi neden daha çok severiz?",
+  "baslik": "Kendi yaptığın şey neden gözüne daha güzel görünür?",
+  "kaynaklar": [
+   "Norton, Mochon & Ariely (2012), The IKEA effect: When labor leads to love, Journal of Consumer Psychology 22(3), 453-460 (kutu, origami ve Lego deneyleri; emek yalnızca iş başarıyla bitince değeri artırıyor, sökülen ya da yarım kalan işte etki kayboluyor): https://papers.ssrn.com/abstract=1777100",
+   "Aynı makalenin Harvard açık erişim kopyası (origami: katlayanlar kendi işine ortalama 0,23 dolar, uzman origamisine verilen 0,27 dolar): https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf",
+   "Duke Üniversitesi (Dan Ariely), deneyin özeti (katlayanlar kendi origamisine alıcıların yaklaşık beş katını teklif etti): https://www.dukece.com/?p=4103",
+   "Yetkinlik hissi açıklaması makalenin kendi yorumu; videoda 'araştırmacılara göre' diye geçiyor."
+  ],
+  "yayin": "2026-11-19T15:00:00+03:00",
+  "yatay_youtube": "sZhca0JeKbY"
+ },
+ {
+  "date": "2026-11-19",
+  "slug": "uykuda-sicrama",
+  "konu": "Hipnik sıçrama: uykuya dalarken neden düşer gibi sıçrarız?",
+  "baslik": "Uykuya dalarken neden düşer gibi sıçrarsın?",
+  "kaynaklar": [
+   "Sleep Foundation, Hypnic Jerks (insanların yaklaşık %70'i yaşıyor; kesin nedeni bilinmiyor; yorgunluk, stres ve kafeinle sıklaşıyor; uykuya dalmanın olağan bir parçası sayılıyor): https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
+   "University of the Sunshine Coast / The Conversation (2025), sleep experts explain the hypnic jerk (bir açıklamaya göre beyin kas gevşemesini düşme olarak yorumluyor; yaklaşık %70): https://www.unisc.edu.au/about/unisc-news/news-archive/2025/september/a-big-convulsive-twitch-while-dozing-off-sleep-experts-explain-the-hypnic-jerk",
+   "TIME (2017), uyku uzmanlarıyla söyleşi: sleep starts (uykusuzluk, kaygı ve kafeinle daha sık): https://time.com/5008693/sleep-start-hypnic-jerk/",
+   "Neden kesin bilinmiyor; videoda 'bilim insanları kesin olarak bilmiyor' ve 'bir açıklamaya göre' diye geçiyor. Tıbbi tavsiye yok."
+  ],
+  "yayin": "2026-11-19T19:00:00+03:00",
+  "yatay_youtube": "2CcSU0gQkL8"
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "nane-ve-aci-biber",
+  "konu": "Nane neden serinletir, acı biber neden yakar? (mentol soğuk alıcısı TRPM8'i, kapsaisin sıcak alıcısı TRPV1'i açar)",
+  "baslik": "Nane neden serinletir, acı biber neden yakar?",
+  "kaynaklar": [
+   "McKemy, Neuhausser & Julius (2002), Identification of a cold receptor reveals a general role for TRP channels in thermosensation, Nature 416, 52-58 (soğukla ve mentolle açılan alıcı TRPM8); eş zamanlı çalışma: Peier ve ark. (2002), A TRP channel that senses cold stimuli and menthol, Cell 108, 705-715",
+   "Bautista ve ark. (2007), The menthol receptor TRPM8 is the principal detector of environmental cold, Nature 448, 204-208, doi:10.1038/nature05910 (TRPM8'i olmayan farelerde soğuğa yanıt belirgin biçimde azalıyor; serin ile ılık yüzeyi ayırt etmekte zorlanıyorlar, yine de çok soğuktan kaçınabiliyorlar): https://www.nature.com/articles/nature05910",
+   "Quanta Magazine (2021), Medicine Nobel Prize Goes to Temperature and Touch Discoveries (kapsaisin alıcısı TRPV1 acı veren sıcaklıkla da açılıyor; Julius ve Patapoutian 2021 Nobel Fizyoloji veya Tıp Ödülü): https://quantamagazine.org/medicine-nobel-prize-goes-for-temperature-and-touch-discoveries-20211004",
+   "Journal of Clinical Investigation (2021), Nobel 2021 değerlendirmesi (TRPV1 ve TRPM8'in keşfi): https://jci.org/articles/view/156587"
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "donus-yolu-etkisi",
+  "konu": "Dönüş yolu etkisi: dönüş yolu neden gidişten kısa gelir? (sebep tanıdıklık değil, beklenti)",
+  "baslik": "Dönüş yolu neden gidişten daha kısa gelir?",
+  "kaynaklar": [
+   "van de Ven, van Rijswijk & Roy (2011), The return trip effect: Why the return trip often seems to take less time, Psychonomic Bulletin & Review 18(5), 827-832 (otobüs gezisi, bisiklet gezisi ve video deneyi; dönüş %22'ye kadar daha kısa hissedildi; dönüşte başka ama eşit uzunlukta yoldan gidenlerde de etki var; açıklama beklentinin boşa çıkması; yolun uzun geleceği baştan söylenenlerde etki kayboldu): https://pmc.ncbi.nlm.nih.gov/articles/PMC3179583",
+   "Association for Psychological Science, Why the Drive Home Really Does Feel Shorter: https://www.psychologicalscience.org/news/motr/why-the-drive-home-really-does-feel-shorter.html",
+   "NPR (2011), Why The Trip Home Seems To Go By Faster (araştırmacıyla söyleşi): https://www.npr.org/2011/09/05/140159009/why-the-trip-home-seems-to-go-by-faster"
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "slug": "hickirik-neden-tutar",
+  "konu": "Hıçkırık neden tutar? (diyafram istemsiz kasılır, ses telleri kapanır; işlevi kesin bilinmiyor)",
+  "baslik": "Hıçkırık neden tutar? O hık sesi nereden çıkıyor?",
+  "kaynaklar": [
+   "Howes (2012), Hiccups: A new explanation for the mysterious reflex, BioEssays 34(6), 451-453 (hıçkırık refleksi; bir görüşe göre süt emen yavrunun midesindeki havayı atmasına yarıyor; anne karnında da görülüyor): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504071/",
+   "Harvard Health Publishing, What's up with hiccups? (diyaframın istemsiz kasılması, ardından ses tellerinin kapanması; neden hıçkırdığımıza dair kesin bir açıklama yok): https://www.health.harvard.edu/blog/whats-up-with-hiccups-2017090512150",
+   "Penn State Health (2019), The Medical Minute: Causes and cures of hiccups remain elusive (tetikleyiciler: çok ya da hızlı yemek, gazlı içecek, heyecan; çoğu kendiliğinden geçer): https://pennstatehealthnews.org/2019/01/the-medical-minute-causes-and-cures-of-hiccups-remain-elusive/",
+   "McGill Üniversitesi Office for Science and Society, hıçkırık refleksi (önce diyafram kasılır, sonra ses telleri kapanıp 'hık' sesi çıkar): https://mcgill.ca/x/iRf"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "kokteyl-partisi-etkisi",
+  "konu": "Kalabalıkta adını duyunca neden hemen dönersin? Kokteyl partisi etkisi (dinlenmeyen kulağa söylenen kendi adını yaklaşık her üç kişiden biri fark eder)",
+  "baslik": "Gürültüde bile kendi adını neden hemen duyarsın?",
+  "kaynaklar": [
+   "Conway, Cowan ve Bunting (2001), The cocktail party phenomenon revisited: The importance of working memory capacity, Psychonomic Bulletin & Review 8(2), 331-335 (Moray 1959'da katılımcıların yaklaşık yüzde 33'ü dinlemediği kanalda kendi adını fark etti; çalışma belleği kapasitesi düşük olanların yüzde 65'i, yüksek olanların yüzde 20'si adını duydu): https://link.springer.com/article/10.3758/BF03196169",
+   "Röer ve Cowan (2021), ön kayıtlı tekrar çalışması (Moray 1959 ile Wood ve Cowan 1995 bulgusu doğrulandı: katılımcıların yaklaşık üçte biri dinlemediği kanalda kendi adını fark ediyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911",
+   "Cherry (1953), Some experiments on the recognition of speech, with one and with two ears, Journal of the Acoustical Society of America 25(5), 975-979 (iki kulağa iki ayrı konuşma; dinlenmeyen kulaktaki içerik neredeyse hiç fark edilmiyor; 'kokteyl partisi problemi' adı): https://en.wikipedia.org/wiki/Cocktail_party_effect"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "beyin-donmasi",
+  "konu": "Soğuk içecek neden başımızı ağrıtır? Beyin donması (soğuk damaktaki damarları büzüp genişletir; ağrı sinyali yüzün duyu siniriyle gider, beyin yerini alın sanar)",
+  "baslik": "Soğuk içecek başını neden ağrıtır? Beynin gerçekten donuyor mu?",
+  "kaynaklar": [
+   "Harvard Health Publishing (Harvard Women's Health Watch), What causes ice cream headache? (çoğu uzmana göre soğuk, damaktaki küçük damarları büzüp ardından hızla genişletir; damar çevresindeki ağrı alıcıları sinyali trigeminal sinirle beyne iletir; baş ağrısı çekmeyenlerin yüzde 30-40'ında görülür; zararsız ve geçici; yavaş yemek önler): https://www.health.harvard.edu/pain/what-causes-ice-cream-headache",
+   "Johns Hopkins Medicine, How to Ease Brain Freeze (yansıyan ağrı: damaktaki değişiklik başta hissedilir): https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+   "UCLA Health, The physiology of the ice cream headache (mekanizma kesin değil; yeni görüş trigeminal sinirin damaktaki dallarını öne çıkarıyor, kan akışı değişimi de rol oynayabilir): https://www.uclahealth.org/news/article/physiology-ice-cream-headache",
+   "Serrador ve ark. (2012), Cerebral Vascular Blood Flow Changes During 'Brain Freeze', Experimental Biology 2012 bildirisi (ağrı sırasında ön beyin atardamarında genişleme; hakemli makale değil, videoda kullanılmadı): https://www.sciencedaily.com/releases/2012/04/120422231742.htm"
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "slug": "salt-maruz-kalma-etkisi",
+  "konu": "Aynı şarkıyı dinledikçe neden daha çok severiz? Salt maruz kalma etkisi (tanıdık olan daha kolay işlenir ve hoş gelir; fazla tekrar bıktırır, ters U eğrisi)",
+  "baslik": "İlk dinlediğinde sevmediğin şarkıyı sonra neden seversin?",
+  "kaynaklar": [
+   "Zajonc (1968), Attitudinal effects of mere exposure, Journal of Personality and Social Psychology 9(2, Pt.2), 1-27 (anlamsız kelimeler, Çince benzeri işaretler ve yüzler; daha sık gösterilen daha olumlu değerlendirildi): https://en.wikipedia.org/wiki/Mere-exposure_effect",
+   "Montoya, Horton, Vevea, Citkowicz ve Lauber (2017), A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking, Psychological Bulletin 143(5), 459-498 (81 makale, 268 eğri; etki ters U biçiminde: beğeni önce artıyor, sonra düşüyor): https://pubmed.ncbi.nlm.nih.gov/28263645/",
+   "Szpunar, Schellenberg ve Pliner (2004), Liking and memory for musical stimuli as a function of exposure, Journal of Experimental Psychology: Learning, Memory, and Cognition 30(2), 370-381 (dikkatle dinlenen müzikte beğeni tekrarla önce artıyor, sonra azalıyor): https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/Szpunar.pdf"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "gunes-hapsirma",
+  "konu": "Güneşe çıkınca neden hapşırırız? Fotik hapşırma refleksi (en yaygın açıklama: göz siniriyle yüz/burun siniri birbirine yakın, ani parlak ışıkta sinyal komşu sinire sıçrıyor; ailede geçiyor; mekanizma kesin kanıtlanmış değil)",
+  "baslik": "Güneşe çıkınca neden hapşırırsın?",
+  "kaynaklar": [
+   "Cleveland Clinic, Why Does the Sun Make Me Sneeze? (fotik hapşırma refleksi, insanların yaklaşık yüzde 18-35'inde; kalıtsal; sağlam çalışma az, oranlar tartışmalı): https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze",
+   "PBS NewsHour, Does the sun make you sneeze? (insanların yüzde 10-35'i; Aristo sıcağa bağlamıştı, gözler kapalıyken hapşırık gelmediği için sebep ışık; optik ve trigeminal sinir sinyallerinin karışması varsayımı): https://www.pbs.org/newshour/science/does-the-sun-make-you-sneeze",
+   "Morris (1987), ACHOO syndrome: prevalence and inheritance, Cleveland Clinic Journal of Medicine 54(5), 431-433 (iki ailede otozomal baskın kalıtım; trigeminal sinir uyarımı): https://www.ccjm.org/content/54/5/431.full.pdf",
+   "Everett (1964), Sneezing in response to light, Neurology 14, 483-490 (ilk sistemli çalışma; optik-trigeminal toplanma varsayımı, kanıtlanmış değil): https://en.wikipedia.org/wiki/Photic_sneeze_reflex"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "sol-basamak-etkisi",
+  "konu": "Fiyatlar neden 9,99 ile biter? Sol basamak etkisi (sayıyı soldan sağa okuruz, büyüklüğü ilk rakama göre kestiririz; etki yalnızca soldaki rakam değişince çıkar: 2,99-3,00 farkı büyük algılanır, 3,59-3,60 farkı algılanmaz)",
+  "baslik": "Fiyatlar neden hep 9,99 ile biter?",
+  "kaynaklar": [
+   "Thomas ve Morwitz (2005), Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition, Journal of Consumer Research 32(1), 54-64 (beş deney; 9 ile biten fiyat yalnızca en soldaki rakam değiştiğinde daha düşük algılanıyor: 3,00-2,99 evet, 3,60-3,59 hayır; fiyatlar birbirine yakınken etki daha güçlü): https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
+   "NYU Stern, SternBusiness (2005), A Penny Saved (makalenin yazar özeti; sayılar soldan sağa okunup zihinsel büyüklüğe çevrildiği için 2,99, 3,00'dan belirgin biçimde küçük kodlanıyor): https://w4.stern.nyu.edu/sternbusiness/fall_2005/pennySaved.html",
+   "Sokolova, Seenivasan ve Thomas (2020), The Left-Digit Bias: When and Why Are Consumers Penny Wise and Pound Foolish?, Journal of Marketing Research 57(4), 771-788 (etki, iki fiyat yan yana görüldüğünde daha güçlü): https://journals.sagepub.com/doi/10.1177/0022243720932532"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "slug": "dirsek-carpmasi",
+  "konu": "Dirseğimizi çarpınca neden elektrik çarpmış gibi olur? (çarpılan şey kemik değil ulnar sinir; dirsekte kemiğin arkasından, neredeyse yalnızca derinin altından geçer; kemikle sert yüzey arasında sıkışınca his serçe parmağa ve yüzük parmağının yarısına yayılır)",
+  "baslik": "Dirseğini çarpınca neden elektrik çarpmış gibi olur?",
+  "kaynaklar": [
+   "Cleveland Clinic, Ulnar Nerve (dirsekteki o nokta kemik değil ulnar sinir; sinir burada deriye çok yakın, çarpınca şok benzeri his; serçe parmağın ve yüzük parmağının yarısının duyusunu taşır): https://my.clevelandclinic.org/health/body/21664-ulnar-nerve",
+   "AAOS OrthoInfo, Ulnar Nerve Entrapment at the Elbow (sinir dirsekte iç taraftaki kemik çıkıntısının, medial epikondilin arkasındaki dar oluktan geçer; onu koruyan yumuşak doku çok az): https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-nerve-entrapment-at-the-elbow-cubital-tunnel-syndrome/",
+   "Johns Hopkins Medicine, Cubital Tunnel Syndrome (ulnar sinir dirsekte yüzeye yakın; uyuşma ve karıncalanma yüzük ve serçe parmakta): https://www.hopkinsmedicine.org/health/conditions-and-diseases/cubital-tunnel-syndrome",
+   "Houston Methodist, Why Does Hitting Your Funny Bone Hurt So Much? (sinir kemikle çarpılan yüzey arasında sıkışır; his genelde kısa sürer ve kendiliğinden geçer): https://www.houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much/"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "seri-konum-etkisi",
+  "konu": "Listenin ortasını neden unuturuz? Seri konum etkisi (listenin başı ve sonu hatırlanır, ortası unutulur; klasik açıklama: baştakiler tekrar edilip kalıcı belleğe geçer, sondakiler hâlâ kısa süreli bellektedir; araya başka iş girince sondakilerin üstünlüğü kaybolur)",
+  "baslik": "Alışveriş listesinin ortasını neden hep unutursun?",
+  "kaynaklar": [
+   "Murdock (1962), The serial position effect of free recall, Journal of Experimental Psychology 64(5), 482-488 (farklı uzunlukta kelime listeleri; hatırlama olasılığı kelimenin listedeki sırasına bağlı, baş ve son yüksek, orta düşük): https://doi.org/10.1037/h0045351",
+   "Glanzer ve Cunitz (1966), Two storage mechanisms in free recall, Journal of Verbal Learning and Verbal Behavior 5(4), 351-360 (hatırlamadan önce araya sayı sayma görevi girince sondakilerin üstünlüğü azalıyor ya da kayboluyor, baştakiler etkilenmiyor; iki ayrı depo yorumu): https://doi.org/10.1016/S0022-5371(66)80044-0",
+   "Simply Psychology, Serial Position Effect (iki çalışmanın özeti; ilklik etkisi tekrar ve uzun süreli bellekle, sonluk etkisi kısa süreli bellekle açıklanır; başka açıklamalar da var): https://www.simplypsychology.org/primacy-recency.html"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "karin-gurultusu",
+  "konu": "Karnımız neden guruldar? (ses, mide ve bağırsak kaslarının gaz ve sıvıyı sıkıştırıp ilerletmesinden çıkar; mideden olduğu kadar ince bağırsaktan da gelir; hep vardır ama yemek sesi bastırır, boşken daha çok duyulur; mide boşaldıktan sonra artıkları süpüren kasılma dalgası başlar ve yemek yiyene kadar yaklaşık 1-2 saatte bir tekrarlar; sesin adı borborigmi)",
+  "baslik": "Karnın neden hep en sessiz anda guruldar?",
+  "kaynaklar": [
+   "Scientific American, Mark A. W. Andrews (Lake Erie College of Osteopathic Medicine), Why does your stomach growl when you are hungry? (ses mide ve ince bağırsak kaslarının gaz ve sıvıyı sıkıştırmasından çıkar; boşken sesi bastıracak yemek olmadığı için daha çok duyulur; mide ve ince bağırsak yaklaşık iki saat boş kalınca artıkları temizleyen kasılma dalgaları başlar): https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
+   "Colorado State University, VIVO Pathophysiology, The Migrating Motor Complex (açlıkta mide ve ince bağırsakta 90-120 dakikada bir tekrarlayan, artıkları süpüren kasılma düzeni; guruldamanın kaynağı; yemek yenince durur): https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
+   "Harvard Health Publishing, Stomach growling and other digestive noise (borborigmi, mide ve bağırsakların içeriği ilerletirken çıkardığı olağan ses): https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise"
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "slug": "fotograf-cekme-etkisi",
+  "konu": "Fotoğrafını çektiğimiz şeyi neden daha az hatırlarız? Fotoğraf çekme etkisi (müze turunda fotoğrafı çekilen eserler ve ayrıntıları ertesi gün daha az hatırlandı; olası nedenler dikkatin ekrana kayması ve belleğin kayda bırakılması; her zaman değil: neyi çekeceğini kendi seçenlerde görsel bellek güçlendi, işitsel bellek zayıfladı)",
+  "baslik": "Fotoğrafını çektiğin şeyi neden daha az hatırlarsın?",
+  "kaynaklar": [
+   "Henkel (2014), Point-and-Shoot Memories: The Influence of Taking Photos on Memory for a Museum Tour, Psychological Science 25(2), 396-402 (müze turunda bazı eserler çekildi, bazılarına yalnızca bakıldı; ertesi gün çekilen eserler ve ayrıntıları daha az hatırlandı; eserin bir bölümüne yakınlaşarak çekince etki kayboldu): https://www.psychologicalscience.org/news/releases/no-pictures-please-taking-photos-may-impede-memory-of-museum-tour.html",
+   "Soares ve Storm (2018), Forget in a Flash: A Further Investigation of the Photo-Taking-Impairment Effect, Journal of Applied Research in Memory and Cognition 7(1), 154-160; British Psychological Society Research Digest özeti (etki tekrarlandı; fotoğrafa sonradan erişilemeyecek olsa da sürdü, yani tek neden belleği kayda bırakmak değil, dikkat de rol oynuyor olabilir): https://bps.org.uk/research-digest/taking-photo-something-impairs-your-memory-it",
+   "Barasch, Diehl, Silverman ve Zauberman (2017), Photographic Memory: The Effects of Volitional Photo Taking on Memory for Visual and Auditory Aspects of an Experience, Psychological Science 28(8), 1056-1066 (neyi çekeceğini kendi seçenlerde görsel bellek daha iyi, işitsel bellek daha zayıf): https://www.psychologicalscience.org/news/releases/taking-photos-of-experiences-boosts-visual-memory-impairs-auditory-memory.html"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "tuyler-diken-diken",
+  "konu": "Soğukta tüylerimiz neden diken diken olur? (her tüyün dibindeki küçük kas, arrector pili, soğukta istem dışı çalışan sempatik sinirlerle kasılır ve tüyü diker; kürklü hayvanlarda kabaran kürk araya hava hapsedip yalıtım yapar; insanda kürk kalmadığı için ısıtmaz, refleks kalmıştır). Yumurta stili.",
+  "baslik": "Üşüyünce tüylerin neden diken diken olur?",
+  "kaynaklar": [
+   "NIH Research Matters (2020), What goosebumps are for (tüy dibindeki arrector pili kası ve sempatik sinir; soğukta kasılınca tüy dikilir; Shwartz ve ark. 2020, Cell 182(3):578-593 özetlenir): https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+   "Washington State University, Ask Dr. Universe (2021), Why do we get goosebumps? (kürklü hayvanlarda kabaran tüyler deriyle kürk arasına hava hapseder, yalıtım yapar; insanda vücut kılı azaldığı için ısıtmaz): https://askdruniverse.wsu.edu/2021/03/09/why-do-we-get-goosebumps/",
+   "Live Science, Why do we get goosebumps? (arrector pili kasları, sempatik sinir sistemi, kürklü atalardan kalan tepki): https://www.livescience.com/32349-what-causes-goose-bumps.html"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "slug": "capa-etkisi",
+  "konu": "İlk duyduğumuz fiyat neden aklımıza takılır? Çapa etkisi (ilk verilen sayı sonraki tahmini kendine çeker; çarkıfelek 10 ya da 65'te durduruldu, sonra Afrika ülkelerinin BM'deki payı soruldu: ortanca tahmin 10 görenlerde yüzde 25, 65 görenlerde yüzde 45; pazarlıkta ilk söylenen fiyat çoğu zaman sonucu kendine çeker). Yumurta stili.",
+  "baslik": "İlk duyduğun fiyat neden aklına takılır?",
+  "kaynaklar": [
+   "Tversky ve Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science 185(4157), 1124-1131 (çarkıfelek 10 ya da 65'te duracak biçimde ayarlıydı; Afrika ülkelerinin BM'deki yüzdesi için ortanca tahmin 25 ve 45): https://www.science.org/doi/10.1126/science.185.4157.1124",
+   "Klein ve ark. (2014), Investigating Variation in Replicability: A Many Labs Replication Project, Social Psychology 45(3), 142-152 (çapalama etkisi 36 örneklemde güçlü biçimde tekrarlandı): https://doi.org/10.1027/1864-9335/a000178",
+   "Galinsky ve Mussweiler (2001), First offers as anchors: the role of perspective-taking and negotiator focus, Journal of Personality and Social Psychology 81(4), 657-669 (pazarlıkta ilk teklif sonucu kendine çeker): https://doi.org/10.1037/0022-3514.81.4.657"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "slug": "toprak-kokusu",
+  "konu": "Yağmurdan sonra toprak neden kokar? (koku yağmurdan değil topraktan gelir; toprak bakterileri geosmin adlı kokulu maddeyi üretir; damla gözenekli toprağa çarpınca içinde hava kabarcıkları hapsolur, yükselip patlar ve kokuyu taşıyan minik damlacıkları havaya saçar; burnumuz geosmini çok düşük miktarda bile algılar). Yumurta stili.",
+  "baslik": "Yağmurdan sonra toprak neden kokar?",
+  "kaynaklar": [
+   "Joung ve Buie (2015), Aerosol generation by raindrop impact on soil, Nature Communications 6:6083 (hızlı kamerayla: damla gözenekli yüzeye çarpınca hava kabarcıkları hapsolur, yükselip patlar, aerosol saçar; hafif ve orta yağmurda daha çok): https://doi.org/10.1038/ncomms7083",
+   "MIT News (2015), Rainfall can release aerosols, study finds (aynı çalışmanın özeti; yaklaşık 600 deney, 28 yüzey; yağmur sonrası kokunun böyle yayılabileceği): https://news.mit.edu/2015/rainfall-can-release-aerosols-0114",
+   "Bear ve Thomas (1964), Nature of Argillaceous Odour, Nature 201:993-995 (koku topraktan ve kayadan gelir; petrichor adı): https://doi.org/10.1038/201993a0",
+   "John Innes Centre, Meet the Molecules: Geosmin (geosmini toprak bakterileri, başta Streptomyces üretir; insan burnu çok düşük miktarını algılar): https://www.jic.ac.uk/blog/meet-the-molecules-geosmin/"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "slug": "beklerken-zaman",
+  "konu": "Beklerken zaman neden geçmek bilmez? (bir deneyde suyun kaynamasını beklemesi söylenen grup, aynı 240 saniyeyi hiçbir şey söylenmeyen gruptan daha uzun tahmin etti; beklerken dikkat zamanın kendisine kayar ve süre uzamış gibi gelir, bir işe dalınca dikkat zamandan uzaklaşır ve süre kısalır; etki koşula bağlıdır). Yumurta stili.",
+  "baslik": "Beklerken zaman neden geçmek bilmez?",
+  "kaynaklar": [
+   "Cahoon ve Edmonds (1980), The watched pot still won't boil: Expectancy as a variable in estimating the passage of time, Bulletin of the Psychonomic Society 16(2), 115-116 (su kaynayınca haber vermesi söylenen grup 240 saniyeyi kontrol grubundan belirgin biçimde uzun tahmin etti): https://doi.org/10.3758/BF03334455",
+   "Zakay ve Block (1997), Temporal cognition, Current Directions in Psychological Science 6(1), 12-16 (dikkat kapısı modeli: zamana ayrılan dikkat arttıkça süre uzun algılanır, dikkat başka işe gidince kısalır)",
+   "Block ve Zakay (1996), Models of psychological time revisited (ileriye dönük süre yargısında dikkatin rolü): https://www.montana.edu/rblock/documents/papers/BlockZakay1996.pdf",
+   "Block, George ve Reed (1980), A watched pot sometimes boils: a study of duration experience, Acta Psychologica 46(2), 81-94 (etki her koşulda çıkmaz): https://scilit.com/publications/60ee65792316485a28c62bd58c7d8603"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "ev-kokusu",
+  "konu": "Kendi evimizin kokusunu neden almayız? (koku alma uyumu: burun ve beyin hep aynı kalan kokuya verdiği yanıtı azaltır, yeni kokuya duyarlı kalır; bir deneyde gönüllülerin evine iki hafta aynı koku kondu ve sonunda o kokuyu fark etmeleri belirgin biçimde zorlaştı). Yumurta stili.",
+  "baslik": "Kendi evinin kokusunu neden alamazsın?",
+  "sure_sn": 36,
+  "kaynaklar": [
+   "Dalton ve Wysocki (1996), The nature and duration of adaptation following long-term odor exposure, Perception & Psychophysics 58(5), 781-792 (evde iki hafta aynı kokuya maruz kalan gönüllülerde o kokuya özgü algılama eşiği yükseldi, etki çoğu kişide iki hafta sonra da sürüyordu): https://doi.org/10.3758/BF03213109",
+   "Dalton (2000), Psychophysical and behavioral characteristics of olfactory adaptation, Chemical Senses 25(4), 487-492 (koku alma uyumunun özellikleri; uyum yeni kokuları fark etmeyi kolaylaştırır)",
+   "Pellegrino, Sinding, de Wijk ve Hummel (2017), Habituation and adaptation to odors in humans, Physiology & Behavior 177, 13-19 (uyum hem alıcı düzeyinde hem merkezi düzeyde olur)"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "slug": "bedava-etkisi",
+  "konu": "Bedava olunca ihtiyacımız olmayan şeyi neden alırız? Sıfır fiyat etkisi (iki çikolata da paralıyken çoğunluk kaliteli olanı seçti; iki fiyat da aynı miktarda inip ucuz olan bedava olunca çoğunluk bedava olana döndü; bedava sıradan bir indirim gibi işlemez, kaybedecek bir şey yokmuş gibi gelir). Yumurta stili.",
+  "baslik": "Bedava olunca neden hemen kapıyorsun?",
+  "sure_sn": 47,
+  "kaynaklar": [
+   "Shampanier, Mazar ve Ariely (2007), Zero as a Special Price: The True Value of Free Products, Marketing Science 26(6), 742-757 (iki fiyat aynı miktarda inip biri sıfır olunca bedava ürüne talep orantısız artar; açıklama olarak olumlu duygu): https://doi.org/10.1287/mksc.1060.0254",
+   "Ariely (2008), Predictably Irrational, 3. bölüm: The Cost of Zero Cost (aynı deneyin 15 ve 1 sent, sonra 14 sent ve bedava anlatımı; ekrandaki etiketler buradan)",
+   "Nicolau ve Sellers (2012), The Free Breakfast Effect: An Experimental Approach to the Zero Price Model in Tourism, Journal of Travel Research 51(3), 243-249 (etkinin otel paketlerinde tekrarı)"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "ayak-uyusmasi",
+  "konu": "Uzun süre oturunca ayağımız neden uyuşur? (üstüne oturunca bacaktaki sinir ve onu besleyen ince damarlar sıkışır, sinyal düzgün iletilemez; baskı kalkınca sinir yeniden çalışmaya başlar ve bir süre düzensiz sinyal yollar, beyin bunu karıncalanma ve iğnelenme olarak algılar; adı parestezi). Yumurta stili.",
+  "baslik": "Uzun oturunca ayağın neden uyuşur?",
+  "sure_sn": 34,
+  "iskelet": "v1",
+  "efektler": [
+   "toz",
+   "kivilcim"
+  ],
+  "muzik": "montage.wav (wi-photos, CC0)",
+  "kaynaklar": [
+   "MSD Manual (Merck Manual) Home Edition, When the Foot Is Asleep (sinire binen baskı, baskı kalkınca karıncalanma): https://www.msdmanuals.com/home/multimedia/table/when-the-foot-is-asleep",
+   "Nemours KidsHealth, Why Does My Foot Fall Asleep? (sıkışan sinir beyne düzgün sinyal iletemez; hareket edince sinirler yeniden çalışır ve karıncalanma olur): https://kidshealth.org/en/kids/foot-asleep.html",
+   "ScienceAlert, Here's What Happens When Your Foot Falls Asleep (asıl neden kan değil sinir baskısı; karışık sinyaller yanma, batma ve karıncalanma olarak yorumlanır): https://www.sciencealert.com/here-s-what-happens-when-your-foot-falls-asleep"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "yasak-cazibesi",
+  "konu": "Yasak olan şeyi neden daha çok isteriz? Tepkisellik (bir seçeneğimiz yasaklanınca ya da elimizden alınınca onu geri kazanma isteği doğar, yasaklanan şey daha çekici gelir; üniversite tuvaletlerinde sert yasak tabelası asılan duvarlara, yumuşak rica tabelası asılanlardan daha çok yazı yazıldı). Yumurta stili.",
+  "baslik": "Yasak olan neden daha tatlı gelir?",
+  "sure_sn": 47,
+  "iskelet": "v1",
+  "efektler": [
+   "parilti",
+   "duman"
+  ],
+  "muzik": "Big Band Jazz (TheoTer, CC0)",
+  "kaynaklar": [
+   "Brehm (1966), A Theory of Psychological Reactance, Academic Press (özgürlüğü tehdit edilen kişi onu geri kazanmaya güdülenir; yasaklanan seçenek daha çekici gelir)",
+   "Steindl, Jonas, Sittenthaler, Traut-Mattausch ve Greenberg (2015), Understanding Psychological Reactance: New Developments and Findings, Zeitschrift für Psychologie 223(4), 205-214 (kuramın güncel derlemesi): https://doi.org/10.1027/2151-2604/a000222",
+   "Pennebaker ve Sanders (1976), American Graffiti: Effects of Authority and Reactance Arousal, Personality and Social Psychology Bulletin 2(3), 264-267 (tuvalet duvarlarına yazmayı yasaklayan sert tabela, yumuşak ricaya göre daha çok yazıya yol açtı; etki tabela yetkili birine atfedilince en güçlüydü): https://doi.org/10.1177/014616727600200312",
+   "Hammock ve Brehm (1966), The attractiveness of choice alternatives when freedom to choose is eliminated by a social agent, Journal of Personality 34(4), 546-554 (elinden alınan seçenek daha çekici bulunur)"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "deniz-kabugu",
+  "konu": "Deniz kabuğunu kulağımıza tutunca neden deniz sesi duyarız? (ses denizden gelmez; kabuğun içindeki boşluk etraftaki uğultuyu içinde yansıtıp bazı frekanslarını güçlendirir; boş bir bardak da aynı sesi verir, ses geçirmeyen odada kabuk da susar). Yumurta stili.",
+  "baslik": "Deniz kabuğunda neden deniz sesi duyarsın?",
+  "sure_sn": 31,
+  "iskelet": "v1",
+  "efektler": [
+   "toz",
+   "kivilcim"
+  ],
+  "muzik": "Happy (Hoshi_Hana, CC0)",
+  "kaynaklar": [
+   "Live Science, Why do seashells sound like the ocean? (kabuk etraftaki gürültüyü içinde yansıtıp bazı frekansları güçlendirir; boş bardak ya da kulağa kapatılan avuç da aynı sesi verir): https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html",
+   "UC Berkeley California Magazine, Glad You Asked (Temmuz-Ağustos 2007; ses geçirmeyen stüdyoda kabuk ses vermez, bu yüzden kan akışı açıklaması yanlıştır): https://alumni.berkeley.edu/california-magazine/july-august-2007-summer-travel-issue/glad-you-asked/",
+   "HowStuffWorks, Why Can You Hear the Ocean When Holding a Seashell to Your Ear? (ortam gürültüsünün kabuk içinde rezonansı): https://science.howstuffworks.com/question556.htm"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "isim-unutmak",
+  "konu": "Yeni tanıştığımız kişinin adını neden hemen unuturuz? Fırıncı (Baker/baker) paradoksu (yabancı yüzlerle eşlenen aynı kelime meslek olarak verilince, soyadı olarak verildiğinden daha iyi hatırlanır; meslek kelimesi bir sürü bilgiye bağlanır, isim ise keyfi bir etikettir). Yumurta stili.",
+  "baslik": "Yeni tanıştığın kişinin adını neden hemen unutursun?",
+  "sure_sn": 47,
+  "iskelet": "v1",
+  "efektler": [
+   "konfeti"
+  ],
+  "muzik": "3.15.16 - Peaceful Melody (DishonoredBlood, CC0)",
+  "kaynaklar": [
+   "McWeeny, Young, Hay ve Ellis (1987), Putting names to faces, British Journal of Psychology 78(2), 143-149 (aynı kelime meslek olarak öğrenilince soyadı olarak öğrenildiğinden daha iyi hatırlanır)",
+   "Cohen (1990), Why is it difficult to put names to faces?, British Journal of Psychology 81(3), 287-297 (Baker/baker paradoksu; isimler anlamca boş, keyfi etiketlerdir)",
+   "Rendell, Castel ve Craik (2005), Memory for proper names in old age: A disproportionate impairment?, Quarterly Journal of Experimental Psychology 58A(1), 54-71 (McWeeny bulgusunun özeti ve tekrarı): https://castel.psych.ucla.edu/wp-content/uploads/sites/111/2016/11/QJEP2005.pdf"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "avrupa-mali",
+  "konu": "Türkiye'de yapılan araba Avrupa malı sayılır mı? Gümrük Birliği (1995) vergi kapısını açık tutuyor, ama AB'nin Sanayi Hızlandırıcı Yasa önerisi (Made in Europe) devlet desteği ve kamu alımlarını Avrupa'da yapılan ürünlere ayırıyor; son uzlaşma taslağında İngiltere şartlı dahil, Türkiye dışarıda; karar kesin değil. Cem istedi (gündem). Yumurta stili.",
+  "baslik": "Türkiye'de yapılan araba neden 'Avrupa malı' sayılmayabilir?",
+  "sure_sn": 48,
+  "iskelet": "v1",
+  "efektler": [
+   "toz",
+   "parilti"
+  ],
+  "muzik": "Fast Synth Sound2.wav (BuytheField, CC0)",
+  "kaynaklar": [
+   "Avrupa Komisyonu, EU-Türkiye ticaret ilişkileri (Gümrük Birliği 31 Aralık 1995'ten beri; sanayi ürünlerinde gümrük vergisi ve kota yok): https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/turkiye_en",
+   "Cumhuriyet, 26 Kasım 2026, FT'ye atfen İrlanda dönem başkanlığının uzlaşma taslağı (İngiltere dahil, Türkiye dışarıda; 3 Aralık Rekabet Konseyi, Parlamento onayı gerekli): https://www.cumhuriyet.com.tr/ekonomi/gumruk-birligi-ortagina-avrupa-dan-veto-ingiltere-ye-tesvik-turkiye-ye-dislama-2559689",
+   "just-auto (FT'ye atfen Fransa-Almanya önerisi: Japonya, Güney Kore ve Türkiye dışarıda): https://www.just-auto.com/?p=198939",
+   "AA, 23 Kasım 2026, Ford Avrupa Başkanı Baumbick'in tepkisi: https://aa.com.tr/tr/ekonomi/ford-avrupa-baskani-baumbickten-abnin-made-in-europe-duzenlemesine-tepki/4134219",
+   "Habertürk, Ford, Toyota ve Hyundai uyarıları: https://www.haberturk.com/ekonomi/ford-dan-ab-ye-turkiye-cagrisi-made-in-europe-uyarisi-3928208",
+   "Hürriyet Daily News, yasa Çin rekabetine karşı, henüz kabul edilmedi: https://www.hurriyetdailynews.com/european-automakers-urge-eu-to-protect-turkiye-investments-228647"
+  ],
+  "cem_istedi": true
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "market-tuzaklari",
+  "tur": "uzun",
+  "baslik": "Bedava Seni Neden Kandırıyor? Markette Beyninin Kurduğu 5 Tuzak",
+  "yatay_youtube": "O4PqKbGulGk",
+  "stil": "yumurta"
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "gta6-30-kare",
+  "konu": "GTA 6 neden sadece 30 kare? Rockstar bütün konsollarda (PS5 Pro dahil) 30 kare hedefledi; 30 karede kare başına 33 ms, 60 karede 16 ms; gerekçe şehrin yoğunluğu ve ayrıntısı; bedeli giriş gecikmesi; önceki ana GTA'lar da konsolda 30 kareyle çıktı; sinema 24 kare. Cem istedi (gündem). Yumurta stili.",
+  "baslik": "GTA 6 neden 60 değil de 30 kare?",
+  "sure_sn": 49,
+  "iskelet": "v1",
+  "efektler": [
+   "duman",
+   "parilti"
+  ],
+  "muzik": "Drops (Andrewkn, CC0)",
+  "kaynaklar": [
+   "Rockstar Newswire, 10 Kasım 2026 (Beebom aktarımı): https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/",
+   "GamingBolt, Rockstar alıntısı (yoğunluk ve görsel ayrıntı): https://gamingbolt.com/?p=656687",
+   "Engadget, 30 karede giriş gecikmesi: https://engadget.com/2320281/why-gta-6-no-60-fps-performance-mode",
+   "HotHardware, ana seri GTA konsolda hep 30 kare hedefiyle çıktı: https://hothardware.com/news/why-gta-6-targets-30-fps-wont-hit-60fps",
+   "Tom's Hardware, GTA V PS3/PS4'te 30, PS5'te 60: https://www.tomshardware.com/video-games/grand-theft-auto-6-will-run-at-only-30-fps-on-consoles-at-launch-no-performance-mode-promised-even-the-souped-up-ps5-pro-might-not-get-60-fps-support",
+   "Sortir à Paris / SlashGear, sinemada 24 kare standardı: https://www.slashgear.com/1543676/why-movies-are-still-shot-at-24-fps-explained/"
+  ],
+  "cem_istedi": true
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "avrupa-mali-etkiler",
+  "konu": "Avrupa malı tartışmasının etkileri: Türkiye'de yapılan araba Gümrük Birliği sayesinde AB'ye vergisiz giriyor, ama Made in Europe planı son taslaktaki gibi kalırsa teşviklerde, kamu ihalelerinde ve yeni yatırım kararlarında dezavantaj doğabilir; yan sanayi de etkilenebilir; bakanlar 3 Aralık'ta görüşecek. Uzun videonun özeti. Cem istedi (gündem). Yumurta stili.",
+  "baslik": "Türkiye'de yapılan araba vergisiz giriyorsa neyi kaybediyor?",
+  "sure_sn": 53,
+  "iskelet": "v1",
+  "efektler": [
+   "toz",
+   "parilti"
+  ],
+  "muzik": "Slow Sea Orchestra Big Orchestral String Piano Myst Drama Love Cinematic Music Surround.wav (szegvari, CC0)",
+  "kaynaklar": [
+   "Avrupa Komisyonu, EU-Türkiye ticaret ilişkileri (Gümrük Birliği): https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/turkiye_en",
+   "Crowell, 29 Nisan 2026, Sanayi Hızlandırıcı Yasa (kamu alımı ve elektrikli araç şartları): https://www.crowell.com/en/insights/publications/what-to-know-about-proposed-eu-industrial-accelerator-act",
+   "Cumhuriyet, 26 Kasım 2026, FT'ye atfen uzlaşma taslağı (İngiltere dahil, Türkiye dışarıda; 3 Aralık): https://www.cumhuriyet.com.tr/ekonomi/gumruk-birligi-ortagina-avrupa-dan-veto-ingiltere-ye-tesvik-turkiye-ye-dislama-2559689",
+   "OİB Aralık 2025 bülteni (yan sanayinin ihracattaki payı yaklaşık yüzde 38)",
+   "Sanayi Gazetesi ve Yeni Şafak, Kasım 2026 (yatırım ve teşvik uyarıları)"
+  ],
+  "cem_istedi": true
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "avrupa-mali-uzun",
+  "tur": "uzun",
+  "baslik": "Türkiye'de Yapılan Araba Neden 'Avrupa Malı' Sayılmayabilir? Made in Europe ve Bize Etkisi",
+  "kaynaklar": [
+   "Avrupa Komisyonu (Sanayi Hızlandırıcı Yasa, 4 Mart 2026; AB-Türkiye Gümrük Birliği)",
+   "Crowell; GMF; Clifford Chance (kamu alımı ve elektrikli araç şartları)",
+   "Financial Times (just-auto ve Cumhuriyet aktarımı)",
+   "AA; Habertürk; Sanayi Gazetesi (Ford, Toyota, Hyundai)",
+   "ACEA görüş belgesi, 1 Temmuz 2026",
+   "Hürriyet Daily News (ilk taslak, Bakan Bolat)",
+   "OİB 2025; OİB, OSD, TAYSAD ortak bildirisi",
+   "Ford Otosan (E-Transit Custom)"
+  ],
+  "yatay_youtube": "hzDjigsSfyE",
+  "stil": "yumurta",
+  "cem_istedi": true
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "aglayinca-burun",
+  "konu": "Ağlayınca burnumuz neden akar? (burundan akan şeyin çoğu gözyaşıdır: gözyaşı, göz kapağının burun tarafındaki köşesinde duran minik deliklerden gözyaşı kanalına girip burun boşluğuna iner; bu yol hep çalışır, ağlayınca içinden çok daha fazlası geçer ve burundaki mukusu sulandırır). Yumurta stili.",
+  "baslik": "Ağlayınca burnun neden akar?",
+  "sure_sn": 33,
+  "iskelet": "v1",
+  "efektler": [
+   "kivilcim"
+  ],
+  "muzik": "Japan_Koto_Improv_Amateur_Session_3.wav (RutgerMuller, CC0)",
+  "kaynaklar": [
+   "Popular Science, Why Does Crying Make My Nose Run? (gözyaşı punktumlardan kanalcıklara, gözyaşı kesesine ve nazolakrimal kanalla buruna iner; yeni mukus üretilmez, gözyaşı mukusla karışır): https://www.popsci.com/article/science/why-does-crying-make-my-nose-run/",
+   "Mental Floss, Why Your Nose Runs When You Cry (gözyaşı drenaj yolu): https://www.mentalfloss.com/posts/why-your-nose-runs-when-you-cry",
+   "Well+Good, 3 Sneaky Reasons Your Nose Runs When You Cry (gözyaşı mukusu sulandırır): https://www.wellandgood.com/health/nose-run-when-cry",
+   "KidsHealth (Nemours), Why Do Eyes Water? (gözyaşı kanalları buruna açılır): https://kidshealth.org/en/kids/eyes-water.html"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "sahiplik-etkisi",
+  "konu": "Elimize aldığımız şeyi bırakmak neden zor gelir? Sahiplik etkisi (bir şey bizim olunca ona daha yüksek değer biçeriz; deneyde öğrencilerin yarısına rastgele kupa verildi, kupa sahiplerinin istediği fiyat diğerlerinin ödemeye razı olduğunun yaklaşık iki katıydı; en yaygın açıklama kayıptan kaçınma). Yumurta stili.",
+  "baslik": "Eski eşyanı neden bir türlü satamıyorsun?",
+  "sure_sn": 47,
+  "iskelet": "v1",
+  "efektler": [
+   "parilti"
+  ],
+  "muzik": "Upbeat loop (mistermender, CC0)",
+  "kaynaklar": [
+   "Kahneman, Knetsch ve Thaler (1990), Experimental Tests of the Endowment Effect and the Coase Theorem, Journal of Political Economy 98(6), 1325-1348 (kupalar öğrencilerin yarısına rastgele verildi; ortanca satış fiyatı ortanca alış fiyatının yaklaşık iki katı): https://doi.org/10.1086/261737",
+   "Kahneman, Knetsch ve Thaler (1991), Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias, Journal of Economic Perspectives 5(1), 193-206 (kayıptan kaçınma açıklaması): https://doi.org/10.1257/jep.5.1.193",
+   "Thaler (1980), Toward a positive theory of consumer choice, Journal of Economic Behavior and Organization 1(1), 39-60 (sahiplik etkisi teriminin ilk kullanımı)"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "ic-termos",
+  "konu": "İçi Nasıl? Termos sıcağı nasıl tutar? (iç içe iki şişe yalnızca ağızda birleşir, aradaki hava çekilmiştir: vakum dokunma ve hava yoluyla ısı geçişini keser, parlak yüzey ışınımı geri yansıtır, ısı en çok ağızdan/tıpadan kaçar; aynı termos soğuğu da korur). Anatomy-reveal filmi.",
+  "baslik": "Termos çayı saatlerce nasıl sıcak tutar?",
+  "sure_sn": 32,
+  "muzik": "Tropical beach - Cinematic Beach Tropical Music Waves Drum Synth Nature Mastered.wav (szegvari, CC0)",
+  "platformlar": {
+   "tiktok": "2026-11-29 16:00",
+   "instagram": "2026-11-29 16:00",
+   "youtube": "planlanamadı: Buffer günlük YouTube sınırı (2) dolu"
   },
-  {
-    "date": "2026-11-12",
-    "slug": "gokyuzu-neden-mavi",
-    "konu": "Gökyüzü neden mavi, gün batımı neden kırmızı?",
-    "baslik": "Gökyüzü neden mavi, gün batımı neden kırmızı?",
-    "kaynaklar": [],
-    "yatay_youtube": "p98w8NWhfVE"
+  "kaynaklar": [
+   "Wikipedia, Vacuum flask (iki şişe boyunda birleşir; vakum iletim ve taşınımı azaltır; gümüş kaplama ışınımı azaltır; ısının çoğu boyun ve ağızdan geçer): https://en.wikipedia.org/wiki/Vacuum_flask",
+   "Explain that Stuff, Vacuum flasks (vakum iletimi, tıpa taşınımı önler; yansıtıcı katman ışınımı geri yansıtır; ısı çoğunlukla tıpadan kaçar; soğuk içecekte de çalışır): https://www.explainthatstuff.com/vacuumflasks.html",
+   "HowStuffWorks, How Thermoses Work (atom olmayınca iletim ve taşınım kalmaz; ayna gibi gümüş kaplama; en büyük kayıp kapak): https://home.howstuffworks.com/thermos.htm",
+   "Royal Institution, James Dewar's vacuum flask (cam şişeler iç içe, boyunda kapalı, arada kısmi vakum; 1892): https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask"
+  ],
+  "tur": "ic-nasil"
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "venedik",
+  "dilim": "12:00",
+  "konu_turu": "yerler ve mühendislik",
+  "konu": "Venedik suyun üstünde nasıl duruyor? (şehir suyun ve altındaki çamurun içine çakılmış milyonlarca ağaç kazığının üstünde durur; Santa Maria della Salute kilisesinin altında bir milyondan fazla kazık var; tahtayı çürüten mantar ve bakteri oksijen ister, çamurun dibinde oksijen neredeyse yok). Yeni görünümün ilk videosu: konuya özel dünya, kesit sahnesi, küçük harfli dev kelime kapak.",
+  "baslik": "Venedik suyun üstünde nasıl duruyor?",
+  "sure_sn": 35,
+  "stil": "yumurta, yeni görünüm",
+  "muzik": "Adult lullaby v1 (Poliko, CC0)",
+  "kaynaklar": [
+   "Britannica, How Was Venice Built on Water? (sık ağaç kazıklar çamur ve kile çakılı; oksijen azlığı mantar üremesini engelleyip çürümeyi yavaşlatmış)",
+   "idealista (2025), How Venice was built: the Italian masterpiece of lagoon engineering (oksijensiz çamurda aerobik bakteri ve mantar üreyemez)",
+   "Ancient Origins, Architecture of the Floating (Or Sinking) City (17. yüzyıl kaynağına göre Salute kilisesi için bir milyondan fazla kazık)"
+  ],
+  "platformlar": {
+   "youtube": "1VuXBdNcklk, yt_upload.py ile doğrudan, 2026-11-30 12:00 (Buffer YouTube sınırı)",
+   "tiktok": "Buffer 2026-11-30 12:00",
+   "instagram": "Buffer 2026-11-30 12:00"
   },
-  {
-    "date": "2026-11-12",
-    "slug": "sahne-isigi-etkisi",
-    "konu": "Sahne ışığı etkisi: neden herkes bize bakıyor sanırız?",
-    "baslik": "Herkes sana bakıyor gibi mi geliyor? Sahne ışığı etkisi",
-    "kaynaklar": [
-      "Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment, Journal of Personality and Social Psychology 78(2), 211-222, doi:10.1037/0022-3514.78.2.211: https://www.kellogg.northwestern.edu/academics-research/research/detail/2000/the-spotlight-effect-in-social-judgment-an-egocentric-bias/",
-      "Colby College CogBlog, The Spotlight Effect (deney özeti): https://web.colby.edu/cogblog/2019/11/26/face-it-you-are-not-that-important-the-spotlight-effect/",
-      "Gilovich, Kruger & Medvec (2002), The spotlight effect revisited, Journal of Experimental Social Psychology 38(1), 93-99"
-    ],
-    "yatay_youtube": "EsNAcSc1BqQ"
+  "not": "Claude 29 Kasım 2026'da Cem'in sohbetinde üretti ve planladı. Cem'in isteğiyle iki \"Bakın\" sesten çıkarıldı ve video yeniden işlendi; eski YouTube yüklemesi (jVithUqE_b0) Cem'in onayıyla Studio'dan silindi, yenisine yapay zeka etiketi Studio'dan eklendi."
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "sabah-boy",
+  "dilim": "19:00",
+  "konu_turu": "herkesin derdi",
+  "konu": "Sabahları neden daha uzunuz? (omurların arasındaki diskler su dolu jöle gibidir; gün boyu ayaktayken vücut ağırlığı diskten suyu dışarı iter ve boy kısalır, gece uzanınca yük kalkar ve diskler suyu geri çeker; bir çalışmada sabah-akşam farkı ortalama 19,3 mm; yükün olmadığı uzayda astronotların boyu yüzde 3'e kadar uzar). Yeni görünüm: yatak odası ve boy cetveli, omurga kesiti, küçük harfli dev kelime kapak.",
+  "baslik": "Sabah uyanınca neden akşamkinden daha uzunsun?",
+  "sure_sn": 46,
+  "iskelet": "v1",
+  "stil": "yumurta, yeni görünüm",
+  "efektler": [
+   "kivilcim",
+   "parilti"
+  ],
+  "muzik": "Happy FROG (Mativve, CC0)",
+  "kaynaklar": [
+   "Tyrrell, Reilly ve Troup (1985), Circadian variation in stature and the effects of spinal loading, Spine 10(2), 161-164 (sekiz genç yetişkinde ortalama fark 19,3 mm, boyun yüzde 1,1'i; kaybın yüzde 54'ü kalktıktan sonraki ilk saatte, yaklaşık yüzde 70'i gecenin ilk yarısında geri gelir)",
+   "Botsford ve ark. (1994), In vivo diurnal variation in intervertebral disc volume and morphology, Spine (günlük boy değişiminin çoğu disk yüksekliğindeki kayıptan gelir); derleme PMC1478354 (yük altında diskten sıvı çıkar, yük azalınca ozmotik basınçla geri emilir)",
+   "Scientific American / Space.com, Strange but True: Astronauts Get Taller in Space (NASA: mikro yerçekiminde boy yüzde 3'e kadar uzar, dönünce eski haline gelir): https://www.space.com/19116-astronauts-taller-space-spines.html"
+  ],
+  "platformlar": {
+   "youtube": "Buffer 2026-11-30 19:00 (isAiGenerated: true)",
+   "tiktok": "Buffer 2026-11-30 19:00",
+   "instagram": "Buffer 2026-11-30 19:00"
   },
-  {
-    "date": "2026-11-12",
-    "slug": "esnemek-neden-bulasici",
-    "konu": "Esnemek neden bulaşıcı?",
-    "baslik": "Esnemek neden bulaşıcı? Bilim hâlâ tam emin değil",
-    "kaynaklar": [
-      "Provine (1986), Yawning as a stereotyped action pattern and releasing stimulus, Ethology 72(2), 109-122 (5 dakikalık esneme videosu, izleyenlerin %55'i esnedi)",
-      "Norscia & Palagi (2011), Yawn contagion and empathy in Homo sapiens, PLoS ONE 6(12): https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580",
-      "Bartholomew & Cirulli (2014), Individual variation in contagious yawning susceptibility, PLoS ONE 9(3): https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725",
-      "Massen & Gallup (2017), Why contagious yawning does not (yet) equate to empathy, Neuroscience & Biobehavioral Reviews 80",
-      "Brown ve ark. (2017), A neural basis for contagious yawning, Current Biology 27: https://eprints.nottingham.ac.uk/44492",
-      "Anderson & Meno (2003) ve Helt ve ark. (2010): küçük çocuklarda bulaşıcı esneme 4-5 yaşından önce pek görülmüyor"
-    ],
-    "yatay_youtube": "K18psd5S_Po"
-  },
-  {
-    "date": "2026-11-12",
-    "slug": "dilimin-ucunda-hissi",
-    "konu": "Dilimin ucunda hissi: bildiğin kelime neden bir türlü gelmez?",
-    "baslik": "Adı neden dilinin ucunda kalıp bir türlü gelmiyor?",
-    "kaynaklar": [
-      "Brown & McNeill (1966), The \"tip of the tongue\" phenomenon, Journal of Verbal Learning and Verbal Behavior 5(4), 325-337 (az bilinen kelimelerin tanımı; ilk harf ve hece sayısı sık sık doğru tahmin edildi)",
-      "Brown, A. S. (1991), A review of the tip-of-the-tongue experience, Psychological Bulletin 109(2), 204-223 (neredeyse evrensel, haftada yaklaşık bir, yaşla artıyor, özel isimlerde sık, yaklaşık yarısı kısa sürede çözülüyor): https://pubmed.ncbi.nlm.nih.gov/2034750/",
-      "Burke, MacKay, Worthley & Wade (1991), On the tip of the tongue: What causes word finding failures in young and older adults?, Journal of Memory and Language 30(5), 542-579 (anlam ile ses arasındaki bağlantı zayıflıyor; az ve uzun süredir kullanılmayan kelimeler, özel isimler)",
-      "Schwartz & Metcalfe (2011), Tip-of-the-tongue (TOT) states: retrieval, behavior, and experience, Memory & Cognition 39: https://www.columbia.edu/cu/psychology/metcalfe/PDFs/Schwartz_Metcalfe_inPress.pdf"
-    ],
-    "yatay_youtube": "0RaW4-7NBuQ"
-  },
-  {
-    "date": "2026-11-13",
-    "slug": "klavye-neden-karisik",
-    "konu": "Klavyede harfler neden alfabetik sırada değil?",
-    "baslik": "Klavyede harfler neden alfabe sırasında değil?",
-    "kaynaklar": [
-      "Yasuoka & Yasuoka, On the Prehistory of QWERTY, ZINBUN No. 42, 161-174, Kyoto Üniversitesi (ilk kullanıcılar telgrafçılardı; dizilim onların geri bildirimiyle şekillendi): https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/139379/1/42_161.pdf",
-      "Smithsonian Magazine, Fact or Fiction? The Legend of the QWERTY Keyboard (takılan harf kolları anlatısı, Kyoto araştırması, Remington ile yayılma): https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/",
-      "BBC Science Focus, How did QWERTY end up on our keyboards? (ilk patentte alfabetik dizilim; orta sıradaki DFGHJKL eski sıranın izi): https://www.sciencefocus.com/science/how-did-qwerty-end-up-on-our-keyboards",
-      "History of Information, The Sholes & Glidden Type Writer (1868 patenti, Remington sözleşmesi 1873, piyasaya çıkış 1874): https://www.historyofinformation.com/detail.php?id=2134"
-    ],
-    "yatay_youtube": "bJDpAu1jgLI"
-  },
-  {
-    "date": "2026-11-13",
-    "slug": "kelime-neden-tuhaflasir",
-    "konu": "Anlamsal doygunluk: bir kelimeyi çok tekrarlayınca neden anlamsızlaşır?",
-    "baslik": "Bir kelimeyi tekrarlayınca neden anlamsızlaşıyor?",
-    "kaynaklar": [
-      "Severance & Washburn (1907), The loss of associative power in words after long fixation, American Journal of Psychology 18(2), 182-186 (uzun süre bakılan basılı kelime tuhaf ve yabancı görünüyor)",
-      "Lambert & Jakobovits (1960), Verbal satiation and changes in the intensity of meaning, Journal of Experimental Psychology 60, 376-383, doi:10.1037/h0045624",
-      "Jakobovits (1962), doktora tezi, McGill Üniversitesi (\"semantic satiation\" terimi)",
-      "Tian & Huber (2010), Testing an associative account of semantic satiation, Cognitive Psychology 60(4), 267-290 (yorulan şey kelimenin biçimi ile anlamı arasındaki bağ): https://pmc.ncbi.nlm.nih.gov/articles/PMC2882703"
-    ],
-    "yatay_youtube": "kH-i85VPaPA"
-  },
-  {
-    "date": "2026-11-14",
-    "slug": "arabada-mide-bulantisi",
-    "konu": "Araç tutması: arabada telefona bakınca neden midemiz bulanır?",
-    "baslik": "Arabada telefona bakınca miden neden bulanıyor?",
-    "kaynaklar": [
-      "Reason & Brand (1975), Motion Sickness, Academic Press (duyusal çatışma kuramı: iç kulak hareketi bildirir, sabit bir şeye bakan göz bildirmez)",
-      "Rolnick & Lubow (1991), Why is the driver rarely motion sick? The role of controllability in motion sickness, Ergonomics 34(7), 867-879 (22 çift aynı dönüşe maruz kaldı; dönüşü yönetenlerde belirti daha azdı): https://pubmed.ncbi.nlm.nih.gov/1915252/",
-      "Treisman (1977), Motion sickness: an evolutionary hypothesis, Science 197, 493-495 (bulantı için zehirlenme varsayımı; videoda \"bir açıklamaya göre\" diye geçiyor)",
-      "CDC, Motion Sickness (gözün gördüğü hareket iç kulağın hissettiğinden farklı olunca ortaya çıkar)",
-      "Cleveland Clinic, Motion Sickness (kitabı ve telefonu bırakıp uzağa, ufka bakmak)"
-    ],
-    "yayin": "2026-11-14T12:00:00+03:00",
-    "yatay_youtube": "YtCWuaD5rnU"
-  },
-  {
-    "date": "2026-11-14",
-    "slug": "laf-neden-akildan-ucar",
-    "konu": "Çalışma belleği: söyleyeceğin şey araya başka konu girince neden aklından uçar?",
-    "baslik": "Söyleyeceğin şey neden tam o anda aklından uçuyor?",
-    "kaynaklar": [
-      "Peterson & Peterson (1959), Short-term retention of individual verbal items, Journal of Experimental Psychology 58(3), 193-198 (üç harf; geriye sayarak tekrar engellendi; 18 saniye sonra doğru hatırlama %10'un altında): https://www.simplypsychology.org/peterson-peterson.html",
-      "Wessel, Jenkinson, Brittain, Voets, Aziz & Aron (2016), Surprise disrupts cognition via a fronto-basal ganglia suppressive mechanism, Nature Communications 7:11195, doi:10.1038/ncomms11195 (beklenmedik ses akılda tutulan harflerin hatırlanmasını bozdu; hareketi durduran sistemle aynı sinyal): https://pmc.ncbi.nlm.nih.gov/articles/PMC4837448",
-      "UC San Diego News (18 Nisan 2016), Derailed Train of Thought? Brain's Stopping System May Be at Fault (nedensellik için daha çok araştırma gerektiği notu; videoda \"olabilir\" diye geçiyor): https://www.sciencedaily.com/releases/2016/04/160418085326.htm"
-    ],
-    "yayin": "2026-11-15T12:00:00+03:00",
-    "yatay_youtube": "7ssmgzan_w4"
-  },
-  {
-    "date": "2026-11-14",
-    "slug": "kan-neden-tutar",
-    "konu": "Kan tutması: kan görünce neden başımız döner? (vazovagal tepki)",
-    "baslik": "Kan görünce neden başın döner? Kan neden tutar?",
-    "kaynaklar": [
-      "Öst, Sterner & Lindahl (1984), Physiological responses in blood phobics, Behaviour Research and Therapy 22(2), 109-117 (nabız ve tansiyon önce yükseliyor, sonra düşüyor)",
-      "Ritz, Meuret & Ayala (2010), The psychophysiology of blood-injection-injury phobia: looking beyond the diphasic response paradigm, International Journal of Psychophysiology 78(1), 50-67 (iki evreli tepki herkeste görülmüyor; videoda \"bazı insanlarda\" diye geçiyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC3532914",
-      "NeuRA (Neuroscience Research Australia), Fight, flight or ... faint? Why some people pass out when they see blood or feel pain (kan kaybını azaltma varsayımı kesin değil; videoda \"bir açıklamaya göre\" diye geçiyor): https://blog.neura.edu.au/?p=3118",
-      "BMJ Best Practice, Phobias (kan-iğne-yara korkusunda bayılma ve ailede görülme; bu ikinci evre diğer korkularda yaygın değil)"
-    ],
-    "yayin": "2026-11-15T15:00:00+03:00",
-    "yatay_youtube": "Opgv5zpshd0"
-  },
-  {
-    "date": "2026-11-15",
-    "slug": "goz-neden-dalar",
-    "konu": "Zihin gezinmesi: gözümüz neden dalar, boş boş bakarken ne oluyor?",
-    "baslik": "Gözün neden dalar? Boş boş bakarken beyninde ne oluyor?",
-    "kaynaklar": [
-      "Killingsworth & Gilbert (2010), A wandering mind is an unhappy mind, Science 330(6006), 932, doi:10.1126/science.1192439 (2.250 kişi, telefonla rastgele anlarda soruldu; örneklerin %46,9'unda akıl başka yerdeydi): https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/",
-      "Smallwood, Beach, Schooler & Handy (2008), Going AWOL in the brain: mind wandering reduces cortical analysis of external events, Journal of Cognitive Neuroscience 20(3), 458-469 (zihin gezinirken dış olaylara verilen beyin yanıtı zayıflıyor; algısal kopma): https://pubmed.ncbi.nlm.nih.gov/18004943/",
-      "Reichle, Reineberg & Schooler (2010), Eye movements during mindless reading, Psychological Science 21(9), 1300-1310 (okurken dalanlarda göz kelimelerde daha uzun kalıyor; küçük örneklem): https://eprints.soton.ac.uk/348426",
-      "Baird, Smallwood & Schooler (2011), Back to the future: autobiographical planning and the functionality of mind-wandering, Consciousness and Cognition 20(4), 1604-1611 (zihin gezinmesi çoğunlukla geleceğe dönük; videoda \"bir açıklamaya göre\" diye geçiyor): https://pubmed.ncbi.nlm.nih.gov/21917482/"
-    ],
-    "yayin": "2026-11-15T19:00:00+03:00",
-    "yatay_youtube": "OJRitvr5liQ"
-  },
-  {
-    "date": "2026-11-16",
-    "slug": "pestisit-yikama",
-    "konu": "Pestisit: meyveyi yıkayınca ilaç kalıntısı gider mi?",
-    "baslik": "Meyveyi yıkayınca pestisit gider mi?",
-    "kaynaklar": [
-      "Yang, Doherty, Zhao, Kinchla, Clark & He (2017), Effectiveness of commercial and homemade washing agents in removing pesticide residues on and in apples, Journal of Agricultural and Food Chemistry 65(44), 9744-9752, doi:10.1021/acs.jafc.7b03118, Massachusetts Üniversitesi Amherst (thiabendazol ve fosmet, 24 saat; 2 dk musluk suyu daha az etkili; %1 karbonatlı su 12-15 dk ile %80 ve %96; kabuğa işleyen kısım alınamadı): https://pubmed.ncbi.nlm.nih.gov/29067814/",
-      "Phys.org / UMass Amherst haberi (2017), A better way to wash pesticides off apples (thiabendazol yaklaşık 80, fosmet 20 mikrometre derine işledi; hiçbir yöntem tamamen temizlemedi): https://phys.org/news/2017-10-pesticides-apples.html",
-      "FDA, Selecting and Serving Produce Safely (akan suyun altında ovarak yıkama; sabun, deterjan ya da ticari yıkama ürünü önerilmez): https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
-    ],
-    "yayin": "2026-11-16T12:00:00+03:00",
-    "yatay_youtube": "k2z_TuNLP-Q"
-  },
-  {
-    "date": "2026-11-16",
-    "slug": "kulak-kurdu",
-    "konu": "Kulak kurdu (istemsiz müzik imgesi): şarkı neden dile dolanır?",
-    "baslik": "Şarkı neden dile dolanır, kafandan neden çıkmaz?",
-    "kaynaklar": [
-      "Liikkanen (2012), Musical activities predispose to involuntary musical imagery, Psychology of Music 40(2), 236-256 (Finlandiya, 12.519 kişilik internet anketi; %89,2 en az haftada bir yaşıyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC3908735",
-      "Jakubowski, Finkel, Stewart & Müllensiefen (2017), Dissecting an earworm: melodic features and song popularity predict involuntary musical imagery, Psychology of Aesthetics, Creativity, and the Arts 11(2), 122-135, doi:10.1037/aca0000090 (Goldsmiths, Londra Üniversitesi, 3.000 kişi; daha hızlı tempo, genel ve akılda kalıcı ezgi, sıra dışı sıçrama ya da tekrar): https://research.gold.ac.uk/19405",
-      "Beaman, Powell & Rapley (2015), Want to block earworms from conscious awareness? B(u)y gum!, Quarterly Journal of Experimental Psychology 68(6), 1049-1057, doi:10.1080/17470218.2015.1034142 (Reading Üniversitesi; sakız çiğneyenler şarkıyı yaklaşık üçte bir daha az 'duydu'; açıklama iç sesle tekrarın engellenmesi): https://centaur.reading.ac.uk/40114/",
-      "Williamson & Jakubowski, earworm tanımı (kısa bir parça döngüde tekrar eder) ve Scientific American Mind (2015), How do you solve a problem like an earworm? (fonolojik döngü açıklaması; videoda \"bir açıklamaya göre\" diye geçiyor): https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/"
-    ],
-    "yayin": "2026-11-16T15:00:00+03:00",
-    "yatay_youtube": "rDdNWunoD0o"
-  },
-  {
-    "date": "2026-11-16",
-    "slug": "kendini-gidiklamak",
-    "konu": "Kendimizi neden gıdıklayamayız? (beynin kendi hareketinin duyusal sonucunu tahmin etmesi)",
-    "baslik": "Kendini neden gıdıklayamazsın?",
-    "kaynaklar": [
-      "Blakemore, Wolpert & Frith (1998), Central cancellation of self-produced tickle sensation, Nature Neuroscience 1(7), 635-640 (robotla aynı dokunuş kendinden gelince daha az gıdıklıyor; fMRI'de ikincil somatosensoriyel korteks ve beyincikte daha az etkinlik): https://link.springer.com/article/10.1038/2870",
-      "Blakemore, Frith & Wolpert (1999), Spatio-temporal prediction modulates the perception of self-produced stimuli, Journal of Cognitive Neuroscience 11(5), 551-559 (hareket ile dokunuş arasındaki gecikme ve yön sapması arttıkça gıdıklanma puanı arttı): https://Gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf",
-      "Weiskrantz, Elliott & Darlington (1971), Preliminary observations on tickling oneself, Nature 230, 598-599, doi:10.1038/230598a0 (kendi kendine gıdıklama en zayıf his)",
-      "Wolpert lab, Columbia Üniversitesi, Blakemore, Wolpert & Frith (1999) NeuroImage makalesi (beyincik kendi dokunuşunun sonucunu tahmin ediyor): https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf"
-    ],
-    "yayin": "2026-11-16T19:00:00+03:00",
-    "yatay_youtube": "12n5Qvbb7sI"
-  },
-  {
-    "date": "2026-11-17",
-    "slug": "siklik-yanilsamasi",
-    "konu": "Sıklık yanılsaması: yeni öğrendiğin şeyi neden her yerde görmeye başlarsın?",
-    "baslik": "Yeni öğrendiğin şeyi neden her yerde görmeye başlarsın?",
-    "kaynaklar": [
-      "Zwicky, A. (7 Ağustos 2005), Just between Dr. Language and I, Language Log, Pennsylvania Üniversitesi (\"frequency illusion\" adının ilk kullanımı; seçici dikkatle açıklıyor): http://itre.cis.upenn.edu/~myl/languagelog/archives/002386.html",
-      "Language Log, \"Frequency illusion\" in the OED (Oxford İngilizce Sözlüğü maddesi; ilk tanık Zwicky'nin 2005 yazısı; diğer adı Baader-Meinhof olgusu): https://languagelog.ldc.upenn.edu/nll/?p=42180",
-      "Psychology Today, Frequency Illusion (seçici dikkat ve doğrulama yanlılığının birleşimi; videoda \"ona göre\" diye geçiyor): https://www.psychologytoday.com/ca/basics/frequency-illusion",
-      "Wood & Cowan (1995), The cocktail party phenomenon revisited, Journal of Experimental Psychology: Learning, Memory, and Cognition 21(1), 255-260 (dinlenmeyen kanalda kendi adını duyanlar %34,6; Moray 1959'da %33) ve Röer & Cowan (2021) ön kayıtlı tekrar (%35): https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911"
-    ],
-    "yayin": "2026-11-17T12:00:00+03:00",
-    "yatay_youtube": "Y35PM_J1d8s"
-  },
-  {
-    "date": "2026-11-17",
-    "slug": "kendi-sesimiz-kayitta",
-    "konu": "Kemik iletimi: kendi sesimiz kayıtta neden yabancı gelir?",
-    "baslik": "Kendi sesin kayıtta neden sana yabancı gelir?",
-    "kaynaklar": [
-      "Reinfeldt, Östli, Håkansson & Stenfelt (2010), Hearing one's own voice during phoneme vocalization: transmission by air and bone conduction, Journal of the Acoustical Society of America 128(2), 751-762, doi:10.1121/1.3458855 (kendi sesimizin hava ve kemik yoluyla gelen iki bileşeni var): https://pubmed.ncbi.nlm.nih.gov/20707445/",
-      "Orepic, Kannape, Faivre & Blanke (2023), Bone conduction facilitates self-other voice discrimination, Royal Society Open Science 10(2), 221561 (kayıt, kemik yoluyla gelen bileşeni içermediği için yabancı gelir; başkaları yalnızca hava yolunu duyar): https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504/",
-      "Holzman & Rousey (1966), The voice as a percept, Journal of Personality and Social Psychology 4(1), 79-86, doi:10.1037/h0023518 (kayıttaki sesini duyanlarda rahatsızlık; \"voice confrontation\" deyimi)",
-      "Kimura & Yotsumoto (2018), PLOS ONE (herkes için geçerli tek bir süzgeç yok; bu yüzden videoda \"daha kalın\" değil \"daha dolgun\" deniyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC6019673/"
-    ],
-    "yayin": "2026-11-17T15:00:00+03:00",
-    "yatay_youtube": "vtbY_6O1pgg"
-  },
-  {
-    "date": "2026-11-17",
-    "slug": "barnum-etkisi",
-    "konu": "Barnum (Forer) etkisi: burç yorumları neden hep tutar gibi gelir?",
-    "baslik": "Burç yorumları neden hep seni anlatıyor gibi gelir?",
-    "kaynaklar": [
-      "Forer, B. R. (1949), The fallacy of personal validation: a classroom demonstration of gullibility, Journal of Abnormal and Social Psychology 44(1), 118-123, doi:10.1037/h0059240 (39 öğrenci, herkese aynı metin; ortalama puan 5 üzerinden 4,26; cümleler büyük ölçüde bir burç kitabından)",
-      "Dickson & Kelly (1985), The 'Barnum effect' in personality assessment: a review of the literature, Psychological Reports 57(2), 367-382, doi:10.2466/pr0.1985.57.2.367 (kabul, metnin olumlu olmasına ve kişiye özel sanılmasına bağlı): https://cortecs.org/wp-content/uploads/2014/12/the-barnum-effect-in-personality-assessment-a-review-of-the-literature.pdf",
-      "Meehl, P. E. (1956), Wanted: a good cookbook, American Psychologist 11(6), 263-272 (\"Barnum etkisi\" adı)",
-      "Birnbaum, California State University Fullerton, The Barnum Effect (sınıf gösterimi ve Forer metni): https://psych.fullerton.edu/mbirnbaum/psych101/barnum_demo.htm"
-    ],
-    "yayin": "2026-11-17T19:00:00+03:00",
-    "yatay_youtube": "VecOd2cuLhA"
-  },
-  {
-    "date": "2026-11-18",
-    "slug": "ksenobotlar",
-    "konu": "Ksenobotlar ve antrobotlar: bir canlı ölünce hücreleri de hemen ölür mü?",
-    "baslik": "Bir canlı ölünce hücreleri de hemen ölür mü?",
-    "kaynaklar": [
-      "Kriegman, Blackiston, Levin & Bongard (2020), A scalable pipeline for designing reconfigurable organisms, PNAS 117(4), 1853-1859, doi:10.1073/pnas.1910837117 (kurbağa Xenopus laevis embriyosundan alınan canlı hücreler; kendi kendine hareket; kesilince kendini onarma): https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979",
-      "Gumuskaya ve ark. (2023), Motile living biobots self-construct from adult human somatic progenitor seed cells, Advanced Science; Tufts ve Wyss Enstitüsü duyurusu (yetişkin insan soluk borusu hücreleri, gen değişikliği yok; laboratuvar kabında çizilmiş sinir hücresi tabakasındaki boşlukta yeniden büyüme; mekanizma bilinmiyor): https://wyss.harvard.edu/news/scientists-build-tiny-biological-robots-from-human-cells",
-      "Latil ve ark. (2012), Skeletal muscle stem cells adopt a dormant cell state post mortem and retain regenerative capacity, Nature Communications 3:903, Pasteur Enstitüsü (insanda ölümden 17 gün sonrasına kadar canlı kas kök hücresi): https://www.pasteur.fr/en/whats-new/press-area/press-releases-and-press-kits/dormancy-stem-cells-enables-them-remain-viablemany-days-post-mortem",
-      "Pozhitkov ve ark. (2017), Tracing the dynamics of gene transcripts after organismal death, Open Biology 7:160267 (ölümden sonra saatlerce süren gen etkinliği; yorum tartışmalı, videoda yalnızca 'bazı hücreler saatlerce, hatta günlerce yaşar' deniyor)"
-    ],
-    "yayin": "2026-11-18T12:00:00+03:00",
-    "yatay_youtube": "ZWmthRgjAMc"
-  },
-  {
-    "date": "2026-11-18",
-    "slug": "sogan-neden-aglatir",
-    "konu": "Soğan doğrarken neden ağlarız? (göz yaşartan gaz ve onu üreten enzim)",
-    "baslik": "Soğan doğrarken neden ağlarız?",
-    "kaynaklar": [
-      "Imai, Tsuge, Tomotake ve ark. (2002), An onion enzyme that makes the eyes water, Nature 419, 685, doi:10.1038/419685a (göz yaşartan madde kendiliğinden oluşmuyor; onu daha önce bilinmeyen bir enzim, lakrimatör faktör sentaz üretiyor): https://www.nature.com/articles/419685a",
-      "Scientific American (2013), IgNobels 2013: The Tearless Onion (hücre parçalanınca alliinaz ile kükürtlü öncül karışıyor; ürün propantiyal S-oksit gazı): https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/",
-      "Wu ve ark. (2025), Droplet outbursts from onion cutting, PNAS; Cornell Üniversitesi (kör bıçak dokuyu sıkıştırıp daha çok ve daha hızlı damlacık fışkırtıyor; keskin bıçak ve yavaş kesim damlacığı azaltıyor; videoda 'bir araştırmaya göre' diye geçiyor): https://arxiv.org/abs/2505.06016"
-    ],
-    "yayin": "2026-11-18T15:00:00+03:00",
-    "yatay_youtube": "iGtuWFK-kx0"
-  },
-  {
-    "date": "2026-11-18",
-    "slug": "bulutta-yuz",
-    "konu": "Pareidolia: bulutlarda, prizlerde neden yüz görürüz?",
-    "baslik": "Bulutlarda, prizlerde neden hep yüz görürsün?",
-    "kaynaklar": [
-      "Liu, Li, Feng, Li, Tian & Lee (2014), Seeing Jesus in toast: neural and behavioral correlates of face pareidolia, Cortex 53, 60-77, doi:10.1016/j.cortex.2014.01.013 (yalnızca gürültü içeren görüntüler; katılımcılara yarısında yüz olduğu söylendi; görüntülerin %34'ünde yüz gördüklerini bildirdiler; o anda sağ fusiform yüz alanı etkindi): https://pubmed.ncbi.nlm.nih.gov/24583223/",
-      "Association for Psychological Science, A Closer Look at the Face in Your Toast (aynı çalışmanın özeti, %34,23): https://www.psychologicalscience.org/publications/observer/obsonline/a-closer-look-at-the-face-in-your-toast.html",
-      "Wardle, Taubert, Teichmann & Baker (2020), Rapid and dynamic processing of face pareidolia in the human brain, Nature Communications 11:4518 (nesnelerdeki hayali yüzler ilk birkaç yüz milisaniyede gerçek yüz gibi işleniyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC7481186",
-      "Evrimsel açıklama (yüzü kaçırmanın bedeli yanlış alarmdan büyük) bir varsayım; videoda 'bir açıklamaya göre' diye geçiyor. Bkz. Sydney Üniversitesi / Alais ve ark. (2021), Proceedings of the Royal Society B: https://neurosciencenews.com/face-pareidolia-neuroscience-18885/"
-    ],
-    "yayin": "2026-11-18T19:00:00+03:00",
-    "yatay_youtube": "jfIoHGa_JH0"
-  },
-  {
-    "date": "2026-11-19",
-    "slug": "parmak-suda-burusur",
-    "konu": "Parmaklarımız suda neden buruşur? (sinir sistemi parmak ucundaki damarları daraltır; tutuş açıklaması tartışmalı)",
-    "baslik": "Parmakların suda neden buruşur?",
-    "kaynaklar": [
-      "Kareklas, Nettle & Smulders (2013), Water-induced finger wrinkles improve handling of wet objects, Biology Letters (buruşuk parmakla ıslak bilyeler yaklaşık %12 daha hızlı, kuruda fark yok). Newcastle Üniversitesi duyurusu: https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
-      "Nature News (2013), Science gets a grip on wrinkly fingers (buruşma şişme değil, sinir sistemi kontrolünde damar daralması; sinir hasarında buruşma olmadığı 1930'lardan beri biliniyor): https://www.nature.com/articles/nature.2013.12175",
-      "Haseleu, Omerbašić, Frenzel, Gross & Lewin (2014), Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects, PLoS ONE (aynı sonucu bulamayan deney): https://edoc.mdc-berlin.de/id/eprint/13817/1/13817oa.pdf",
-      "Davis (2021), Water-immersion finger-wrinkling improves grip efficiency in handling wet objects, PLoS ONE, Manchester Metropolitan Üniversitesi (tutuşu destekleyen sonraki bulgu; videoda konu 'hâlâ tartışılıyor' diye geçiyor): https://e-space.mmu.ac.uk/628178"
-    ],
-    "yayin": "2026-11-19T12:00:00+03:00",
-    "yatay_youtube": "S3OagELOx3U"
-  },
-  {
-    "date": "2026-11-19",
-    "slug": "ikea-etkisi",
-    "konu": "IKEA etkisi: kendi yaptığımız şeyi neden daha çok severiz?",
-    "baslik": "Kendi yaptığın şey neden gözüne daha güzel görünür?",
-    "kaynaklar": [
-      "Norton, Mochon & Ariely (2012), The IKEA effect: When labor leads to love, Journal of Consumer Psychology 22(3), 453-460 (kutu, origami ve Lego deneyleri; emek yalnızca iş başarıyla bitince değeri artırıyor, sökülen ya da yarım kalan işte etki kayboluyor): https://papers.ssrn.com/abstract=1777100",
-      "Aynı makalenin Harvard açık erişim kopyası (origami: katlayanlar kendi işine ortalama 0,23 dolar, uzman origamisine verilen 0,27 dolar): https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf",
-      "Duke Üniversitesi (Dan Ariely), deneyin özeti (katlayanlar kendi origamisine alıcıların yaklaşık beş katını teklif etti): https://www.dukece.com/?p=4103",
-      "Yetkinlik hissi açıklaması makalenin kendi yorumu; videoda 'araştırmacılara göre' diye geçiyor."
-    ],
-    "yayin": "2026-11-19T15:00:00+03:00",
-    "yatay_youtube": "sZhca0JeKbY"
-  },
-  {
-    "date": "2026-11-19",
-    "slug": "uykuda-sicrama",
-    "konu": "Hipnik sıçrama: uykuya dalarken neden düşer gibi sıçrarız?",
-    "baslik": "Uykuya dalarken neden düşer gibi sıçrarsın?",
-    "kaynaklar": [
-      "Sleep Foundation, Hypnic Jerks (insanların yaklaşık %70'i yaşıyor; kesin nedeni bilinmiyor; yorgunluk, stres ve kafeinle sıklaşıyor; uykuya dalmanın olağan bir parçası sayılıyor): https://www.sleepfoundation.org/parasomnias/hypnic-jerks",
-      "University of the Sunshine Coast / The Conversation (2025), sleep experts explain the hypnic jerk (bir açıklamaya göre beyin kas gevşemesini düşme olarak yorumluyor; yaklaşık %70): https://www.unisc.edu.au/about/unisc-news/news-archive/2025/september/a-big-convulsive-twitch-while-dozing-off-sleep-experts-explain-the-hypnic-jerk",
-      "TIME (2017), uyku uzmanlarıyla söyleşi: sleep starts (uykusuzluk, kaygı ve kafeinle daha sık): https://time.com/5008693/sleep-start-hypnic-jerk/",
-      "Neden kesin bilinmiyor; videoda 'bilim insanları kesin olarak bilmiyor' ve 'bir açıklamaya göre' diye geçiyor. Tıbbi tavsiye yok."
-    ],
-    "yayin": "2026-11-19T19:00:00+03:00",
-    "yatay_youtube": "2CcSU0gQkL8"
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "nane-ve-aci-biber",
-    "konu": "Nane neden serinletir, acı biber neden yakar? (mentol soğuk alıcısı TRPM8'i, kapsaisin sıcak alıcısı TRPV1'i açar)",
-    "baslik": "Nane neden serinletir, acı biber neden yakar?",
-    "kaynaklar": [
-      "McKemy, Neuhausser & Julius (2002), Identification of a cold receptor reveals a general role for TRP channels in thermosensation, Nature 416, 52-58 (soğukla ve mentolle açılan alıcı TRPM8); eş zamanlı çalışma: Peier ve ark. (2002), A TRP channel that senses cold stimuli and menthol, Cell 108, 705-715",
-      "Bautista ve ark. (2007), The menthol receptor TRPM8 is the principal detector of environmental cold, Nature 448, 204-208, doi:10.1038/nature05910 (TRPM8'i olmayan farelerde soğuğa yanıt belirgin biçimde azalıyor; serin ile ılık yüzeyi ayırt etmekte zorlanıyorlar, yine de çok soğuktan kaçınabiliyorlar): https://www.nature.com/articles/nature05910",
-      "Quanta Magazine (2021), Medicine Nobel Prize Goes to Temperature and Touch Discoveries (kapsaisin alıcısı TRPV1 acı veren sıcaklıkla da açılıyor; Julius ve Patapoutian 2021 Nobel Fizyoloji veya Tıp Ödülü): https://quantamagazine.org/medicine-nobel-prize-goes-for-temperature-and-touch-discoveries-20211004",
-      "Journal of Clinical Investigation (2021), Nobel 2021 değerlendirmesi (TRPV1 ve TRPM8'in keşfi): https://jci.org/articles/view/156587"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "donus-yolu-etkisi",
-    "konu": "Dönüş yolu etkisi: dönüş yolu neden gidişten kısa gelir? (sebep tanıdıklık değil, beklenti)",
-    "baslik": "Dönüş yolu neden gidişten daha kısa gelir?",
-    "kaynaklar": [
-      "van de Ven, van Rijswijk & Roy (2011), The return trip effect: Why the return trip often seems to take less time, Psychonomic Bulletin & Review 18(5), 827-832 (otobüs gezisi, bisiklet gezisi ve video deneyi; dönüş %22'ye kadar daha kısa hissedildi; dönüşte başka ama eşit uzunlukta yoldan gidenlerde de etki var; açıklama beklentinin boşa çıkması; yolun uzun geleceği baştan söylenenlerde etki kayboldu): https://pmc.ncbi.nlm.nih.gov/articles/PMC3179583",
-      "Association for Psychological Science, Why the Drive Home Really Does Feel Shorter: https://www.psychologicalscience.org/news/motr/why-the-drive-home-really-does-feel-shorter.html",
-      "NPR (2011), Why The Trip Home Seems To Go By Faster (araştırmacıyla söyleşi): https://www.npr.org/2011/09/05/140159009/why-the-trip-home-seems-to-go-by-faster"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "slug": "hickirik-neden-tutar",
-    "konu": "Hıçkırık neden tutar? (diyafram istemsiz kasılır, ses telleri kapanır; işlevi kesin bilinmiyor)",
-    "baslik": "Hıçkırık neden tutar? O hık sesi nereden çıkıyor?",
-    "kaynaklar": [
-      "Howes (2012), Hiccups: A new explanation for the mysterious reflex, BioEssays 34(6), 451-453 (hıçkırık refleksi; bir görüşe göre süt emen yavrunun midesindeki havayı atmasına yarıyor; anne karnında da görülüyor): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504071/",
-      "Harvard Health Publishing, What's up with hiccups? (diyaframın istemsiz kasılması, ardından ses tellerinin kapanması; neden hıçkırdığımıza dair kesin bir açıklama yok): https://www.health.harvard.edu/blog/whats-up-with-hiccups-2017090512150",
-      "Penn State Health (2019), The Medical Minute: Causes and cures of hiccups remain elusive (tetikleyiciler: çok ya da hızlı yemek, gazlı içecek, heyecan; çoğu kendiliğinden geçer): https://pennstatehealthnews.org/2019/01/the-medical-minute-causes-and-cures-of-hiccups-remain-elusive/",
-      "McGill Üniversitesi Office for Science and Society, hıçkırık refleksi (önce diyafram kasılır, sonra ses telleri kapanıp 'hık' sesi çıkar): https://mcgill.ca/x/iRf"
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "slug": "kokteyl-partisi-etkisi",
-    "konu": "Kalabalıkta adını duyunca neden hemen dönersin? Kokteyl partisi etkisi (dinlenmeyen kulağa söylenen kendi adını yaklaşık her üç kişiden biri fark eder)",
-    "baslik": "Gürültüde bile kendi adını neden hemen duyarsın?",
-    "kaynaklar": [
-      "Conway, Cowan ve Bunting (2001), The cocktail party phenomenon revisited: The importance of working memory capacity, Psychonomic Bulletin & Review 8(2), 331-335 (Moray 1959'da katılımcıların yaklaşık yüzde 33'ü dinlemediği kanalda kendi adını fark etti; çalışma belleği kapasitesi düşük olanların yüzde 65'i, yüksek olanların yüzde 20'si adını duydu): https://link.springer.com/article/10.3758/BF03196169",
-      "Röer ve Cowan (2021), ön kayıtlı tekrar çalışması (Moray 1959 ile Wood ve Cowan 1995 bulgusu doğrulandı: katılımcıların yaklaşık üçte biri dinlemediği kanalda kendi adını fark ediyor): https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911",
-      "Cherry (1953), Some experiments on the recognition of speech, with one and with two ears, Journal of the Acoustical Society of America 25(5), 975-979 (iki kulağa iki ayrı konuşma; dinlenmeyen kulaktaki içerik neredeyse hiç fark edilmiyor; 'kokteyl partisi problemi' adı): https://en.wikipedia.org/wiki/Cocktail_party_effect"
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "slug": "beyin-donmasi",
-    "konu": "Soğuk içecek neden başımızı ağrıtır? Beyin donması (soğuk damaktaki damarları büzüp genişletir; ağrı sinyali yüzün duyu siniriyle gider, beyin yerini alın sanar)",
-    "baslik": "Soğuk içecek başını neden ağrıtır? Beynin gerçekten donuyor mu?",
-    "kaynaklar": [
-      "Harvard Health Publishing (Harvard Women's Health Watch), What causes ice cream headache? (çoğu uzmana göre soğuk, damaktaki küçük damarları büzüp ardından hızla genişletir; damar çevresindeki ağrı alıcıları sinyali trigeminal sinirle beyne iletir; baş ağrısı çekmeyenlerin yüzde 30-40'ında görülür; zararsız ve geçici; yavaş yemek önler): https://www.health.harvard.edu/pain/what-causes-ice-cream-headache",
-      "Johns Hopkins Medicine, How to Ease Brain Freeze (yansıyan ağrı: damaktaki değişiklik başta hissedilir): https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
-      "UCLA Health, The physiology of the ice cream headache (mekanizma kesin değil; yeni görüş trigeminal sinirin damaktaki dallarını öne çıkarıyor, kan akışı değişimi de rol oynayabilir): https://www.uclahealth.org/news/article/physiology-ice-cream-headache",
-      "Serrador ve ark. (2012), Cerebral Vascular Blood Flow Changes During 'Brain Freeze', Experimental Biology 2012 bildirisi (ağrı sırasında ön beyin atardamarında genişleme; hakemli makale değil, videoda kullanılmadı): https://www.sciencedaily.com/releases/2012/04/120422231742.htm"
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "slug": "salt-maruz-kalma-etkisi",
-    "konu": "Aynı şarkıyı dinledikçe neden daha çok severiz? Salt maruz kalma etkisi (tanıdık olan daha kolay işlenir ve hoş gelir; fazla tekrar bıktırır, ters U eğrisi)",
-    "baslik": "İlk dinlediğinde sevmediğin şarkıyı sonra neden seversin?",
-    "kaynaklar": [
-      "Zajonc (1968), Attitudinal effects of mere exposure, Journal of Personality and Social Psychology 9(2, Pt.2), 1-27 (anlamsız kelimeler, Çince benzeri işaretler ve yüzler; daha sık gösterilen daha olumlu değerlendirildi): https://en.wikipedia.org/wiki/Mere-exposure_effect",
-      "Montoya, Horton, Vevea, Citkowicz ve Lauber (2017), A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking, Psychological Bulletin 143(5), 459-498 (81 makale, 268 eğri; etki ters U biçiminde: beğeni önce artıyor, sonra düşüyor): https://pubmed.ncbi.nlm.nih.gov/28263645/",
-      "Szpunar, Schellenberg ve Pliner (2004), Liking and memory for musical stimuli as a function of exposure, Journal of Experimental Psychology: Learning, Memory, and Cognition 30(2), 370-381 (dikkatle dinlenen müzikte beğeni tekrarla önce artıyor, sonra azalıyor): https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/Szpunar.pdf"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "gunes-hapsirma",
-    "konu": "Güneşe çıkınca neden hapşırırız? Fotik hapşırma refleksi (en yaygın açıklama: göz siniriyle yüz/burun siniri birbirine yakın, ani parlak ışıkta sinyal komşu sinire sıçrıyor; ailede geçiyor; mekanizma kesin kanıtlanmış değil)",
-    "baslik": "Güneşe çıkınca neden hapşırırsın?",
-    "kaynaklar": [
-      "Cleveland Clinic, Why Does the Sun Make Me Sneeze? (fotik hapşırma refleksi, insanların yaklaşık yüzde 18-35'inde; kalıtsal; sağlam çalışma az, oranlar tartışmalı): https://health.clevelandclinic.org/why-does-the-sun-cause-me-to-sneeze",
-      "PBS NewsHour, Does the sun make you sneeze? (insanların yüzde 10-35'i; Aristo sıcağa bağlamıştı, gözler kapalıyken hapşırık gelmediği için sebep ışık; optik ve trigeminal sinir sinyallerinin karışması varsayımı): https://www.pbs.org/newshour/science/does-the-sun-make-you-sneeze",
-      "Morris (1987), ACHOO syndrome: prevalence and inheritance, Cleveland Clinic Journal of Medicine 54(5), 431-433 (iki ailede otozomal baskın kalıtım; trigeminal sinir uyarımı): https://www.ccjm.org/content/54/5/431.full.pdf",
-      "Everett (1964), Sneezing in response to light, Neurology 14, 483-490 (ilk sistemli çalışma; optik-trigeminal toplanma varsayımı, kanıtlanmış değil): https://en.wikipedia.org/wiki/Photic_sneeze_reflex"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "sol-basamak-etkisi",
-    "konu": "Fiyatlar neden 9,99 ile biter? Sol basamak etkisi (sayıyı soldan sağa okuruz, büyüklüğü ilk rakama göre kestiririz; etki yalnızca soldaki rakam değişince çıkar: 2,99-3,00 farkı büyük algılanır, 3,59-3,60 farkı algılanmaz)",
-    "baslik": "Fiyatlar neden hep 9,99 ile biter?",
-    "kaynaklar": [
-      "Thomas ve Morwitz (2005), Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition, Journal of Consumer Research 32(1), 54-64 (beş deney; 9 ile biten fiyat yalnızca en soldaki rakam değiştiğinde daha düşük algılanıyor: 3,00-2,99 evet, 3,60-3,59 hayır; fiyatlar birbirine yakınken etki daha güçlü): https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
-      "NYU Stern, SternBusiness (2005), A Penny Saved (makalenin yazar özeti; sayılar soldan sağa okunup zihinsel büyüklüğe çevrildiği için 2,99, 3,00'dan belirgin biçimde küçük kodlanıyor): https://w4.stern.nyu.edu/sternbusiness/fall_2005/pennySaved.html",
-      "Sokolova, Seenivasan ve Thomas (2020), The Left-Digit Bias: When and Why Are Consumers Penny Wise and Pound Foolish?, Journal of Marketing Research 57(4), 771-788 (etki, iki fiyat yan yana görüldüğünde daha güçlü): https://journals.sagepub.com/doi/10.1177/0022243720932532"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "slug": "dirsek-carpmasi",
-    "konu": "Dirseğimizi çarpınca neden elektrik çarpmış gibi olur? (çarpılan şey kemik değil ulnar sinir; dirsekte kemiğin arkasından, neredeyse yalnızca derinin altından geçer; kemikle sert yüzey arasında sıkışınca his serçe parmağa ve yüzük parmağının yarısına yayılır)",
-    "baslik": "Dirseğini çarpınca neden elektrik çarpmış gibi olur?",
-    "kaynaklar": [
-      "Cleveland Clinic, Ulnar Nerve (dirsekteki o nokta kemik değil ulnar sinir; sinir burada deriye çok yakın, çarpınca şok benzeri his; serçe parmağın ve yüzük parmağının yarısının duyusunu taşır): https://my.clevelandclinic.org/health/body/21664-ulnar-nerve",
-      "AAOS OrthoInfo, Ulnar Nerve Entrapment at the Elbow (sinir dirsekte iç taraftaki kemik çıkıntısının, medial epikondilin arkasındaki dar oluktan geçer; onu koruyan yumuşak doku çok az): https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-nerve-entrapment-at-the-elbow-cubital-tunnel-syndrome/",
-      "Johns Hopkins Medicine, Cubital Tunnel Syndrome (ulnar sinir dirsekte yüzeye yakın; uyuşma ve karıncalanma yüzük ve serçe parmakta): https://www.hopkinsmedicine.org/health/conditions-and-diseases/cubital-tunnel-syndrome",
-      "Houston Methodist, Why Does Hitting Your Funny Bone Hurt So Much? (sinir kemikle çarpılan yüzey arasında sıkışır; his genelde kısa sürer ve kendiliğinden geçer): https://www.houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much/"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "seri-konum-etkisi",
-    "konu": "Listenin ortasını neden unuturuz? Seri konum etkisi (listenin başı ve sonu hatırlanır, ortası unutulur; klasik açıklama: baştakiler tekrar edilip kalıcı belleğe geçer, sondakiler hâlâ kısa süreli bellektedir; araya başka iş girince sondakilerin üstünlüğü kaybolur)",
-    "baslik": "Alışveriş listesinin ortasını neden hep unutursun?",
-    "kaynaklar": [
-      "Murdock (1962), The serial position effect of free recall, Journal of Experimental Psychology 64(5), 482-488 (farklı uzunlukta kelime listeleri; hatırlama olasılığı kelimenin listedeki sırasına bağlı, baş ve son yüksek, orta düşük): https://doi.org/10.1037/h0045351",
-      "Glanzer ve Cunitz (1966), Two storage mechanisms in free recall, Journal of Verbal Learning and Verbal Behavior 5(4), 351-360 (hatırlamadan önce araya sayı sayma görevi girince sondakilerin üstünlüğü azalıyor ya da kayboluyor, baştakiler etkilenmiyor; iki ayrı depo yorumu): https://doi.org/10.1016/S0022-5371(66)80044-0",
-      "Simply Psychology, Serial Position Effect (iki çalışmanın özeti; ilklik etkisi tekrar ve uzun süreli bellekle, sonluk etkisi kısa süreli bellekle açıklanır; başka açıklamalar da var): https://www.simplypsychology.org/primacy-recency.html"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "karin-gurultusu",
-    "konu": "Karnımız neden guruldar? (ses, mide ve bağırsak kaslarının gaz ve sıvıyı sıkıştırıp ilerletmesinden çıkar; mideden olduğu kadar ince bağırsaktan da gelir; hep vardır ama yemek sesi bastırır, boşken daha çok duyulur; mide boşaldıktan sonra artıkları süpüren kasılma dalgası başlar ve yemek yiyene kadar yaklaşık 1-2 saatte bir tekrarlar; sesin adı borborigmi)",
-    "baslik": "Karnın neden hep en sessiz anda guruldar?",
-    "kaynaklar": [
-      "Scientific American, Mark A. W. Andrews (Lake Erie College of Osteopathic Medicine), Why does your stomach growl when you are hungry? (ses mide ve ince bağırsak kaslarının gaz ve sıvıyı sıkıştırmasından çıkar; boşken sesi bastıracak yemek olmadığı için daha çok duyulur; mide ve ince bağırsak yaklaşık iki saat boş kalınca artıkları temizleyen kasılma dalgaları başlar): https://www.scientificamerican.com/article/why-does-your-stomach-gro/",
-      "Colorado State University, VIVO Pathophysiology, The Migrating Motor Complex (açlıkta mide ve ince bağırsakta 90-120 dakikada bir tekrarlayan, artıkları süpüren kasılma düzeni; guruldamanın kaynağı; yemek yenince durur): https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html",
-      "Harvard Health Publishing, Stomach growling and other digestive noise (borborigmi, mide ve bağırsakların içeriği ilerletirken çıkardığı olağan ses): https://www.health.harvard.edu/digestive-health/stomach-growling-and-other-digestive-noise"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "slug": "fotograf-cekme-etkisi",
-    "konu": "Fotoğrafını çektiğimiz şeyi neden daha az hatırlarız? Fotoğraf çekme etkisi (müze turunda fotoğrafı çekilen eserler ve ayrıntıları ertesi gün daha az hatırlandı; olası nedenler dikkatin ekrana kayması ve belleğin kayda bırakılması; her zaman değil: neyi çekeceğini kendi seçenlerde görsel bellek güçlendi, işitsel bellek zayıfladı)",
-    "baslik": "Fotoğrafını çektiğin şeyi neden daha az hatırlarsın?",
-    "kaynaklar": [
-      "Henkel (2014), Point-and-Shoot Memories: The Influence of Taking Photos on Memory for a Museum Tour, Psychological Science 25(2), 396-402 (müze turunda bazı eserler çekildi, bazılarına yalnızca bakıldı; ertesi gün çekilen eserler ve ayrıntıları daha az hatırlandı; eserin bir bölümüne yakınlaşarak çekince etki kayboldu): https://www.psychologicalscience.org/news/releases/no-pictures-please-taking-photos-may-impede-memory-of-museum-tour.html",
-      "Soares ve Storm (2018), Forget in a Flash: A Further Investigation of the Photo-Taking-Impairment Effect, Journal of Applied Research in Memory and Cognition 7(1), 154-160; British Psychological Society Research Digest özeti (etki tekrarlandı; fotoğrafa sonradan erişilemeyecek olsa da sürdü, yani tek neden belleği kayda bırakmak değil, dikkat de rol oynuyor olabilir): https://bps.org.uk/research-digest/taking-photo-something-impairs-your-memory-it",
-      "Barasch, Diehl, Silverman ve Zauberman (2017), Photographic Memory: The Effects of Volitional Photo Taking on Memory for Visual and Auditory Aspects of an Experience, Psychological Science 28(8), 1056-1066 (neyi çekeceğini kendi seçenlerde görsel bellek daha iyi, işitsel bellek daha zayıf): https://www.psychologicalscience.org/news/releases/taking-photos-of-experiences-boosts-visual-memory-impairs-auditory-memory.html"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slug": "tuyler-diken-diken",
-    "konu": "Soğukta tüylerimiz neden diken diken olur? (her tüyün dibindeki küçük kas, arrector pili, soğukta istem dışı çalışan sempatik sinirlerle kasılır ve tüyü diker; kürklü hayvanlarda kabaran kürk araya hava hapsedip yalıtım yapar; insanda kürk kalmadığı için ısıtmaz, refleks kalmıştır). Yumurta stili.",
-    "baslik": "Üşüyünce tüylerin neden diken diken olur?",
-    "kaynaklar": [
-      "NIH Research Matters (2020), What goosebumps are for (tüy dibindeki arrector pili kası ve sempatik sinir; soğukta kasılınca tüy dikilir; Shwartz ve ark. 2020, Cell 182(3):578-593 özetlenir): https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
-      "Washington State University, Ask Dr. Universe (2021), Why do we get goosebumps? (kürklü hayvanlarda kabaran tüyler deriyle kürk arasına hava hapseder, yalıtım yapar; insanda vücut kılı azaldığı için ısıtmaz): https://askdruniverse.wsu.edu/2021/03/09/why-do-we-get-goosebumps/",
-      "Live Science, Why do we get goosebumps? (arrector pili kasları, sempatik sinir sistemi, kürklü atalardan kalan tepki): https://www.livescience.com/32349-what-causes-goose-bumps.html"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "slug": "capa-etkisi",
-    "konu": "İlk duyduğumuz fiyat neden aklımıza takılır? Çapa etkisi (ilk verilen sayı sonraki tahmini kendine çeker; çarkıfelek 10 ya da 65'te durduruldu, sonra Afrika ülkelerinin BM'deki payı soruldu: ortanca tahmin 10 görenlerde yüzde 25, 65 görenlerde yüzde 45; pazarlıkta ilk söylenen fiyat çoğu zaman sonucu kendine çeker). Yumurta stili.",
-    "baslik": "İlk duyduğun fiyat neden aklına takılır?",
-    "kaynaklar": [
-      "Tversky ve Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science 185(4157), 1124-1131 (çarkıfelek 10 ya da 65'te duracak biçimde ayarlıydı; Afrika ülkelerinin BM'deki yüzdesi için ortanca tahmin 25 ve 45): https://www.science.org/doi/10.1126/science.185.4157.1124",
-      "Klein ve ark. (2014), Investigating Variation in Replicability: A Many Labs Replication Project, Social Psychology 45(3), 142-152 (çapalama etkisi 36 örneklemde güçlü biçimde tekrarlandı): https://doi.org/10.1027/1864-9335/a000178",
-      "Galinsky ve Mussweiler (2001), First offers as anchors: the role of perspective-taking and negotiator focus, Journal of Personality and Social Psychology 81(4), 657-669 (pazarlıkta ilk teklif sonucu kendine çeker): https://doi.org/10.1037/0022-3514.81.4.657"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slug": "toprak-kokusu",
-    "konu": "Yağmurdan sonra toprak neden kokar? (koku yağmurdan değil topraktan gelir; toprak bakterileri geosmin adlı kokulu maddeyi üretir; damla gözenekli toprağa çarpınca içinde hava kabarcıkları hapsolur, yükselip patlar ve kokuyu taşıyan minik damlacıkları havaya saçar; burnumuz geosmini çok düşük miktarda bile algılar). Yumurta stili.",
-    "baslik": "Yağmurdan sonra toprak neden kokar?",
-    "kaynaklar": [
-      "Joung ve Buie (2015), Aerosol generation by raindrop impact on soil, Nature Communications 6:6083 (hızlı kamerayla: damla gözenekli yüzeye çarpınca hava kabarcıkları hapsolur, yükselip patlar, aerosol saçar; hafif ve orta yağmurda daha çok): https://doi.org/10.1038/ncomms7083",
-      "MIT News (2015), Rainfall can release aerosols, study finds (aynı çalışmanın özeti; yaklaşık 600 deney, 28 yüzey; yağmur sonrası kokunun böyle yayılabileceği): https://news.mit.edu/2015/rainfall-can-release-aerosols-0114",
-      "Bear ve Thomas (1964), Nature of Argillaceous Odour, Nature 201:993-995 (koku topraktan ve kayadan gelir; petrichor adı): https://doi.org/10.1038/201993a0",
-      "John Innes Centre, Meet the Molecules: Geosmin (geosmini toprak bakterileri, başta Streptomyces üretir; insan burnu çok düşük miktarını algılar): https://www.jic.ac.uk/blog/meet-the-molecules-geosmin/"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "slug": "beklerken-zaman",
-    "konu": "Beklerken zaman neden geçmek bilmez? (bir deneyde suyun kaynamasını beklemesi söylenen grup, aynı 240 saniyeyi hiçbir şey söylenmeyen gruptan daha uzun tahmin etti; beklerken dikkat zamanın kendisine kayar ve süre uzamış gibi gelir, bir işe dalınca dikkat zamandan uzaklaşır ve süre kısalır; etki koşula bağlıdır). Yumurta stili.",
-    "baslik": "Beklerken zaman neden geçmek bilmez?",
-    "kaynaklar": [
-      "Cahoon ve Edmonds (1980), The watched pot still won't boil: Expectancy as a variable in estimating the passage of time, Bulletin of the Psychonomic Society 16(2), 115-116 (su kaynayınca haber vermesi söylenen grup 240 saniyeyi kontrol grubundan belirgin biçimde uzun tahmin etti): https://doi.org/10.3758/BF03334455",
-      "Zakay ve Block (1997), Temporal cognition, Current Directions in Psychological Science 6(1), 12-16 (dikkat kapısı modeli: zamana ayrılan dikkat arttıkça süre uzun algılanır, dikkat başka işe gidince kısalır)",
-      "Block ve Zakay (1996), Models of psychological time revisited (ileriye dönük süre yargısında dikkatin rolü): https://www.montana.edu/rblock/documents/papers/BlockZakay1996.pdf",
-      "Block, George ve Reed (1980), A watched pot sometimes boils: a study of duration experience, Acta Psychologica 46(2), 81-94 (etki her koşulda çıkmaz): https://scilit.com/publications/60ee65792316485a28c62bd58c7d8603"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "slug": "ev-kokusu",
-    "konu": "Kendi evimizin kokusunu neden almayız? (koku alma uyumu: burun ve beyin hep aynı kalan kokuya verdiği yanıtı azaltır, yeni kokuya duyarlı kalır; bir deneyde gönüllülerin evine iki hafta aynı koku kondu ve sonunda o kokuyu fark etmeleri belirgin biçimde zorlaştı). Yumurta stili.",
-    "baslik": "Kendi evinin kokusunu neden alamazsın?",
-    "sure_sn": 36,
-    "kaynaklar": [
-      "Dalton ve Wysocki (1996), The nature and duration of adaptation following long-term odor exposure, Perception & Psychophysics 58(5), 781-792 (evde iki hafta aynı kokuya maruz kalan gönüllülerde o kokuya özgü algılama eşiği yükseldi, etki çoğu kişide iki hafta sonra da sürüyordu): https://doi.org/10.3758/BF03213109",
-      "Dalton (2000), Psychophysical and behavioral characteristics of olfactory adaptation, Chemical Senses 25(4), 487-492 (koku alma uyumunun özellikleri; uyum yeni kokuları fark etmeyi kolaylaştırır)",
-      "Pellegrino, Sinding, de Wijk ve Hummel (2017), Habituation and adaptation to odors in humans, Physiology & Behavior 177, 13-19 (uyum hem alıcı düzeyinde hem merkezi düzeyde olur)"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "slug": "bedava-etkisi",
-    "konu": "Bedava olunca ihtiyacımız olmayan şeyi neden alırız? Sıfır fiyat etkisi (iki çikolata da paralıyken çoğunluk kaliteli olanı seçti; iki fiyat da aynı miktarda inip ucuz olan bedava olunca çoğunluk bedava olana döndü; bedava sıradan bir indirim gibi işlemez, kaybedecek bir şey yokmuş gibi gelir). Yumurta stili.",
-    "baslik": "Bedava olunca neden hemen kapıyorsun?",
-    "sure_sn": 47,
-    "kaynaklar": [
-      "Shampanier, Mazar ve Ariely (2007), Zero as a Special Price: The True Value of Free Products, Marketing Science 26(6), 742-757 (iki fiyat aynı miktarda inip biri sıfır olunca bedava ürüne talep orantısız artar; açıklama olarak olumlu duygu): https://doi.org/10.1287/mksc.1060.0254",
-      "Ariely (2008), Predictably Irrational, 3. bölüm: The Cost of Zero Cost (aynı deneyin 15 ve 1 sent, sonra 14 sent ve bedava anlatımı; ekrandaki etiketler buradan)",
-      "Nicolau ve Sellers (2012), The Free Breakfast Effect: An Experimental Approach to the Zero Price Model in Tourism, Journal of Travel Research 51(3), 243-249 (etkinin otel paketlerinde tekrarı)"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "slug": "ayak-uyusmasi",
-    "konu": "Uzun süre oturunca ayağımız neden uyuşur? (üstüne oturunca bacaktaki sinir ve onu besleyen ince damarlar sıkışır, sinyal düzgün iletilemez; baskı kalkınca sinir yeniden çalışmaya başlar ve bir süre düzensiz sinyal yollar, beyin bunu karıncalanma ve iğnelenme olarak algılar; adı parestezi). Yumurta stili.",
-    "baslik": "Uzun oturunca ayağın neden uyuşur?",
-    "sure_sn": 34,
-    "iskelet": "v1",
-    "efektler": [
-      "toz",
-      "kivilcim"
-    ],
-    "muzik": "montage.wav (wi-photos, CC0)",
-    "kaynaklar": [
-      "MSD Manual (Merck Manual) Home Edition, When the Foot Is Asleep (sinire binen baskı, baskı kalkınca karıncalanma): https://www.msdmanuals.com/home/multimedia/table/when-the-foot-is-asleep",
-      "Nemours KidsHealth, Why Does My Foot Fall Asleep? (sıkışan sinir beyne düzgün sinyal iletemez; hareket edince sinirler yeniden çalışır ve karıncalanma olur): https://kidshealth.org/en/kids/foot-asleep.html",
-      "ScienceAlert, Here's What Happens When Your Foot Falls Asleep (asıl neden kan değil sinir baskısı; karışık sinyaller yanma, batma ve karıncalanma olarak yorumlanır): https://www.sciencealert.com/here-s-what-happens-when-your-foot-falls-asleep"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "slug": "yasak-cazibesi",
-    "konu": "Yasak olan şeyi neden daha çok isteriz? Tepkisellik (bir seçeneğimiz yasaklanınca ya da elimizden alınınca onu geri kazanma isteği doğar, yasaklanan şey daha çekici gelir; üniversite tuvaletlerinde sert yasak tabelası asılan duvarlara, yumuşak rica tabelası asılanlardan daha çok yazı yazıldı). Yumurta stili.",
-    "baslik": "Yasak olan neden daha tatlı gelir?",
-    "sure_sn": 47,
-    "iskelet": "v1",
-    "efektler": [
-      "parilti",
-      "duman"
-    ],
-    "muzik": "Big Band Jazz (TheoTer, CC0)",
-    "kaynaklar": [
-      "Brehm (1966), A Theory of Psychological Reactance, Academic Press (özgürlüğü tehdit edilen kişi onu geri kazanmaya güdülenir; yasaklanan seçenek daha çekici gelir)",
-      "Steindl, Jonas, Sittenthaler, Traut-Mattausch ve Greenberg (2015), Understanding Psychological Reactance: New Developments and Findings, Zeitschrift für Psychologie 223(4), 205-214 (kuramın güncel derlemesi): https://doi.org/10.1027/2151-2604/a000222",
-      "Pennebaker ve Sanders (1976), American Graffiti: Effects of Authority and Reactance Arousal, Personality and Social Psychology Bulletin 2(3), 264-267 (tuvalet duvarlarına yazmayı yasaklayan sert tabela, yumuşak ricaya göre daha çok yazıya yol açtı; etki tabela yetkili birine atfedilince en güçlüydü): https://doi.org/10.1177/014616727600200312",
-      "Hammock ve Brehm (1966), The attractiveness of choice alternatives when freedom to choose is eliminated by a social agent, Journal of Personality 34(4), 546-554 (elinden alınan seçenek daha çekici bulunur)"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "slug": "deniz-kabugu",
-    "konu": "Deniz kabuğunu kulağımıza tutunca neden deniz sesi duyarız? (ses denizden gelmez; kabuğun içindeki boşluk etraftaki uğultuyu içinde yansıtıp bazı frekanslarını güçlendirir; boş bir bardak da aynı sesi verir, ses geçirmeyen odada kabuk da susar). Yumurta stili.",
-    "baslik": "Deniz kabuğunda neden deniz sesi duyarsın?",
-    "sure_sn": 31,
-    "iskelet": "v1",
-    "efektler": [
-      "toz",
-      "kivilcim"
-    ],
-    "muzik": "Happy (Hoshi_Hana, CC0)",
-    "kaynaklar": [
-      "Live Science, Why do seashells sound like the ocean? (kabuk etraftaki gürültüyü içinde yansıtıp bazı frekansları güçlendirir; boş bardak ya da kulağa kapatılan avuç da aynı sesi verir): https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html",
-      "UC Berkeley California Magazine, Glad You Asked (Temmuz-Ağustos 2007; ses geçirmeyen stüdyoda kabuk ses vermez, bu yüzden kan akışı açıklaması yanlıştır): https://alumni.berkeley.edu/california-magazine/july-august-2007-summer-travel-issue/glad-you-asked/",
-      "HowStuffWorks, Why Can You Hear the Ocean When Holding a Seashell to Your Ear? (ortam gürültüsünün kabuk içinde rezonansı): https://science.howstuffworks.com/question556.htm"
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "slug": "isim-unutmak",
-    "konu": "Yeni tanıştığımız kişinin adını neden hemen unuturuz? Fırıncı (Baker/baker) paradoksu (yabancı yüzlerle eşlenen aynı kelime meslek olarak verilince, soyadı olarak verildiğinden daha iyi hatırlanır; meslek kelimesi bir sürü bilgiye bağlanır, isim ise keyfi bir etikettir). Yumurta stili.",
-    "baslik": "Yeni tanıştığın kişinin adını neden hemen unutursun?",
-    "sure_sn": 47,
-    "iskelet": "v1",
-    "efektler": [
-      "konfeti"
-    ],
-    "muzik": "3.15.16 - Peaceful Melody (DishonoredBlood, CC0)",
-    "kaynaklar": [
-      "McWeeny, Young, Hay ve Ellis (1987), Putting names to faces, British Journal of Psychology 78(2), 143-149 (aynı kelime meslek olarak öğrenilince soyadı olarak öğrenildiğinden daha iyi hatırlanır)",
-      "Cohen (1990), Why is it difficult to put names to faces?, British Journal of Psychology 81(3), 287-297 (Baker/baker paradoksu; isimler anlamca boş, keyfi etiketlerdir)",
-      "Rendell, Castel ve Craik (2005), Memory for proper names in old age: A disproportionate impairment?, Quarterly Journal of Experimental Psychology 58A(1), 54-71 (McWeeny bulgusunun özeti ve tekrarı): https://castel.psych.ucla.edu/wp-content/uploads/sites/111/2016/11/QJEP2005.pdf"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "avrupa-mali",
-    "konu": "Türkiye'de yapılan araba Avrupa malı sayılır mı? Gümrük Birliği (1995) vergi kapısını açık tutuyor, ama AB'nin Sanayi Hızlandırıcı Yasa önerisi (Made in Europe) devlet desteği ve kamu alımlarını Avrupa'da yapılan ürünlere ayırıyor; son uzlaşma taslağında İngiltere şartlı dahil, Türkiye dışarıda; karar kesin değil. Cem istedi (gündem). Yumurta stili.",
-    "baslik": "Türkiye'de yapılan araba neden 'Avrupa malı' sayılmayabilir?",
-    "sure_sn": 48,
-    "iskelet": "v1",
-    "efektler": [
-      "toz",
-      "parilti"
-    ],
-    "muzik": "Fast Synth Sound2.wav (BuytheField, CC0)",
-    "kaynaklar": [
-      "Avrupa Komisyonu, EU-Türkiye ticaret ilişkileri (Gümrük Birliği 31 Aralık 1995'ten beri; sanayi ürünlerinde gümrük vergisi ve kota yok): https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/turkiye_en",
-      "Cumhuriyet, 26 Kasım 2026, FT'ye atfen İrlanda dönem başkanlığının uzlaşma taslağı (İngiltere dahil, Türkiye dışarıda; 3 Aralık Rekabet Konseyi, Parlamento onayı gerekli): https://www.cumhuriyet.com.tr/ekonomi/gumruk-birligi-ortagina-avrupa-dan-veto-ingiltere-ye-tesvik-turkiye-ye-dislama-2559689",
-      "just-auto (FT'ye atfen Fransa-Almanya önerisi: Japonya, Güney Kore ve Türkiye dışarıda): https://www.just-auto.com/?p=198939",
-      "AA, 23 Kasım 2026, Ford Avrupa Başkanı Baumbick'in tepkisi: https://aa.com.tr/tr/ekonomi/ford-avrupa-baskani-baumbickten-abnin-made-in-europe-duzenlemesine-tepki/4134219",
-      "Habertürk, Ford, Toyota ve Hyundai uyarıları: https://www.haberturk.com/ekonomi/ford-dan-ab-ye-turkiye-cagrisi-made-in-europe-uyarisi-3928208",
-      "Hürriyet Daily News, yasa Çin rekabetine karşı, henüz kabul edilmedi: https://www.hurriyetdailynews.com/european-automakers-urge-eu-to-protect-turkiye-investments-228647"
-    ],
-    "cem_istedi": true
-  },
-  {
-    "date": "2026-11-28",
-    "slug": "market-tuzaklari",
-    "tur": "uzun",
-    "baslik": "Bedava Seni Neden Kandırıyor? Markette Beyninin Kurduğu 5 Tuzak",
-    "yatay_youtube": "O4PqKbGulGk",
-    "stil": "yumurta"
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "gta6-30-kare",
-    "konu": "GTA 6 neden sadece 30 kare? Rockstar bütün konsollarda (PS5 Pro dahil) 30 kare hedefledi; 30 karede kare başına 33 ms, 60 karede 16 ms; gerekçe şehrin yoğunluğu ve ayrıntısı; bedeli giriş gecikmesi; önceki ana GTA'lar da konsolda 30 kareyle çıktı; sinema 24 kare. Cem istedi (gündem). Yumurta stili.",
-    "baslik": "GTA 6 neden 60 değil de 30 kare?",
-    "sure_sn": 49,
-    "iskelet": "v1",
-    "efektler": [
-      "duman",
-      "parilti"
-    ],
-    "muzik": "Drops (Andrewkn, CC0)",
-    "kaynaklar": [
-      "Rockstar Newswire, 10 Kasım 2026 (Beebom aktarımı): https://beebom.com/gta-6-officially-targets-30-fps-on-ps5-and-xbox-confirms-rockstar/",
-      "GamingBolt, Rockstar alıntısı (yoğunluk ve görsel ayrıntı): https://gamingbolt.com/?p=656687",
-      "Engadget, 30 karede giriş gecikmesi: https://engadget.com/2320281/why-gta-6-no-60-fps-performance-mode",
-      "HotHardware, ana seri GTA konsolda hep 30 kare hedefiyle çıktı: https://hothardware.com/news/why-gta-6-targets-30-fps-wont-hit-60fps",
-      "Tom's Hardware, GTA V PS3/PS4'te 30, PS5'te 60: https://www.tomshardware.com/video-games/grand-theft-auto-6-will-run-at-only-30-fps-on-consoles-at-launch-no-performance-mode-promised-even-the-souped-up-ps5-pro-might-not-get-60-fps-support",
-      "Sortir à Paris / SlashGear, sinemada 24 kare standardı: https://www.slashgear.com/1543676/why-movies-are-still-shot-at-24-fps-explained/"
-    ],
-    "cem_istedi": true
-  },
-  {
-    "date": "2026-11-30",
-    "slug": "avrupa-mali-etkiler",
-    "konu": "Avrupa malı tartışmasının etkileri: Türkiye'de yapılan araba Gümrük Birliği sayesinde AB'ye vergisiz giriyor, ama Made in Europe planı son taslaktaki gibi kalırsa teşviklerde, kamu ihalelerinde ve yeni yatırım kararlarında dezavantaj doğabilir; yan sanayi de etkilenebilir; bakanlar 3 Aralık'ta görüşecek. Uzun videonun özeti. Cem istedi (gündem). Yumurta stili.",
-    "baslik": "Türkiye'de yapılan araba vergisiz giriyorsa neyi kaybediyor?",
-    "sure_sn": 53,
-    "iskelet": "v1",
-    "efektler": [
-      "toz",
-      "parilti"
-    ],
-    "muzik": "Slow Sea Orchestra Big Orchestral String Piano Myst Drama Love Cinematic Music Surround.wav (szegvari, CC0)",
-    "kaynaklar": [
-      "Avrupa Komisyonu, EU-Türkiye ticaret ilişkileri (Gümrük Birliği): https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/turkiye_en",
-      "Crowell, 29 Nisan 2026, Sanayi Hızlandırıcı Yasa (kamu alımı ve elektrikli araç şartları): https://www.crowell.com/en/insights/publications/what-to-know-about-proposed-eu-industrial-accelerator-act",
-      "Cumhuriyet, 26 Kasım 2026, FT'ye atfen uzlaşma taslağı (İngiltere dahil, Türkiye dışarıda; 3 Aralık): https://www.cumhuriyet.com.tr/ekonomi/gumruk-birligi-ortagina-avrupa-dan-veto-ingiltere-ye-tesvik-turkiye-ye-dislama-2559689",
-      "OİB Aralık 2025 bülteni (yan sanayinin ihracattaki payı yaklaşık yüzde 38)",
-      "Sanayi Gazetesi ve Yeni Şafak, Kasım 2026 (yatırım ve teşvik uyarıları)"
-    ],
-    "cem_istedi": true
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "avrupa-mali-uzun",
-    "tur": "uzun",
-    "baslik": "Türkiye'de Yapılan Araba Neden 'Avrupa Malı' Sayılmayabilir? Made in Europe ve Bize Etkisi",
-    "kaynaklar": [
-      "Avrupa Komisyonu (Sanayi Hızlandırıcı Yasa, 4 Mart 2026; AB-Türkiye Gümrük Birliği)",
-      "Crowell; GMF; Clifford Chance (kamu alımı ve elektrikli araç şartları)",
-      "Financial Times (just-auto ve Cumhuriyet aktarımı)",
-      "AA; Habertürk; Sanayi Gazetesi (Ford, Toyota, Hyundai)",
-      "ACEA görüş belgesi, 1 Temmuz 2026",
-      "Hürriyet Daily News (ilk taslak, Bakan Bolat)",
-      "OİB 2025; OİB, OSD, TAYSAD ortak bildirisi",
-      "Ford Otosan (E-Transit Custom)"
-    ],
-    "yatay_youtube": "hzDjigsSfyE",
-    "stil": "yumurta",
-    "cem_istedi": true
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "aglayinca-burun",
-    "konu": "Ağlayınca burnumuz neden akar? (burundan akan şeyin çoğu gözyaşıdır: gözyaşı, göz kapağının burun tarafındaki köşesinde duran minik deliklerden gözyaşı kanalına girip burun boşluğuna iner; bu yol hep çalışır, ağlayınca içinden çok daha fazlası geçer ve burundaki mukusu sulandırır). Yumurta stili.",
-    "baslik": "Ağlayınca burnun neden akar?",
-    "sure_sn": 33,
-    "iskelet": "v1",
-    "efektler": [
-      "kivilcim"
-    ],
-    "muzik": "Japan_Koto_Improv_Amateur_Session_3.wav (RutgerMuller, CC0)",
-    "kaynaklar": [
-      "Popular Science, Why Does Crying Make My Nose Run? (gözyaşı punktumlardan kanalcıklara, gözyaşı kesesine ve nazolakrimal kanalla buruna iner; yeni mukus üretilmez, gözyaşı mukusla karışır): https://www.popsci.com/article/science/why-does-crying-make-my-nose-run/",
-      "Mental Floss, Why Your Nose Runs When You Cry (gözyaşı drenaj yolu): https://www.mentalfloss.com/posts/why-your-nose-runs-when-you-cry",
-      "Well+Good, 3 Sneaky Reasons Your Nose Runs When You Cry (gözyaşı mukusu sulandırır): https://www.wellandgood.com/health/nose-run-when-cry",
-      "KidsHealth (Nemours), Why Do Eyes Water? (gözyaşı kanalları buruna açılır): https://kidshealth.org/en/kids/eyes-water.html"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "sahiplik-etkisi",
-    "konu": "Elimize aldığımız şeyi bırakmak neden zor gelir? Sahiplik etkisi (bir şey bizim olunca ona daha yüksek değer biçeriz; deneyde öğrencilerin yarısına rastgele kupa verildi, kupa sahiplerinin istediği fiyat diğerlerinin ödemeye razı olduğunun yaklaşık iki katıydı; en yaygın açıklama kayıptan kaçınma). Yumurta stili.",
-    "baslik": "Eski eşyanı neden bir türlü satamıyorsun?",
-    "sure_sn": 47,
-    "iskelet": "v1",
-    "efektler": [
-      "parilti"
-    ],
-    "muzik": "Upbeat loop (mistermender, CC0)",
-    "kaynaklar": [
-      "Kahneman, Knetsch ve Thaler (1990), Experimental Tests of the Endowment Effect and the Coase Theorem, Journal of Political Economy 98(6), 1325-1348 (kupalar öğrencilerin yarısına rastgele verildi; ortanca satış fiyatı ortanca alış fiyatının yaklaşık iki katı): https://doi.org/10.1086/261737",
-      "Kahneman, Knetsch ve Thaler (1991), Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias, Journal of Economic Perspectives 5(1), 193-206 (kayıptan kaçınma açıklaması): https://doi.org/10.1257/jep.5.1.193",
-      "Thaler (1980), Toward a positive theory of consumer choice, Journal of Economic Behavior and Organization 1(1), 39-60 (sahiplik etkisi teriminin ilk kullanımı)"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "slug": "ic-termos",
-    "konu": "İçi Nasıl? Termos sıcağı nasıl tutar? (iç içe iki şişe yalnızca ağızda birleşir, aradaki hava çekilmiştir: vakum dokunma ve hava yoluyla ısı geçişini keser, parlak yüzey ışınımı geri yansıtır, ısı en çok ağızdan/tıpadan kaçar; aynı termos soğuğu da korur). Anatomy-reveal filmi.",
-    "baslik": "Termos çayı saatlerce nasıl sıcak tutar?",
-    "sure_sn": 32,
-    "muzik": "Tropical beach - Cinematic Beach Tropical Music Waves Drum Synth Nature Mastered.wav (szegvari, CC0)",
-    "platformlar": {
-      "tiktok": "2026-11-29 16:00",
-      "instagram": "2026-11-29 16:00",
-      "youtube": "planlanamadı: Buffer günlük YouTube sınırı (2) dolu"
-    },
-    "kaynaklar": [
-      "Wikipedia, Vacuum flask (iki şişe boyunda birleşir; vakum iletim ve taşınımı azaltır; gümüş kaplama ışınımı azaltır; ısının çoğu boyun ve ağızdan geçer): https://en.wikipedia.org/wiki/Vacuum_flask",
-      "Explain that Stuff, Vacuum flasks (vakum iletimi, tıpa taşınımı önler; yansıtıcı katman ışınımı geri yansıtır; ısı çoğunlukla tıpadan kaçar; soğuk içecekte de çalışır): https://www.explainthatstuff.com/vacuumflasks.html",
-      "HowStuffWorks, How Thermoses Work (atom olmayınca iletim ve taşınım kalmaz; ayna gibi gümüş kaplama; en büyük kayıp kapak): https://home.howstuffworks.com/thermos.htm",
-      "Royal Institution, James Dewar's vacuum flask (cam şişeler iç içe, boyunda kapalı, arada kısmi vakum; 1892): https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask"
-    ],
-    "tur": "ic-nasil"
-  },
-  {
-    "date": "2026-11-30",
-    "slug": "venedik",
-    "dilim": "12:00",
-    "konu_turu": "yerler ve mühendislik",
-    "konu": "Venedik suyun üstünde nasıl duruyor? (şehir suyun ve altındaki çamurun içine çakılmış milyonlarca ağaç kazığının üstünde durur; Santa Maria della Salute kilisesinin altında bir milyondan fazla kazık var; tahtayı çürüten mantar ve bakteri oksijen ister, çamurun dibinde oksijen neredeyse yok). Yeni görünümün ilk videosu: konuya özel dünya, kesit sahnesi, küçük harfli dev kelime kapak.",
-    "baslik": "Venedik suyun üstünde nasıl duruyor?",
-    "sure_sn": 35,
-    "stil": "yumurta, yeni görünüm",
-    "muzik": "Adult lullaby v1 (Poliko, CC0)",
-    "kaynaklar": [
-      "Britannica, How Was Venice Built on Water? (sık ağaç kazıklar çamur ve kile çakılı; oksijen azlığı mantar üremesini engelleyip çürümeyi yavaşlatmış)",
-      "idealista (2025), How Venice was built: the Italian masterpiece of lagoon engineering (oksijensiz çamurda aerobik bakteri ve mantar üreyemez)",
-      "Ancient Origins, Architecture of the Floating (Or Sinking) City (17. yüzyıl kaynağına göre Salute kilisesi için bir milyondan fazla kazık)"
-    ],
-    "platformlar": {
-      "youtube": "1VuXBdNcklk, yt_upload.py ile doğrudan, 2026-11-30 12:00 (Buffer YouTube sınırı)",
-      "tiktok": "Buffer 2026-11-30 12:00",
-      "instagram": "Buffer 2026-11-30 12:00"
-    },
-    "not": "Claude 29 Kasım 2026'da Cem'in sohbetinde üretti ve planladı. Cem'in isteğiyle iki \"Bakın\" sesten çıkarıldı ve video yeniden işlendi; eski YouTube yüklemesi (jVithUqE_b0) Cem'in onayıyla Studio'dan silindi, yenisine yapay zeka etiketi Studio'dan eklendi."
-  }
+  "not": "Günlük görev üretti. YouTube yapay zeka etiketi API ile eklenemedi (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+ }
 ]
