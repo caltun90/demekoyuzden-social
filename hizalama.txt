@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 118 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.74 sn
+00 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.13 sn | Yemek yemesen de öğleden sonra uykun gelir.
+01 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.21 sn | Pazar öğlen anneannenin sofrasındasın.
+02 tamam  skor 0.90  ort. fark 0.28 sn  en büyük 0.73 sn | İlk tabak bitiyor, bir esniyorsun: "Bir tabak daha!"
+03 tamam  skor 0.86  ort. fark 0.22 sn  en büyük 0.44 sn | İkinci tabak bitiyor, göz kapakların ağırlaşıyor: "Tatlısız kalkmak yok!"
+04 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.14 sn | Üçüncü tabak, üstüne tatlı: kafan masaya düşüyor!
+05 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.13 sn | Bu sefer anneannenden ses yok: o da koltukta uyuyakalmış.
+06 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.12 sn | Suçlu, "kan mideye kaçtı" masalı değil: beynine giden kan azalmıyor.
+07 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.13 sn | Tek bir sebep kanıtlanmış değil, ama en güçlü iki aday var.
+08 tamam  skor 0.86  ort. fark 0.25 sn  en büyük 0.74 sn | Bir: büyük ve yağlı öğünden sonra bağırsakların beynine "doydum, dinlen" sinyali yolluyor.
+09 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.34 sn | İki: vücut saatin öğleden sonra uyanıklığı zaten kısıyor.
+10 tamam  skor 0.94  ort. fark 0.09 sn  en büyük 0.16 sn | Hiç yemek yemeyenlerde bile o saatlerde dikkat düşüyor.
+11 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.16 sn | Tıpkı zaten kısılmış lambayı bir tık daha kısmak gibi.
+12 tamam  skor 0.85  ort. fark 0.05 sn  en büyük 0.07 sn | Yani seni uyutan sadece yemek değil: saat de.
+13 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.14 sn | O yüzden yemesen de, öğleden sonra yine esneyeceksin.

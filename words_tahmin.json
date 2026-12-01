@@ -1,0 +1,667 @@
+{
+"words": [
+{
+"word": "Yemek",
+"start": 0.042,
+"end": 0.293
+},
+{
+"word": "yemesen",
+"start": 0.293,
+"end": 0.649
+},
+{
+"word": "de",
+"start": 0.649,
+"end": 0.795
+},
+{
+"word": "öğleden",
+"start": 0.795,
+"end": 1.151
+},
+{
+"word": "sonra",
+"start": 1.151,
+"end": 1.402
+},
+{
+"word": "uykun",
+"start": 1.402,
+"end": 1.654
+},
+{
+"word": "gelir.",
+"start": 1.654,
+"end": 1.905
+},
+{
+"word": "Pazar",
+"start": 2.121,
+"end": 2.4
+},
+{
+"word": "öğlen",
+"start": 2.4,
+"end": 2.678
+},
+{
+"word": "anneannenin",
+"start": 2.678,
+"end": 3.305
+},
+{
+"word": "sofrasındasın.",
+"start": 3.305,
+"end": 3.931
+},
+{
+"word": "İlk",
+"start": 4.148,
+"end": 4.174
+},
+{
+"word": "tabak",
+"start": 4.174,
+"end": 4.218
+},
+{
+"word": "bitiyor,",
+"start": 4.218,
+"end": 4.281
+},
+{
+"word": "bir",
+"start": 4.381,
+"end": 4.78
+},
+{
+"word": "esniyorsun:",
+"start": 4.78,
+"end": 6.031
+},
+{
+"word": "\"Bir",
+"start": 6.39,
+"end": 6.545
+},
+{
+"word": "tabak",
+"start": 6.545,
+"end": 6.81
+},
+{
+"word": "daha!\"",
+"start": 6.81,
+"end": 7.076
+},
+{
+"word": "İkinci",
+"start": 7.292,
+"end": 7.495
+},
+{
+"word": "tabak",
+"start": 7.495,
+"end": 7.639
+},
+{
+"word": "bitiyor,",
+"start": 7.639,
+"end": 7.842
+},
+{
+"word": "göz",
+"start": 7.959,
+"end": 8.212
+},
+{
+"word": "kapakların",
+"start": 8.212,
+"end": 9.008
+},
+{
+"word": "ağırlaşıyor:",
+"start": 9.008,
+"end": 9.984
+},
+{
+"word": "\"Tatlısız",
+"start": 10.401,
+"end": 10.884
+},
+{
+"word": "kalkmak",
+"start": 10.884,
+"end": 11.226
+},
+{
+"word": "yok!\"",
+"start": 11.226,
+"end": 11.425
+},
+{
+"word": "Üçüncü",
+"start": 11.642,
+"end": 12.028
+},
+{
+"word": "tabak,",
+"start": 12.028,
+"end": 12.3
+},
+{
+"word": "üstüne",
+"start": 12.525,
+"end": 13.072
+},
+{
+"word": "tatlı:",
+"start": 13.072,
+"end": 13.459
+},
+{
+"word": "kafan",
+"start": 13.709,
+"end": 14.015
+},
+{
+"word": "masaya",
+"start": 14.015,
+"end": 14.45
+},
+{
+"word": "düşüyor!",
+"start": 14.45,
+"end": 14.885
+},
+{
+"word": "Bu",
+"start": 15.102,
+"end": 15.262
+},
+{
+"word": "sefer",
+"start": 15.262,
+"end": 15.537
+},
+{
+"word": "anneannenden",
+"start": 15.537,
+"end": 16.156
+},
+{
+"word": "ses",
+"start": 16.156,
+"end": 16.316
+},
+{
+"word": "yok:",
+"start": 16.316,
+"end": 16.477
+},
+{
+"word": "o",
+"start": 16.81,
+"end": 16.977
+},
+{
+"word": "da",
+"start": 16.977,
+"end": 17.143
+},
+{
+"word": "koltukta",
+"start": 17.143,
+"end": 17.548
+},
+{
+"word": "uyuyakalmış.",
+"start": 17.548,
+"end": 18.191
+},
+{
+"word": "Suçlu,",
+"start": 18.408,
+"end": 18.866
+},
+{
+"word": "\"kan",
+"start": 18.991,
+"end": 19.145
+},
+{
+"word": "mideye",
+"start": 19.145,
+"end": 19.52
+},
+{
+"word": "kaçtı\"",
+"start": 19.52,
+"end": 19.785
+},
+{
+"word": "masalı",
+"start": 19.785,
+"end": 20.16
+},
+{
+"word": "değil:",
+"start": 20.16,
+"end": 20.424
+},
+{
+"word": "beynine",
+"start": 20.716,
+"end": 21.119
+},
+{
+"word": "giden",
+"start": 21.119,
+"end": 21.403
+},
+{
+"word": "kan",
+"start": 21.403,
+"end": 21.569
+},
+{
+"word": "azalmıyor.",
+"start": 21.569,
+"end": 22.09
+},
+{
+"word": "Tek",
+"start": 22.306,
+"end": 22.438
+},
+{
+"word": "bir",
+"start": 22.438,
+"end": 22.569
+},
+{
+"word": "sebep",
+"start": 22.569,
+"end": 22.794
+},
+{
+"word": "kanıtlanmış",
+"start": 22.794,
+"end": 23.206
+},
+{
+"word": "değil,",
+"start": 23.206,
+"end": 23.431
+},
+{
+"word": "ama",
+"start": 23.806,
+"end": 24.074
+},
+{
+"word": "en",
+"start": 24.074,
+"end": 24.23
+},
+{
+"word": "güçlü",
+"start": 24.23,
+"end": 24.497
+},
+{
+"word": "iki",
+"start": 24.497,
+"end": 24.764
+},
+{
+"word": "aday",
+"start": 24.764,
+"end": 25.032
+},
+{
+"word": "var.",
+"start": 25.032,
+"end": 25.188
+},
+{
+"word": "Bir:",
+"start": 25.404,
+"end": 25.688
+},
+{
+"word": "büyük",
+"start": 26.029,
+"end": 26.294
+},
+{
+"word": "ve",
+"start": 26.294,
+"end": 26.448
+},
+{
+"word": "yağlı",
+"start": 26.448,
+"end": 26.713
+},
+{
+"word": "öğünden",
+"start": 26.713,
+"end": 27.088
+},
+{
+"word": "sonra",
+"start": 27.088,
+"end": 27.353
+},
+{
+"word": "bağırsakların",
+"start": 27.353,
+"end": 27.948
+},
+{
+"word": "beynine",
+"start": 27.948,
+"end": 28.323
+},
+{
+"word": "\"doydum,",
+"start": 28.323,
+"end": 28.588
+},
+{
+"word": "dinlen\"",
+"start": 28.738,
+"end": 29.218
+},
+{
+"word": "sinyali",
+"start": 29.218,
+"end": 29.899
+},
+{
+"word": "yolluyor.",
+"start": 29.899,
+"end": 30.58
+},
+{
+"word": "İki:",
+"start": 30.797,
+"end": 31.113
+},
+{
+"word": "vücut",
+"start": 31.455,
+"end": 31.732
+},
+{
+"word": "saatin",
+"start": 31.732,
+"end": 32.125
+},
+{
+"word": "öğleden",
+"start": 32.125,
+"end": 32.518
+},
+{
+"word": "sonra",
+"start": 32.518,
+"end": 32.795
+},
+{
+"word": "uyanıklığı",
+"start": 32.795,
+"end": 33.419
+},
+{
+"word": "zaten",
+"start": 33.419,
+"end": 33.696
+},
+{
+"word": "kısıyor.",
+"start": 33.696,
+"end": 34.089
+},
+{
+"word": "Hiç",
+"start": 34.305,
+"end": 34.463
+},
+{
+"word": "yemek",
+"start": 34.463,
+"end": 34.734
+},
+{
+"word": "yemeyenlerde",
+"start": 34.734,
+"end": 35.342
+},
+{
+"word": "bile",
+"start": 35.342,
+"end": 35.613
+},
+{
+"word": "o",
+"start": 35.613,
+"end": 35.77
+},
+{
+"word": "saatlerde",
+"start": 35.77,
+"end": 36.266
+},
+{
+"word": "dikkat",
+"start": 36.266,
+"end": 36.537
+},
+{
+"word": "düşüyor.",
+"start": 36.537,
+"end": 36.92
+},
+{
+"word": "Tıpkı",
+"start": 37.137,
+"end": 37.42
+},
+{
+"word": "zaten",
+"start": 37.42,
+"end": 37.703
+},
+{
+"word": "kısılmış",
+"start": 37.703,
+"end": 38.104
+},
+{
+"word": "lambayı",
+"start": 38.104,
+"end": 38.505
+},
+{
+"word": "bir",
+"start": 38.505,
+"end": 38.67
+},
+{
+"word": "tık",
+"start": 38.67,
+"end": 38.836
+},
+{
+"word": "daha",
+"start": 38.836,
+"end": 39.119
+},
+{
+"word": "kısmak",
+"start": 39.119,
+"end": 39.402
+},
+{
+"word": "gibi.",
+"start": 39.402,
+"end": 39.685
+},
+{
+"word": "Yani",
+"start": 39.902,
+"end": 40.17
+},
+{
+"word": "seni",
+"start": 40.17,
+"end": 40.439
+},
+{
+"word": "uyutan",
+"start": 40.439,
+"end": 40.819
+},
+{
+"word": "sadece",
+"start": 40.819,
+"end": 41.199
+},
+{
+"word": "yemek",
+"start": 41.199,
+"end": 41.467
+},
+{
+"word": "değil:",
+"start": 41.467,
+"end": 41.735
+},
+{
+"word": "saat",
+"start": 42.052,
+"end": 42.384
+},
+{
+"word": "de.",
+"start": 42.384,
+"end": 42.578
+},
+{
+"word": "O",
+"start": 42.794,
+"end": 42.978
+},
+{
+"word": "yüzden",
+"start": 42.978,
+"end": 43.292
+},
+{
+"word": "yemesen",
+"start": 43.292,
+"end": 43.736
+},
+{
+"word": "de,",
+"start": 43.736,
+"end": 43.919
+},
+{
+"word": "öğleden",
+"start": 44.069,
+"end": 44.451
+},
+{
+"word": "sonra",
+"start": 44.451,
+"end": 44.72
+},
+{
+"word": "yine",
+"start": 44.72,
+"end": 44.989
+},
+{
+"word": "esneyeceksin.",
+"start": 44.989,
+"end": 45.595
+}
+],
+"lines": [
+{
+"text": "Yemek yemesen de öğleden sonra uykun gelir.",
+"start": 0.042,
+"end": 1.905
+},
+{
+"text": "Pazar öğlen anneannenin sofrasındasın.",
+"start": 2.121,
+"end": 3.931
+},
+{
+"text": "İlk tabak bitiyor, bir esniyorsun: \"Bir tabak daha!\"",
+"start": 4.148,
+"end": 7.076
+},
+{
+"text": "İkinci tabak bitiyor, göz kapakların ağırlaşıyor: \"Tatlısız kalkmak yok!\"",
+"start": 7.292,
+"end": 11.425
+},
+{
+"text": "Üçüncü tabak, üstüne tatlı: kafan masaya düşüyor!",
+"start": 11.642,
+"end": 14.885
+},
+{
+"text": "Bu sefer anneannenden ses yok: o da koltukta uyuyakalmış.",
+"start": 15.102,
+"end": 18.191
+},
+{
+"text": "Suçlu, \"kan mideye kaçtı\" masalı değil: beynine giden kan azalmıyor.",
+"start": 18.408,
+"end": 22.09
+},
+{
+"text": "Tek bir sebep kanıtlanmış değil, ama en güçlü iki aday var.",
+"start": 22.306,
+"end": 25.188
+},
+{
+"text": "Bir: büyük ve yağlı öğünden sonra bağırsakların beynine \"doydum, dinlen\" sinyali yolluyor.",
+"start": 25.404,
+"end": 30.58
+},
+{
+"text": "İki: vücut saatin öğleden sonra uyanıklığı zaten kısıyor.",
+"start": 30.797,
+"end": 34.089
+},
+{
+"text": "Hiç yemek yemeyenlerde bile o saatlerde dikkat düşüyor.",
+"start": 34.305,
+"end": 36.92
+},
+{
+"text": "Tıpkı zaten kısılmış lambayı bir tık daha kısmak gibi.",
+"start": 37.137,
+"end": 39.685
+},
+{
+"text": "Yani seni uyutan sadece yemek değil: saat de.",
+"start": 39.902,
+"end": 42.578
+},
+{
+"text": "O yüzden yemesen de, öğleden sonra yine esneyeceksin.",
+"start": 42.794,
+"end": 45.595
+}
+],
+"duration": 45.812
+}
