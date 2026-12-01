@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 82 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.48 sn, en büyük 2.54 sn
+00 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.14 sn | Dubai, çölün ortasında kum satın alıyor.
+01 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.15 sn | Dubai'de bir şantiyedesin: dört yanın uçsuz bucaksız kum.
+02 tamam  skor 0.88  ort. fark 0.27 sn  en büyük 0.32 sn | Ustaya bir kova çöl kumu uzatıyorsun:
+03 tamam  skor 0.84  ort. fark 0.81 sn  en büyük 1.39 sn | "Bu olmaz!" Bir el arabası dolduruyorsun: "Olmaz dedim!"
+04 tamam  skor 0.91  ort. fark 0.95 sn  en büyük 1.55 sn | Koca bir kamyon getiriyorsun: usta bakmıyor bile, limana koşuyor.
+05 tamam  skor 0.91  ort. fark 1.35 sn  en büyük 2.54 sn | Limana, ta Avustralya'dan bir gemi dolusu kum gelmiş!
+06 tamam  skor 0.84  ort. fark 0.75 sn  en büyük 1.59 sn | Çünkü çöl kumunu rüzgâr yuvarlamış: taneler bilye gibi pürüzsüz.
+07 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.10 sn | Betonun içinde birbirine tutunamıyor, kayıyor.
+08 tamam  skor 0.88  ort. fark 0.18 sn  en büyük 0.38 sn | Suyun taşıdığı kum ise köşeli: taneler birbirine kenetleniyor.
+09 tamam  skor 0.92  ort. fark 0.15 sn  en büyük 0.30 sn | Tıpkı bilyeden kule olmaması, küp şekerden olması gibi.
+10 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.38 sn | Yani Dubai kum değil, köşe satın alıyor.

@@ -1,0 +1,473 @@
+{
+"words": [
+{
+"word": "Dubai,",
+"start": 0.101,
+"end": 0.465
+},
+{
+"word": "çölün",
+"start": 0.586,
+"end": 0.828
+},
+{
+"word": "ortasında",
+"start": 0.869,
+"end": 1.212
+},
+{
+"word": "kum",
+"start": 1.252,
+"end": 1.454
+},
+{
+"word": "satın",
+"start": 1.474,
+"end": 1.656
+},
+{
+"word": "alıyor.",
+"start": 1.676,
+"end": 1.858
+},
+{
+"word": "Dubai'de",
+"start": 2.092,
+"end": 2.453
+},
+{
+"word": "bir",
+"start": 2.473,
+"end": 2.533
+},
+{
+"word": "şantiyedesin:",
+"start": 2.554,
+"end": 3.095
+},
+{
+"word": "dört",
+"start": 3.496,
+"end": 3.717
+},
+{
+"word": "yanın",
+"start": 3.757,
+"end": 3.937
+},
+{
+"word": "uçsuz",
+"start": 4.057,
+"end": 4.539
+},
+{
+"word": "bucaksız",
+"start": 4.559,
+"end": 4.96
+},
+{
+"word": "kum.",
+"start": 4.98,
+"end": 5.1
+},
+{
+"word": "Ustaya",
+"start": 5.896,
+"end": 6.199
+},
+{
+"word": "bir",
+"start": 6.239,
+"end": 6.34
+},
+{
+"word": "kova",
+"start": 6.36,
+"end": 6.582
+},
+{
+"word": "çöl",
+"start": 6.623,
+"end": 6.824
+},
+{
+"word": "kumu",
+"start": 6.844,
+"end": 7.006
+},
+{
+"word": "uzatıyorsun:",
+"start": 7.046,
+"end": 7.429
+},
+{
+"word": "\"Bu",
+"start": 7.568,
+"end": 7.668
+},
+{
+"word": "olmaz!\"",
+"start": 7.728,
+"end": 8.109
+},
+{
+"word": "Bir",
+"start": 8.57,
+"end": 8.65
+},
+{
+"word": "el",
+"start": 8.71,
+"end": 8.81
+},
+{
+"word": "arabası",
+"start": 8.83,
+"end": 9.091
+},
+{
+"word": "dolduruyorsun:",
+"start": 9.111,
+"end": 9.591
+},
+{
+"word": "\"Olmaz",
+"start": 9.972,
+"end": 10.272
+},
+{
+"word": "dedim!\"",
+"start": 10.293,
+"end": 10.473
+},
+{
+"word": "Koca",
+"start": 11.047,
+"end": 11.287
+},
+{
+"word": "bir",
+"start": 11.307,
+"end": 11.387
+},
+{
+"word": "kamyon",
+"start": 11.427,
+"end": 11.748
+},
+{
+"word": "getiriyorsun:",
+"start": 11.768,
+"end": 12.228
+},
+{
+"word": "usta",
+"start": 12.609,
+"end": 12.849
+},
+{
+"word": "bakmıyor",
+"start": 12.909,
+"end": 13.27
+},
+{
+"word": "bile,",
+"start": 13.29,
+"end": 13.43
+},
+{
+"word": "limana",
+"start": 13.611,
+"end": 13.871
+},
+{
+"word": "koşuyor.",
+"start": 13.911,
+"end": 14.211
+},
+{
+"word": "Limana,",
+"start": 15.046,
+"end": 15.427
+},
+{
+"word": "ta",
+"start": 15.607,
+"end": 15.848
+},
+{
+"word": "Avustralya'dan",
+"start": 15.968,
+"end": 16.629
+},
+{
+"word": "bir",
+"start": 16.669,
+"end": 16.79
+},
+{
+"word": "gemi",
+"start": 16.83,
+"end": 17.03
+},
+{
+"word": "dolusu",
+"start": 17.07,
+"end": 17.331
+},
+{
+"word": "kum",
+"start": 17.371,
+"end": 17.511
+},
+{
+"word": "gelmiş!",
+"start": 17.551,
+"end": 17.892
+},
+{
+"word": "Çünkü",
+"start": 18.486,
+"end": 18.727
+},
+{
+"word": "çöl",
+"start": 18.787,
+"end": 18.987
+},
+{
+"word": "kumunu",
+"start": 19.027,
+"end": 19.287
+},
+{
+"word": "rüzgâr",
+"start": 19.307,
+"end": 19.628
+},
+{
+"word": "yuvarlamış:",
+"start": 19.668,
+"end": 20.109
+},
+{
+"word": "taneler",
+"start": 20.329,
+"end": 20.71
+},
+{
+"word": "bilye",
+"start": 20.79,
+"end": 21.07
+},
+{
+"word": "gibi",
+"start": 21.09,
+"end": 21.211
+},
+{
+"word": "pürüzsüz.",
+"start": 21.231,
+"end": 21.671
+},
+{
+"word": "Betonun",
+"start": 22.266,
+"end": 22.569
+},
+{
+"word": "içinde",
+"start": 22.589,
+"end": 22.831
+},
+{
+"word": "birbirine",
+"start": 22.871,
+"end": 23.214
+},
+{
+"word": "tutunamıyor,",
+"start": 23.234,
+"end": 23.658
+},
+{
+"word": "kayıyor.",
+"start": 23.799,
+"end": 24.122
+},
+{
+"word": "Suyun",
+"start": 24.981,
+"end": 25.222
+},
+{
+"word": "taşıdığı",
+"start": 25.262,
+"end": 25.564
+},
+{
+"word": "kum",
+"start": 25.604,
+"end": 25.745
+},
+{
+"word": "ise",
+"start": 25.765,
+"end": 25.926
+},
+{
+"word": "köşeli:",
+"start": 25.946,
+"end": 26.308
+},
+{
+"word": "taneler",
+"start": 26.509,
+"end": 26.891
+},
+{
+"word": "birbirine",
+"start": 26.911,
+"end": 27.233
+},
+{
+"word": "kenetleniyor.",
+"start": 27.253,
+"end": 27.756
+},
+{
+"word": "Tıpkı",
+"start": 28.532,
+"end": 28.773
+},
+{
+"word": "bilyeden",
+"start": 28.833,
+"end": 29.214
+},
+{
+"word": "kule",
+"start": 29.255,
+"end": 29.435
+},
+{
+"word": "olmaması,",
+"start": 29.536,
+"end": 29.977
+},
+{
+"word": "küp",
+"start": 30.178,
+"end": 30.318
+},
+{
+"word": "şekerden",
+"start": 30.358,
+"end": 30.679
+},
+{
+"word": "olması",
+"start": 30.719,
+"end": 30.96
+},
+{
+"word": "gibi.",
+"start": 30.98,
+"end": 31.101
+},
+{
+"word": "Yani",
+"start": 32.017,
+"end": 32.238
+},
+{
+"word": "Dubai",
+"start": 32.258,
+"end": 32.619
+},
+{
+"word": "kum",
+"start": 32.7,
+"end": 32.921
+},
+{
+"word": "değil,",
+"start": 32.941,
+"end": 33.202
+},
+{
+"word": "köşe",
+"start": 33.423,
+"end": 33.664
+},
+{
+"word": "satın",
+"start": 33.684,
+"end": 33.885
+},
+{
+"word": "alıyor.",
+"start": 33.905,
+"end": 34.126
+}
+],
+"lines": [
+{
+"text": "Dubai, çölün ortasında kum satın alıyor.",
+"start": 0.037,
+"end": 1.859
+},
+{
+"text": "Dubai'de bir şantiyedesin: dört yanın uçsuz bucaksız kum.",
+"start": 2.052,
+"end": 5.381
+},
+{
+"text": "Ustaya bir kova çöl kumu uzatıyorsun:",
+"start": 5.573,
+"end": 7.43
+},
+{
+"text": "\"Bu olmaz!\" Bir el arabası dolduruyorsun: \"Olmaz dedim!\"",
+"start": 7.548,
+"end": 10.513
+},
+{
+"text": "Koca bir kamyon getiriyorsun: usta bakmıyor bile, limana koşuyor.",
+"start": 10.706,
+"end": 14.492
+},
+{
+"text": "Limana, ta Avustralya'dan bir gemi dolusu kum gelmiş!",
+"start": 14.685,
+"end": 18.293
+},
+{
+"text": "Çünkü çöl kumunu rüzgâr yuvarlamış: taneler bilye gibi pürüzsüz.",
+"start": 18.486,
+"end": 22.032
+},
+{
+"text": "Betonun içinde birbirine tutunamıyor, kayıyor.",
+"start": 22.225,
+"end": 24.405
+},
+{
+"text": "Suyun taşıdığı kum ise köşeli: taneler birbirine kenetleniyor.",
+"start": 24.598,
+"end": 28.038
+},
+{
+"text": "Tıpkı bilyeden kule olmaması, küp şekerden olması gibi.",
+"start": 28.231,
+"end": 31.442
+},
+{
+"text": "Yani Dubai kum değil, köşe satın alıyor.",
+"start": 31.635,
+"end": 34.086
+}
+],
+"duration": 34.279,
+"hizalama": "whisperx-tr"
+}
