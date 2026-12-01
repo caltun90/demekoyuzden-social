@@ -5,6 +5,18 @@ Seriler üstteki etiketle ayrılır ("1 DAKİKADA PSİKOLOJİ", "1 DAKİKADA Bİ
 
 > HAFTALIK ANALİZ (Cem, 25 Kasım 2026): İşe başlamadan bu dosyadan sonra `ANALIZ.md` dosyasının "Bu haftanın kararları" bölümünü oku ve uygula. ANALIZ.md yalnızca konu seçimi, kanca, başlık, kapak ve süre tercihlerinde yön verir, bu dosyadaki sınırlar içinde kalır. Bu dosyadaki kurallar, güvenlik, yapay zeka etiketi, video sayısı ve yayın saatleri her zaman önce gelir; çelişirse bu dosya geçerlidir.
 
+## VIDIQ DERSLERİ (Cem, 2 Aralık 2026): günlük Short, uzun video ve İçi Nasıl? için
+Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülteni). Cem 2 Aralık 2026'da bütün kanallara uygulanmasını istedi. "İlk 2 saniye kancası" kuralını değiştirmez, onu sıkılaştırır; çelişen bir şey görürsen kanca kuralı ve KESİN KURALLAR önce gelir.
+1. GÖSTEREN KANCA (1,5 saniye testi): açılış selam ya da açıklama değil, sonucun kendisidir. Videonun en çarpıcı görüntüsü (kesit sahnesi, bitmiş hâl, en tuhaf an) başa alınır; izleyici 1,5. saniyede neye baktığını görür ama nasıl ya da neden olduğunu merak eder.
+   - Günlük Short: açılış planı konunun kesit sahnesinden ya da en tuhaf anından başlar, kapak yazısı onun üstünde durur.
+   - İçi Nasıl?: ilk 1-1,5 saniyede eşyanın parçalarına ayrılmış hâli görünür (filmin ayrılma vuruşundan kısa bir kesit ya da açılışın o kareden başlaması), kanca cümlesi onun üstünde okunur, sonra film normal akışına döner. Vuruşların seslendirmeye oturması bozulmaz; bu yapılamıyorsa eski açılışla devam et ve raporda yaz.
+   - Uzun video: ilk 2 saniye, videonun en komik ya da en şaşırtıcı sahnesinden kısa bir kesitle açılır.
+   - Kare kontrolünde 1,5. saniye karesi de açılır (0,0 / 0,5 / 1,0 / 1,5 / 1,9). O karede konu anlaşılmıyorsa ya da merak uyandıran bir şey yoksa açılış planını değiştir.
+2. TEK SORU, TEK DUYGU: senaryo yazılmadan önce videonun cevapladığı tek soru (ya da izleyiciye bırakacağı tek duygu) tek cümleyle belirlenir. Her satır ona hizmet eder; soruyla ilgisi olmayan satır çıkar.
+3. TAM HİKÂYE VE KÖPRÜ: video kendi içinde biter, kancanın sözü karşılanır. Ayrıca kanaldaki başka bir videoya merak bırakır: açıklamanın son cümlesi aynı merak türünden daha önce yayınlanmış bir videoya gönderme yapar (örnek: "Venedik'in altını merak ettiysen o video da kanalda."). Gönderme log.json'daki gerçek bir videoya olur, uydurulmaz. Kapanıştaki tek cümlelik vuruş kuralı aynen kalır; "abone ol" yalvarması yok.
+4. TELEFON TESTİ: kapak ve ilk kare telefonda küçük görünür. Kare kontrolünde ilk kareyi `ffmpeg -i kare.png -vf scale=240:-1 telefon.png` ile (uzun video kapağında `scale=360:-1`) küçültüp Read ile aç. Dev kelime okunmuyorsa ya da ana nesne seçilmiyorsa düzelt.
+5. BÖLÜNMÜŞ KAPAK (uzun video): konu bir değişim ya da karşılaştırma ise (önce/sonra, dışı/içi, normal/aşırı) 1280x720 kapak ikiye bölünür: solda karakter ya da yer önceki hâliyle, sağda sonraki hâliyle, üstlerinde en fazla birer kelime (küçük harf kuralı geçerli, örnek "önce" / "sonra"). İki yarının farkı yazı olmadan, telefon boyutunda bir bakışta anlaşılmalı; anlaşılmıyorsa başka kare seç. Konu bir değişim değilse eski kapak yöntemi geçerli. Aynı kapak kalıbını art arda iki uzun videoda kullanma.
+
 ## YUMURTA STİLİ (Cem, 24 Kasım 2026): bu bölüm aşağıdaki görsel, akış ve sayı kurallarının yerine geçer
 - Kanalın bütün videoları (günlük Short'lar ve uzun videolar) artık yumurta kafa stilinde üretilir: 3B dünya, 2B
   yumurta kafalı komik karakterler, `yumurta/` klasöründeki motorla. Eski çizgi adam motoru (`render.py`, `build.sh`,
