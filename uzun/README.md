@@ -42,6 +42,13 @@ Depoda `uzun/` klasöründe durur. İlk video: "Beyninin Sana Oynadığı 6 Oyun
 - Mini test / soru bölümü YOK (Cem: gereksiz).
 - İLK 2 SANİYE KANCASI (Cem, 2026-11-19): KIT.md "Kararlar"daki kural uzun video için de geçerli. `senaryo.py`'nin ilk satırı en fazla 8 kelimelik kanca, 2. saniye dolmadan biter; kanal tanıtımı, `p_clock` açılışı ve bölüm başlıkları 2. saniyeden sonra gelir. İlk 30 saniyede videonun neyi açıklayacağı vaat edilir. Kare kontrolünde `still chk 0 0.5 1.0 1.9` ayrıca açılır.
 
+- PAKETLEME VE TUTMA (Cem, 2 Aralık 2026; İLK 2 SANİYE kuralıyla birlikte geçerli):
+  - Senaryodan ÖNCE YouTube başlığını (en fazla 90 karakter; merak boşluğu açar, cevabı vermez, yanıltıcı değildir) ve kapağı (tek odak noktası, en fazla 5 kelime, telefonda okunur) belirle ve SCRIPT.md'nin en üstüne yaz. Konu iyi bir başlık ve kapakla paketlenemiyorsa konuyu değiştir.
+  - İlk 30 saniyede başlığın ve kapağın vaadi gösterilir (tıklama doğrulanır).
+  - Her 60-90 saniyede bir yeniden kanca: yeni bir soru, sürpriz ya da açık döngü (ör. bir bölümün sonunda sıradakinin en tuhaf bulgusunu cevabını vermeden söyle). Aynı geçiş kalıbı bir videoda iki kez kullanılmaz.
+  - Hikâyeyi ilerletmeyen cümle kesilir; tempo prodüksiyon kalitesinden önemlidir.
+  - Kare kontrolünde kapak ve ilk kare yüzde 25'e küçültülüp Read ile açılır; yazı okunmuyorsa düzeltilir.
+
 ## Konu seçimi (Cem, 14 Kasım 2026)
 Uzun videolar sırayla iki türden olur (log.json'daki son "tur": "uzun" kaydının "kaynak_tur" alanına bak, öbürünü seç):
 - "derinlik": Son uzun videodan bu yana yayınlanmış Shorts konularından (log.json, bugünden önceki tarihler; bugünün 19:00 Short'unu verme) ortak bir temaya oturan 5-6 tanesi. Short'un metni ya da görüntüsü kullanılmaz: her konu yeni örnek, yeni deney, yeni "neden" ile daha derin anlatılır. Açıklamada "Kısa hallerini Shorts'ta izleyebilirsin" denir.
