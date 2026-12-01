@@ -238,7 +238,7 @@ export function frame(t, ctx) {
       dyn.knob.material.map.needsUpdate = true;
     }
     const u = backOut(lin(t, T.k1 + .05, T.k1 + .4));
-    dyn.knob.visible = true; dyn.knob.scale.setScalar(Math.max(.05, u)); dyn.knob.position.copy(cam.position).add(V(0, -.3, -3.4).applyQuaternion(cam.quaternion));
+    dyn.knob.visible = true; dyn.knob.scale.setScalar(Math.max(.05, u) * .86); dyn.knob.position.copy(cam.position).add(V(0, -.14, -3.4).applyQuaternion(cam.quaternion));
   }
   // ---- yemekler
   const eat = (a, b) => 1 - ramp(t, a, b);
