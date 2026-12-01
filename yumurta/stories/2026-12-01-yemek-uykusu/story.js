@@ -129,7 +129,7 @@ function buildOda(scene) {
   });
   const DP = [.4, -.68]; dyn.dessert = new THREE.Group(); dyn.dessert.position.set(DP[0], TY, DP[1]); g.add(dyn.dessert);
   cyl(dyn.dessert, .13, .09, .022, PL, 0, .011, 0, 24); dyn.baklava = [[-.04, .03, .4], [.05, .02, -.3], [0, -.05, .1]].map(([x, z, r]) => { const m = new THREE.Mesh(new THREE.BoxGeometry(.075, .045, .075), flat('#f0b440')); m.rotation.y = r; m.position.set(x, .046, z); dyn.dessert.add(m); return m; });
-  dyn.empties = [0, 1, 2].map(k => { const p = plate(-.3, -.64, .17); p.position.y = TY + k * .034; return p; });
+  dyn.empties = [0, 1, 2].map(k => { const p = plate(.2, -1.12, .17); p.position.y = TY + k * .034; return p; });
   // ışık: pencereden gelen öğle güneşi (ana) + gök dolgusu + lamba
   const L = new THREE.Group();
   dyn.hemi = new THREE.HemisphereLight('#d0e0ff', '#9a8a7a', 1.45); L.add(dyn.hemi);
@@ -153,8 +153,8 @@ function cameraPath() {
     { t: 0, ...COVER, creep: .05, drift: 0 },
     { t: 1.0, dur: 1.0, pos: [.5, 1.35, 2.5], look: [.5, 1.2, -1.4], fov: 50, creep: .2, drift: .01 },                     // hızlı itme
     { t: T.l2 + .1, dur: .3, move: 'whip', pos: [-.7, 2.0, 3.7], look: [.05, 1.05, -1.4], fov: 56, creep: .2, drift: .03 },
-    { t: T.ilk, dur: .3, move: 'whip', pos: [.44, 1.35, 2.9], look: [.44, 1.18, -1.4], fov: 50, creep: .06, drift: .004 },
-    { t: T.ikinci, dur: .45, pos: [.46, 1.3, 2.7], look: [.46, 1.15, -1.4], fov: 50, creep: .06, drift: .004 },
+    { t: T.ilk, dur: .3, move: 'whip', pos: [.5, 1.35, 3.05], look: [.5, 1.18, -1.4], fov: 50, creep: .06, drift: .004 },
+    { t: T.ikinci, dur: .45, pos: [.5, 1.32, 2.95], look: [.5, 1.16, -1.4], fov: 50, creep: .06, drift: .004 },
     { t: T.ucuncu, dur: .3, move: 'whip', pos: [-.15, 1.3, 2.05], look: [-.28, 1.02, -1.4], fov: 48, creep: .18, drift: .01 },
     { t: T.busefer, dur: .3, move: 'whip', pos: [.1, 1.4, 3.2], look: [.15, 1.15, -1.4], fov: 52, creep: .12, drift: .005 },
     { t: T.oda - .02, dur: .3, move: 'whip', pos: [-1.5, 1.25, 1.55], look: [-1.95, 1.02, -1.6], fov: 46, creep: .12, drift: .01 },
