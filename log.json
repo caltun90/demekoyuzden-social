@@ -801,6 +801,37 @@
       "UNEP Global Environmental Alert Service (2014), Sand, rarer than one thinks; Peduzzi (2014), Environmental Development 11, 208-218 (çöl kumunun çoğu beton için kullanılamaz: rüzgâr aşındırması taneleri yuvarlak yapar, taneler iyi bağlanmaz; Dubai deniz kumu kaynaklarını tüketti): https://doi.org/10.1016/j.envdev.2014.04.001",
       "BBC Future (2019), Why the world is running out of sand (çöl taneleri fazla pürüzsüz ve yuvarlak, sağlam beton için birbirine kilitlenmiyor; inşaat nehir yatağı ve kıyıların köşeli kumunu ister): https://www.bbc.com/future/article/20191108-why-the-world-is-running-out-of-sand",
       "IMF Finance & Development (Aralık 2015), Edwards, Sand: rarer than one thinks özeti (UNEP 2014'e dayanarak Dubai'nin kum ithalatı ve Avustralya'dan getirilen kum): https://www.imf.org/external/pubs/ft/fandd/2015/12/edwards.htm"
-    ]
+    ],
+    "platformlar": {
+      "youtube": "Buffer 2026-12-01 12:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-01 12:00",
+      "instagram": "Buffer 2026-12-01 12:00"
+    },
+    "not": "Günlük görev üretti. İkinci müzik sorgusu uygunsuz çıktı, ilk parça kullanıldı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "yemek-uykusu",
+    "dilim": "19:00",
+    "konu_turu": "herkesin derdi",
+    "konu": "Yemekten sonra neden uykumuz gelir? (\"kan mideye kaçıyor\" açıklaması doğru değil, beyne giden kan azalmıyor; tek bir sebep kanıtlanmış değil, en güçlü iki aday: büyük ve yağlı öğünden sonra bağırsaktan beyne giden tokluk sinyalleri ve vücut saatinin öğleden sonra uyanıklığı zaten kısması; öğle yemeği yemeyenlerde bile o saatlerde dikkat düşüyor). Yeni görünüm: anneannenin yemek odası, bedenin içini gösteren kesit paneli, küçük harfli dev kelime kapak.",
+    "baslik": "Yemekten sonra neden uykun gelir? Suçlu sadece yemek değil",
+    "sure_sn": 46,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [],
+    "muzik": "motorun kendi bestesi (Openverse iki sorguda uygun parça vermedi)",
+    "kaynaklar": [
+      "Monk (2005), The post-lunch dip in performance, Clinics in Sports Medicine 24(2), e15-23 (öğleden sonra çukuru öğle yemeği yenmese ve saat bilinmese de görülür; karbonhidratı bol öğle yemeği artırır): https://pubmed.ncbi.nlm.nih.gov/15892914/",
+      "Bazar, Yun ve Lee (2004), Debunking a myth: neurohormonal and vagal modulation of sleep centers, not redistribution of blood flow, may account for postprandial somnolence, Medical Hypotheses 63(5), 778-782",
+      "Sleep Foundation, Why Do I Get Sleepy After Eating? (büyük, yağlı ya da karbonhidratlı öğünler; öğleden sonra uyanıklık sinyalleri zayıflar, öğle yemeği atlansa da çukur olur): https://www.sleepfoundation.org/nutrition/why-do-i-get-sleepy-after-eating",
+      "Cleveland Clinic, Tired After Eating (hormonlar, kan şekeri ve vücut saati): https://health.clevelandclinic.org/tired-after-eating"
+    ],
+    "platformlar": {
+      "youtube": "Buffer 2026-12-01 19:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-01 19:00",
+      "instagram": "Buffer 2026-12-01 19:00"
+    },
+    "not": "Günlük görev üretti. Müzik araması iki sorguda uygun parça vermedi (oda uğultusu, 2,7 sn'lik örnek); kural gereği motorun kendi bestesi kullanıldı."
   }
 ]
