@@ -280,7 +280,7 @@ function cameraPath() {
     { t: T.koca + .12, dur: .32, move: 'whip', pos: [-.6, 1.7, 6.8], look: [-.9, 1.6, -3], fov: 58, creep: .22, drift: .02 },
     { t: T.usta - .02, dur: .3, move: 'whip', pos: [.6, 1.5, 3.5], look: [.95, 1.45, -1.3], fov: 46, creep: .3, drift: .02 },
     { t: T.kos + .15, dur: .55, pos: [2.0, 1.5, 3.7], look: [3.3, 1.45, -1.3], fov: 48, creep: .2 },
-    { t: T.port, dur: .42, move: 'whip', pos: [PX + .3, 1.6, 5.2], look: [PX + .3, 1.9, -6], fov: 56, creep: .22, drift: .03 },
+    { t: T.port, dur: .42, move: 'whip', pos: [PX + .3, 1.6, 5.2], look: [PX + .3, 1.9, -6], fov: 56, creep: .18, drift: .008 },
     { t: T.cunku + .12, dur: .4, move: 'whip', pos: [X1, CY, 8], look: [X1, CY, 0], fov: 46, creep: .06, drift: 0 },
     { t: T.suyun + .02, dur: .42, move: 'whip', pos: [X2, CY, 8], look: [X2, CY, 0], fov: 46, creep: .06, drift: 0 },
     { t: T.tipki + .02, dur: .4, move: 'whip', pos: [X3, CY, 8], look: [X3, CY, 0], fov: 46, creep: .06, drift: 0 },
@@ -409,10 +409,10 @@ export function frame(t, ctx) {
   if (port) {
     const U = cast.usta, u = lin(t, T.port - .15, T.ta + .1), s = Math.sin(t * 19), arrived = u >= 1, joy = t > A(T.gelmis);
     const hop = arrived ? Math.abs(Math.sin((t - T.ta) * (joy ? 11 : 7))) : 0;
-    U.show(); U.place(lerp(PX - 3.4, PX - 1.0, u), hop * (joy ? .16 : .07), -1.1, cam, TINT); U.castFrom(dyn.sunDir, true);
-    U.draw(arrived ? { expr: joy ? 'laugh' : 'grin', look: .6, lookY: .2, mouth: joy ? .5 + .5 * Math.abs(Math.sin(t * 13)) : 0, laughMarks: joy ? .9 : 0, armL: [158, 14], armR: [158, 14], blink: bl(5, A(T.gelmis)), ...LIT }
+    U.show(); U.place(lerp(PX - 3.4, PX - .45, u), hop * (joy ? .16 : .07), -1.1, cam, TINT); U.castFrom(dyn.sunDir, true);
+    U.draw(arrived ? { expr: joy ? 'laugh' : 'grin', look: .6, lookY: .2, mouth: joy ? .5 + .5 * Math.abs(Math.sin(t * 13)) : 0, laughMarks: joy ? .9 : 0, armL: [128, 20], armR: [128, 20], blink: bl(5, A(T.gelmis)), ...LIT }
       : { expr: 'grin', look: .9, armL: [30 + s * 48, 70], armR: [30 - s * 48, 70], lean: 9, bob: -Math.abs(s) * 9, blink: bl(5), ...LIT });
-    focus = V(PX - 1, 1.5, -1.1);
+    focus = V(PX - .45, 1.5, -1.1);
   }
   // ---------------- (C) kesit masası
   const inC = cam.position.x > 135;
