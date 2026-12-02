@@ -862,5 +862,32 @@
       "instagram": "Buffer 2026-12-02 12:00 (isAiGenerated: true)"
     },
     "not": "Günlük görev üretti. Süre testi: 2 Aralık'ta 12:00 Short'u 45-60 sn. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "beyaz-sac",
+    "dilim": "19:00",
+    "konu_turu": "herkesin derdi",
+    "konu": "Saçlar neden beyazlar? (saç teli kökten çıktıktan sonra renk değiştirmez; rengi kıl kökündeki pigment hücreleri verir, yaşla bu hücreler azalır ve yenilenmez, yeni tel boyasız yani beyaz çıkar; zamanını büyük ölçüde genler belirler). Yeni görünüm: berber dükkânı, saç derisinin içini gösteren kesit (kıl kökleri ve boya hücreleri), mürekkebi biten yazıcı, küçük harfli dev kelime kapak.",
+    "baslik": "Saçın neden beyazlar? Aslında hiç beyazlamıyor",
+    "sure_sn": 32,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [
+      "parilti"
+    ],
+    "muzik": "8-bit Music for GameDev - 04. Mechanical Complex (HydroGene, CC0)",
+    "kaynaklar": [
+      "Tobin ve Paus (2001), Graying: gerontobiology of the hair follicle pigmentary unit, Experimental Gerontology 36(1), 29-54 (kıl kökündeki pigment hücreleri yaşla azalır): https://pubmed.ncbi.nlm.nih.gov/11162910/",
+      "NIH Research Matters (2023), Aging melanocyte stem cells and gray hair (Sun ve ark., Nature 2023; pigment kök hücreleri yaşla işini yapamaz hâle geliyor, fare çalışması): https://www.nih.gov/news-events/nih-research-matters/aging-melanocyte-stem-cells-gray-hair",
+      "Cleveland Clinic, Why hair turns gray (tel çıktıktan sonra renk değiştirmez; zamanlamada genler belirleyici): https://health.clevelandclinic.org/why-hair-turns-gray",
+      "Live Science, Why does hair turn gray?: https://www.livescience.com/health/ageing/why-does-hair-turn-gray"
+    ],
+    "platformlar": {
+      "youtube": "Buffer 2026-12-02 19:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-02 19:00 (isAiGenerated: true)",
+      "instagram": "Buffer 2026-12-02 19:00 (isAiGenerated: true)"
+    },
+    "not": "Günlük görev üretti. Süre testi: 2 Aralık'ta 19:00 Short'u 30-40 sn. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
   }
 ]
