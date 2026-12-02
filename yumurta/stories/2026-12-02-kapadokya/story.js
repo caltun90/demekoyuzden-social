@@ -190,7 +190,9 @@ function buildCity(scene) {
   }
   // oyulan niş (12. satır) ve içindeki kandil
   const ns = new THREE.Shape(); ns.moveTo(-.38, 0); ns.lineTo(-.38, .5); ns.absarc(0, .5, .38, Math.PI, 0, true); ns.lineTo(.38, 0); ns.closePath();
-  dyn.niche = new THREE.Mesh(new THREE.ShapeGeometry(ns, 12), flat('#6a4c40')); dyn.niche.position.set(-2.6, F0 + .95, -RD + .03); scene.add(dyn.niche);
+  dyn.niche = new THREE.Mesh(new THREE.ShapeGeometry(ns, 12), flat('#2c1c24')); dyn.niche.position.set(-2.6, F0 + .95, -RD + .03); scene.add(dyn.niche);
+  dyn.nFlame = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), new THREE.MeshBasicMaterial({ color: '#ffd27a' })); dyn.nFlame.scale.y = 1.6; dyn.nFlame.position.set(-2.6, F0 + 1.15, -RD + .12); dyn.nFlame.layers.set(1); scene.add(dyn.nFlame);
+  dyn.nGlow = glow(scene, [-2.6, F0 + 1.2, -RD + .2], '#ffb060', 1.2, .6);
   // şehrin eski sakinleri (9. satır): odalarda beliren minik yumurta kafalar
   dyn.minis = []; const Rm = rng(5), MC = ['#d8483f', '#3f8fe0', '#3fbf7a', '#f0b83a', '#8a5ab8', '#27b0a8', '#e88a3a'];
   for (const [k, x0, x1] of ROOMS) for (let x = x0 + .6; x < x1 - .5; x += .85 + Rm() * .5) {
@@ -238,6 +240,7 @@ function buildSurface(scene) {
   const hd = new THREE.Shape(); hd.moveTo(-.22, 0); hd.lineTo(-.22, .3); hd.absarc(0, .3, .22, Math.PI, 0, true); hd.lineTo(.22, 0); hd.closePath();
   dyn.ashDoor = new THREE.Mesh(new THREE.ShapeGeometry(hd, 10), flat('#4a3830')); g.add(dyn.ashDoor);
   dyn.ashWin = new THREE.Mesh(new THREE.CircleGeometry(.13, 12), flat('#4a3830')); g.add(dyn.ashWin);
+  { const ub = box(g, 110, 30, RD, new THREE.MeshLambertMaterial({ map: gt, color: '#f4ead8' }), 150, -15, -RD / 2); ub.userData.noShadow = true; }
   // ---- sabun seti (x = SX)
   const bt = tileTex({ a: '#bfe0ea', b: '#e9f4f6', ink: '#8ab0c0', rep: [12, 7] });
   const bw = new THREE.Mesh(new THREE.PlaneGeometry(16, 9), painted(bt)); bw.position.set(SX, 4, -1.6); g.add(bw);
@@ -402,7 +405,7 @@ export function frame(t, ctx) {
     const u = clamp01((wc - b.d) / .55), e = bounceOut(u), jit = wc < 0 && t > T.hit && !fin ? Math.sin(t * 60 + b.d * 40) * .012 : 0;
     b.m.visible = u < 1 || b.keep; b.m.position.set(lerp(b.p0.x, b.p1.x, u) + jit, lerp(b.p0.y, b.p1.y, e), lerp(b.p0.z, b.p1.z, u)); b.m.rotation.z = b.rz * S(u);
   }
-  const nk = fin ? 0 : ramp(t, T.oyul - .15, T.ama + .1); dyn.niche.visible = nk > .02; dyn.niche.scale.setScalar(Math.max(.05, nk));
+  const nk = fin ? 0 : ramp(t, T.oyul - .35, T.oyul + .4); dyn.nFlame.visible = dyn.nGlow.visible = !fin && t > T.yani - .05; dyn.niche.visible = nk > .02; dyn.niche.scale.setScalar(Math.max(.05, nk));
   const dk = fin ? 0 : ramp(t, T.teker, T.shut), dx = lerp(2.95, 1.7, dk);
   dyn.disc.position.x = dx; dyn.disc.rotation.z = (2.95 - dx) / .95;
   // minik sakinler
@@ -539,5 +542,5 @@ export function frame(t, ctx) {
 }
 
 export function overlay(g, t, ctx) {
-  kapakYazisi(g, t, ctx.W, ctx.H, { dev: 'kapadokya', alt: 'yerin altında ne var?', until: T.hookEnd - .25, fade: .25 });
+  kapakYazisi(g, t, ctx.W, ctx.H, { dev: 'kapadokya', alt: 'yerin altında ne var?', until: 1.05, fade: .25 });
 }
