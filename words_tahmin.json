@@ -1,0 +1,727 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.04,
+"end": 0.204
+},
+{
+"word": "kilerin",
+"start": 0.204,
+"end": 0.602
+},
+{
+"word": "altında",
+"start": 0.602,
+"end": 0.999
+},
+{
+"word": "koca",
+"start": 0.999,
+"end": 1.28
+},
+{
+"word": "bir",
+"start": 1.28,
+"end": 1.444
+},
+{
+"word": "şehir",
+"start": 1.444,
+"end": 1.725
+},
+{
+"word": "var.",
+"start": 1.725,
+"end": 1.888
+},
+{
+"word": "Kapadokya'da",
+"start": 2.096,
+"end": 2.664
+},
+{
+"word": "bir",
+"start": 2.664,
+"end": 2.812
+},
+{
+"word": "evin",
+"start": 2.812,
+"end": 3.064
+},
+{
+"word": "kilerindesin:",
+"start": 3.064,
+"end": 3.632
+},
+{
+"word": "ev",
+"start": 4.024,
+"end": 4.137
+},
+{
+"word": "sahibi",
+"start": 4.137,
+"end": 4.412
+},
+{
+"word": "duvarı",
+"start": 4.412,
+"end": 4.686
+},
+{
+"word": "onarıyor.",
+"start": 4.686,
+"end": 5.041
+},
+{
+"word": "Çekici",
+"start": 5.249,
+"end": 5.685
+},
+{
+"word": "vuruyor,",
+"start": 5.685,
+"end": 6.121
+},
+{
+"word": "duvar",
+"start": 6.377,
+"end": 6.648
+},
+{
+"word": "çöküyor:",
+"start": 6.648,
+"end": 7.033
+},
+{
+"word": "arkada",
+"start": 7.417,
+"end": 7.817
+},
+{
+"word": "gizli",
+"start": 7.817,
+"end": 8.1
+},
+{
+"word": "bir",
+"start": 8.1,
+"end": 8.264
+},
+{
+"word": "oda!",
+"start": 8.264,
+"end": 8.547
+},
+{
+"word": "Ev",
+"start": 8.755,
+"end": 8.914
+},
+{
+"word": "sahibi",
+"start": 8.914,
+"end": 9.302
+},
+{
+"word": "seviniyor:",
+"start": 9.302,
+"end": 9.803
+},
+{
+"word": "\"Kilerim",
+"start": 10.083,
+"end": 10.466
+},
+{
+"word": "büyüdü!\"",
+"start": 10.466,
+"end": 10.85
+},
+{
+"word": "Odanın",
+"start": 11.058,
+"end": 11.489
+},
+{
+"word": "dibinde",
+"start": 11.489,
+"end": 11.92
+},
+{
+"word": "bir",
+"start": 11.92,
+"end": 12.097
+},
+{
+"word": "merdiven",
+"start": 12.097,
+"end": 12.528
+},
+{
+"word": "var:",
+"start": 12.528,
+"end": 12.706
+},
+{
+"word": "alt",
+"start": 13.042,
+"end": 13.241
+},
+{
+"word": "katta",
+"start": 13.241,
+"end": 13.582
+},
+{
+"word": "koca",
+"start": 13.582,
+"end": 13.924
+},
+{
+"word": "bir",
+"start": 13.924,
+"end": 14.123
+},
+{
+"word": "ahır!",
+"start": 14.123,
+"end": 14.465
+},
+{
+"word": "Ev",
+"start": 14.673,
+"end": 14.846
+},
+{
+"word": "sahibi",
+"start": 14.846,
+"end": 15.268
+},
+{
+"word": "coşuyor:",
+"start": 15.268,
+"end": 15.689
+},
+{
+"word": "\"Ahırım",
+"start": 15.969,
+"end": 16.344
+},
+{
+"word": "da",
+"start": 16.344,
+"end": 16.499
+},
+{
+"word": "oldu!\"",
+"start": 16.499,
+"end": 16.763
+},
+{
+"word": "İniyorsun,",
+"start": 16.971,
+"end": 17.875
+},
+{
+"word": "iniyorsun:",
+"start": 17.987,
+"end": 18.467
+},
+{
+"word": "mutfaklar,",
+"start": 18.715,
+"end": 19.315
+},
+{
+"word": "kuyular,",
+"start": 19.435,
+"end": 19.891
+},
+{
+"word": "sekizinci",
+"start": 20.075,
+"end": 20.674
+},
+{
+"word": "kat...",
+"start": 20.674,
+"end": 20.864
+},
+{
+"word": "Ev",
+"start": 21.072,
+"end": 21.247
+},
+{
+"word": "sahibinden",
+"start": 21.247,
+"end": 21.798
+},
+{
+"word": "artık",
+"start": 21.798,
+"end": 22.098
+},
+{
+"word": "ses",
+"start": 22.098,
+"end": 22.273
+},
+{
+"word": "yok:",
+"start": 22.273,
+"end": 22.448
+},
+{
+"word": "ağzı",
+"start": 22.688,
+"end": 22.998
+},
+{
+"word": "açık",
+"start": 22.998,
+"end": 23.307
+},
+{
+"word": "kalmış.",
+"start": 23.307,
+"end": 23.617
+},
+{
+"word": "Çünkü",
+"start": 23.825,
+"end": 24.169
+},
+{
+"word": "burası,",
+"start": 24.169,
+"end": 24.656
+},
+{
+"word": "tahminen",
+"start": 24.912,
+"end": 25.314
+},
+{
+"word": "yirmi",
+"start": 25.314,
+"end": 25.597
+},
+{
+"word": "bin",
+"start": 25.597,
+"end": 25.762
+},
+{
+"word": "kişinin",
+"start": 25.762,
+"end": 26.163
+},
+{
+"word": "sığdığı",
+"start": 26.163,
+"end": 26.564
+},
+{
+"word": "bir",
+"start": 26.564,
+"end": 26.729
+},
+{
+"word": "yeraltı",
+"start": 26.729,
+"end": 27.13
+},
+{
+"word": "şehri.",
+"start": 27.13,
+"end": 27.413
+},
+{
+"word": "Peki",
+"start": 27.621,
+"end": 27.927
+},
+{
+"word": "neden",
+"start": 27.927,
+"end": 28.233
+},
+{
+"word": "yukarıya",
+"start": 28.233,
+"end": 28.793
+},
+{
+"word": "değil",
+"start": 28.793,
+"end": 29.099
+},
+{
+"word": "de",
+"start": 29.099,
+"end": 29.278
+},
+{
+"word": "aşağıya?",
+"start": 29.278,
+"end": 29.839
+},
+{
+"word": "İşin",
+"start": 30.047,
+"end": 30.414
+},
+{
+"word": "sırrı",
+"start": 30.414,
+"end": 30.782
+},
+{
+"word": "kayada:",
+"start": 30.782,
+"end": 31.303
+},
+{
+"word": "burası",
+"start": 31.655,
+"end": 32.042
+},
+{
+"word": "sıkışmış",
+"start": 32.042,
+"end": 32.43
+},
+{
+"word": "yanardağ",
+"start": 32.43,
+"end": 32.818
+},
+{
+"word": "külü.",
+"start": 32.818,
+"end": 33.092
+},
+{
+"word": "Kolayca",
+"start": 33.3,
+"end": 33.723
+},
+{
+"word": "oyuluyor",
+"start": 33.723,
+"end": 34.271
+},
+{
+"word": "ama",
+"start": 34.271,
+"end": 34.57
+},
+{
+"word": "çökmüyor.",
+"start": 34.57,
+"end": 34.993
+},
+{
+"word": "Tıpkı",
+"start": 35.201,
+"end": 35.479
+},
+{
+"word": "kalıp",
+"start": 35.479,
+"end": 35.756
+},
+{
+"word": "sabunu",
+"start": 35.756,
+"end": 36.149
+},
+{
+"word": "kaşıkla",
+"start": 36.149,
+"end": 36.542
+},
+{
+"word": "oymak",
+"start": 36.542,
+"end": 36.819
+},
+{
+"word": "gibi.",
+"start": 36.819,
+"end": 37.097
+},
+{
+"word": "Üstelik",
+"start": 37.305,
+"end": 37.324
+},
+{
+"word": "yerin",
+"start": 37.324,
+"end": 37.337
+},
+{
+"word": "altı",
+"start": 37.337,
+"end": 37.35
+},
+{
+"word": "yazın",
+"start": 37.35,
+"end": 37.364
+},
+{
+"word": "serin,",
+"start": 37.364,
+"end": 37.377
+},
+{
+"word": "kışın",
+"start": 37.585,
+"end": 38.641
+},
+{
+"word": "ılık:",
+"start": 38.641,
+"end": 39.697
+},
+{
+"word": "sıcaklık",
+"start": 40.017,
+"end": 40.351
+},
+{
+"word": "pek",
+"start": 40.351,
+"end": 40.489
+},
+{
+"word": "değişmiyor.",
+"start": 40.489,
+"end": 40.922
+},
+{
+"word": "Tehlike",
+"start": 41.13,
+"end": 41.511
+},
+{
+"word": "gelince",
+"start": 41.511,
+"end": 41.893
+},
+{
+"word": "de",
+"start": 41.893,
+"end": 42.05
+},
+{
+"word": "teker",
+"start": 42.05,
+"end": 42.32
+},
+{
+"word": "gibi",
+"start": 42.32,
+"end": 42.589
+},
+{
+"word": "taş",
+"start": 42.589,
+"end": 42.747
+},
+{
+"word": "kapılar",
+"start": 42.747,
+"end": 43.128
+},
+{
+"word": "içeriden",
+"start": 43.128,
+"end": 43.622
+},
+{
+"word": "kapanıyordu.",
+"start": 43.622,
+"end": 44.229
+},
+{
+"word": "Yani",
+"start": 44.437,
+"end": 44.721
+},
+{
+"word": "burada",
+"start": 44.721,
+"end": 45.124
+},
+{
+"word": "ev",
+"start": 45.124,
+"end": 45.29
+},
+{
+"word": "için",
+"start": 45.29,
+"end": 45.575
+},
+{
+"word": "taş",
+"start": 45.575,
+"end": 45.741
+},
+{
+"word": "taşımıyorsun:",
+"start": 45.741,
+"end": 46.381
+},
+{
+"word": "taşı",
+"start": 46.733,
+"end": 47.034
+},
+{
+"word": "oyuyorsun.",
+"start": 47.034,
+"end": 47.585
+},
+{
+"word": "O",
+"start": 47.793,
+"end": 47.976
+},
+{
+"word": "yüzden",
+"start": 47.976,
+"end": 48.291
+},
+{
+"word": "bu",
+"start": 48.291,
+"end": 48.474
+},
+{
+"word": "kilerin",
+"start": 48.474,
+"end": 48.919
+},
+{
+"word": "altında",
+"start": 48.919,
+"end": 49.364
+},
+{
+"word": "koca",
+"start": 49.364,
+"end": 49.678
+},
+{
+"word": "bir",
+"start": 49.678,
+"end": 49.861
+},
+{
+"word": "şehir",
+"start": 49.861,
+"end": 50.176
+},
+{
+"word": "var.",
+"start": 50.176,
+"end": 50.359
+}
+],
+"lines": [
+{
+"text": "Bu kilerin altında koca bir şehir var.",
+"start": 0.04,
+"end": 1.888
+},
+{
+"text": "Kapadokya'da bir evin kilerindesin: ev sahibi duvarı onarıyor.",
+"start": 2.096,
+"end": 5.041
+},
+{
+"text": "Çekici vuruyor, duvar çöküyor: arkada gizli bir oda!",
+"start": 5.249,
+"end": 8.547
+},
+{
+"text": "Ev sahibi seviniyor: \"Kilerim büyüdü!\"",
+"start": 8.755,
+"end": 10.85
+},
+{
+"text": "Odanın dibinde bir merdiven var: alt katta koca bir ahır!",
+"start": 11.058,
+"end": 14.465
+},
+{
+"text": "Ev sahibi coşuyor: \"Ahırım da oldu!\"",
+"start": 14.673,
+"end": 16.763
+},
+{
+"text": "İniyorsun, iniyorsun: mutfaklar, kuyular, sekizinci kat...",
+"start": 16.971,
+"end": 20.864
+},
+{
+"text": "Ev sahibinden artık ses yok: ağzı açık kalmış.",
+"start": 21.072,
+"end": 23.617
+},
+{
+"text": "Çünkü burası, tahminen yirmi bin kişinin sığdığı bir yeraltı şehri.",
+"start": 23.825,
+"end": 27.413
+},
+{
+"text": "Peki neden yukarıya değil de aşağıya?",
+"start": 27.621,
+"end": 29.839
+},
+{
+"text": "İşin sırrı kayada: burası sıkışmış yanardağ külü.",
+"start": 30.047,
+"end": 33.092
+},
+{
+"text": "Kolayca oyuluyor ama çökmüyor.",
+"start": 33.3,
+"end": 34.993
+},
+{
+"text": "Tıpkı kalıp sabunu kaşıkla oymak gibi.",
+"start": 35.201,
+"end": 37.097
+},
+{
+"text": "Üstelik yerin altı yazın serin, kışın ılık: sıcaklık pek değişmiyor.",
+"start": 37.305,
+"end": 40.922
+},
+{
+"text": "Tehlike gelince de teker gibi taş kapılar içeriden kapanıyordu.",
+"start": 41.13,
+"end": 44.229
+},
+{
+"text": "Yani burada ev için taş taşımıyorsun: taşı oyuyorsun.",
+"start": 44.437,
+"end": 47.585
+},
+{
+"text": "O yüzden bu kilerin altında koca bir şehir var.",
+"start": 47.793,
+"end": 50.359
+}
+],
+"duration": 50.567
+}

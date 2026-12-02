@@ -1,0 +1,18 @@
+WhisperX hizalama (tr, ses: voice.ogg): 127 kelime, 17/17 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 1.63 sn
+00 tamam  skor 0.91  ort. fark 0.02 sn  en büyük 0.04 sn | Bu kilerin altında koca bir şehir var.
+01 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.22 sn | Kapadokya'da bir evin kilerindesin: ev sahibi duvarı onarıyor.
+02 tamam  skor 0.92  ort. fark 0.07 sn  en büyük 0.20 sn | Çekici vuruyor, duvar çöküyor: arkada gizli bir oda!
+03 tamam  skor 0.84  ort. fark 0.15 sn  en büyük 0.26 sn | Ev sahibi seviniyor: "Kilerim büyüdü!"
+04 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.38 sn | Odanın dibinde bir merdiven var: alt katta koca bir ahır!
+05 tamam  skor 0.83  ort. fark 0.13 sn  en büyük 0.25 sn | Ev sahibi coşuyor: "Ahırım da oldu!"
+06 tamam  skor 0.91  ort. fark 0.18 sn  en büyük 0.32 sn | İniyorsun, iniyorsun: mutfaklar, kuyular, sekizinci kat...
+07 tamam  skor 0.94  ort. fark 0.10 sn  en büyük 0.28 sn | Ev sahibinden artık ses yok: ağzı açık kalmış.
+08 tamam  skor 0.93  ort. fark 0.10 sn  en büyük 0.24 sn | Çünkü burası, tahminen yirmi bin kişinin sığdığı bir yeraltı şehri.
+09 tamam  skor 0.88  ort. fark 0.19 sn  en büyük 0.30 sn | Peki neden yukarıya değil de aşağıya?
+10 tamam  skor 0.85  ort. fark 0.17 sn  en büyük 0.35 sn | İşin sırrı kayada: burası sıkışmış yanardağ külü.
+11 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.22 sn | Kolayca oyuluyor ama çökmüyor.
+12 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.21 sn | Tıpkı kalıp sabunu kaşıkla oymak gibi.
+13 tamam  skor 0.93  ort. fark 0.70 sn  en büyük 1.63 sn | Üstelik yerin altı yazın serin, kışın ılık: sıcaklık pek değişmiyor.
+14 tamam  skor 0.89  ort. fark 0.25 sn  en büyük 0.32 sn | Tehlike gelince de teker gibi taş kapılar içeriden kapanıyordu.
+15 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.28 sn | Yani burada ev için taş taşımıyorsun: taşı oyuyorsun.
+16 tamam  skor 0.88  ort. fark 0.13 sn  en büyük 0.28 sn | O yüzden bu kilerin altında koca bir şehir var.
