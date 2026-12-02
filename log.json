@@ -833,5 +833,34 @@
       "instagram": "Buffer 2026-12-01 19:00"
     },
     "not": "Günlük görev üretti. Müzik araması iki sorguda uygun parça vermedi (oda uğultusu, 2,7 sn'lik örnek); kural gereği motorun kendi bestesi kullanıldı."
+  },
+  {
+    "date": "2026-12-02",
+    "slug": "kapadokya",
+    "dilim": "12:00",
+    "konu_turu": "yerler ve mühendislik",
+    "konu": "Kapadokya'da insanlar neden yerin altına şehir kurdu? (bölgenin kayası sıkışmış yanardağ külü, yani tüf: kolay oyulacak kadar yumuşak, büyük boşlukları desteksiz taşıyacak kadar sağlam; yerin altında sıcaklık dışarıya göre çok az değişiyor; teker biçimli taş kapılar içeriden kapanıyordu; Derinkuyu'nun 8 katı gezilebiliyor, tahminen 20 bin kişi sığabiliyordu). Yeni görünüm: taş ev, peri bacaları ve balonlar, altında 8 katlı yeraltı şehri kesiti, yanardağ ve kalıp sabun yan setleri, küçük harfli dev kelime kapak.",
+    "baslik": "Kapadokya'da bu evin altında ne var? 8 kat aşağıda koca bir şehir",
+    "sure_sn": 51,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [
+      "toz",
+      "duman",
+      "kivilcim"
+    ],
+    "muzik": "sigil-mgReel-harmonics (makenoisemusic, CC0)",
+    "kaynaklar": [
+      "Aydan ve Ulusay (2003), Geotechnical and geoenvironmental characteristics of man-made underground structures in Cappadocia, Turkey, Engineering Geology 69(3-4), 245-272 (yumuşak tüfe oyulmuş yapılar, içeride sıcaklık ve nem çok az değişiyor): https://doi.org/10.1016/S0013-7952(02)00285-5",
+      "Engineers Ireland, Engineers Journal, World's largest underground city at Derinkuyu (tüf kolay işlenir ama büyük boşlukları desteksiz taşır; katlar, taş kapılar): https://www.engineersireland.ie/Engineers-Journal/Civil/worlds-largest-underground-city-at-derinkuyu-shows-off-genius-of-ancient-urban-planning",
+      "History.com, Derinkuyu (derinlik, kat sayısı, 20 bin kişilik tahmin, içeriden kapanan teker taş kapılar): https://www.history.com/articles/derinkuyu-turkey-underground-city",
+      "Snopes, Man unearths underground city in Turkey (1963'te ev onarımında duvarın arkasında bulunması): https://www.snopes.com/fact-check/man-unearths-underground-city-turkey/"
+    ],
+    "platformlar": {
+      "youtube": "Buffer 2026-12-02 12:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-02 12:00 (isAiGenerated: true)",
+      "instagram": "Buffer 2026-12-02 12:00 (isAiGenerated: true)"
+    },
+    "not": "Günlük görev üretti. Süre testi: 2 Aralık'ta 12:00 Short'u 45-60 sn. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
   }
 ]
