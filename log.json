@@ -916,5 +916,33 @@
       "instagram": "Buffer 2026-12-03 12:00 (isAiGenerated: true)"
     },
     "not": "Günlük görev üretti. Süre testi: 3 Aralık'ta 12:00 Short'u 30-40 sn. Eğim açısı görünsün diye abartılı çizildi. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "kellik",
+    "dilim": "19:00",
+    "konu_turu": "herkesin derdi",
+    "konu": "Kellik neden tepeden ve alından başlar? (erkek tipi kellikte tepedeki ve alındaki kıl kökleri DHT hormonuna hassas; hormon kökü her döngüde küçültür, tel incelir, kısalır ve sonunda görünmez olur; ensedeki ve yanlardaki kökler bu hormona çok daha az duyarlı, tepeye taşınınca da özelliğini korur; yatkınlığı büyük ölçüde genler belirler). Yeni görünüm: bayram günü dayının salonu ve aynı saçlı dede portreleri, kafanın tepeden bölge haritası, saç derisi kesiti (küçülen tepe kökleri, aldırmayan ense kökleri), çiçek ve kaktüs, küçük harfli dev kelime kapak.",
+    "baslik": "Kellik neden hep tepeden başlar? Ensedeki saç neden dökülmez?",
+    "sure_sn": 46,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [
+      "parilti",
+      "kivilcim"
+    ],
+    "muzik": "Double bass (elzozo, CC0)",
+    "kaynaklar": [
+      "StatPearls, Androgenetic Alopecia (NCBI Bookshelf NBK430924; dökülme düzeni, DHT ve kökün küçülmesi, kalıtım): https://www.ncbi.nlm.nih.gov/books/NBK430924/",
+      "Endotext, Male Androgenetic Alopecia (NBK278957; şakak, tepe ve ön orta bölge etkilenir, ense ve yanlar korunur): https://www.ncbi.nlm.nih.gov/books/NBK278957/",
+      "ISHRS, Androgenetic Alopecia (Orentreich: hormona dayanıklı kök taşındığı yerde özelliğini korur, \"donor dominance\"): https://ishrs.org/patients/types-of-hair-loss/androgenetic-alopecia/",
+      "Derleme PMC4174066 (kökün minyatürleşmesi, büyüme evresinin kısalması): https://pmc.ncbi.nlm.nih.gov/articles/PMC4174066/"
+    ],
+    "platformlar": {
+      "youtube": "Buffer 2026-12-03 19:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-03 19:00 (isAiGenerated: true)",
+      "instagram": "Buffer 2026-12-03 19:00 (isAiGenerated: true)"
+    },
+    "not": "Günlük görev üretti. Süre testi: 3 Aralık'ta 19:00 Short'u 45-60 sn. Tedavi ya da tavsiye yok, yalnızca neden olur. Ses kontrolünde 9. satır yazıya dökümde küçük fark verdi (\"kökler ise\" / \"köklerse\"), yeniden üretilmedi. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
   }
 ]
