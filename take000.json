@@ -1,0 +1,1344 @@
+{
+"text": "Beynin %10'u mu çalışıyor? Bu cümleyi hayatında en az bir kez buymuşsundur. Şimdi bir yarışma stüdyosundasın ve bütün ışıklar sana çevrilmiş. Yarışmanın adı Efsane mi, Gerçek mi? Sunucu herkesin bildiği 6 bilgiyi tek tek okuyacak. Sen de 2 düğmeden birine basacaksın. Video bitmeden 6'sının da cevabını öğreneceksin. Hatta birinin çocuklarla değil, annelerin aklıyla ilgili olduğunu göreceksin. İlk kart geliyor. Sunucu bıyığını sıvazlayıp okuyor. İnsan beyninin sadece %10'unu kullanır. Sen hiç düşünmeden gerçek düğmesine bozuyorsun. Zil çalıyor. Efsane. Beynin vücut ağırlığının yalnızca %2'si kadar. Ama vücudunun harcadığı enerjinin yaklaşık %1'ini tek başına yakıyor. Doğa bu kadar pahalı bir organın %9'unu boşta bekletmez. Beyin taramaları da aynı şeyi söylüyor. Gün boyunca uykuda bile beynin neredeyse her bölgesi bir ara çalışıyor. Bir beyin uzmanı bunu şöyle özetliyor. Bir gün içinde beyninin tamamını kullanırsın. Bir kanıt da beyin hasarından geliyor. Beynin küçücük bir bölgesi zarar gördüğünde bile kişi çoğu zaman bir yeteneğini kaybediyor. %90'ı boşta olsa aldı böyle olmazdı. Peki bu %10 nereden çıktı? 1907'de ünlü bir psikolog insanların zihin gücünün küçük bir kısmını kullandığını yazdı. Ama ortada hiçbir % yoktu. %10 sayısı ise 1936'da çok satan bir kişisel gelişim kitabının ön sözünde geçiyor. Gizli gücünü uyandır fikri kulağa çok hoş geldiği için de efsane bir türlü ölmedi. Beynin zaten tam kapasite çalışıyor. Sadece hepsi aynı anda değil. Beynini yüzde yüz açar diyen her vaade şüpheyle bak.",
+"words": [
+{
+"word": "Beynin",
+"start": 0.051,
+"end": 0.391,
+"score": 0.968
+},
+{
+"word": "%10'u",
+"start": 0.511,
+"end": 0.951,
+"score": 0.79
+},
+{
+"word": "mu",
+"start": 0.971,
+"end": 1.051,
+"score": 0.985
+},
+{
+"word": "çalışıyor?",
+"start": 1.071,
+"end": 1.631,
+"score": 0.904
+},
+{
+"word": "Bu",
+"start": 2.012,
+"end": 2.072,
+"score": 0.999
+},
+{
+"word": "cümleyi",
+"start": 2.112,
+"end": 2.432,
+"score": 0.869
+},
+{
+"word": "hayatında",
+"start": 2.452,
+"end": 2.952,
+"score": 0.864
+},
+{
+"word": "en",
+"start": 3.072,
+"end": 3.192,
+"score": 0.697
+},
+{
+"word": "az",
+"start": 3.232,
+"end": 3.352,
+"score": 0.94
+},
+{
+"word": "bir",
+"start": 3.412,
+"end": 3.532,
+"score": 0.855
+},
+{
+"word": "kez",
+"start": 3.552,
+"end": 3.772,
+"score": 0.834
+},
+{
+"word": "buymuşsundur.",
+"start": 3.812,
+"end": 4.432,
+"score": 0.944
+},
+{
+"word": "Şimdi",
+"start": 4.832,
+"end": 5.112,
+"score": 0.874
+},
+{
+"word": "bir",
+"start": 5.132,
+"end": 5.192,
+"score": 0.969
+},
+{
+"word": "yarışma",
+"start": 5.212,
+"end": 5.533,
+"score": 0.941
+},
+{
+"word": "stüdyosundasın",
+"start": 5.553,
+"end": 6.353,
+"score": 0.819
+},
+{
+"word": "ve",
+"start": 6.393,
+"end": 6.513,
+"score": 0.995
+},
+{
+"word": "bütün",
+"start": 6.653,
+"end": 6.893,
+"score": 1.0
+},
+{
+"word": "ışıklar",
+"start": 6.933,
+"end": 7.293,
+"score": 0.924
+},
+{
+"word": "sana",
+"start": 7.313,
+"end": 7.513,
+"score": 0.883
+},
+{
+"word": "çevrilmiş.",
+"start": 7.533,
+"end": 8.033,
+"score": 0.977
+},
+{
+"word": "Yarışmanın",
+"start": 8.353,
+"end": 8.794,
+"score": 0.676
+},
+{
+"word": "adı",
+"start": 8.814,
+"end": 9.034,
+"score": 0.84
+},
+{
+"word": "Efsane",
+"start": 9.434,
+"end": 9.954,
+"score": 0.922
+},
+{
+"word": "mi,",
+"start": 9.994,
+"end": 10.154,
+"score": 0.998
+},
+{
+"word": "Gerçek",
+"start": 10.314,
+"end": 10.754,
+"score": 0.971
+},
+{
+"word": "mi?",
+"start": 10.794,
+"end": 10.914,
+"score": 0.999
+},
+{
+"word": "Sunucu",
+"start": 11.394,
+"end": 11.834,
+"score": 0.951
+},
+{
+"word": "herkesin",
+"start": 11.954,
+"end": 12.435,
+"score": 0.908
+},
+{
+"word": "bildiği",
+"start": 12.495,
+"end": 12.895,
+"score": 0.831
+},
+{
+"word": "6",
+"start": 13.075,
+"end": 13.235,
+"score": 0.578
+},
+{
+"word": "bilgiyi",
+"start": 13.255,
+"end": 13.615,
+"score": 0.794
+},
+{
+"word": "tek",
+"start": 13.675,
+"end": 13.875,
+"score": 0.921
+},
+{
+"word": "tek",
+"start": 13.915,
+"end": 14.075,
+"score": 0.994
+},
+{
+"word": "okuyacak.",
+"start": 14.115,
+"end": 14.575,
+"score": 0.892
+},
+{
+"word": "Sen",
+"start": 14.995,
+"end": 15.215,
+"score": 0.842
+},
+{
+"word": "de",
+"start": 15.235,
+"end": 15.315,
+"score": 0.947
+},
+{
+"word": "2",
+"start": 15.455,
+"end": 15.555,
+"score": 0.768
+},
+{
+"word": "düğmeden",
+"start": 15.575,
+"end": 15.956,
+"score": 0.933
+},
+{
+"word": "birine",
+"start": 15.996,
+"end": 16.216,
+"score": 0.915
+},
+{
+"word": "basacaksın.",
+"start": 16.236,
+"end": 16.836,
+"score": 0.94
+},
+{
+"word": "Video",
+"start": 17.416,
+"end": 17.676,
+"score": 0.898
+},
+{
+"word": "bitmeden",
+"start": 17.696,
+"end": 18.136,
+"score": 0.918
+},
+{
+"word": "6'sının",
+"start": 18.236,
+"end": 18.656,
+"score": 0.853
+},
+{
+"word": "da",
+"start": 18.676,
+"end": 18.756,
+"score": 0.676
+},
+{
+"word": "cevabını",
+"start": 18.776,
+"end": 19.217,
+"score": 0.917
+},
+{
+"word": "öğreneceksin.",
+"start": 19.237,
+"end": 19.797,
+"score": 0.901
+},
+{
+"word": "Hatta",
+"start": 19.937,
+"end": 20.257,
+"score": 0.943
+},
+{
+"word": "birinin",
+"start": 20.317,
+"end": 20.677,
+"score": 0.885
+},
+{
+"word": "çocuklarla",
+"start": 20.697,
+"end": 21.337,
+"score": 0.804
+},
+{
+"word": "değil,",
+"start": 21.357,
+"end": 21.597,
+"score": 0.839
+},
+{
+"word": "annelerin",
+"start": 21.797,
+"end": 22.297,
+"score": 0.894
+},
+{
+"word": "aklıyla",
+"start": 22.337,
+"end": 22.718,
+"score": 0.868
+},
+{
+"word": "ilgili",
+"start": 22.758,
+"end": 22.978,
+"score": 0.857
+},
+{
+"word": "olduğunu",
+"start": 23.038,
+"end": 23.298,
+"score": 0.812
+},
+{
+"word": "göreceksin.",
+"start": 23.318,
+"end": 23.818,
+"score": 0.933
+},
+{
+"word": "İlk",
+"start": 24.498,
+"end": 24.578,
+"score": 0.667
+},
+{
+"word": "kart",
+"start": 24.618,
+"end": 24.878,
+"score": 0.926
+},
+{
+"word": "geliyor.",
+"start": 24.938,
+"end": 25.299,
+"score": 0.998
+},
+{
+"word": "Sunucu",
+"start": 25.319,
+"end": 25.939,
+"score": 0.981
+},
+{
+"word": "bıyığını",
+"start": 25.999,
+"end": 26.38,
+"score": 0.806
+},
+{
+"word": "sıvazlayıp",
+"start": 26.42,
+"end": 26.98,
+"score": 0.783
+},
+{
+"word": "okuyor.",
+"start": 27.02,
+"end": 27.34,
+"score": 0.864
+},
+{
+"word": "İnsan",
+"start": 27.36,
+"end": 28.241,
+"score": 0.816
+},
+{
+"word": "beyninin",
+"start": 28.341,
+"end": 28.961,
+"score": 0.872
+},
+{
+"word": "sadece",
+"start": 29.022,
+"end": 29.642,
+"score": 0.807
+},
+{
+"word": "%10'unu",
+"start": 29.722,
+"end": 30.343,
+"score": 0.779
+},
+{
+"word": "kullanır.",
+"start": 30.383,
+"end": 30.843,
+"score": 0.995
+},
+{
+"word": "Sen",
+"start": 30.903,
+"end": 31.503,
+"score": 0.995
+},
+{
+"word": "hiç",
+"start": 31.583,
+"end": 31.744,
+"score": 0.938
+},
+{
+"word": "düşünmeden",
+"start": 31.804,
+"end": 32.304,
+"score": 0.889
+},
+{
+"word": "gerçek",
+"start": 32.364,
+"end": 32.764,
+"score": 0.984
+},
+{
+"word": "düğmesine",
+"start": 32.824,
+"end": 33.185,
+"score": 0.617
+},
+{
+"word": "bozuyorsun.",
+"start": 33.225,
+"end": 33.665,
+"score": 0.913
+},
+{
+"word": "Zil",
+"start": 33.685,
+"end": 34.266,
+"score": 0.946
+},
+{
+"word": "çalıyor.",
+"start": 34.326,
+"end": 34.826,
+"score": 0.884
+},
+{
+"word": "Efsane.",
+"start": 34.906,
+"end": 35.787,
+"score": 0.854
+},
+{
+"word": "Beynin",
+"start": 35.847,
+"end": 36.747,
+"score": 0.898
+},
+{
+"word": "vücut",
+"start": 36.787,
+"end": 37.188,
+"score": 0.911
+},
+{
+"word": "ağırlığının",
+"start": 37.248,
+"end": 37.708,
+"score": 0.728
+},
+{
+"word": "yalnızca",
+"start": 37.728,
+"end": 38.249,
+"score": 0.836
+},
+{
+"word": "%2'si",
+"start": 38.289,
+"end": 38.809,
+"score": 0.668
+},
+{
+"word": "kadar.",
+"start": 38.869,
+"end": 39.189,
+"score": 0.834
+},
+{
+"word": "Ama",
+"start": 39.209,
+"end": 39.71,
+"score": 0.744
+},
+{
+"word": "vücudunun",
+"start": 39.77,
+"end": 40.23,
+"score": 0.912
+},
+{
+"word": "harcadığı",
+"start": 40.27,
+"end": 40.73,
+"score": 0.847
+},
+{
+"word": "enerjinin",
+"start": 40.75,
+"end": 41.191,
+"score": 0.83
+},
+{
+"word": "yaklaşık",
+"start": 41.231,
+"end": 41.651,
+"score": 0.906
+},
+{
+"word": "%1'ini",
+"start": 41.691,
+"end": 42.372,
+"score": 0.879
+},
+{
+"word": "tek",
+"start": 42.412,
+"end": 42.572,
+"score": 0.986
+},
+{
+"word": "başına",
+"start": 42.652,
+"end": 42.932,
+"score": 0.937
+},
+{
+"word": "yakıyor.",
+"start": 42.972,
+"end": 43.312,
+"score": 0.933
+},
+{
+"word": "Doğa",
+"start": 43.332,
+"end": 44.053,
+"score": 0.75
+},
+{
+"word": "bu",
+"start": 44.133,
+"end": 44.513,
+"score": 0.877
+},
+{
+"word": "kadar",
+"start": 44.533,
+"end": 44.774,
+"score": 0.97
+},
+{
+"word": "pahalı",
+"start": 44.814,
+"end": 45.214,
+"score": 0.851
+},
+{
+"word": "bir",
+"start": 45.254,
+"end": 45.334,
+"score": 0.954
+},
+{
+"word": "organın",
+"start": 45.374,
+"end": 45.714,
+"score": 0.864
+},
+{
+"word": "%9'unu",
+"start": 45.754,
+"end": 46.455,
+"score": 0.727
+},
+{
+"word": "boşta",
+"start": 46.495,
+"end": 46.775,
+"score": 0.919
+},
+{
+"word": "bekletmez.",
+"start": 46.815,
+"end": 47.336,
+"score": 0.975
+},
+{
+"word": "Beyin",
+"start": 48.114,
+"end": 48.334,
+"score": 0.767
+},
+{
+"word": "taramaları",
+"start": 48.354,
+"end": 48.795,
+"score": 0.927
+},
+{
+"word": "da",
+"start": 48.835,
+"end": 48.895,
+"score": 0.999
+},
+{
+"word": "aynı",
+"start": 48.935,
+"end": 49.095,
+"score": 0.867
+},
+{
+"word": "şeyi",
+"start": 49.115,
+"end": 49.275,
+"score": 0.76
+},
+{
+"word": "söylüyor.",
+"start": 49.295,
+"end": 49.716,
+"score": 0.94
+},
+{
+"word": "Gün",
+"start": 50.137,
+"end": 50.317,
+"score": 0.929
+},
+{
+"word": "boyunca",
+"start": 50.377,
+"end": 50.837,
+"score": 0.961
+},
+{
+"word": "uykuda",
+"start": 50.998,
+"end": 51.338,
+"score": 0.983
+},
+{
+"word": "bile",
+"start": 51.378,
+"end": 51.598,
+"score": 0.834
+},
+{
+"word": "beynin",
+"start": 51.678,
+"end": 51.979,
+"score": 0.665
+},
+{
+"word": "neredeyse",
+"start": 52.019,
+"end": 52.559,
+"score": 0.944
+},
+{
+"word": "her",
+"start": 52.6,
+"end": 52.82,
+"score": 1.0
+},
+{
+"word": "bölgesi",
+"start": 52.88,
+"end": 53.28,
+"score": 0.999
+},
+{
+"word": "bir",
+"start": 53.3,
+"end": 53.38,
+"score": 0.832
+},
+{
+"word": "ara",
+"start": 53.461,
+"end": 53.581,
+"score": 0.996
+},
+{
+"word": "çalışıyor.",
+"start": 53.601,
+"end": 54.101,
+"score": 0.888
+},
+{
+"word": "Bir",
+"start": 54.786,
+"end": 54.866,
+"score": 0.893
+},
+{
+"word": "beyin",
+"start": 54.906,
+"end": 55.146,
+"score": 0.67
+},
+{
+"word": "uzmanı",
+"start": 55.166,
+"end": 55.406,
+"score": 0.998
+},
+{
+"word": "bunu",
+"start": 55.426,
+"end": 55.566,
+"score": 0.988
+},
+{
+"word": "şöyle",
+"start": 55.607,
+"end": 55.887,
+"score": 0.927
+},
+{
+"word": "özetliyor.",
+"start": 55.927,
+"end": 56.407,
+"score": 0.88
+},
+{
+"word": "Bir",
+"start": 56.887,
+"end": 56.967,
+"score": 0.25
+},
+{
+"word": "gün",
+"start": 56.987,
+"end": 57.107,
+"score": 0.843
+},
+{
+"word": "içinde",
+"start": 57.127,
+"end": 57.388,
+"score": 0.943
+},
+{
+"word": "beyninin",
+"start": 57.448,
+"end": 57.848,
+"score": 0.928
+},
+{
+"word": "tamamını",
+"start": 57.908,
+"end": 58.408,
+"score": 0.931
+},
+{
+"word": "kullanırsın.",
+"start": 58.428,
+"end": 58.948,
+"score": 0.855
+},
+{
+"word": "Bir",
+"start": 59.629,
+"end": 59.709,
+"score": 0.838
+},
+{
+"word": "kanıt",
+"start": 59.749,
+"end": 59.989,
+"score": 0.969
+},
+{
+"word": "da",
+"start": 60.029,
+"end": 60.089,
+"score": 0.747
+},
+{
+"word": "beyin",
+"start": 60.109,
+"end": 60.289,
+"score": 0.828
+},
+{
+"word": "hasarından",
+"start": 60.309,
+"end": 60.83,
+"score": 0.816
+},
+{
+"word": "geliyor.",
+"start": 60.87,
+"end": 61.17,
+"score": 0.758
+},
+{
+"word": "Beynin",
+"start": 61.63,
+"end": 61.91,
+"score": 0.875
+},
+{
+"word": "küçücük",
+"start": 61.97,
+"end": 62.31,
+"score": 0.795
+},
+{
+"word": "bir",
+"start": 62.33,
+"end": 62.41,
+"score": 0.917
+},
+{
+"word": "bölgesi",
+"start": 62.45,
+"end": 62.811,
+"score": 0.97
+},
+{
+"word": "zarar",
+"start": 62.851,
+"end": 63.151,
+"score": 0.879
+},
+{
+"word": "gördüğünde",
+"start": 63.191,
+"end": 63.631,
+"score": 0.95
+},
+{
+"word": "bile",
+"start": 63.651,
+"end": 63.871,
+"score": 0.834
+},
+{
+"word": "kişi",
+"start": 63.931,
+"end": 64.211,
+"score": 0.986
+},
+{
+"word": "çoğu",
+"start": 64.252,
+"end": 64.532,
+"score": 0.93
+},
+{
+"word": "zaman",
+"start": 64.552,
+"end": 64.832,
+"score": 0.9
+},
+{
+"word": "bir",
+"start": 64.872,
+"end": 64.972,
+"score": 0.792
+},
+{
+"word": "yeteneğini",
+"start": 64.992,
+"end": 65.412,
+"score": 0.853
+},
+{
+"word": "kaybediyor.",
+"start": 65.432,
+"end": 66.693,
+"score": 0.94
+},
+{
+"word": "%90'ı",
+"start": 66.773,
+"end": 67.053,
+"score": 0.73
+},
+{
+"word": "boşta",
+"start": 67.093,
+"end": 67.413,
+"score": 0.894
+},
+{
+"word": "olsa",
+"start": 67.453,
+"end": 67.633,
+"score": 0.662
+},
+{
+"word": "aldı",
+"start": 67.653,
+"end": 67.874,
+"score": 0.813
+},
+{
+"word": "böyle",
+"start": 67.974,
+"end": 68.214,
+"score": 0.946
+},
+{
+"word": "olmazdı.",
+"start": 68.254,
+"end": 68.694,
+"score": 0.925
+},
+{
+"word": "Peki",
+"start": 69.274,
+"end": 69.475,
+"score": 0.668
+},
+{
+"word": "bu",
+"start": 69.495,
+"end": 69.595,
+"score": 0.627
+},
+{
+"word": "%10",
+"start": 69.655,
+"end": 70.115,
+"score": 0.856
+},
+{
+"word": "nereden",
+"start": 70.175,
+"end": 70.535,
+"score": 0.943
+},
+{
+"word": "çıktı?",
+"start": 70.575,
+"end": 71.656,
+"score": 0.944
+},
+{
+"word": "1907'de",
+"start": 71.716,
+"end": 72.376,
+"score": 0.681
+},
+{
+"word": "ünlü",
+"start": 72.476,
+"end": 72.656,
+"score": 0.8
+},
+{
+"word": "bir",
+"start": 72.696,
+"end": 72.776,
+"score": 0.9
+},
+{
+"word": "psikolog",
+"start": 72.816,
+"end": 73.257,
+"score": 0.884
+},
+{
+"word": "insanların",
+"start": 73.397,
+"end": 73.937,
+"score": 0.874
+},
+{
+"word": "zihin",
+"start": 73.977,
+"end": 74.257,
+"score": 0.869
+},
+{
+"word": "gücünün",
+"start": 74.277,
+"end": 74.637,
+"score": 0.93
+},
+{
+"word": "küçük",
+"start": 74.718,
+"end": 74.998,
+"score": 0.967
+},
+{
+"word": "bir",
+"start": 75.038,
+"end": 75.118,
+"score": 0.963
+},
+{
+"word": "kısmını",
+"start": 75.158,
+"end": 75.478,
+"score": 0.996
+},
+{
+"word": "kullandığını",
+"start": 75.518,
+"end": 76.078,
+"score": 0.808
+},
+{
+"word": "yazdı.",
+"start": 76.098,
+"end": 76.459,
+"score": 0.909
+},
+{
+"word": "Ama",
+"start": 76.899,
+"end": 77.019,
+"score": 0.999
+},
+{
+"word": "ortada",
+"start": 77.079,
+"end": 77.379,
+"score": 0.792
+},
+{
+"word": "hiçbir",
+"start": 77.399,
+"end": 77.719,
+"score": 0.818
+},
+{
+"word": "%",
+"start": 77.839,
+"end": 77.979,
+"score": 0.605
+},
+{
+"word": "yoktu.",
+"start": 77.999,
+"end": 78.32,
+"score": 0.957
+},
+{
+"word": "%10",
+"start": 79.04,
+"end": 79.26,
+"score": 0.838
+},
+{
+"word": "sayısı",
+"start": 79.4,
+"end": 79.901,
+"score": 0.916
+},
+{
+"word": "ise",
+"start": 80.081,
+"end": 80.701,
+"score": 0.254
+},
+{
+"word": "1936'da",
+"start": 80.741,
+"end": 81.061,
+"score": 0.834
+},
+{
+"word": "çok",
+"start": 81.121,
+"end": 81.381,
+"score": 0.996
+},
+{
+"word": "satan",
+"start": 81.421,
+"end": 81.722,
+"score": 0.981
+},
+{
+"word": "bir",
+"start": 81.762,
+"end": 81.842,
+"score": 0.952
+},
+{
+"word": "kişisel",
+"start": 81.882,
+"end": 82.342,
+"score": 0.913
+},
+{
+"word": "gelişim",
+"start": 82.362,
+"end": 82.722,
+"score": 0.879
+},
+{
+"word": "kitabının",
+"start": 82.742,
+"end": 83.122,
+"score": 0.767
+},
+{
+"word": "ön",
+"start": 83.202,
+"end": 83.282,
+"score": 0.973
+},
+{
+"word": "sözünde",
+"start": 83.322,
+"end": 83.663,
+"score": 0.93
+},
+{
+"word": "geçiyor.",
+"start": 83.683,
+"end": 84.063,
+"score": 0.819
+},
+{
+"word": "Gizli",
+"start": 84.702,
+"end": 85.003,
+"score": 0.752
+},
+{
+"word": "gücünü",
+"start": 85.023,
+"end": 85.304,
+"score": 0.859
+},
+{
+"word": "uyandır",
+"start": 85.344,
+"end": 85.705,
+"score": 0.865
+},
+{
+"word": "fikri",
+"start": 85.745,
+"end": 86.006,
+"score": 0.991
+},
+{
+"word": "kulağa",
+"start": 86.046,
+"end": 86.327,
+"score": 0.72
+},
+{
+"word": "çok",
+"start": 86.407,
+"end": 86.628,
+"score": 0.928
+},
+{
+"word": "hoş",
+"start": 86.648,
+"end": 86.828,
+"score": 0.859
+},
+{
+"word": "geldiği",
+"start": 86.868,
+"end": 87.149,
+"score": 0.831
+},
+{
+"word": "için",
+"start": 87.169,
+"end": 87.33,
+"score": 0.992
+},
+{
+"word": "de",
+"start": 87.35,
+"end": 87.43,
+"score": 0.832
+},
+{
+"word": "efsane",
+"start": 87.45,
+"end": 87.851,
+"score": 0.902
+},
+{
+"word": "bir",
+"start": 87.931,
+"end": 88.032,
+"score": 0.972
+},
+{
+"word": "türlü",
+"start": 88.072,
+"end": 88.353,
+"score": 0.924
+},
+{
+"word": "ölmedi.",
+"start": 88.393,
+"end": 88.734,
+"score": 0.95
+},
+{
+"word": "Beynin",
+"start": 89.376,
+"end": 89.676,
+"score": 0.977
+},
+{
+"word": "zaten",
+"start": 89.737,
+"end": 90.037,
+"score": 0.878
+},
+{
+"word": "tam",
+"start": 90.078,
+"end": 90.238,
+"score": 0.914
+},
+{
+"word": "kapasite",
+"start": 90.278,
+"end": 90.659,
+"score": 0.822
+},
+{
+"word": "çalışıyor.",
+"start": 90.679,
+"end": 91.141,
+"score": 0.997
+},
+{
+"word": "Sadece",
+"start": 91.562,
+"end": 92.043,
+"score": 0.876
+},
+{
+"word": "hepsi",
+"start": 92.123,
+"end": 92.444,
+"score": 0.813
+},
+{
+"word": "aynı",
+"start": 92.504,
+"end": 92.685,
+"score": 0.767
+},
+{
+"word": "anda",
+"start": 92.705,
+"end": 92.906,
+"score": 0.882
+},
+{
+"word": "değil.",
+"start": 92.926,
+"end": 93.146,
+"score": 0.836
+},
+{
+"word": "Beynini",
+"start": 93.748,
+"end": 94.089,
+"score": 0.787
+},
+{
+"word": "yüzde",
+"start": 94.149,
+"end": 94.45,
+"score": 0.989
+},
+{
+"word": "yüz",
+"start": 94.47,
+"end": 94.611,
+"score": 0.908
+},
+{
+"word": "açar",
+"start": 94.651,
+"end": 94.951,
+"score": 0.895
+},
+{
+"word": "diyen",
+"start": 94.992,
+"end": 95.232,
+"score": 0.986
+},
+{
+"word": "her",
+"start": 95.373,
+"end": 95.593,
+"score": 0.983
+},
+{
+"word": "vaade",
+"start": 95.653,
+"end": 95.934,
+"score": 0.963
+},
+{
+"word": "şüpheyle",
+"start": 95.974,
+"end": 96.356,
+"score": 0.876
+},
+{
+"word": "bak.",
+"start": 96.396,
+"end": 96.536,
+"score": 0.667
+}
+],
+"duration": 96.8616875
+}
