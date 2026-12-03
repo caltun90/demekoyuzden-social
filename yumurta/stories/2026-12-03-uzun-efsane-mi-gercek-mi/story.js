@@ -230,7 +230,7 @@ function drawScreen(c, w, h, mode, a, b, ph) {
   c.strokeStyle = YEL; c.lineWidth = h * .025; c.strokeRect(h * .03, h * .03, w - h * .06, h - h * .06);
   const M = Math.round(mode), cx = w / 2, cy = h / 2;
   const vis = (m, A, B) => {
-    if (m === 1) { brainAt(c, cx + w * .17, cy + h * .08, h * .34, A, B); if (B !== -1) inkText(c, A >= .99 ? '%100' : '%10?', cx - w * .22, cy, h * .26, A >= .99 ? GREEN : YEL); }
+    if (m === 1) { if (B === -1) brainAt(c, cx + w * .26, cy + h * .06, h * .36, A, 0); else brainAt(c, cx + w * .17, cy + h * .08, h * .34, A, B); if (B !== -1) inkText(c, A >= .99 ? '%100' : '%10?', cx - w * .22, cy, h * .26, A >= .99 ? GREEN : YEL); }
     else if (m === 2) halvesAt(c, cx, cy + h * .06, h * .34, A);
     else if (m === 3) { popcornAt(c, cx - w * .2, cy + h * .14, h * .2); c.save(); c.globalAlpha = A; inkText(c, 'PATLAMIŞ', cx + w * .14, cy - h * .06, h * .13, YEL); inkText(c, 'MISIR YE', cx + w * .14, cy + h * .12, h * .13, YEL); c.restore(); }
     else if (m === 4) { cakeAt(c, cx - w * .15, cy + h * .16, h * .22); sugarAt(c, cx + w * .2, cy + h * .08, h * .09); inkText(c, '= ?', cx + w * .34, cy + h * .08, h * .12, '#ffffff'); }
