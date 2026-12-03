@@ -1,0 +1,16 @@
+WhisperX hizalama (tr, ses: voice.ogg): 131 kelime, 15/15 satır ölçüldü, tahminle ortalama fark 0.13 sn, en büyük 1.89 sn
+00 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.13 sn | Ensedeki saç neden hiç dökülmez?
+01 tamam  skor 0.86  ort. fark 0.13 sn  en büyük 0.21 sn | Her bayram dayın saçına bakıp bir laf atıyor.
+02 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.06 sn | Yirmi beşindesin, alnın iki yandan açılmış: "Alnın genişlemiş, akıl işareti!"
+03 tamam  skor 0.86  ort. fark 0.02 sn  en büyük 0.06 sn | Otuz beşindesin, tepende bir açıklık: "Uydu çanağı mı taktırdın?"
+04 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Kırk beşindesin, tepe bomboş: yalnızca yanlar ve ense kalmış.
+05 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.06 sn | Dayın bu sefer susuyor, şapkasını çıkarıyor: onunki de aynı!
+06 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.15 sn | Çünkü mesele saç telinde değil, kökünde.
+07 tamam  skor 0.86  ort. fark 0.14 sn  en büyük 0.43 sn | Erkek tipi kellikte, tepedeki ve alındaki kökler DHT denen bir hormona karşı hassas.
+08 tamam  skor 0.92  ort. fark 0.76 sn  en büyük 1.89 sn | Bu hormon kökü her seferinde biraz daha küçültüyor: tel inceliyor, kısalıyor, sonunda görünmez oluyor.
+09 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.09 sn | Ensedeki ve yanlardaki kökler ise bu hormona aldırmıyor.
+10 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.13 sn | Tıpkı aynı güneşin altında çiçeğin solması, kaktüsün umursamaması gibi.
+11 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.20 sn | Kanıtı da var: ensedeki kök tepeye taşınınca orada da dökülmüyor.
+12 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.11 sn | Hangi kökün hassas olacağını da büyük ölçüde genlerin belirliyor.
+13 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.05 sn | Yani saçın dökülmüyor: bazı köklerin küçülüyor.
+14 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.12 sn | O yüzden ensedeki saç yerinde kalıyor.
