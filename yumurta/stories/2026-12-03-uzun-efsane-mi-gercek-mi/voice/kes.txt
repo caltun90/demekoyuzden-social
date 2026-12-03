@@ -1,0 +1,127 @@
+000 tamam 0.80 1.81 sn | Beynin yüzde onu mu çalışıyor?
+001 tamam 0.88 2.81 sn | Bu cümleyi hayatında en az bir kez duymuşsundur.
+002 tamam 1.00 3.56 sn | Şimdi bir yarışma stüdyosundasın ve bütün ışıklar sana çevrilmiş.
+003 tamam 1.00 2.95 sn | Yarışmanın adı: "Efsane mi, gerçek mi?"
+004 tamam 1.00 3.64 sn | Sunucu, herkesin bildiği altı bilgiyi tek tek okuyacak.
+005 tamam 1.00 2.32 sn | Sen de iki düğmeden birine basacaksın.
+006 tamam 0.83 2.77 sn | Video bitmeden altısının da cevabını öğreneceksin.
+007 tamam 1.00 4.29 sn | Hatta birinin, çocuklarla değil annelerin aklıyla ilgili olduğunu göreceksin.
+008 tamam 1.00 0.81 sn | İlk kart geliyor.
+009 tamam 0.90 5.49 sn | Sunucu bıyığını sıvazlayıp okuyor: "İnsan, beyninin sadece yüzde onunu kullanır."
+010 tamam 0.83 2.41 sn | Sen hiç düşünmeden "Gerçek" düğmesine basıyorsun.
+011 tamam 1.00 2.94 sn | Zil çalıyor: Efsane!
+012 tamam 0.86 3.38 sn | Beynin, vücut ağırlığının yalnızca yüzde ikisi kadar.
+013 tamam 0.80 3.95 sn | Ama vücudunun harcadığı enerjinin yaklaşık beşte birini tek başına yakıyor.
+014 tamam 0.80 4.62 sn | Doğa, bu kadar pahalı bir organın onda dokuzunu boşta bekletmez.
+015 tamam 1.00 2.14 sn | Beyin taramaları da aynı şeyi söylüyor.
+016 tamam 1.00 4.51 sn | Gün boyunca, uykuda bile, beynin neredeyse her bölgesi bir ara çalışıyor.
+017 tamam 1.00 4.88 sn | Bir beyin uzmanı bunu şöyle özetliyor: bir gün içinde beyninin tamamını kullanırsın.
+018 tamam 1.00 2.08 sn | Bir kanıt da beyin hasarından geliyor.
+019 tamam 1.00 4.83 sn | Beynin küçücük bir bölgesi zarar gördüğünde bile, kişi çoğu zaman bir yeteneğini kaybediyor.
+020 ZAYIF 0.67 2.76 sn | Yüzde doksanı boşta olsaydı, böyle olmazdı.
+021 tamam 1.00 2.22 sn | Peki bu yüzde on nereden çıktı?
+022 tamam 0.93 5.45 sn | Bin dokuz yüz yedide ünlü bir psikolog, insanların zihin gücünün küçük bir kısmını kullandığını yazdı.
+023 tamam 1.00 2.02 sn | Ama ortada hiçbir yüzde yoktu.
+024 tamam 0.88 5.71 sn | Yüzde on sayısı ise bin dokuz yüz otuz altıda çok satan bir kişisel gelişim kitabının önsözünde geçiyor.
+025 tamam 1.00 4.68 sn | "Gizli gücünü uyandır" fikri kulağa çok hoş geldiği için de efsane bir türlü ölmedi.
+026 tamam 1.00 4.38 sn | Beynin zaten tam kapasite çalışıyor, sadece hepsi aynı anda değil.
+027 tamam 1.00 3.30 sn | "Beynini yüzde yüz açar" diyen her vaade şüpheyle bak.
+028 tamam 1.00 4.16 sn | Sıradaki efsane o kadar yaygın ki, belki sen de kendine bu etiketi yapıştırdın.
+029 tamam 1.00 4.36 sn | Sunucu ikinci kartı çeviriyor: "İnsanlar ya sol beyinli ya da sağ beyinlidir."
+030 tamam 0.78 3.58 sn | Mantıklı, sayısal olanlar sol; yaratıcı, sanatçı ruhlu olanlar sağ.
+031 tamam 1.00 6.47 sn | Sen bu sefer biraz düşünüyorsun, ama yine "Gerçek" diyorsun.
+032 ZAYIF 0.50 2.95 sn | Zil yine çalıyor: Efsane!
+033 tamam 1.00 3.44 sn | Efsanenin kökü aslında gerçek bir araştırmada.
+034 tamam 0.86 6.12 sn | Altmışlı yıllarda, ağır sara nöbetleri yüzünden iki beyin yarısını bağlayan köprüsü kesilmiş hastalar incelendi.
+035 tamam 1.00 3.66 sn | Bu hastalarda iki yarı, birbirinden habersiz çalışabiliyordu.
+036 tamam 1.00 3.62 sn | Ve gerçekten de bazı işlerde bir yarı daha ağır basıyordu.
+037 tamam 1.00 3.20 sn | Konuşma ve dil, çoğu insanda daha çok sol taraftaydı.
+038 tamam 0.78 3.33 sn | Dikkatle ilgili bazı ağlar ise daha çok sağ taraftaydı.
+039 tamam 1.00 4.31 sn | Ama bu, insanların sol ya da sağ beyinli olduğu anlamına gelmiyordu.
+040 tamam 0.75 4.10 sn | Iki bin on üçte Yuta Üniversitesi'nden araştırmacılar bunu doğrudan test etti.
+041 tamam 1.00 4.11 sn | Yedi ile yirmi dokuz yaş arası bin on bir kişinin beyin taramalarına baktılar.
+042 tamam 0.91 4.84 sn | Beyni yedi binden fazla küçük bölgeye ayırıp bağlantıları tek tek ölçtüler.
+043 tamam 1.00 2.91 sn | Bazı ağların bir tarafa yaslandığını gördüler, evet.
+044 tamam 1.00 4.97 sn | Ama beyninin bütünüyle sol ya da sağ tarafı daha güçlü çalışan insanlar bulamadılar.
+045 tamam 1.00 4.23 sn | Yani matematikçi de ressam da beyninin iki yarısını birlikte kullanıyor.
+046 tamam 1.00 3.04 sn | "Ben sayısal biri değilim" diye kendine kapı kapatma.
+047 tamam 1.00 2.56 sn | O etiketin beyinde bir karşılığı yok.
+048 tamam 1.00 4.39 sn | Şimdi sıra, bir sinema salonundan bütün dünyaya yayılan bir korkuda.
+049 tamam 1.00 5.33 sn | Üçüncü kart: "Ekranda bir an yanıp sönen gizli bir yazı, seni bir şey almaya iter."
+050 tamam 1.00 2.22 sn | Sinemadasın, film başlamak üzere.
+051 tamam 0.82 5.62 sn | Bin dokuz yüz elli yedide bir pazarlamacı, Nyu Cörsi'deki bir sinemada çarpıcı bir deney yaptığını açıkladı.
+052 tamam 0.87 5.47 sn | Film boyunca birkaç saniyede bir, saniyenin üç binde biri kadar süren iki yazı yanıp sönmüş.
+053 tamam 1.00 2.53 sn | "Patlamış mısır ye" ve "Kola iç".
+054 tamam 1.00 5.24 sn | Ona göre patlamış mısır satışı yüzde elli yedi, kola satışı yüzde on sekiz artmıştı.
+055 tamam 1.00 1.93 sn | Haber bomba gibi patladı.
+056 tamam 1.00 4.18 sn | Herkes, reklamcıların akılları gizlice yöneteceğinden korkmaya başladı.
+057 tamam 1.00 2.44 sn | Ama kimse bu deneyi tekrarlayamadı.
+058 tamam 1.00 4.58 sn | Sinemanın müdürü sonradan, öyle bir deneyin hiç yapılmadığını söyledi.
+059 tamam 0.95 6.29 sn | Bin dokuz yüz altmış ikide pazarlamacı da bunun bir numara olduğunu, verinin anlamlı olamayacak kadar az olduğunu kabul etti.
+060 tamam 1.00 4.71 sn | Sen bu sefer "Efsane" diyecektin, ama elin yine "Gerçek" düğmesine kayıyor.
+061 tamam 1.00 2.42 sn | Zil: Efsane!
+062 tamam 0.86 2.55 sn | Yine de hikâyenin küçük bir devamı var.
+063 tamam 0.86 6.00 sn | Iki bin altıda Hollandalı araştırmacılar, bir içecek markasını ekranda göz fark etmeden yanıp söndürdü.
+064 tamam 0.86 3.18 sn | Etki, yalnızca zaten susamış olanlarda ortaya çıktı.
+065 tamam 1.00 6.38 sn | Yani gizli bir yazı sana istemediğin bir şeyi aldıramaz, en fazla zaten istediğin bir şeyi biraz dürter.
+066 tamam 1.00 4.70 sn | Sonraki bazı çalışmalarda bu küçük etki ya kısa sürdü ya da hiç çıkmadı.
+067 tamam 1.00 4.72 sn | Seni asıl etkileyen gizli yazılar değil, gözünün önündeki apaçık reklamlar.
+068 tamam 1.00 3.60 sn | Dördüncü sorunun cevabı ise bir doğum günü partisinde saklı.
+069 tamam 1.00 4.06 sn | Sunucu kartı okuyor: "Şeker, çocukları hiperaktif yapar."
+070 tamam 1.00 4.87 sn | Bir doğum günü partisi düşün: pasta yeniyor, çocuklar duvardan duvara koşuyor.
+071 tamam 1.00 3.07 sn | Herkes aynı şeyi söylüyor: "Şekeri fazla kaçırdılar!"
+072 tamam 1.00 4.31 sn | Sen bu sefer çok eminsin ve "Gerçek" düğmesine yumruğu indiriyorsun.
+073 tamam 1.00 3.22 sn | Zil: Efsane!
+074 tamam 0.88 4.69 sn | Bin dokuz yüz doksan beşte, yirmi üç çift kör deneyi bir araya getiren büyük bir inceleme yayımlandı.
+075 tamam 1.00 5.33 sn | Bu deneylerde çocukların bir kısmına şeker, bir kısmına tadı benzeyen şekersiz bir tatlandırıcı verildi.
+076 tamam 1.00 3.81 sn | Ne çocuklar ne de onları gözleyenler, kimin ne aldığını biliyordu.
+077 tamam 1.00 5.47 sn | Sonuç: şeker, çocukların davranışında ya da dikkatinde ölçülebilir bir fark yaratmadı.
+078 tamam 0.83 5.31 sn | Araştırmacılar bazı çocuklarda küçük bir etkiyi tamamen dışlamadı, ama genel tablo netti.
+079 tamam 1.00 2.80 sn | Peki partideki o koşturmaca nereden geliyor?
+080 tamam 0.88 3.11 sn | Cevap, bir yıl önceki çok zekice bir deneyde.
+081 tamam 0.92 4.77 sn | Anneleri "Oğlum şekere hassas" diyen beş ile yedi yaş arası oğlanlar seçildi.
+082 tamam 1.00 2.98 sn | Çocukların hepsine şekersiz içecek verildi.
+083 tamam 1.00 4.36 sn | Ama annelerin yarısına, "Oğlunuz az önce bolca şeker aldı" dendi.
+084 tamam 0.88 3.49 sn | Bu anneler, oğullarını belirgin şekilde daha hareketli buldu.
+085 tamam 1.00 4.10 sn | Ona daha yakın durdular ve onu daha çok kontrol etmeye çalıştılar.
+086 tamam 1.00 3.60 sn | Çocuklar aynıydı, değişen annelerin beklentisiydi.
+087 tamam 1.00 4.39 sn | Bir partide çocukları coşturan çoğu zaman şeker değil, partinin kendisi.
+088 tamam 1.00 2.71 sn | Ne beklediğin, ne gördüğünü değiştirebilir.
+089 tamam 0.89 3.70 sn | Bir sonraki efsaneyi okulda renkli bir şemadan ezberlemiş olabilirsin.
+090 tamam 0.92 5.77 sn | Beşinci kart: "Dilin ucu tatlıyı, yanları ekşiyi ve tuzluyu, arkası acıyı alır."
+091 tamam 1.00 3.12 sn | Bu renkli dil haritasını belki bir ders kitabında görmüştün.
+092 tamam 0.71 3.26 sn | Şemayı hatırlıyorsun ve gönül rahatlığıyla "Gerçek" diyorsun.
+093 tamam 1.00 2.53 sn | Zil: Efsane!
+094 tamam 0.75 2.88 sn | Hikâye bin dokuz yüz birde Almanya'da başlıyor.
+095 tamam 1.00 4.85 sn | Bir araştırmacı, dilin kenarlarında tatları ne kadar az miktarda fark ettiğimizi ölçtü.
+096 tamam 1.00 3.09 sn | Bölgeler arasında yalnızca küçük farklar buldu.
+097 tamam 0.87 4.43 sn | Bin dokuz yüz kırk ikide Harvırd'dan bir psikolog bu verileri bir kitapta yeniden çizdi.
+098 tamam 1.00 4.32 sn | Çizimde küçük farklar, sanki her tadın kendi bölgesi varmış gibi göründü.
+099 tamam 1.00 2.88 sn | Ve şema ders kitaplarına girip yıllarca kopyalandı.
+100 tamam 0.92 4.84 sn | Oysa dilde tat tomurcuğu olan her bölge, beş temel tadın hepsini alabiliyor.
+101 tamam 0.81 5.43 sn | Iki bin altıda Neyçır dergisindeki bir inceleme bunu açıkça yazdı: dil haritası diye bir şey yok.
+102 tamam 1.00 3.56 sn | Ders kitabında yazması, bir bilginin doğru olduğunu göstermez.
+103 tamam 0.93 5.35 sn | Son efsane ise üç saniyelik bir hafızayla ilgili ve en çok onu yanlış biliyor olabilirsin.
+104 tamam 1.00 3.90 sn | Son kart: "Japon balığının hafızası üç saniyedir."
+105 tamam 1.00 4.44 sn | Bir akvaryuma bakıp düşünüyorsun: "Zavallı, her turda her şeyi unutuyor."
+106 tamam 1.00 2.40 sn | Ve son kez "Gerçek" düğmesine basıyorsun.
+107 tamam 1.00 2.94 sn | Zil, son kez: Efsane!
+108 tamam 0.90 5.80 sn | Bin dokuz yüz doksan dörtte İngiltere'deki Plimut Üniversitesi'nde japon balıkları, bir kola basınca yem düşen bir düzenekle eğitildi.
+109 tamam 1.00 3.14 sn | Sonra yem, günün yalnızca bir saatine kısıtlandı.
+110 tamam 1.00 4.29 sn | Balıklar haftalar içinde kolu tam o saatte zorlamayı öğrendi.
+111 tamam 1.00 4.15 sn | Yani hem bir işi hem de bir saati akıllarında tutabiliyorlar.
+112 tamam 1.00 5.07 sn | Balık uzmanları, japon balıklarının bir şeyi haftalarca, hatta aylarca hatırlayabildiğini söylüyor.
+113 tamam 1.00 3.38 sn | Onlara göre üç saniye iddiası tamamen bir efsane.
+114 tamam 1.00 3.41 sn | "Hayvan bu, anlamaz" demeden önce bir kez daha düşün.
+115 tamam 1.00 4.07 sn | Skor tablosuna bakalım: altı soru, altı efsane.
+116 tamam 1.00 3.75 sn | Sunucu kahkahayla senin puanını gösteriyor: sıfır.
+117 tamam 1.00 3.72 sn | Ama üzülme, çünkü bu efsanelere neredeyse herkes inanıyor.
+118 tamam 1.00 1.70 sn | Hepsinin ortak bir yanı var.
+119 tamam 1.00 3.51 sn | Hepsi kısa, akılda kalıcı ve kulağa çok mantıklı geliyor.
+120 tamam 1.00 3.16 sn | Bir de çoğunun içinde gerçek bilimin küçük bir kırıntısı var.
+121 tamam 0.88 6.83 sn | Beyinde gerçekten bölgeler var, dilde gerçekten küçük farklar var, gizli yazılar da bir şeyleri biraz dürtebiliyor.
+122 tamam 1.00 3.52 sn | Efsane, bu küçük gerçeği alıp kocaman büyütüyor.
+123 tamam 1.00 6.60 sn | Bir dahaki sefere "Bunu herkes bilir" dediğin bir şey duyduğunda, kendine tek bir soru sor: Bunu kim ölçtü?
+124 tamam 0.86 2.88 sn | Sen bu altısından en çok hangisine inanıyordun?
+125 tamam 1.00 1.34 sn | Yorumlara yaz.
+126 tamam 1.00 1.86 sn | Bir sonraki videoda görüşmek üzere!
