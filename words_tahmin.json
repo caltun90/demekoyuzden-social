@@ -1,0 +1,582 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.038,
+"end": 0.179
+},
+{
+"word": "evler",
+"start": 0.179,
+"end": 0.42
+},
+{
+"word": "bilerek",
+"start": 0.42,
+"end": 0.762
+},
+{
+"word": "eğik",
+"start": 0.762,
+"end": 1.003
+},
+{
+"word": "yapıldı.",
+"start": 1.003,
+"end": 1.345
+},
+{
+"word": "Amsterdam'da",
+"start": 1.545,
+"end": 1.966
+},
+{
+"word": "yeni",
+"start": 1.966,
+"end": 2.196
+},
+{
+"word": "evine",
+"start": 2.196,
+"end": 2.521
+},
+{
+"word": "taşınıyorsun:",
+"start": 2.521,
+"end": 3.038
+},
+{
+"word": "nakliyeci",
+"start": 3.222,
+"end": 3.617
+},
+{
+"word": "kapıda",
+"start": 3.617,
+"end": 3.922
+},
+{
+"word": "seni",
+"start": 3.922,
+"end": 4.137
+},
+{
+"word": "izliyor.",
+"start": 4.137,
+"end": 4.442
+},
+{
+"word": "Sandalyeyi",
+"start": 4.642,
+"end": 5.086
+},
+{
+"word": "merdivenden",
+"start": 5.086,
+"end": 5.529
+},
+{
+"word": "çıkarıyorsun:",
+"start": 5.529,
+"end": 6.073
+},
+{
+"word": "zar",
+"start": 6.258,
+"end": 6.459
+},
+{
+"word": "zor",
+"start": 6.459,
+"end": 6.661
+},
+{
+"word": "sığıyor.",
+"start": 6.661,
+"end": 7.15
+},
+{
+"word": "Nakliyeci",
+"start": 7.35,
+"end": 7.761
+},
+{
+"word": "kıkırdıyor:",
+"start": 7.761,
+"end": 8.173
+},
+{
+"word": "\"Kolay",
+"start": 8.488,
+"end": 8.751
+},
+{
+"word": "gelsin!\"",
+"start": 8.751,
+"end": 9.014
+},
+{
+"word": "Masayı",
+"start": 9.214,
+"end": 9.539
+},
+{
+"word": "deniyorsun:",
+"start": 9.539,
+"end": 9.96
+},
+{
+"word": "merdivende",
+"start": 10.121,
+"end": 10.575
+},
+{
+"word": "sıkışıp",
+"start": 10.575,
+"end": 10.925
+},
+{
+"word": "kalıyor!",
+"start": 10.925,
+"end": 11.276
+},
+{
+"word": "Nakliyeci",
+"start": 11.476,
+"end": 11.909
+},
+{
+"word": "kahkahayı",
+"start": 11.909,
+"end": 12.342
+},
+{
+"word": "basıyor:",
+"start": 12.342,
+"end": 12.676
+},
+{
+"word": "\"Hiç",
+"start": 12.961,
+"end": 13.132
+},
+{
+"word": "uğraşma!\"",
+"start": 13.132,
+"end": 13.549
+},
+{
+"word": "Sıra",
+"start": 13.749,
+"end": 14.02
+},
+{
+"word": "koltukta:",
+"start": 14.02,
+"end": 14.403
+},
+{
+"word": "kapıdan",
+"start": 14.772,
+"end": 15.14
+},
+{
+"word": "bile",
+"start": 15.14,
+"end": 15.4
+},
+{
+"word": "girmiyor!",
+"start": 15.4,
+"end": 15.769
+},
+{
+"word": "Nakliyeci",
+"start": 15.969,
+"end": 16.336
+},
+{
+"word": "bu",
+"start": 16.336,
+"end": 16.453
+},
+{
+"word": "sefer",
+"start": 16.453,
+"end": 16.654
+},
+{
+"word": "gülmüyor:",
+"start": 16.654,
+"end": 16.938
+},
+{
+"word": "sessizce",
+"start": 17.261,
+"end": 17.648
+},
+{
+"word": "çatıyı",
+"start": 17.648,
+"end": 18.035
+},
+{
+"word": "gösteriyor.",
+"start": 18.035,
+"end": 18.536
+},
+{
+"word": "Çatıda",
+"start": 18.736,
+"end": 19.052
+},
+{
+"word": "bir",
+"start": 19.052,
+"end": 19.182
+},
+{
+"word": "kanca",
+"start": 19.182,
+"end": 19.405
+},
+{
+"word": "var:",
+"start": 19.405,
+"end": 19.536
+},
+{
+"word": "koltuk",
+"start": 19.951,
+"end": 20.208
+},
+{
+"word": "iple",
+"start": 20.208,
+"end": 20.466
+},
+{
+"word": "çekilip",
+"start": 20.466,
+"end": 20.83
+},
+{
+"word": "pencereden",
+"start": 20.83,
+"end": 21.302
+},
+{
+"word": "giriyor!",
+"start": 21.302,
+"end": 21.667
+},
+{
+"word": "Çünkü",
+"start": 21.867,
+"end": 22.135
+},
+{
+"word": "burada",
+"start": 22.135,
+"end": 22.515
+},
+{
+"word": "evler",
+"start": 22.515,
+"end": 22.784
+},
+{
+"word": "de",
+"start": 22.784,
+"end": 22.94
+},
+{
+"word": "merdivenler",
+"start": 22.94,
+"end": 23.432
+},
+{
+"word": "de",
+"start": 23.432,
+"end": 23.588
+},
+{
+"word": "daracık.",
+"start": 23.588,
+"end": 23.969
+},
+{
+"word": "Duvar",
+"start": 24.169,
+"end": 24.461
+},
+{
+"word": "dümdüz",
+"start": 24.461,
+"end": 24.754
+},
+{
+"word": "olsaydı,",
+"start": 24.754,
+"end": 25.169
+},
+{
+"word": "koltuk",
+"start": 25.299,
+"end": 25.555
+},
+{
+"word": "çıkarken",
+"start": 25.555,
+"end": 25.917
+},
+{
+"word": "camlara",
+"start": 25.917,
+"end": 26.28
+},
+{
+"word": "çarpardı.",
+"start": 26.28,
+"end": 26.642
+},
+{
+"word": "Ustalar",
+"start": 26.842,
+"end": 27.161
+},
+{
+"word": "da",
+"start": 27.161,
+"end": 27.293
+},
+{
+"word": "cepheyi",
+"start": 27.293,
+"end": 27.612
+},
+{
+"word": "öne",
+"start": 27.612,
+"end": 27.838
+},
+{
+"word": "yatık",
+"start": 27.838,
+"end": 28.063
+},
+{
+"word": "ördü:",
+"start": 28.063,
+"end": 28.288
+},
+{
+"word": "yük",
+"start": 28.604,
+"end": 28.749
+},
+{
+"word": "duvardan",
+"start": 28.749,
+"end": 29.1
+},
+{
+"word": "uzakta",
+"start": 29.1,
+"end": 29.452
+},
+{
+"word": "sallanıyor.",
+"start": 29.452,
+"end": 29.908
+},
+{
+"word": "Tıpkı",
+"start": 30.108,
+"end": 30.351
+},
+{
+"word": "balkondan",
+"start": 30.351,
+"end": 30.696
+},
+{
+"word": "sepet",
+"start": 30.696,
+"end": 30.939
+},
+{
+"word": "sarkıtırken",
+"start": 30.939,
+"end": 31.386
+},
+{
+"word": "kolunu",
+"start": 31.386,
+"end": 31.731
+},
+{
+"word": "öne",
+"start": 31.731,
+"end": 31.974
+},
+{
+"word": "uzatman",
+"start": 31.974,
+"end": 32.319
+},
+{
+"word": "gibi.",
+"start": 32.319,
+"end": 32.562
+},
+{
+"word": "Yani",
+"start": 32.762,
+"end": 33.027
+},
+{
+"word": "bu",
+"start": 33.027,
+"end": 33.182
+},
+{
+"word": "evler",
+"start": 33.182,
+"end": 33.446
+},
+{
+"word": "devrilmiyor:",
+"start": 33.446,
+"end": 33.932
+},
+{
+"word": "eşyana",
+"start": 34.301,
+"end": 34.693
+},
+{
+"word": "yol",
+"start": 34.693,
+"end": 34.855
+},
+{
+"word": "veriyor.",
+"start": 34.855,
+"end": 35.247
+},
+{
+"word": "O",
+"start": 35.447,
+"end": 35.572
+},
+{
+"word": "yüzden",
+"start": 35.572,
+"end": 35.787
+},
+{
+"word": "bu",
+"start": 35.787,
+"end": 35.912
+},
+{
+"word": "evler",
+"start": 35.912,
+"end": 36.127
+},
+{
+"word": "bilerek",
+"start": 36.127,
+"end": 36.431
+},
+{
+"word": "eğik",
+"start": 36.431,
+"end": 36.645
+},
+{
+"word": "yapıldı.",
+"start": 36.645,
+"end": 36.949
+}
+],
+"lines": [
+{
+"text": "Bu evler bilerek eğik yapıldı.",
+"start": 0.038,
+"end": 1.345
+},
+{
+"text": "Amsterdam'da yeni evine taşınıyorsun: nakliyeci kapıda seni izliyor.",
+"start": 1.545,
+"end": 4.442
+},
+{
+"text": "Sandalyeyi merdivenden çıkarıyorsun: zar zor sığıyor.",
+"start": 4.642,
+"end": 7.15
+},
+{
+"text": "Nakliyeci kıkırdıyor: \"Kolay gelsin!\"",
+"start": 7.35,
+"end": 9.014
+},
+{
+"text": "Masayı deniyorsun: merdivende sıkışıp kalıyor!",
+"start": 9.214,
+"end": 11.276
+},
+{
+"text": "Nakliyeci kahkahayı basıyor: \"Hiç uğraşma!\"",
+"start": 11.476,
+"end": 13.549
+},
+{
+"text": "Sıra koltukta: kapıdan bile girmiyor!",
+"start": 13.749,
+"end": 15.769
+},
+{
+"text": "Nakliyeci bu sefer gülmüyor: sessizce çatıyı gösteriyor.",
+"start": 15.969,
+"end": 18.536
+},
+{
+"text": "Çatıda bir kanca var: koltuk iple çekilip pencereden giriyor!",
+"start": 18.736,
+"end": 21.667
+},
+{
+"text": "Çünkü burada evler de merdivenler de daracık.",
+"start": 21.867,
+"end": 23.969
+},
+{
+"text": "Duvar dümdüz olsaydı, koltuk çıkarken camlara çarpardı.",
+"start": 24.169,
+"end": 26.642
+},
+{
+"text": "Ustalar da cepheyi öne yatık ördü: yük duvardan uzakta sallanıyor.",
+"start": 26.842,
+"end": 29.908
+},
+{
+"text": "Tıpkı balkondan sepet sarkıtırken kolunu öne uzatman gibi.",
+"start": 30.108,
+"end": 32.562
+},
+{
+"text": "Yani bu evler devrilmiyor: eşyana yol veriyor.",
+"start": 32.762,
+"end": 35.247
+},
+{
+"text": "O yüzden bu evler bilerek eğik yapıldı.",
+"start": 35.447,
+"end": 36.949
+}
+],
+"duration": 37.149
+}

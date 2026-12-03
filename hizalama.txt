@@ -1,0 +1,16 @@
+WhisperX hizalama (tr, ses: voice.ogg): 100 kelime, 15/15 satır ölçüldü, tahminle ortalama fark 0.05 sn, en büyük 0.24 sn
+00 tamam  skor 0.79  ort. fark 0.08 sn  en büyük 0.12 sn | Bu evler bilerek eğik yapıldı.
+01 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.20 sn | Amsterdam'da yeni evine taşınıyorsun: nakliyeci kapıda seni izliyor.
+02 tamam  skor 0.82  ort. fark 0.07 sn  en büyük 0.13 sn | Sandalyeyi merdivenden çıkarıyorsun: zar zor sığıyor.
+03 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.06 sn | Nakliyeci kıkırdıyor: "Kolay gelsin!"
+04 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.06 sn | Masayı deniyorsun: merdivende sıkışıp kalıyor!
+05 tamam  skor 0.85  ort. fark 0.08 sn  en büyük 0.24 sn | Nakliyeci kahkahayı basıyor: "Hiç uğraşma!"
+06 tamam  skor 0.89  ort. fark 0.02 sn  en büyük 0.04 sn | Sıra koltukta: kapıdan bile girmiyor!
+07 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.15 sn | Nakliyeci bu sefer gülmüyor: sessizce çatıyı gösteriyor.
+08 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.12 sn | Çatıda bir kanca var: koltuk iple çekilip pencereden giriyor!
+09 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.08 sn | Çünkü burada evler de merdivenler de daracık.
+10 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.06 sn | Duvar dümdüz olsaydı, koltuk çıkarken camlara çarpardı.
+11 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.13 sn | Ustalar da cepheyi öne yatık ördü: yük duvardan uzakta sallanıyor.
+12 tamam  skor 0.87  ort. fark 0.09 sn  en büyük 0.17 sn | Tıpkı balkondan sepet sarkıtırken kolunu öne uzatman gibi.
+13 tamam  skor 0.88  ort. fark 0.02 sn  en büyük 0.09 sn | Yani bu evler devrilmiyor: eşyana yol veriyor.
+14 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.09 sn | O yüzden bu evler bilerek eğik yapıldı.
