@@ -88,3 +88,6 @@ Kayda "kaynak_tur": "derinlik" ya da "yeni" yazılır. İlk video ("6 oyun", 14 
 
 ## TTS kotası
 gemini-3.1-flash-tts-preview günde 10 istek, ~11:00 İstanbul'da sıfırlanır. Günlük Short + uzun video aynı gün aynı kotayı kullanır; uzun video için gruplar 4-5 isteği geçmesin.
+
+## Öğrenilenler
+- 3 Aralık 2026: YT_REFRESH_TOKEN yalnızca yükleme kapsamında; videos.update (yapay zeka etiketi) 403 insufficientPermissions veriyor. İlk 403'te dur, kalan videoları deneme; etiket Studio'dan elle konur ya da anahtar "youtube" kapsamıyla yenilenir.

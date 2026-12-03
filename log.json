@@ -944,5 +944,17 @@
       "instagram": "Buffer 2026-12-03 19:00 (isAiGenerated: true)"
     },
     "not": "Günlük görev üretti. Süre testi: 3 Aralık'ta 19:00 Short'u 45-60 sn. Tedavi ya da tavsiye yok, yalnızca neden olur. Ses kontrolünde 9. satır yazıya dökümde küçük fark verdi (\"kökler ise\" / \"köklerse\"), yeniden üretilmedi. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "efsane-mi-gercek-mi",
+    "tur": "uzun",
+    "kaynak_tur": "yeni",
+    "format": "efsane mi gerçek mi",
+    "baslik": "Beyninin Yüzde 10'unu mu Kullanıyorsun? Herkesin İnandığı 6 Efsane",
+    "yatay_youtube": "FrrMV4rT0D4",
+    "sure_sn": 479,
+    "stil": "yumurta",
+    "muzik": "Simple Video Game Music Loop (Jadis0x_, CC0)"
   }
 ]
