@@ -1,0 +1,128 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1132 kelime, 126/127 satır ölçüldü, tahminle ortalama fark 0.30 sn, en büyük 2.57 sn
+00 tamam  skor 0.95  ort. fark 0.09 sn  en büyük 0.17 sn | Beynin yüzde onu mu çalışıyor?
+01 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.17 sn | Bu cümleyi hayatında en az bir kez duymuşsundur.
+02 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.16 sn | Şimdi bir yarışma stüdyosundasın ve bütün ışıklar sana çevrilmiş.
+03 tamam  skor 0.87  ort. fark 0.21 sn  en büyük 0.46 sn | Yarışmanın adı: "Efsane mi, gerçek mi?"
+04 tamam  skor 0.93  ort. fark 0.80 sn  en büyük 1.76 sn | Sunucu, herkesin bildiği altı bilgiyi tek tek okuyacak.
+05 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.16 sn | Sen de iki düğmeden birine basacaksın.
+06 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.09 sn | Video bitmeden altısının da cevabını öğreneceksin.
+07 tamam  skor 0.88  ort. fark 0.38 sn  en büyük 1.06 sn | Hatta birinin, çocuklarla değil annelerin aklıyla ilgili olduğunu göreceksin.
+08 tamam  skor 0.58  ort. fark 0.08 sn  en büyük 0.18 sn | İlk kart geliyor.
+09 tamam  skor 0.77  ort. fark 0.95 sn  en büyük 1.81 sn | Sunucu bıyığını sıvazlayıp okuyor: "İnsan, beyninin sadece yüzde onunu kullanır."
+10 tamam  skor 0.56  ort. fark 0.13 sn  en büyük 0.27 sn | Sen hiç düşünmeden "Gerçek" düğmesine basıyorsun.
+11 TAHMİN KALDI (skor 0.19, ölçülen 3/3) | Zil çalıyor: EFSANE!
+12 tamam  skor 0.91  ort. fark 0.17 sn  en büyük 0.66 sn | Beynin, vücut ağırlığının yalnızca yüzde ikisi kadar.
+13 tamam  skor 0.89  ort. fark 0.34 sn  en büyük 0.44 sn | Ama vücudunun harcadığı enerjinin yaklaşık beşte birini tek başına yakıyor.
+14 tamam  skor 0.92  ort. fark 0.34 sn  en büyük 0.76 sn | Doğa, bu kadar pahalı bir organın onda dokuzunu boşta bekletmez.
+15 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.11 sn | Beyin taramaları da aynı şeyi söylüyor.
+16 tamam  skor 0.88  ort. fark 0.26 sn  en büyük 0.50 sn | Gün boyunca, uykuda bile, beynin neredeyse her bölgesi bir ara çalışıyor.
+17 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.19 sn | Bir beyin uzmanı bunu şöyle özetliyor: bir gün içinde beyninin tamamını kullanırsın.
+18 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.08 sn | Bir kanıt da beyin hasarından geliyor.
+19 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.36 sn | Beynin küçücük bir bölgesi zarar gördüğünde bile, kişi çoğu zaman bir yeteneğini kaybediyor.
+20 tamam  skor 0.84  ort. fark 0.27 sn  en büyük 0.60 sn | Yüzde doksanı boşta olsaydı, böyle olmazdı.
+21 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Peki bu yüzde on nereden çıktı?
+22 tamam  skor 0.88  ort. fark 0.16 sn  en büyük 0.70 sn | 1907'de ünlü bir psikolog, insanların zihin gücünün küçük bir kısmını kullandığını yazdı.
+23 tamam  skor 0.86  ort. fark 0.07 sn  en büyük 0.12 sn | Ama ortada hiçbir yüzde yoktu.
+24 tamam  skor 0.87  ort. fark 0.35 sn  en büyük 0.62 sn | Yüzde on sayısı ise 1936'da çok satan bir kişisel gelişim kitabının önsözünde geçiyor.
+25 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.11 sn | "Gizli gücünü uyandır" fikri kulağa çok hoş geldiği için de efsane bir türlü ölmedi.
+26 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.22 sn | Beynin zaten tam kapasite çalışıyor, sadece hepsi aynı anda değil.
+27 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.15 sn | "Beynini yüzde yüz açar" diyen her vaade şüpheyle bak.
+28 tamam  skor 0.85  ort. fark 0.63 sn  en büyük 1.04 sn | Sıradaki efsane o kadar yaygın ki, belki sen de kendine bu etiketi yapıştırdın.
+29 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.60 sn | Sunucu ikinci kartı çeviriyor: "İnsanlar ya sol beyinli ya da sağ beyinlidir."
+30 tamam  skor 0.55  ort. fark 0.17 sn  en büyük 0.70 sn | Mantıklı, sayısal olanlar sol; yaratıcı, sanatçı ruhlu olanlar sağ.
+31 tamam  skor 0.89  ort. fark 1.55 sn  en büyük 2.09 sn | Sen bu sefer biraz düşünüyorsun, ama yine "Gerçek" diyorsun.
+32 tamam  skor 0.81  ort. fark 0.04 sn  en büyük 0.07 sn | Zil yine çalıyor: EFSANE!
+33 tamam  skor 0.79  ort. fark 0.31 sn  en büyük 0.64 sn | Efsanenin kökü aslında gerçek bir araştırmada.
+34 tamam  skor 0.91  ort. fark 0.40 sn  en büyük 0.84 sn | Altmışlı yıllarda, ağır sara nöbetleri yüzünden iki beyin yarısını bağlayan köprüsü kesilmiş hastalar incelendi.
+35 tamam  skor 0.85  ort. fark 0.22 sn  en büyük 0.40 sn | Bu hastalarda iki yarı, birbirinden habersiz çalışabiliyordu.
+36 tamam  skor 0.83  ort. fark 0.27 sn  en büyük 0.38 sn | Ve gerçekten de bazı işlerde bir yarı daha ağır basıyordu.
+37 tamam  skor 0.84  ort. fark 0.06 sn  en büyük 0.16 sn | Konuşma ve dil, çoğu insanda daha çok sol taraftaydı.
+38 tamam  skor 0.86  ort. fark 0.07 sn  en büyük 0.18 sn | Dikkatle ilgili bazı ağlar ise daha çok sağ taraftaydı.
+39 tamam  skor 0.88  ort. fark 0.17 sn  en büyük 0.35 sn | Ama bu, insanların sol ya da sağ beyinli olduğu anlamına gelmiyordu.
+40 tamam  skor 0.83  ort. fark 0.30 sn  en büyük 0.72 sn | 2013'te Utah Üniversitesi'nden araştırmacılar bunu doğrudan test etti.
+41 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.24 sn | Yedi ile yirmi dokuz yaş arası bin on bir kişinin beyin taramalarına baktılar.
+42 tamam  skor 0.93  ort. fark 0.12 sn  en büyük 0.26 sn | Beyni yedi binden fazla küçük bölgeye ayırıp bağlantıları tek tek ölçtüler.
+43 tamam  skor 0.89  ort. fark 0.60 sn  en büyük 1.27 sn | Bazı ağların bir tarafa yaslandığını gördüler, evet.
+44 tamam  skor 0.86  ort. fark 0.14 sn  en büyük 0.30 sn | Ama beyninin bütünüyle sol ya da sağ tarafı daha güçlü çalışan insanlar bulamadılar.
+45 tamam  skor 0.90  ort. fark 0.25 sn  en büyük 0.36 sn | Yani matematikçi de ressam da beyninin iki yarısını birlikte kullanıyor.
+46 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.11 sn | "Ben sayısal biri değilim" diye kendine kapı kapatma.
+47 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.11 sn | O etiketin beyinde bir karşılığı yok.
+48 tamam  skor 0.88  ort. fark 0.32 sn  en büyük 0.58 sn | Şimdi sıra, bir sinema salonundan bütün dünyaya yayılan bir korkuda.
+49 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.58 sn | Üçüncü kart: "Ekranda bir an yanıp sönen gizli bir yazı, seni bir şey almaya iter."
+50 tamam  skor 0.91  ort. fark 0.03 sn  en büyük 0.06 sn | Sinemadasın, film başlamak üzere.
+51 tamam  skor 0.86  ort. fark 1.05 sn  en büyük 2.37 sn | 1957'de bir pazarlamacı, New Jersey'deki bir sinemada çarpıcı bir deney yaptığını açıkladı.
+52 tamam  skor 0.92  ort. fark 0.27 sn  en büyük 0.61 sn | Film boyunca birkaç saniyede bir, saniyenin üç binde biri kadar süren iki yazı yanıp sönmüş.
+53 tamam  skor 0.86  ort. fark 0.10 sn  en büyük 0.21 sn | "Patlamış mısır ye" ve "Kola iç".
+54 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.13 sn | Ona göre patlamış mısır satışı yüzde elli yedi, kola satışı yüzde on sekiz artmıştı.
+55 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.19 sn | Haber bomba gibi patladı.
+56 tamam  skor 0.89  ort. fark 0.35 sn  en büyük 0.83 sn | Herkes, reklamcıların akılları gizlice yöneteceğinden korkmaya başladı.
+57 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.08 sn | Ama kimse bu deneyi tekrarlayamadı.
+58 tamam  skor 0.84  ort. fark 1.65 sn  en büyük 2.54 sn | Sinemanın müdürü sonradan, öyle bir deneyin hiç yapılmadığını söyledi.
+59 tamam  skor 0.80  ort. fark 1.04 sn  en büyük 2.57 sn | 1962'de pazarlamacı da bunun bir numara olduğunu, verinin anlamlı olamayacak kadar az olduğunu kabul etti.
+60 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.16 sn | Sen bu sefer "Efsane" diyecektin, ama elin yine "Gerçek" düğmesine kayıyor.
+61 tamam  skor 0.80  ort. fark 0.04 sn  en büyük 0.06 sn | Zil: EFSANE!
+62 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.10 sn | Yine de hikâyenin küçük bir devamı var.
+63 tamam  skor 0.92  ort. fark 0.92 sn  en büyük 1.97 sn | 2006'da Hollandalı araştırmacılar, bir içecek markasını ekranda göz fark etmeden yanıp söndürdü.
+64 tamam  skor 0.90  ort. fark 1.03 sn  en büyük 2.19 sn | Etki, yalnızca zaten susamış olanlarda ortaya çıktı.
+65 tamam  skor 0.85  ort. fark 0.11 sn  en büyük 0.24 sn | Yani gizli bir yazı sana istemediğin bir şeyi aldıramaz, en fazla zaten istediğin bir şeyi biraz dürter.
+66 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.17 sn | Sonraki bazı çalışmalarda bu küçük etki ya kısa sürdü ya da hiç çıkmadı.
+67 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.12 sn | Seni asıl etkileyen gizli yazılar değil, gözünün önündeki apaçık reklamlar.
+68 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.13 sn | Dördüncü sorunun cevabı ise bir doğum günü partisinde saklı.
+69 tamam  skor 0.88  ort. fark 0.35 sn  en büyük 0.84 sn | Sunucu kartı okuyor: "Şeker, çocukları hiperaktif yapar."
+70 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.33 sn | Bir doğum günü partisi düşün: pasta yeniyor, çocuklar duvardan duvara koşuyor.
+71 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.16 sn | Herkes aynı şeyi söylüyor: "Şekeri fazla kaçırdılar!"
+72 tamam  skor 0.93  ort. fark 0.16 sn  en büyük 0.35 sn | Sen bu sefer çok eminsin ve "Gerçek" düğmesine yumruğu indiriyorsun.
+73 tamam  skor 0.84  ort. fark 0.63 sn  en büyük 1.22 sn | Zil: EFSANE!
+74 tamam  skor 0.70  ort. fark 1.26 sn  en büyük 2.36 sn | 1995'te, yirmi üç çift kör deneyi bir araya getiren büyük bir inceleme yayımlandı.
+75 tamam  skor 0.90  ort. fark 0.59 sn  en büyük 1.22 sn | Bu deneylerde çocukların bir kısmına şeker, bir kısmına tadı benzeyen şekersiz bir tatlandırıcı verildi.
+76 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.26 sn | Ne çocuklar ne de onları gözleyenler, kimin ne aldığını biliyordu.
+77 tamam  skor 0.94  ort. fark 0.73 sn  en büyük 1.73 sn | Sonuç: şeker, çocukların davranışında ya da dikkatinde ölçülebilir bir fark yaratmadı.
+78 tamam  skor 0.88  ort. fark 0.60 sn  en büyük 1.14 sn | Araştırmacılar bazı çocuklarda küçük bir etkiyi tamamen dışlamadı, ama genel tablo netti.
+79 tamam  skor 0.95  ort. fark 0.03 sn  en büyük 0.05 sn | Peki partideki o koşturmaca nereden geliyor?
+80 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.12 sn | Cevap, bir yıl önceki çok zekice bir deneyde.
+81 tamam  skor 0.92  ort. fark 0.14 sn  en büyük 0.39 sn | Anneleri "Oğlum şekere hassas" diyen beş ile yedi yaş arası oğlanlar seçildi.
+82 tamam  skor 0.96  ort. fark 0.16 sn  en büyük 0.25 sn | Çocukların hepsine şekersiz içecek verildi.
+83 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.16 sn | Ama annelerin yarısına, "Oğlunuz az önce bolca şeker aldı" dendi.
+84 tamam  skor 0.90  ort. fark 0.27 sn  en büyük 0.60 sn | Bu anneler, oğullarını belirgin şekilde daha hareketli buldu.
+85 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.17 sn | Ona daha yakın durdular ve onu daha çok kontrol etmeye çalıştılar.
+86 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.11 sn | Çocuklar aynıydı, değişen annelerin beklentisiydi.
+87 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.11 sn | Bir partide çocukları coşturan çoğu zaman şeker değil, partinin kendisi.
+88 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.04 sn | Ne beklediğin, ne gördüğünü değiştirebilir.
+89 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.11 sn | Bir sonraki efsaneyi okulda renkli bir şemadan ezberlemiş olabilirsin.
+90 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.19 sn | Beşinci kart: "Dilin ucu tatlıyı, yanları ekşiyi ve tuzluyu, arkası acıyı alır."
+91 tamam  skor 0.78  ort. fark 0.03 sn  en büyük 0.12 sn | Bu renkli dil haritasını belki bir ders kitabında görmüştün.
+92 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.09 sn | Şemayı hatırlıyorsun ve gönül rahatlığıyla "Gerçek" diyorsun.
+93 tamam  skor 0.84  ort. fark 0.03 sn  en büyük 0.04 sn | Zil: EFSANE!
+94 tamam  skor 0.91  ort. fark 0.22 sn  en büyük 0.57 sn | Hikâye 1901'de Almanya'da başlıyor.
+95 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.10 sn | Bir araştırmacı, dilin kenarlarında tatları ne kadar az miktarda fark ettiğimizi ölçtü.
+96 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.07 sn | Bölgeler arasında yalnızca küçük farklar buldu.
+97 tamam  skor 0.89  ort. fark 0.47 sn  en büyük 0.95 sn | 1942'de Harvard'dan bir psikolog bu verileri bir kitapta yeniden çizdi.
+98 tamam  skor 0.88  ort. fark 0.10 sn  en büyük 0.19 sn | Çizimde küçük farklar, sanki her tadın kendi bölgesi varmış gibi göründü.
+99 tamam  skor 0.86  ort. fark 0.05 sn  en büyük 0.11 sn | Ve şema ders kitaplarına girip yıllarca kopyalandı.
+100 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.16 sn | Oysa dilde tat tomurcuğu olan her bölge, beş temel tadın hepsini alabiliyor.
+101 tamam  skor 0.86  ort. fark 0.16 sn  en büyük 0.45 sn | 2006'da Nature dergisindeki bir inceleme bunu açıkça yazdı: dil haritası diye bir şey yok.
+102 tamam  skor 0.85  ort. fark 0.78 sn  en büyük 1.47 sn | Ders kitabında yazması, bir bilginin doğru olduğunu göstermez.
+103 tamam  skor 0.88  ort. fark 0.25 sn  en büyük 0.43 sn | Son efsane ise üç saniyelik bir hafızayla ilgili ve en çok onu yanlış biliyor olabilirsin.
+104 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.62 sn | Son kart: "Japon balığının hafızası üç saniyedir."
+105 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.19 sn | Bir akvaryuma bakıp düşünüyorsun: "Zavallı, her turda her şeyi unutuyor."
+106 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.19 sn | Ve son kez "Gerçek" düğmesine basıyorsun.
+107 tamam  skor 0.88  ort. fark 0.65 sn  en büyük 1.31 sn | Zil, son kez: EFSANE!
+108 tamam  skor 0.81  ort. fark 1.70 sn  en büyük 2.57 sn | 1994'te İngiltere'deki Plymouth Üniversitesi'nde japon balıkları, bir kola basınca yem düşen bir düzenekle eğitildi.
+109 tamam  skor 0.85  ort. fark 0.74 sn  en büyük 0.96 sn | Sonra yem, günün yalnızca bir saatine kısıtlandı.
+110 tamam  skor 0.88  ort. fark 0.64 sn  en büyük 0.96 sn | Balıklar haftalar içinde kolu tam o saatte zorlamayı öğrendi.
+111 tamam  skor 0.90  ort. fark 0.63 sn  en büyük 0.84 sn | Yani hem bir işi hem de bir saati akıllarında tutabiliyorlar.
+112 tamam  skor 0.85  ort. fark 0.84 sn  en büyük 2.14 sn | Balık uzmanları, japon balıklarının bir şeyi haftalarca, hatta aylarca hatırlayabildiğini söylüyor.
+113 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.11 sn | Onlara göre üç saniye iddiası tamamen bir efsane.
+114 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.44 sn | "Hayvan bu, anlamaz" demeden önce bir kez daha düşün.
+115 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.15 sn | Skor tablosuna bakalım: altı soru, altı efsane.
+116 tamam  skor 0.84  ort. fark 0.06 sn  en büyük 0.14 sn | Sunucu kahkahayla senin puanını gösteriyor: sıfır.
+117 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.12 sn | Ama üzülme, çünkü bu efsanelere neredeyse herkes inanıyor.
+118 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.07 sn | Hepsinin ortak bir yanı var.
+119 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.06 sn | Hepsi kısa, akılda kalıcı ve kulağa çok mantıklı geliyor.
+120 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.11 sn | Bir de çoğunun içinde gerçek bilimin küçük bir kırıntısı var.
+121 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.15 sn | Beyinde gerçekten bölgeler var, dilde gerçekten küçük farklar var, gizli yazılar da bir şeyleri biraz dürtebiliyor.
+122 tamam  skor 0.91  ort. fark 0.71 sn  en büyük 1.32 sn | Efsane, bu küçük gerçeği alıp kocaman büyütüyor.
+123 tamam  skor 0.88  ort. fark 0.88 sn  en büyük 2.08 sn | Bir dahaki sefere "Bunu herkes bilir" dediğin bir şey duyduğunda, kendine tek bir soru sor: Bunu kim ölçtü?
+124 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.08 sn | Sen bu altısından en çok hangisine inanıyordun?
+125 tamam  skor 0.81  ort. fark 0.07 sn  en büyük 0.10 sn | Yorumlara yaz.
+126 tamam  skor 0.88  ort. fark 0.02 sn  en büyük 0.07 sn | Bir sonraki videoda görüşmek üzere!
