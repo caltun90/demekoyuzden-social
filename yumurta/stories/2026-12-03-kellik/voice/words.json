@@ -1,0 +1,737 @@
+{
+"words": [
+{
+"word": "Ensedeki",
+"start": 0.04,
+"end": 0.59
+},
+{
+"word": "saç",
+"start": 0.59,
+"end": 0.765
+},
+{
+"word": "neden",
+"start": 0.765,
+"end": 1.065
+},
+{
+"word": "hiç",
+"start": 1.065,
+"end": 1.24
+},
+{
+"word": "dökülmez?",
+"start": 1.24,
+"end": 1.665
+},
+{
+"word": "Her",
+"start": 1.873,
+"end": 2.011
+},
+{
+"word": "bayram",
+"start": 2.011,
+"end": 2.247
+},
+{
+"word": "dayın",
+"start": 2.247,
+"end": 2.483
+},
+{
+"word": "saçına",
+"start": 2.483,
+"end": 2.818
+},
+{
+"word": "bakıp",
+"start": 2.818,
+"end": 3.054
+},
+{
+"word": "bir",
+"start": 3.054,
+"end": 3.192
+},
+{
+"word": "laf",
+"start": 3.192,
+"end": 3.33
+},
+{
+"word": "atıyor.",
+"start": 3.33,
+"end": 3.664
+},
+{
+"word": "Yirmi",
+"start": 3.872,
+"end": 4.115
+},
+{
+"word": "beşindesin,",
+"start": 4.115,
+"end": 4.56
+},
+{
+"word": "alnın",
+"start": 4.776,
+"end": 5.016
+},
+{
+"word": "iki",
+"start": 5.016,
+"end": 5.255
+},
+{
+"word": "yandan",
+"start": 5.255,
+"end": 5.494
+},
+{
+"word": "açılmış:",
+"start": 5.494,
+"end": 5.832
+},
+{
+"word": "\"Alnın",
+"start": 6.224,
+"end": 6.47
+},
+{
+"word": "genişlemiş,",
+"start": 6.47,
+"end": 6.92
+},
+{
+"word": "akıl",
+"start": 7.12,
+"end": 7.336
+},
+{
+"word": "işareti!\"",
+"start": 7.336,
+"end": 7.732
+},
+{
+"word": "Otuz",
+"start": 7.94,
+"end": 8.18
+},
+{
+"word": "beşindesin,",
+"start": 8.18,
+"end": 8.62
+},
+{
+"word": "tepende",
+"start": 8.796,
+"end": 9.084
+},
+{
+"word": "bir",
+"start": 9.084,
+"end": 9.203
+},
+{
+"word": "açıklık:",
+"start": 9.203,
+"end": 9.492
+},
+{
+"word": "\"Uydu",
+"start": 9.884,
+"end": 10.083
+},
+{
+"word": "çanağı",
+"start": 10.083,
+"end": 10.365
+},
+{
+"word": "mı",
+"start": 10.365,
+"end": 10.481
+},
+{
+"word": "taktırdın?\"",
+"start": 10.481,
+"end": 10.763
+},
+{
+"word": "Kırk",
+"start": 10.971,
+"end": 11.12
+},
+{
+"word": "beşindesin,",
+"start": 11.12,
+"end": 11.587
+},
+{
+"word": "tepe",
+"start": 11.763,
+"end": 12.075
+},
+{
+"word": "bomboş:",
+"start": 12.075,
+"end": 12.387
+},
+{
+"word": "yalnızca",
+"start": 12.635,
+"end": 13.038
+},
+{
+"word": "yanlar",
+"start": 13.038,
+"end": 13.322
+},
+{
+"word": "ve",
+"start": 13.322,
+"end": 13.488
+},
+{
+"word": "ense",
+"start": 13.488,
+"end": 13.772
+},
+{
+"word": "kalmış.",
+"start": 13.772,
+"end": 14.057
+},
+{
+"word": "Dayın",
+"start": 14.265,
+"end": 14.481
+},
+{
+"word": "bu",
+"start": 14.481,
+"end": 14.607
+},
+{
+"word": "sefer",
+"start": 14.607,
+"end": 14.823
+},
+{
+"word": "susuyor,",
+"start": 14.823,
+"end": 15.129
+},
+{
+"word": "şapkasını",
+"start": 15.313,
+"end": 15.693
+},
+{
+"word": "çıkarıyor:",
+"start": 15.693,
+"end": 16.073
+},
+{
+"word": "onunki",
+"start": 16.385,
+"end": 16.719
+},
+{
+"word": "de",
+"start": 16.719,
+"end": 16.856
+},
+{
+"word": "aynı!",
+"start": 16.856,
+"end": 17.092
+},
+{
+"word": "Çünkü",
+"start": 17.3,
+"end": 17.561
+},
+{
+"word": "mesele",
+"start": 17.561,
+"end": 17.931
+},
+{
+"word": "saç",
+"start": 17.931,
+"end": 18.084
+},
+{
+"word": "telinde",
+"start": 18.084,
+"end": 18.454
+},
+{
+"word": "değil,",
+"start": 18.454,
+"end": 18.716
+},
+{
+"word": "kökünde.",
+"start": 19.028,
+"end": 19.464
+},
+{
+"word": "Erkek",
+"start": 19.672,
+"end": 19.925
+},
+{
+"word": "tipi",
+"start": 19.925,
+"end": 20.178
+},
+{
+"word": "kellikte,",
+"start": 20.178,
+"end": 20.536
+},
+{
+"word": "tepedeki",
+"start": 20.768,
+"end": 21.318
+},
+{
+"word": "ve",
+"start": 21.318,
+"end": 21.493
+},
+{
+"word": "alındaki",
+"start": 21.493,
+"end": 22.043
+},
+{
+"word": "kökler",
+"start": 22.043,
+"end": 22.343
+},
+{
+"word": "DHT",
+"start": 22.343,
+"end": 22.518
+},
+{
+"word": "denen",
+"start": 22.518,
+"end": 22.818
+},
+{
+"word": "bir",
+"start": 22.818,
+"end": 22.993
+},
+{
+"word": "hormona",
+"start": 22.993,
+"end": 23.418
+},
+{
+"word": "karşı",
+"start": 23.418,
+"end": 23.718
+},
+{
+"word": "hassas.",
+"start": 23.718,
+"end": 24.018
+},
+{
+"word": "Bu",
+"start": 24.226,
+"end": 24.256
+},
+{
+"word": "hormon",
+"start": 24.256,
+"end": 24.308
+},
+{
+"word": "kökü",
+"start": 24.308,
+"end": 24.359
+},
+{
+"word": "her",
+"start": 24.359,
+"end": 24.389
+},
+{
+"word": "seferinde",
+"start": 24.389,
+"end": 24.484
+},
+{
+"word": "biraz",
+"start": 24.484,
+"end": 24.536
+},
+{
+"word": "daha",
+"start": 24.536,
+"end": 24.587
+},
+{
+"word": "küçültüyor:",
+"start": 24.587,
+"end": 24.682
+},
+{
+"word": "tel",
+"start": 24.81,
+"end": 25.181
+},
+{
+"word": "inceliyor,",
+"start": 25.181,
+"end": 26.346
+},
+{
+"word": "kısalıyor,",
+"start": 26.698,
+"end": 27.922
+},
+{
+"word": "sonunda",
+"start": 28.13,
+"end": 28.436
+},
+{
+"word": "görünmez",
+"start": 28.436,
+"end": 28.743
+},
+{
+"word": "oluyor.",
+"start": 28.743,
+"end": 29.049
+},
+{
+"word": "Ensedeki",
+"start": 29.257,
+"end": 29.74
+},
+{
+"word": "ve",
+"start": 29.74,
+"end": 29.893
+},
+{
+"word": "yanlardaki",
+"start": 29.893,
+"end": 30.376
+},
+{
+"word": "kökler",
+"start": 30.376,
+"end": 30.639
+},
+{
+"word": "ise",
+"start": 30.639,
+"end": 30.902
+},
+{
+"word": "bu",
+"start": 30.902,
+"end": 31.056
+},
+{
+"word": "hormona",
+"start": 31.056,
+"end": 31.429
+},
+{
+"word": "aldırmıyor.",
+"start": 31.429,
+"end": 31.911
+},
+{
+"word": "Tıpkı",
+"start": 32.119,
+"end": 32.374
+},
+{
+"word": "aynı",
+"start": 32.374,
+"end": 32.628
+},
+{
+"word": "güneşin",
+"start": 32.628,
+"end": 32.989
+},
+{
+"word": "altında",
+"start": 32.989,
+"end": 33.35
+},
+{
+"word": "çiçeğin",
+"start": 33.35,
+"end": 33.71
+},
+{
+"word": "solması,",
+"start": 33.71,
+"end": 34.071
+},
+{
+"word": "kaktüsün",
+"start": 34.271,
+"end": 34.586
+},
+{
+"word": "umursamaması",
+"start": 34.586,
+"end": 35.179
+},
+{
+"word": "gibi.",
+"start": 35.179,
+"end": 35.402
+},
+{
+"word": "Kanıtı",
+"start": 35.61,
+"end": 35.882
+},
+{
+"word": "da",
+"start": 35.882,
+"end": 35.994
+},
+{
+"word": "var:",
+"start": 35.994,
+"end": 36.106
+},
+{
+"word": "ensedeki",
+"start": 36.394,
+"end": 36.825
+},
+{
+"word": "kök",
+"start": 36.825,
+"end": 36.963
+},
+{
+"word": "tepeye",
+"start": 36.963,
+"end": 37.296
+},
+{
+"word": "taşınınca",
+"start": 37.296,
+"end": 37.727
+},
+{
+"word": "orada",
+"start": 37.727,
+"end": 38.06
+},
+{
+"word": "da",
+"start": 38.06,
+"end": 38.198
+},
+{
+"word": "dökülmüyor.",
+"start": 38.198,
+"end": 38.629
+},
+{
+"word": "Hangi",
+"start": 38.837,
+"end": 39.075
+},
+{
+"word": "kökün",
+"start": 39.075,
+"end": 39.312
+},
+{
+"word": "hassas",
+"start": 39.312,
+"end": 39.55
+},
+{
+"word": "olacağını",
+"start": 39.55,
+"end": 40.084
+},
+{
+"word": "da",
+"start": 40.084,
+"end": 40.223
+},
+{
+"word": "büyük",
+"start": 40.223,
+"end": 40.46
+},
+{
+"word": "ölçüde",
+"start": 40.46,
+"end": 40.797
+},
+{
+"word": "genlerin",
+"start": 40.797,
+"end": 41.134
+},
+{
+"word": "belirliyor.",
+"start": 41.134,
+"end": 41.569
+},
+{
+"word": "Yani",
+"start": 41.777,
+"end": 42.021
+},
+{
+"word": "saçın",
+"start": 42.021,
+"end": 42.266
+},
+{
+"word": "dökülmüyor:",
+"start": 42.266,
+"end": 42.713
+},
+{
+"word": "bazı",
+"start": 42.993,
+"end": 43.241
+},
+{
+"word": "köklerin",
+"start": 43.241,
+"end": 43.593
+},
+{
+"word": "küçülüyor.",
+"start": 43.593,
+"end": 44.048
+},
+{
+"word": "O",
+"start": 44.256,
+"end": 44.38
+},
+{
+"word": "yüzden",
+"start": 44.38,
+"end": 44.593
+},
+{
+"word": "ensedeki",
+"start": 44.593,
+"end": 44.983
+},
+{
+"word": "saç",
+"start": 44.983,
+"end": 45.107
+},
+{
+"word": "yerinde",
+"start": 45.107,
+"end": 45.408
+},
+{
+"word": "kalıyor.",
+"start": 45.408,
+"end": 45.709
+}
+],
+"lines": [
+{
+"text": "Ensedeki saç neden hiç dökülmez?",
+"start": 0.04,
+"end": 1.665
+},
+{
+"text": "Her bayram dayın saçına bakıp bir laf atıyor.",
+"start": 1.873,
+"end": 3.664
+},
+{
+"text": "Yirmi beşindesin, alnın iki yandan açılmış: \"Alnın genişlemiş, akıl işareti!\"",
+"start": 3.872,
+"end": 7.732
+},
+{
+"text": "Otuz beşindesin, tepende bir açıklık: \"Uydu çanağı mı taktırdın?\"",
+"start": 7.94,
+"end": 10.763
+},
+{
+"text": "Kırk beşindesin, tepe bomboş: yalnızca yanlar ve ense kalmış.",
+"start": 10.971,
+"end": 14.057
+},
+{
+"text": "Dayın bu sefer susuyor, şapkasını çıkarıyor: onunki de aynı!",
+"start": 14.265,
+"end": 17.092
+},
+{
+"text": "Çünkü mesele saç telinde değil, kökünde.",
+"start": 17.3,
+"end": 19.464
+},
+{
+"text": "Erkek tipi kellikte, tepedeki ve alındaki kökler DHT denen bir hormona karşı hassas.",
+"start": 19.672,
+"end": 24.018
+},
+{
+"text": "Bu hormon kökü her seferinde biraz daha küçültüyor: tel inceliyor, kısalıyor, sonunda görünmez oluyor.",
+"start": 24.226,
+"end": 29.049
+},
+{
+"text": "Ensedeki ve yanlardaki kökler ise bu hormona aldırmıyor.",
+"start": 29.257,
+"end": 31.911
+},
+{
+"text": "Tıpkı aynı güneşin altında çiçeğin solması, kaktüsün umursamaması gibi.",
+"start": 32.119,
+"end": 35.402
+},
+{
+"text": "Kanıtı da var: ensedeki kök tepeye taşınınca orada da dökülmüyor.",
+"start": 35.61,
+"end": 38.629
+},
+{
+"text": "Hangi kökün hassas olacağını da büyük ölçüde genlerin belirliyor.",
+"start": 38.837,
+"end": 41.569
+},
+{
+"text": "Yani saçın dökülmüyor: bazı köklerin küçülüyor.",
+"start": 41.777,
+"end": 44.048
+},
+{
+"text": "O yüzden ensedeki saç yerinde kalıyor.",
+"start": 44.256,
+"end": 45.709
+}
+],
+"duration": 45.917
+}
