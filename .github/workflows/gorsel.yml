@@ -1,0 +1,69 @@
+# ChatGPT (gpt-image) gorsellerini depoya indirir.
+# Is satirlari Supabase gorsel_isler tablosuna SQL ile eklenir (anahtar Supabase'te durur, depoya gelmez).
+# gorsel/istek/<ad>.json dosyasi push edilince: her isi baslatir, bitmesini bekler, PNG'yi "out" yoluna yazar,
+# ayni dala commit eder. Dosya bicimi: [{"id": "<uuid>", "out": "karakter/emre/dur.png"}, ...]
+name: gorsel
+on:
+  push:
+    paths: ['gorsel/istek/**']
+  workflow_dispatch:
+    inputs:
+      istek: { description: 'gorsel/istek/<ad>.json', required: true }
+permissions:
+  contents: write
+concurrency: { group: gorsel-${{ github.ref }}, cancel-in-progress: false }
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Gorselleri uret ve indir
+        env:
+          FN: https://eqqtmcmrapbgiscxncht.supabase.co/functions/v1/gorsel-uret
+          ISTEK: ${{ github.event.inputs.istek }}
+        run: |
+          set -u
+          if [ -n "${ISTEK:-}" ]; then files="$ISTEK"; else files=$(git diff --name-only HEAD~1 HEAD -- gorsel/istek/ || ls gorsel/istek/*.json); fi
+          [ -n "$files" ] || files=$(ls gorsel/istek/*.json)
+          python3 - $files <<'PY'
+          import json, os, sys, time, urllib.request, urllib.error
+          FN = os.environ['FN']
+          def req(method, url, data=None):
+              r = urllib.request.Request(url, method=method, data=json.dumps(data).encode() if data else None,
+                                         headers={'Content-Type': 'application/json'})
+              try:
+                  with urllib.request.urlopen(r, timeout=60) as f: return f.status, json.loads(f.read() or b'{}')
+              except urllib.error.HTTPError as e: return e.code, json.loads(e.read() or b'{}')
+          jobs = []
+          for fn in sys.argv[1:]:
+              if fn.endswith('.json') and os.path.exists(fn): jobs += json.load(open(fn))
+          pending = []
+          for j in jobs:
+              if os.path.exists(j['out']): print('var, atlandi:', j['out']); continue
+              s, b = req('POST', FN, {'id': j['id']}); print('baslat', j['out'], s, b)
+              pending.append(j)
+          rapor = []
+          deadline = time.time() + 25 * 60
+          while pending and time.time() < deadline:
+              time.sleep(10)
+              for j in list(pending):
+                  s, b = req('GET', FN + '?id=' + j['id'])
+                  if b.get('durum') == 'tamam':
+                      os.makedirs(os.path.dirname(j['out']) or '.', exist_ok=True)
+                      urllib.request.urlretrieve(b['url'], j['out'])
+                      rapor.append(f"TAMAM {j['out']} ({b.get('kullanilan_model')})"); pending.remove(j)
+                  elif b.get('durum') == 'hata':
+                      rapor.append(f"HATA {j['out']}: {b.get('hata')}"); pending.remove(j)
+          for j in pending: rapor.append(f"ZAMAN ASIMI {j['out']}")
+          print('\n'.join(rapor))
+          open('gorsel/son-rapor.txt', 'w').write('\n'.join(rapor) + '\n')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "gorsel-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A -- . ':!gorsel/istek'
+          git diff --cached --quiet && exit 0
+          git commit -q -m "gorsel: indirildi"
+          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
