@@ -11,7 +11,9 @@ on:
       istek: { description: 'gorsel/istek/<ad>.json', required: true }
 permissions:
   contents: write
-concurrency: { group: gorsel-${{ github.ref }}, cancel-in-progress: false }
+concurrency:
+  group: gorsel-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   indir:
     runs-on: ubuntu-latest
