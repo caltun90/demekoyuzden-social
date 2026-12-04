@@ -1,0 +1,7 @@
+{
+  "_not": "Emre: kanalin 'sen' karakteri. Koordinatlar orijinal PNG pikseli. gozler: [x, y, yaricap_x, yaricap_y] (gozun beyazi), ten: ten rengi ornek noktasi, agiz: [x, y, genislik, aci].",
+  "dur": {"gozler": [[500, 255, 53, 45], [593, 253, 37, 43]], "ten": [530, 310], "agiz": [550, 345, 62, 0]},
+  "kasin": {"gozler": [[503, 281, 56, 32], [597, 281, 37, 32]], "ten": [520, 330]},
+  "saskin": {},
+  "battaniye": {"burun": [598, 520]}
+}

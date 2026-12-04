@@ -5,3 +5,7 @@ silent_*.mp4
 list_*.txt
 test-*.mp4
 __pycache__/
+
+# cizgi stili ciktilari
+cizgi/ornek/*/out/
+cizgi/ornek/*/audio/mix.wav
