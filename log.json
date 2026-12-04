@@ -956,5 +956,29 @@
     "sure_sn": 479,
     "stil": "yumurta",
     "muzik": "Simple Video Game Music Loop (Jadis0x_, CC0)"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "burj-khalifa",
+    "dilim": "12:00",
+    "konu_turu": "yerler ve mühendislik",
+    "konu": "Burj Khalifa'nın tepesinde ne var? (kulenin mimari yüksekliği 828 m, kullanılan en üst kat yaklaşık 585 m; aradaki 240 metreden uzun bölüm, yani yüksekliğin yüzde 29'u, içine kat sığmayan çelik bir iğne; bina boyu ölçülürken iğne de sayıldığı için kuleyi uzatıyor, yüksek binaları ölçen kurul buna \"gösteriş yüksekliği\" diyor). Yeni görünüm: Dubai'de kademe kademe incelen kulenin ön yarısı açık kesiti (katlar, asansör kuyusu, ışıklı kabin), içi boş iğne (merdiven, antenler), boy cetveli seti, küçük harfli dev kelime kapak.",
+    "baslik": "Burj Khalifa'nın tepesinde ne var? Son 240 metre bomboş",
+    "sure_sn": 51,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [
+      "toz",
+      "parilti"
+    ],
+    "muzik": "fun dancetrack (evanjones4, CC0)",
+    "kaynaklar": [
+      "CTBUH, Vanity Height çalışması (2013): Burj Khalifa 828 m, kullanılan en üst kat 585 m, kullanılmayan bölüm yaklaşık 244 m (yüzde 29); Gulf News haberi: https://gulfnews.com/uae/vanity-height-apart-burj-khalifa-still-tallest-in-the-world-1.1230151",
+      "Popular Science, The world's tallest skyscrapers have a dirty little secret (CTBUH verisi, 244 m): https://www.popsci.com/?p=138085",
+      "Burj Khalifa resmi sitesi, Structures (iğne 4000 tondan fazla yapı çeliği, binanın içinde kurulup yukarı itildi, içinde iletişim donanımı var): https://www.burjkhalifa.ae/en/the-tower/structures/",
+      "The Skyscraper Museum, Burj Khalifa (iğnenin parçaları kulenin içinde birleştirilip kaldırıldı): https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/burj.php"
+    ],
+    "platformlar": {},
+    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 12:00 Short'u 45-60 sn. Kule karikatür çizildi (14 kat), iğnenin oranı gerçeğe göre. Son katın numarası söylenmedi; kabindeki tavan kapağı hikâye anlatımı. Ses kontrolünde sorunlu görünen satırlar yalnızca rakam ve ad yazımı farkıydı. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı."
   }
 ]
