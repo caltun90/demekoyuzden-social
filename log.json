@@ -984,5 +984,29 @@
       "instagram": "Buffer 2026-12-04 12:00 (isAiGenerated: true)"
     },
     "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 12:00 Short'u 45-60 sn. Kule karikatür çizildi (14 kat), iğnenin oranı gerçeğe göre. Son katın numarası söylenmedi; kabindeki tavan kapağı hikâye anlatımı. Ses kontrolünde sorunlu görünen satırlar yalnızca rakam ve ad yazımı farkıydı. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "sivrisinek",
+    "dilim": "19:00",
+    "konu_turu": "herkesin derdi",
+    "konu": "Sivrisinekler neden hep aynı kişiyi ısırır? (sivrisinek insanı nefesi, ısısı ve ten kokusuyla bulur; araştırmalara göre en çok ısırılanların cildinde cilt yağından gelen bazı yağ asitleri, yani karboksilik asitler çok daha fazla ve bu özellik yıllarca değişmiyor; \"tatlı kan\" inanışının dayanağı yok). Yeni görünüm: yaz gecesi balkon (ampul dizisi, sofra, ay), dev karikatür sivrisinek, yan yana iki cilt bloğu kesiti (yağ bezleri, gözeneklerden yükselen koku tanecikleri), fırın kokusu kartı, küçük harfli dev kelime kapak.",
+    "baslik": "Sivrisinek neden hep seni ısırır? Kanın tatlı olduğu için değil",
+    "sure_sn": 37,
+    "iskelet": "v1",
+    "stil": "yumurta, yeni görünüm",
+    "efektler": [
+      "toz",
+      "kivilcim"
+    ],
+    "muzik": "MusicBox (Bigvegie, CC0)",
+    "kaynaklar": [
+      "De Obaldia ve ark. (2022), Differential mosquito attraction to humans is associated with skin-derived carboxylic acid levels, Cell 185(22), 4099-4116: https://pmc.ncbi.nlm.nih.gov/articles/PMC10069481",
+      "Rockefeller Üniversitesi, Why some people are mosquito magnets: https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/",
+      "NIH Research Matters, Skin compounds associated with attractiveness to mosquitoes (özellik bir yıl ve daha uzun süre değişmedi): https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes",
+      "Smithsonian Magazine, Why do mosquitoes bite some people more than others? (karbondioksit, ısı, ten kokusu): https://www.smithsonianmag.com/science-nature/why-do-mosquitoes-bite-some-people-more-than-others-10255934/"
+    ],
+    "platformlar": {},
+    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 19:00 Short'u 30-40 sn. Çalışma ilişki gösteriyor, nedensellik kanıtlamıyor; senaryoda \"araştırmalara göre\" denildi. Korunma tavsiyesi yok. İlk ses isteği boş döndü, ikincisi geldi; iki satırda fazladan \"diyor\" kelimesi çıktığı için o satırlar yeniden üretildi. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı."
   }
 ]
