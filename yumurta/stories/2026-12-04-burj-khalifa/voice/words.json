@@ -1,0 +1,717 @@
+{
+"words": [
+{
+"word": "Burj",
+"start": 0.04,
+"end": 0.232
+},
+{
+"word": "Khalifa'nın",
+"start": 0.232,
+"end": 0.837
+},
+{
+"word": "tepesi",
+"start": 0.837,
+"end": 1.304
+},
+{
+"word": "bomboş.",
+"start": 1.304,
+"end": 1.633
+},
+{
+"word": "Dubai'de",
+"start": 1.841,
+"end": 2.379
+},
+{
+"word": "dünyanın",
+"start": 2.379,
+"end": 2.794
+},
+{
+"word": "en",
+"start": 2.794,
+"end": 2.965
+},
+{
+"word": "yüksek",
+"start": 2.965,
+"end": 3.258
+},
+{
+"word": "binasının",
+"start": 3.258,
+"end": 3.796
+},
+{
+"word": "asansöründesin:",
+"start": 3.796,
+"end": 4.577
+},
+{
+"word": "yanında",
+"start": 4.865,
+"end": 5.193
+},
+{
+"word": "asansör",
+"start": 5.193,
+"end": 5.52
+},
+{
+"word": "görevlisi.",
+"start": 5.52,
+"end": 5.943
+},
+{
+"word": "Yüz",
+"start": 6.151,
+"end": 6.344
+},
+{
+"word": "yirmi",
+"start": 6.344,
+"end": 6.674
+},
+{
+"word": "dördüncü",
+"start": 6.674,
+"end": 7.142
+},
+{
+"word": "kat,",
+"start": 7.142,
+"end": 7.335
+},
+{
+"word": "seyir",
+"start": 7.535,
+"end": 7.777
+},
+{
+"word": "terası:",
+"start": 7.777,
+"end": 8.119
+},
+{
+"word": "\"Daha",
+"start": 8.503,
+"end": 8.722
+},
+{
+"word": "yukarı!\"",
+"start": 8.722,
+"end": 9.033
+},
+{
+"word": "diyorsun.",
+"start": 9.033,
+"end": 9.344
+},
+{
+"word": "Görevli",
+"start": 9.552,
+"end": 9.869
+},
+{
+"word": "gülümsüyor:",
+"start": 9.869,
+"end": 10.28
+},
+{
+"word": "\"Buyurun",
+"start": 10.608,
+"end": 10.872
+},
+{
+"word": "efendim!\"",
+"start": 10.872,
+"end": 11.135
+},
+{
+"word": "Yüz",
+"start": 11.343,
+"end": 11.55
+},
+{
+"word": "kırk",
+"start": 11.55,
+"end": 11.757
+},
+{
+"word": "sekizinci",
+"start": 11.757,
+"end": 12.408
+},
+{
+"word": "kat,",
+"start": 12.408,
+"end": 12.615
+},
+{
+"word": "şehir",
+"start": 12.871,
+"end": 13.139
+},
+{
+"word": "ayaklarının",
+"start": 13.139,
+"end": 13.74
+},
+{
+"word": "altında:",
+"start": 13.74,
+"end": 14.119
+},
+{
+"word": "\"Daha",
+"start": 14.471,
+"end": 14.705
+},
+{
+"word": "yukarı!\"",
+"start": 14.705,
+"end": 15.035
+},
+{
+"word": "Görevli",
+"start": 15.243,
+"end": 15.634
+},
+{
+"word": "kahkahayı",
+"start": 15.634,
+"end": 16.14
+},
+{
+"word": "basıyor:",
+"start": 16.14,
+"end": 16.531
+},
+{
+"word": "\"Siz",
+"start": 16.843,
+"end": 17.016
+},
+{
+"word": "bilirsiniz!\"",
+"start": 17.016,
+"end": 17.559
+},
+{
+"word": "Son",
+"start": 17.767,
+"end": 17.957
+},
+{
+"word": "kata",
+"start": 17.957,
+"end": 18.283
+},
+{
+"word": "geliyorsun,",
+"start": 18.283,
+"end": 18.879
+},
+{
+"word": "yine",
+"start": 19.143,
+"end": 19.359
+},
+{
+"word": "diyorsun",
+"start": 19.359,
+"end": 19.665
+},
+{
+"word": "ki:",
+"start": 19.665,
+"end": 19.791
+},
+{
+"word": "\"Daha",
+"start": 20.055,
+"end": 20.291
+},
+{
+"word": "yukarı!\"",
+"start": 20.291,
+"end": 20.625
+},
+{
+"word": "Görevli",
+"start": 20.833,
+"end": 21.228
+},
+{
+"word": "bu",
+"start": 21.228,
+"end": 21.391
+},
+{
+"word": "sefer",
+"start": 21.391,
+"end": 21.67
+},
+{
+"word": "gülmüyor:",
+"start": 21.67,
+"end": 22.065
+},
+{
+"word": "sessizce",
+"start": 22.377,
+"end": 22.753
+},
+{
+"word": "tavandaki",
+"start": 22.753,
+"end": 23.24
+},
+{
+"word": "kapağı",
+"start": 23.24,
+"end": 23.617
+},
+{
+"word": "açıyor.",
+"start": 23.617,
+"end": 23.993
+},
+{
+"word": "Yukarıda",
+"start": 24.201,
+"end": 24.676
+},
+{
+"word": "kat",
+"start": 24.676,
+"end": 24.826
+},
+{
+"word": "yok:",
+"start": 24.826,
+"end": 24.977
+},
+{
+"word": "yalnızca",
+"start": 25.297,
+"end": 25.686
+},
+{
+"word": "daracık",
+"start": 25.686,
+"end": 26.076
+},
+{
+"word": "bir",
+"start": 26.076,
+"end": 26.236
+},
+{
+"word": "çelik",
+"start": 26.236,
+"end": 26.51
+},
+{
+"word": "boru",
+"start": 26.51,
+"end": 26.785
+},
+{
+"word": "ve",
+"start": 26.785,
+"end": 26.945
+},
+{
+"word": "bir",
+"start": 26.945,
+"end": 27.105
+},
+{
+"word": "merdiven.",
+"start": 27.105,
+"end": 27.495
+},
+{
+"word": "Burada",
+"start": 27.703,
+"end": 28.235
+},
+{
+"word": "ne",
+"start": 28.235,
+"end": 28.454
+},
+{
+"word": "ev",
+"start": 28.454,
+"end": 28.673
+},
+{
+"word": "var",
+"start": 28.673,
+"end": 28.892
+},
+{
+"word": "ne",
+"start": 28.892,
+"end": 29.111
+},
+{
+"word": "ofis:",
+"start": 29.111,
+"end": 29.487
+},
+{
+"word": "yalnızca",
+"start": 29.775,
+"end": 30.127
+},
+{
+"word": "birkaç",
+"start": 30.127,
+"end": 30.376
+},
+{
+"word": "anten.",
+"start": 30.376,
+"end": 30.625
+},
+{
+"word": "Çünkü",
+"start": 30.833,
+"end": 31.143
+},
+{
+"word": "kule",
+"start": 31.143,
+"end": 31.454
+},
+{
+"word": "yükseldikçe",
+"start": 31.454,
+"end": 32.023
+},
+{
+"word": "inceliyor:",
+"start": 32.023,
+"end": 32.593
+},
+{
+"word": "tepesi,",
+"start": 32.897,
+"end": 33.273
+},
+{
+"word": "içine",
+"start": 33.441,
+"end": 33.849
+},
+{
+"word": "oda",
+"start": 33.849,
+"end": 34.136
+},
+{
+"word": "sığmayan",
+"start": 34.136,
+"end": 34.544
+},
+{
+"word": "çelik",
+"start": 34.544,
+"end": 34.832
+},
+{
+"word": "bir",
+"start": 34.832,
+"end": 35.0
+},
+{
+"word": "iğne.",
+"start": 35.0,
+"end": 35.287
+},
+{
+"word": "O",
+"start": 35.495,
+"end": 35.686
+},
+{
+"word": "iğne",
+"start": 35.686,
+"end": 36.013
+},
+{
+"word": "iki",
+"start": 36.013,
+"end": 36.34
+},
+{
+"word": "yüz",
+"start": 36.34,
+"end": 36.531
+},
+{
+"word": "kırk",
+"start": 36.531,
+"end": 36.721
+},
+{
+"word": "metreden",
+"start": 36.721,
+"end": 37.184
+},
+{
+"word": "uzun:",
+"start": 37.184,
+"end": 37.511
+},
+{
+"word": "neredeyse",
+"start": 37.871,
+"end": 38.315
+},
+{
+"word": "kulenin",
+"start": 38.315,
+"end": 38.657
+},
+{
+"word": "üçte",
+"start": 38.657,
+"end": 38.899
+},
+{
+"word": "biri.",
+"start": 38.899,
+"end": 39.141
+},
+{
+"word": "Peki",
+"start": 39.349,
+"end": 39.656
+},
+{
+"word": "neden",
+"start": 39.656,
+"end": 39.963
+},
+{
+"word": "var?",
+"start": 39.963,
+"end": 40.142
+},
+{
+"word": "Çünkü",
+"start": 40.142,
+"end": 40.449
+},
+{
+"word": "binanın",
+"start": 40.449,
+"end": 40.884
+},
+{
+"word": "boyu",
+"start": 40.884,
+"end": 41.191
+},
+{
+"word": "ölçülürken",
+"start": 41.191,
+"end": 41.754
+},
+{
+"word": "iğne",
+"start": 41.754,
+"end": 42.061
+},
+{
+"word": "de",
+"start": 42.061,
+"end": 42.24
+},
+{
+"word": "sayılıyor.",
+"start": 42.24,
+"end": 42.803
+},
+{
+"word": "Tıpkı",
+"start": 43.011,
+"end": 43.289
+},
+{
+"word": "boyun",
+"start": 43.289,
+"end": 43.566
+},
+{
+"word": "ölçülürken",
+"start": 43.566,
+"end": 44.075
+},
+{
+"word": "parmak",
+"start": 44.075,
+"end": 44.353
+},
+{
+"word": "ucunda",
+"start": 44.353,
+"end": 44.746
+},
+{
+"word": "yükselmen",
+"start": 44.746,
+"end": 45.139
+},
+{
+"word": "gibi.",
+"start": 45.139,
+"end": 45.416
+},
+{
+"word": "Uzmanlar",
+"start": 45.624,
+"end": 46.037
+},
+{
+"word": "buna",
+"start": 46.037,
+"end": 46.328
+},
+{
+"word": "gösteriş",
+"start": 46.328,
+"end": 46.74
+},
+{
+"word": "yüksekliği",
+"start": 46.74,
+"end": 47.273
+},
+{
+"word": "diyor.",
+"start": 47.273,
+"end": 47.564
+},
+{
+"word": "O",
+"start": 47.772,
+"end": 47.985
+},
+{
+"word": "yüzden",
+"start": 47.985,
+"end": 48.351
+},
+{
+"word": "Burj",
+"start": 48.351,
+"end": 48.564
+},
+{
+"word": "Khalifa'nın",
+"start": 48.564,
+"end": 49.234
+},
+{
+"word": "tepesi",
+"start": 49.234,
+"end": 49.752
+},
+{
+"word": "bomboş.",
+"start": 49.752,
+"end": 50.117
+}
+],
+"lines": [
+{
+"text": "Burj Khalifa'nın tepesi bomboş.",
+"start": 0.04,
+"end": 1.633
+},
+{
+"text": "Dubai'de dünyanın en yüksek binasının asansöründesin: yanında asansör görevlisi.",
+"start": 1.841,
+"end": 5.943
+},
+{
+"text": "Yüz yirmi dördüncü kat, seyir terası: \"Daha yukarı!\" diyorsun.",
+"start": 6.151,
+"end": 9.344
+},
+{
+"text": "Görevli gülümsüyor: \"Buyurun efendim!\"",
+"start": 9.552,
+"end": 11.135
+},
+{
+"text": "Yüz kırk sekizinci kat, şehir ayaklarının altında: \"Daha yukarı!\"",
+"start": 11.343,
+"end": 15.035
+},
+{
+"text": "Görevli kahkahayı basıyor: \"Siz bilirsiniz!\"",
+"start": 15.243,
+"end": 17.559
+},
+{
+"text": "Son kata geliyorsun, yine diyorsun ki: \"Daha yukarı!\"",
+"start": 17.767,
+"end": 20.625
+},
+{
+"text": "Görevli bu sefer gülmüyor: sessizce tavandaki kapağı açıyor.",
+"start": 20.833,
+"end": 23.993
+},
+{
+"text": "Yukarıda kat yok: yalnızca daracık bir çelik boru ve bir merdiven.",
+"start": 24.201,
+"end": 27.495
+},
+{
+"text": "Burada ne ev var ne ofis: yalnızca birkaç anten.",
+"start": 27.703,
+"end": 30.625
+},
+{
+"text": "Çünkü kule yükseldikçe inceliyor: tepesi, içine oda sığmayan çelik bir iğne.",
+"start": 30.833,
+"end": 35.287
+},
+{
+"text": "O iğne iki yüz kırk metreden uzun: neredeyse kulenin üçte biri.",
+"start": 35.495,
+"end": 39.141
+},
+{
+"text": "Peki neden var? Çünkü binanın boyu ölçülürken iğne de sayılıyor.",
+"start": 39.349,
+"end": 42.803
+},
+{
+"text": "Tıpkı boyun ölçülürken parmak ucunda yükselmen gibi.",
+"start": 43.011,
+"end": 45.416
+},
+{
+"text": "Uzmanlar buna gösteriş yüksekliği diyor.",
+"start": 45.624,
+"end": 47.564
+},
+{
+"text": "O yüzden Burj Khalifa'nın tepesi bomboş.",
+"start": 47.772,
+"end": 50.117
+}
+],
+"duration": 50.325
+}
