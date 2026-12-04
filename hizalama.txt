@@ -1,0 +1,17 @@
+WhisperX hizalama (tr, ses: voice.ogg): 126 kelime, 16/16 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.41 sn
+00 tamam  skor 0.79  ort. fark 0.08 sn  en büyük 0.16 sn | Burj Khalifa'nın tepesi bomboş.
+01 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.35 sn | Dubai'de dünyanın en yüksek binasının asansöründesin: yanında asansör görevlisi.
+02 tamam  skor 0.86  ort. fark 0.12 sn  en büyük 0.34 sn | Yüz yirmi dördüncü kat, seyir terası: "Daha yukarı!" diyorsun.
+03 tamam  skor 0.82  ort. fark 0.03 sn  en büyük 0.04 sn | Görevli gülümsüyor: "Buyurun efendim!"
+04 tamam  skor 0.94  ort. fark 0.12 sn  en büyük 0.23 sn | Yüz kırk sekizinci kat, şehir ayaklarının altında: "Daha yukarı!"
+05 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.25 sn | Görevli kahkahayı basıyor: "Siz bilirsiniz!"
+06 tamam  skor 0.85  ort. fark 0.13 sn  en büyük 0.27 sn | Son kata geliyorsun, yine diyorsun ki: "Daha yukarı!"
+07 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.28 sn | Görevli bu sefer gülmüyor: sessizce tavandaki kapağı açıyor.
+08 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.17 sn | Yukarıda kat yok: yalnızca daracık bir çelik boru ve bir merdiven.
+09 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.22 sn | Burada ne ev var ne ofis: yalnızca birkaç anten.
+10 tamam  skor 0.85  ort. fark 0.08 sn  en büyük 0.20 sn | Çünkü kule yükseldikçe inceliyor: tepesi, içine oda sığmayan çelik bir iğne.
+11 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.28 sn | O iğne iki yüz kırk metreden uzun: neredeyse kulenin üçte biri.
+12 tamam  skor 0.92  ort. fark 0.20 sn  en büyük 0.41 sn | Peki neden var? Çünkü binanın boyu ölçülürken iğne de sayılıyor.
+13 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.19 sn | Tıpkı boyun ölçülürken parmak ucunda yükselmen gibi.
+14 tamam  skor 0.82  ort. fark 0.10 sn  en büyük 0.20 sn | Uzmanlar buna gösteriş yüksekliği diyor.
+15 tamam  skor 0.83  ort. fark 0.11 sn  en büyük 0.24 sn | O yüzden Burj Khalifa'nın tepesi bomboş.
