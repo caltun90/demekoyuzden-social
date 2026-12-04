@@ -1006,7 +1006,11 @@
       "NIH Research Matters, Skin compounds associated with attractiveness to mosquitoes (özellik bir yıl ve daha uzun süre değişmedi): https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes",
       "Smithsonian Magazine, Why do mosquitoes bite some people more than others? (karbondioksit, ısı, ten kokusu): https://www.smithsonianmag.com/science-nature/why-do-mosquitoes-bite-some-people-more-than-others-10255934/"
     ],
-    "platformlar": {},
-    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 19:00 Short'u 30-40 sn. Çalışma ilişki gösteriyor, nedensellik kanıtlamıyor; senaryoda \"araştırmalara göre\" denildi. Korunma tavsiyesi yok. İlk ses isteği boş döndü, ikincisi geldi; iki satırda fazladan \"diyor\" kelimesi çıktığı için o satırlar yeniden üretildi. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı."
+    "platformlar": {
+      "youtube": "Buffer 2026-12-04 19:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-04 19:00 (isAiGenerated: true)",
+      "instagram": "Buffer 2026-12-04 19:00 (isAiGenerated: true)"
+    },
+    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 19:00 Short'u 30-40 sn. Çalışma ilişki gösteriyor, nedensellik kanıtlamıyor; senaryoda \"araştırmalara göre\" denildi. Korunma tavsiyesi yok. İlk ses isteği boş döndü, ikincisi geldi; iki satırda fazladan \"diyor\" kelimesi çıktığı için o satırlar yeniden üretildi. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
   }
 ]
