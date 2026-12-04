@@ -978,7 +978,11 @@
       "Burj Khalifa resmi sitesi, Structures (iğne 4000 tondan fazla yapı çeliği, binanın içinde kurulup yukarı itildi, içinde iletişim donanımı var): https://www.burjkhalifa.ae/en/the-tower/structures/",
       "The Skyscraper Museum, Burj Khalifa (iğnenin parçaları kulenin içinde birleştirilip kaldırıldı): https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/burj.php"
     ],
-    "platformlar": {},
-    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 12:00 Short'u 45-60 sn. Kule karikatür çizildi (14 kat), iğnenin oranı gerçeğe göre. Son katın numarası söylenmedi; kabindeki tavan kapağı hikâye anlatımı. Ses kontrolünde sorunlu görünen satırlar yalnızca rakam ve ad yazımı farkıydı. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı."
+    "platformlar": {
+      "youtube": "Buffer 2026-12-04 12:00 (isAiGenerated: true)",
+      "tiktok": "Buffer 2026-12-04 12:00 (isAiGenerated: true)",
+      "instagram": "Buffer 2026-12-04 12:00 (isAiGenerated: true)"
+    },
+    "not": "Günlük görev üretti. Süre testi: 4 Aralık'ta 12:00 Short'u 45-60 sn. Kule karikatür çizildi (14 kat), iğnenin oranı gerçeğe göre. Son katın numarası söylenmedi; kabindeki tavan kapağı hikâye anlatımı. Ses kontrolünde sorunlu görünen satırlar yalnızca rakam ve ad yazımı farkıydı. Kaynak siteleri oturumdan açılamadı, bilgiler arama özetlerinden doğrulandı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
   }
 ]
