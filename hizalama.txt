@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 95 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.04 sn, en büyük 0.16 sn
+00 tamam  skor 0.85  ort. fark 0.01 sn  en büyük 0.02 sn | Sivrisinek seni kanından seçmiyor.
+01 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.15 sn | Yaz gecesi balkondasınız: sivrisinek bir tek seni ısırıyor.
+02 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.13 sn | Teyzen gülüyor: "Kanın tatlı senin!"
+03 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.10 sn | Masanın öbür ucuna kaçıyorsun: yine seni buluyor.
+04 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.12 sn | Teyzen kahkahayı basıyor: "Bal gibisin, bal!"
+05 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.06 sn | Battaniyeye sarınıyorsun, bir tek burnun açıkta: gelip burnuna konuyor!
+06 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.06 sn | Teyzen bu sefer gülmüyor: ona tek bir sinek bile konmamış.
+07 tamam  skor 0.88  ort. fark 0.02 sn  en büyük 0.09 sn | Çünkü sivrisinek kanına bakmıyor: seni kokundan buluyor.
+08 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.13 sn | Araştırmalara göre, en çok ısırılanların cildinde bazı yağ asitleri çok daha fazla.
+09 tamam  skor 0.99  ort. fark 0.06 sn  en büyük 0.11 sn | Üstelik bu koku yıllarca değişmiyor.
+10 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.16 sn | Tıpkı fırından sokağa taşan ekmek kokusu gibi: sivrisinek kapını şaşırmıyor.
+11 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.06 sn | Yani kanın tatlı değil: kokun davetiye.
+12 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.07 sn | O yüzden sivrisinek seni kanından seçmiyor.
