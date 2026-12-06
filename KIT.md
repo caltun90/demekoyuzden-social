@@ -68,6 +68,15 @@ vidIQ ile son 3 ayda Türkçe Reels/TikTok'ta ve dünyada YouTube Shorts'ta en �
 5. BİTİŞ: döngü (son kare ilk kareye bağlanır). Açıklamada izleyiciye kendi deneyimini soran tek soru
    ("Sen denedin mi, parmağın kalktı mı?"); videonun içinde "yorumlara yaz" denmez.
 6. Konu ve başlık kopyalanmaz: bu kanalların yaptığı konuyu aynen yapma, kalıbı kendi konunla kullan.
+7. KENDİ VERİMİZ (6 Aralık 2026, YouTube ve Instagram herkese açık sayılar; YouTube / Instagram):
+   Saçın neden beyazlar? "Aslında hiç beyazlamıyor" 169 bin / 226 bin; Amsterdam "Evler bu yüzden bilerek eğik" 18 bin / 26,5 bin;
+   Dubai "çöl kumunun nesi eksik?" 14 bin / 35,7 bin; Kellik "Ensedeki saç neden dökülmez?" 4,9 bin / 32,4 bin; Sivrisinek "Kanın tatlı
+   olduğu için değil" 26 bin / 7,1 bin (2 günlük). Zayıflar: Venedik 1,1 bin / 2,4 bin, Kapadokya 2,3 bin / 3,3 bin, Yemekten sonra uyku
+   2,4 bin / 2 bin. Ders: kazananların hepsi herkesin bildiği bir inancı ya da gördüğü bir tuhaflığı TERS ÇEVİRİYOR ve başlığın ikinci
+   yarısında bunu söylüyor ("Aslında hiç beyazlamıyor", "bilerek eğik", "kanın tatlı olduğu için değil"). Zaten bilinen bilgi (Venedik
+   kazıkları, Kapadokya yeraltı şehri) tutmuyor. Bu yüzden: her başlık "soru + ters köşe" iki parçalı yazılır, konu seçerken "izleyici
+   şu an neye inanıyor, biz neyi tersine çeviriyoruz?" sorusunun cevabı yoksa konu seçilmez. Not: Burj Khalifa Instagram'da 31 izlenmede
+   kaldı (YouTube'da 14 bin); Buffer'da o gönderinin Reel olarak gidip gitmediği kontrol edilmeli.
 
 ## YUMURTA STİLİ (Cem, 24 Kasım 2026): bu bölüm aşağıdaki görsel, akış ve sayı kurallarının yerine geçer
 - (6 Aralık 2026'dan beri günlük Short'lar ÇİZGİ STİLİNDE, yukarıdaki bölüm.) Uzun videolar yumurta kafa stilinde üretilir: 3B dünya, 2B
