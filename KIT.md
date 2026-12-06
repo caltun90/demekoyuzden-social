@@ -31,6 +31,15 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
 - Kadro: "sen" her zaman Emre'dir (`karakter/emre/`, sarı kapüşonlu). Komik yan karakter konunun yerlisi ya da ilgili kişidir
   (teyze, rehber, garson, usta...): kadroda uygun olan varsa yeniden kullan, yoksa yeni karakter çizdir. Gerçek kişi, marka,
   logo ve telifli karakter çizdirme.
+- ANLATIM (Cem, 6 Aralık 2026, Pisa'nın ilk sürümünü izleyip: "videoda sürekli birinin gülmesi gerekmiyor, daha açıklayıcı,
+  güzel, sürükleyici bir video olmalı"). Bu kural görev talimatındaki VİRAL SENARYO İSKELETİ'nin "üçlü tırmanma" ve "yan
+  karakterin tepkisi her seferinde büyür" maddelerinin ve bu dosyadaki "her videoda komik yan karakter" maddesinin yerine geçer:
+  - Video konuyu adım adım ve görsel kanıtla anlatır: ne oldu, neden oldu, nasıl çözüldü / nasıl çalışıyor. Her satır bir
+    öncekinin sorusunu açar ya da cevaplar (sürükleyicilik buradan gelir); dolgu ve şaka satırı yok.
+  - Gülme, kahkaha ve "rehber gülüyor" türü tepki satırları yok. Yan karakter gerekiyorsa sessiz, yerinde ve kısa durur.
+  - Anlatımı görselle destekle: kesit, ok, açı göstergesi, vurgu çerçevesi, rakam ve kaynak kartı (`ef_ok`, `ef_aci`, `ef_vurgu`,
+    `kartlar`). Rakamlar ekranda kartla görünür. Örnek: `yumurta/stories/2026-12-07-pisa/` (ikinci sürüm).
+  - Kanca, döngü sonu ve 2 saniye kuralı aynen geçerli. Kelime sınırı ANALIZ.md'deki süreye göre (30-40 sn için en fazla 100).
 - Görsel bütçesi: bir Short için en fazla 8 yeni ChatGPT görseli (OpenAI hesabından ücretlendirilir). Önce kadrodaki pozları ve
   `arkaplan/` klasöründeki mekânları yeniden kullanmayı düşün; aynı mekân art arda iki videoda kullanılmaz.
 

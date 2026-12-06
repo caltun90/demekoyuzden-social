@@ -354,6 +354,99 @@ def ef_dalga(over, t, t0, t1, y_alt, y_ust, x0, x1, renk=(255, 120, 60), cam=Non
         y -= aralik
 
 
+_ETIKET = {}
+
+
+def etiket_img(text, size=54, renk=(255, 255, 255), zemin=None):
+    """Kalin, konturlu kisa etiket (ok ve aci yazilari icin), RGBA numpy."""
+    k = (text, size, renk, zemin)
+    if k in _ETIKET: return _ETIKET[k]
+    f = ImageFont.truetype(FONT_KAPAK, size)
+    st = max(4, size // 9)
+    tw = int(f.getlength(text)) + st * 2 + (40 if zemin else 0)
+    th = int(size * 1.35) + st * 2 + (16 if zemin else 0)
+    im = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if zemin:
+        d.rounded_rectangle([0, 0, tw - 1, th - 1], 18, fill=zemin + (240,), outline=OUTLINE + (255,), width=5)
+        d.text((20 + st, 8 + st), text, font=f, fill=renk + (255,))
+    else:
+        d.text((st, st), text, font=f, fill=renk + (255,), stroke_width=st, stroke_fill=(20, 14, 30, 255))
+    _ETIKET[k] = np.array(im)
+    return _ETIKET[k]
+
+
+def over_paste(over, img, cx, cy, alpha=1.0):
+    h, w = img.shape[:2]; x, y = int(cx - w / 2), int(cy - h / 2)
+    X0, Y0, X1, Y1 = max(0, x), max(0, y), min(over.shape[1], x + w), min(over.shape[0], y + h)
+    if X1 <= X0 or Y1 <= Y0 or alpha <= 0: return
+    src = img[Y0 - y:Y1 - y, X0 - x:X1 - x].astype(np.float32)
+    dst = over[Y0:Y1, X0:X1].astype(np.float32)
+    a = src[:, :, 3:4] / 255 * alpha
+    out = dst.copy()
+    out[:, :, :3] = src[:, :, :3] * a + dst[:, :, :3] * (1 - a)
+    out[:, :, 3:4] = np.maximum(dst[:, :, 3:4], a * 255)
+    over[Y0:Y1, X0:X1] = out.astype(np.uint8)
+
+
+def _fade(t, t0, t1, d=.3):
+    if not (t0 <= t <= t1): return 0.0
+    return min(1, (t - t0) / d, (t1 - t) / d)
+
+
+def ef_aci(over, t, t0, t1, taban, tepe, yazi, cam=None, renk=(255, 214, 64)):
+    """Egim gostergesi: tabandan kesikli dikey cizgi, kule ekseni, aradaki yay ve aci yazisi."""
+    a = _fade(t, t0, t1)
+    if a <= 0: return
+    g = ease((t - t0) / .6)
+    P = np.array([taban, tepe], np.float32)
+    v = P[1] - P[0]; L = np.linalg.norm(v)
+    dik = np.array([taban, (taban[0], taban[1] - L)], np.float32)
+    if cam: P, dik = cam(P), cam(dik)
+    A = int(255 * a)
+    n = 14
+    for i in range(n):
+        if i % 2: continue
+        u0, u1 = i / n * g, (i + 1) / n * g
+        p0 = dik[0] + (dik[1] - dik[0]) * u0; p1 = dik[0] + (dik[1] - dik[0]) * u1
+        cv2.line(over, tuple(p0.astype(int)), tuple(p1.astype(int)), (255, 255, 255, A), 8, cv2.LINE_AA)
+    e = P[0] + (P[1] - P[0]) * g
+    cv2.line(over, tuple(P[0].astype(int)), tuple(e.astype(int)), renk + (A,), 12, cv2.LINE_AA)
+    if g > .6:
+        r = int(np.linalg.norm(P[1] - P[0]) * .45)
+        ang = math.degrees(math.atan2((P[1] - P[0])[1], (P[1] - P[0])[0]))
+        cv2.ellipse(over, tuple(P[0].astype(int)), (r, r), 0, -90, ang, renk + (A,), 7, cv2.LINE_AA)
+        q = P[0] + np.array([r * .55 + 70, -r * 1.02])
+        over_paste(over, etiket_img(yazi, 84, renk), q[0], q[1], a)
+
+
+def ef_ok(over, t, t0, t1, p0, p1, yazi=None, cam=None, renk=(255, 90, 70), yazi_yeri=None, kalin=16):
+    """Buyuyen kalin ok (p0'dan p1'e) ve istege bagli etiket."""
+    a = _fade(t, t0, t1)
+    if a <= 0: return
+    g = ease((t - t0) / .45)
+    P = np.array([p0, p1], np.float32)
+    if cam: P = cam(P)
+    e = P[0] + (P[1] - P[0]) * g
+    A = int(255 * a)
+    cv2.arrowedLine(over, tuple(P[0].astype(int)), tuple(e.astype(int)), (20, 14, 30, A), kalin + 10, cv2.LINE_AA, tipLength=.3)
+    cv2.arrowedLine(over, tuple(P[0].astype(int)), tuple(e.astype(int)), renk + (A,), kalin, cv2.LINE_AA, tipLength=.3)
+    if yazi and g > .5:
+        q = yazi_yeri if yazi_yeri is not None else p0
+        q = cam(np.array([q], np.float32))[0] if cam else q
+        over_paste(over, etiket_img(yazi, 64, (255, 255, 255), (30, 22, 44)), q[0], q[1], a)
+
+
+def ef_vurgu(over, t, t0, t1, kutu, cam=None, renk=(255, 214, 64)):
+    """Bir bolgeyi nabiz gibi atan cerceveyle vurgular (kutu: x0, y0, x1, y1 dunya)."""
+    a = _fade(t, t0, t1)
+    if a <= 0: return
+    P = np.array([[kutu[0], kutu[1]], [kutu[2], kutu[3]]], np.float32)
+    if cam: P = cam(P)
+    k = 1 + .02 * math.sin(t * 8)
+    c = (P[0] + P[1]) / 2; h = (P[1] - P[0]) / 2 * k
+    cv2.rectangle(over, tuple((c - h).astype(int)), tuple((c + h).astype(int)), renk + (int(255 * a),), 10, cv2.LINE_AA)
+
+
 def ef_hiz_cizgileri(over, t, xy, yon, cam=None, n=4, a=170):
     x, y = cam(np.array([xy], np.float32))[0] if cam else xy
     for i in range(n):
