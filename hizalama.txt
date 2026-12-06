@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 93 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.28 sn, en büyük 1.64 sn
+00 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.07 sn | Pisa Kulesi'ni eğen toprak, onu ayakta tutuyor.
+01 tamam  skor 0.91  ort. fark 0.25 sn  en büyük 0.34 sn | Kule daha ikinci kat yapılırken eğilmeye başladı.
+02 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.21 sn | Sebep: sadece 3 metrelik temelin altındaki yumuşak kil.
+03 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.33 sn | Sonra savaşlar yüzünden inşaat yaklaşık 90 yıl durdu.
+04 tamam  skor 0.93  ort. fark 0.15 sn  en büyük 0.33 sn | Bu mola kuleyi kurtardı: inşaat sürseydi zemin yükü taşıyamayacaktı.
+05 tamam  skor 0.91  ort. fark 0.19 sn  en büyük 0.35 sn | Sonraki ustalar üst katların bir yanını kısa yaptı, kule hafifçe kıvrıldı.
+06 tamam  skor 0.90  ort. fark 0.61 sn  en büyük 0.97 sn | 1990'da eğim 5 dereceyi aşınca kule kapatıldı.
+07 tamam  skor 0.92  ort. fark 0.18 sn  en büyük 0.35 sn | Mühendisler kuzey tarafın altından azar azar toprak çekti: kule 44 santim doğruldu.
+08 tamam  skor 0.89  ort. fark 0.33 sn  en büyük 0.48 sn | Peki dört büyük depreme nasıl dayandı?
+09 tamam  skor 0.87  ort. fark 0.24 sn  en büyük 0.43 sn | Yumuşak toprak kulenin titreşimini değiştiriyor: kule depremle aynı ritimde sallanmıyor.
+10 tamam  skor 0.92  ort. fark 0.96 sn  en büyük 1.64 sn | Yani Pisa'yı eğen toprak, onu ayakta da tutuyor.
