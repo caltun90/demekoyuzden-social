@@ -37,11 +37,37 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
   - Video konuyu adım adım ve görsel kanıtla anlatır: ne oldu, neden oldu, nasıl çözüldü / nasıl çalışıyor. Her satır bir
     öncekinin sorusunu açar ya da cevaplar (sürükleyicilik buradan gelir); dolgu ve şaka satırı yok.
   - Gülme, kahkaha ve "rehber gülüyor" türü tepki satırları yok. Yan karakter gerekiyorsa sessiz, yerinde ve kısa durur.
+  - ARADA KOMİKLİK (Cem, 6 Aralık 2026: "arada komiklikler katarsın ama bilgi verici de olsun"): videoda 1-2 kısa komik an olur,
+    ama bilgiyi taşıyan anlar: ilk çözüm denemesinin komik başarısızlığı (kuyu çöker, kova taşar), Emre'nin şaşkın ya da
+    beceriksiz deneyi, görsel abartı (muz gibi kule, muz kabuğu). Şaka için ayrı satır yazılmaz; bilgi satırı esprili söylenir.
   - Anlatımı görselle destekle: kesit, ok, açı göstergesi, vurgu çerçevesi, rakam ve kaynak kartı (`ef_ok`, `ef_aci`, `ef_vurgu`,
     `kartlar`). Rakamlar ekranda kartla görünür. Örnek: `yumurta/stories/2026-12-07-pisa/` (ikinci sürüm).
   - Kanca, döngü sonu ve 2 saniye kuralı aynen geçerli. Kelime sınırı ANALIZ.md'deki süreye göre (30-40 sn için en fazla 100).
 - Görsel bütçesi: bir Short için en fazla 8 yeni ChatGPT görseli (OpenAI hesabından ücretlendirilir). Önce kadrodaki pozları ve
   `arkaplan/` klasöründeki mekânları yeniden kullanmayı düşün; aynı mekân art arda iki videoda kullanılmaz.
+
+## VİRAL FORMAT ANALİZİ (Cem, 6 Aralık 2026: "Instagram ve YouTube'daki videolara bak, en çok izlenenlerden analiz yap, o mantıklarda daha çok video yap")
+vidIQ ile son 3 ayda Türkçe Reels/TikTok'ta ve dünyada YouTube Shorts'ta en çok izlenen animasyonlu açıklama videolarına bakıldı
+(örnekler: nasilmisizle "10. kata su nasıl çıkıyor?" 6,5 milyon, became.tr kapı pervazı kol deneyi 4 milyon, nasilcalisiyorya
+"bacak sallamak" 4 milyon, tuhafmevzular cıvata ucu 2,3 milyon, nasiloluyor.3d kuyu 2,1 milyon, mahalleceosu "Baba neden haftada 5 gün"
+2,6 milyon; YouTube'da Zack D. Films "How A Canary Trap Works" 8,8 milyon). Ortak noktalar:
+1. KONU İZLEYİCİNİN KENDİSİDİR. Üç kalıp tuttu; her konu birine uymalı:
+   A) "Şu an sen de yapıyorsun / deneyebilirsin": bedenin, alışkanlığın ya da algının videoyu izlerken denenebilen bir yanı.
+      Kanca doğrudan sorar ("Şu an bacağın sallanıyor mu?"), video izleyiciye küçük bir deney yaptırır, sonra nedenini gösterir.
+      İzleyici kendinden bir şey katar: dener, sonucu yorumda yazar. 19:00 dilimi bu kalıptır.
+   B) "Her gün görüyorsun ama nasıl çalışıyor?": gündelik mühendislik (su, asansör, sifon, cıvata, kuyu, köprü). Yapı: basit sorun →
+      ilk çözüm denemesi başarısız olur (komik an burada) → bir üst çözüm → bir üst çözüm → bugünkü sistem → başa dönen döngü.
+      Kesit ve simülasyon görüntüsü, adımları gösteren kısa ekran etiketleri. 12:00 dilimi bu kalıptır (yer konuları da bu yapıyla anlatılır).
+   C) "Eğer ... olsaydın / olsaydı": izleyiciyi bir tarihe ya da duruma koyan senaryo ("Eğer 1963'te Derinkuyu'da evini tamir ediyor
+      olsaydın"). Haftada en fazla 1-2 kez, A ya da B diliminin yerine.
+2. KANCA: ilk karede eylem sürüyor (musluk açılıyor, bacak sallanıyor), ilk cümle izleyiciye soru ya da onun yaptığı şey, ikinci tekil kişi.
+   Kapak yazısı da bu soru (yine küçük harf, dev kelime kuralı).
+3. ANLATIM: her cümle bir öncekinin açtığı soruyu cevaplar ya da yenisini açar; "peki neden?" ritmi. Kısa ekran etiketleri ve oklar
+   adımları gösterir (ef_ok, ef_vurgu, ef_aci, kartlar). Gerçek rakam ekranda kartla görünür.
+4. SÜRE: kazananların çoğu 30-45 sn. ANALIZ.md'deki süre testi sürerken onun aralığına uy.
+5. BİTİŞ: döngü (son kare ilk kareye bağlanır). Açıklamada izleyiciye kendi deneyimini soran tek soru
+   ("Sen denedin mi, parmağın kalktı mı?"); videonun içinde "yorumlara yaz" denmez.
+6. Konu ve başlık kopyalanmaz: bu kanalların yaptığı konuyu aynen yapma, kalıbı kendi konunla kullan.
 
 ## YUMURTA STİLİ (Cem, 24 Kasım 2026): bu bölüm aşağıdaki görsel, akış ve sayı kurallarının yerine geçer
 - (6 Aralık 2026'dan beri günlük Short'lar ÇİZGİ STİLİNDE, yukarıdaki bölüm.) Uzun videolar yumurta kafa stilinde üretilir: 3B dünya, 2B
@@ -293,14 +319,20 @@ planlar; YouTube başlığı "Pisa Kulesi nasıl hâlâ ayakta?", açıklama 2-3
 + etiketler; log.json'a {date 2026-12-07, slug pisa, dilim 12:00, konu, baslik, kaynaklar (SCRIPT.md), sure_sn 38.7, iskelet v1, stil cizgi}
 ekler ve Konu havuzunda Pisa'yı "Yapıldı"ya taşır. O gün yalnızca 19:00 için yeni video üretilir.
 Sırada (Cem 29 Kasım 2026'da onayladı; 12:00 dilimine "Yerler" listesinden, 19:00 dilimine "Dertler" listesinden sıradaki konu):
-Yerler ve mühendislik (12:00):
-1. Pisa Kulesi neden yıkılmıyor?
-2. Panama Kanalı'nda gemiler dağı nasıl aşıyor?
-3. Eyfel Kulesi yazın neden uzuyor?
-4. Hollanda'da denizden alçak topraklar nasıl kuru kalıyor?
-Herkesin derdi (19:00):
-1. Parmağımızı çıtlatınca çıkan ses ne?
-2. Uçakta kulağımız neden tıkanır?
+Yerler ve mühendislik (12:00) (6 Aralık 2026: gündelik mühendislik öne alındı, VİRAL FORMAT ANALİZİ kalıp B):
+1. (7 Aralık 12:00'ye hazır: Pisa Kulesi nasıl hâlâ ayakta? Yeniden üretme.)
+2. Asansörün halatı koparsa ne olur? (güvenlik freni, kalıp B)
+3. Tuvalet sifonu suyu nasıl tek seferde çeker? (kalıp B)
+4. Köprüler yazın neden uzar? Genleşme derzi (kalıp B; Eyfel konusunun yerine, aynı fikir)
+5. Metro tünelini yerin altında nasıl kazıyorlar? (kalıp B, kesit)
+6. Panama Kanalı'nda gemiler dağı nasıl aşıyor?
+7. Hollanda'da denizden alçak topraklar nasıl kuru kalıyor?
+Herkesin derdi (19:00) (6 Aralık 2026: izleyicinin videoyu izlerken deneyebileceği konular öne alındı, kalıp A):
+1. Yüzük parmağını neden tek başına kaldıramazsın? (deney: elini masaya koy, orta parmağını kıvır)
+2. Gözün kapalıyken parmağını burnuna nasıl değdirebiliyorsun? (deney, propriosepsiyon)
+3. Bir renge 20 saniye bakıp beyaza bakınca neden başka renk görürsün? (deney, ardıl görüntü)
+4. Parmağımızı çıtlatınca çıkan ses ne?
+5. Uçakta kulağımız neden tıkanır?
 Eski listeden kalanlar (Gök gürültüsü neden şimşekten sonra gelir?, Serap, Hayalet titreşim, Kendi yazım hatamızı neden göremeyiz?,
 Dönünce başımız neden döner?, Pahalı olan neden daha lezzetli gelir?, Çatal sesi neden gıcıklar?) yalnızca 19:00 listesi biterse ve
 "herkesin derdi" ölçütüne uyuyorsa kullanılır.
