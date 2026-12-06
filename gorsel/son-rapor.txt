@@ -1,8 +1,1 @@
-TAMAM karakter/emre/tutuyor.png (gpt-image-2.6-sunburst)
-TAMAM karakter/rehber/dur.png (gpt-image-2.6-sunburst)
-TAMAM karakter/rehber/kahkaha.png (gpt-image-2.6-sunburst)
-TAMAM karakter/rehber/sok.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/pisa-meydan.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/pisa-insaat.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/pisa-muz.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/pisa-kesit.png (gpt-image-2.6-sunburst)
+
