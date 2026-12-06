@@ -1,0 +1,397 @@
+{
+"words": [
+{
+"word": "Pisa",
+"start": 0.045,
+"end": 0.257
+},
+{
+"word": "Kulesi'ni",
+"start": 0.257,
+"end": 0.647
+},
+{
+"word": "eğen",
+"start": 0.647,
+"end": 0.859
+},
+{
+"word": "toprak,",
+"start": 0.859,
+"end": 1.071
+},
+{
+"word": "onu",
+"start": 1.25,
+"end": 1.43
+},
+{
+"word": "ayakta",
+"start": 1.43,
+"end": 1.686
+},
+{
+"word": "tutuyor.",
+"start": 1.686,
+"end": 1.942
+},
+{
+"word": "Pisa'dasın,",
+"start": 2.174,
+"end": 2.915
+},
+{
+"word": "kuleyi",
+"start": 3.174,
+"end": 3.505
+},
+{
+"word": "tutuyormuş",
+"start": 3.505,
+"end": 3.933
+},
+{
+"word": "gibi",
+"start": 3.933,
+"end": 4.167
+},
+{
+"word": "poz",
+"start": 4.167,
+"end": 4.303
+},
+{
+"word": "veriyorsun.",
+"start": 4.303,
+"end": 4.731
+},
+{
+"word": "Rehber",
+"start": 4.963,
+"end": 5.266
+},
+{
+"word": "gülüyor:",
+"start": 5.266,
+"end": 5.696
+},
+{
+"word": "\"Daha",
+"start": 6.053,
+"end": 6.369
+},
+{
+"word": "üçüncü",
+"start": 6.369,
+"end": 6.816
+},
+{
+"word": "kata",
+"start": 6.816,
+"end": 7.132
+},
+{
+"word": "gelmeden",
+"start": 7.132,
+"end": 7.58
+},
+{
+"word": "yamulmuş!\"",
+"start": 7.58,
+"end": 8.027
+},
+{
+"word": "Ustalar",
+"start": 8.26,
+"end": 8.725
+},
+{
+"word": "yamuğu",
+"start": 8.725,
+"end": 9.191
+},
+{
+"word": "düzeltmeye",
+"start": 9.191,
+"end": 9.794
+},
+{
+"word": "çalışmış:",
+"start": 9.794,
+"end": 10.26
+},
+{
+"word": "kule",
+"start": 10.599,
+"end": 10.939
+},
+{
+"word": "muz",
+"start": 10.939,
+"end": 11.138
+},
+{
+"word": "gibi",
+"start": 11.138,
+"end": 11.478
+},
+{
+"word": "kıvrılmış.",
+"start": 11.478,
+"end": 11.961
+},
+{
+"word": "Rehber",
+"start": 12.193,
+"end": 12.5
+},
+{
+"word": "kahkahayı",
+"start": 12.5,
+"end": 13.062
+},
+{
+"word": "basıyor:",
+"start": 13.062,
+"end": 13.496
+},
+{
+"word": "\"Bir",
+"start": 13.907,
+"end": 14.111
+},
+{
+"word": "deprem",
+"start": 14.111,
+"end": 14.46
+},
+{
+"word": "gelse",
+"start": 14.46,
+"end": 14.809
+},
+{
+"word": "biter!\"",
+"start": 14.809,
+"end": 15.158
+},
+{
+"word": "Dört",
+"start": 15.39,
+"end": 15.668
+},
+{
+"word": "büyük",
+"start": 15.668,
+"end": 16.144
+},
+{
+"word": "deprem",
+"start": 16.144,
+"end": 16.619
+},
+{
+"word": "gelmiş:",
+"start": 16.619,
+"end": 17.095
+},
+{
+"word": "kule",
+"start": 17.444,
+"end": 17.79
+},
+{
+"word": "hiç",
+"start": 17.79,
+"end": 17.991
+},
+{
+"word": "hasar",
+"start": 17.991,
+"end": 18.337
+},
+{
+"word": "görmemiş.",
+"start": 18.337,
+"end": 18.827
+},
+{
+"word": "Rehber",
+"start": 19.06,
+"end": 19.475
+},
+{
+"word": "bu",
+"start": 19.475,
+"end": 19.717
+},
+{
+"word": "sefer",
+"start": 19.717,
+"end": 20.132
+},
+{
+"word": "susuyor.",
+"start": 20.132,
+"end": 20.721
+},
+{
+"word": "Çünkü",
+"start": 20.953,
+"end": 21.262
+},
+{
+"word": "kuleyi",
+"start": 21.262,
+"end": 21.7
+},
+{
+"word": "eğen",
+"start": 21.7,
+"end": 22.009
+},
+{
+"word": "yumuşak",
+"start": 22.009,
+"end": 22.447
+},
+{
+"word": "toprak,",
+"start": 22.447,
+"end": 22.757
+},
+{
+"word": "sallantısını",
+"start": 22.989,
+"end": 23.576
+},
+{
+"word": "da",
+"start": 23.576,
+"end": 23.728
+},
+{
+"word": "değiştiriyor.",
+"start": 23.728,
+"end": 24.316
+},
+{
+"word": "Kule,",
+"start": 24.548,
+"end": 25.334
+},
+{
+"word": "depremle",
+"start": 25.45,
+"end": 25.753
+},
+{
+"word": "aynı",
+"start": 25.753,
+"end": 25.967
+},
+{
+"word": "ritimde",
+"start": 25.967,
+"end": 26.27
+},
+{
+"word": "sallanmıyor.",
+"start": 26.27,
+"end": 26.662
+},
+{
+"word": "Yani",
+"start": 26.894,
+"end": 27.288
+},
+{
+"word": "Pisa'yı",
+"start": 27.288,
+"end": 27.847
+},
+{
+"word": "eğen",
+"start": 27.847,
+"end": 28.241
+},
+{
+"word": "toprak,",
+"start": 28.241,
+"end": 28.635
+},
+{
+"word": "onu",
+"start": 28.93,
+"end": 29.182
+},
+{
+"word": "ayakta",
+"start": 29.182,
+"end": 29.538
+},
+{
+"word": "da",
+"start": 29.538,
+"end": 29.685
+},
+{
+"word": "tutuyor.",
+"start": 29.685,
+"end": 30.042
+}
+],
+"lines": [
+{
+"text": "Pisa Kulesi'ni eğen toprak, onu ayakta tutuyor.",
+"start": 0.045,
+"end": 1.942
+},
+{
+"text": "Pisa'dasın, kuleyi tutuyormuş gibi poz veriyorsun.",
+"start": 2.174,
+"end": 4.731
+},
+{
+"text": "Rehber gülüyor: \"Daha üçüncü kata gelmeden yamulmuş!\"",
+"start": 4.963,
+"end": 8.027
+},
+{
+"text": "Ustalar yamuğu düzeltmeye çalışmış: kule muz gibi kıvrılmış.",
+"start": 8.26,
+"end": 11.961
+},
+{
+"text": "Rehber kahkahayı basıyor: \"Bir deprem gelse biter!\"",
+"start": 12.193,
+"end": 15.158
+},
+{
+"text": "Dört büyük deprem gelmiş: kule hiç hasar görmemiş.",
+"start": 15.39,
+"end": 18.827
+},
+{
+"text": "Rehber bu sefer susuyor.",
+"start": 19.06,
+"end": 20.721
+},
+{
+"text": "Çünkü kuleyi eğen yumuşak toprak, sallantısını da değiştiriyor.",
+"start": 20.953,
+"end": 24.316
+},
+{
+"text": "Kule, depremle aynı ritimde sallanmıyor.",
+"start": 24.548,
+"end": 26.662
+},
+{
+"text": "Yani Pisa'yı eğen toprak, onu ayakta da tutuyor.",
+"start": 26.894,
+"end": 30.042
+}
+],
+"duration": 30.274
+}

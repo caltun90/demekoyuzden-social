@@ -17,8 +17,25 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
 4. TELEFON TESTİ: kapak ve ilk kare telefonda küçük görünür. Kare kontrolünde ilk kareyi `ffmpeg -i kare.png -vf scale=240:-1 telefon.png` ile (uzun video kapağında `scale=360:-1`) küçültüp Read ile aç. Dev kelime okunmuyorsa ya da ana nesne seçilmiyorsa düzelt.
 5. BÖLÜNMÜŞ KAPAK (uzun video): konu bir değişim ya da karşılaştırma ise (önce/sonra, dışı/içi, normal/aşırı) 1280x720 kapak ikiye bölünür: solda karakter ya da yer önceki hâliyle, sağda sonraki hâliyle, üstlerinde en fazla birer kelime (küçük harf kuralı geçerli, örnek "önce" / "sonra"). İki yarının farkı yazı olmadan, telefon boyutunda bir bakışta anlaşılmalı; anlaşılmıyorsa başka kare seç. Konu bir değişim değilse eski kapak yöntemi geçerli. Aynı kapak kalıbını art arda iki uzun videoda kullanma.
 
+## ÇİZGİ STİLİ (Cem, 6 Aralık 2026): günlük Short'lar artık bu stilde, aşağıdaki YUMURTA STİLİ bölümünün görsel kısmının yerine geçer
+- Cem 4 Aralık'taki sivrisinek denemesini (cizgi/ornek/2026-12-04-sivrisinek) izleyip onayladı: "Onaylıyorum artık o şekilde yap".
+  Günlük Short'ların (12:00 ve 19:00) hepsi bundan sonra ÇİZGİ STİLİNDE üretilir: ChatGPT'nin (gpt-image) çizdiği 2B, kalın
+  konturlu, düz renkli karakterler ve resimli mekânlar; ağız (Rhubarb), göz kırpma, nefes, kahkaha, yürüme/uçma, kamera, efekt
+  ve altyazı `cizgi/motor.py` ile kodla canlandırılır. Üretim yöntemi baştan sona `cizgi/README.md` "Günlük Short akışı"
+  bölümündedir; önce onu oku. Uzun videolar ve haftalık İçi Nasıl? şimdilik eski yöntemleriyle devam eder.
+- Değişmeyenler: konu, senaryo iskeleti, ses (`yumurta/tools/ses.py`), WhisperX hizalama, CC0 müzik ve miks, kapak yazısı
+  kuralları (küçük harf, dev kelime, yüzde 15-85 güvenli alan), konuya özel dünya, kesit sahnesi, kaynak kartı yüzde 45-65,
+  altyazı yüzde 70, ilk 2 saniye kancası, döngü sonu, yapay zeka etiketi, dosya adı `videos/<YYYY-MM-DD>-<slug>-dikey.mp4`.
+  Hikâye klasörü yine `yumurta/stories/<YYYY-MM-DD>-<slug>/` (ses ve müzik araçları bu yolu bekler); sahne dosyası story.js
+  değil `cizgi.py`dir. Render bulutta yerelde yapılır (36 sn yaklaşık 1,5 dk); `yumurta-render.yml` Short için kullanılmaz.
+- Kadro: "sen" her zaman Emre'dir (`karakter/emre/`, sarı kapüşonlu). Komik yan karakter konunun yerlisi ya da ilgili kişidir
+  (teyze, rehber, garson, usta...): kadroda uygun olan varsa yeniden kullan, yoksa yeni karakter çizdir. Gerçek kişi, marka,
+  logo ve telifli karakter çizdirme.
+- Görsel bütçesi: bir Short için en fazla 8 yeni ChatGPT görseli (OpenAI hesabından ücretlendirilir). Önce kadrodaki pozları ve
+  `arkaplan/` klasöründeki mekânları yeniden kullanmayı düşün; aynı mekân art arda iki videoda kullanılmaz.
+
 ## YUMURTA STİLİ (Cem, 24 Kasım 2026): bu bölüm aşağıdaki görsel, akış ve sayı kurallarının yerine geçer
-- Kanalın bütün videoları (günlük Short'lar ve uzun videolar) artık yumurta kafa stilinde üretilir: 3B dünya, 2B
+- (6 Aralık 2026'dan beri günlük Short'lar ÇİZGİ STİLİNDE, yukarıdaki bölüm.) Uzun videolar yumurta kafa stilinde üretilir: 3B dünya, 2B
   yumurta kafalı komik karakterler, `yumurta/` klasöründeki motorla. Eski çizgi adam motoru (`render.py`, `build.sh`,
   `script.py`, `voice_google.py`, `sync.py`) ARTIK KULLANILMAZ; dosyalar arşiv olarak durur. Cem: "bundan sonraki tüm
   çöp adam animasyonlarını bu şekilde yap" (24 Kasım 2026).

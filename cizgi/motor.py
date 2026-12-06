@@ -338,6 +338,22 @@ def ef_patlama(over, t, at, xy, r=90, cam=None):
         cv2.line(over, p0, p1, (255, 255, 255, a), 7, cv2.LINE_AA)
 
 
+def ef_dalga(over, t, t0, t1, y_alt, y_ust, x0, x1, renk=(255, 120, 60), cam=None, hiz=420, aralik=150):
+    """Deprem dalgalari: alttan yukari ilerleyen dalgali cizgiler (kesit sahnesi)."""
+    if not (t0 <= t <= t1): return
+    fade = min(1, (t - t0) / .3) * min(1, (t1 - t) / .3)
+    off = ((t - t0) * hiz) % aralik
+    y = y_alt - off
+    while y > y_ust:
+        xs = np.linspace(x0, x1, 60)
+        ys = y + np.sin(xs / 55 + t * 9) * 14
+        sp = np.stack([xs, ys], 1)
+        if cam: sp = cam(sp)
+        a = int(200 * fade * (y - y_ust) / max(1, (y_alt - y_ust)))
+        cv2.polylines(over, [sp.astype(np.int32)], False, renk + (a,), 9, cv2.LINE_AA)
+        y -= aralik
+
+
 def ef_hiz_cizgileri(over, t, xy, yon, cam=None, n=4, a=170):
     x, y = cam(np.array([xy], np.float32))[0] if cam else xy
     for i in range(n):
