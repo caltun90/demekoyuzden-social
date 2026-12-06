@@ -349,8 +349,8 @@ def ef_dalga(over, t, t0, t1, y_alt, y_ust, x0, x1, renk=(255, 120, 60), cam=Non
         ys = y + np.sin(xs / 55 + t * 9) * 14
         sp = np.stack([xs, ys], 1)
         if cam: sp = cam(sp)
-        a = int(200 * fade * (y - y_ust) / max(1, (y_alt - y_ust)))
-        cv2.polylines(over, [sp.astype(np.int32)], False, renk + (a,), 9, cv2.LINE_AA)
+        a = int(240 * fade * (y - y_ust) / max(1, (y_alt - y_ust)))
+        cv2.polylines(over, [sp.astype(np.int32)], False, renk + (a,), 13, cv2.LINE_AA)
         y -= aralik
 
 
@@ -415,9 +415,10 @@ class Yazi:
             size = f.size
             yy += size * (.86 if isdev else .98)
             q = l.endswith('?'); body = l[:-1] if q else l
-            dsd.text((x0, yy + size * .05), l, font=f, fill=(12, 8, 24, 170), anchor='ls')
-            d.text((x0, yy), body, font=f, fill=(255, 255, 255, 255), anchor='ls')
-            if q: d.text((x0 + f.getlength(body), yy), '?', font=f, fill=soru + (255,), anchor='ls')
+            st = max(4, int(size * .045))
+            dsd.text((x0, yy + size * .05), l, font=f, fill=(12, 8, 24, 200), anchor='ls', stroke_width=st * 2, stroke_fill=(12, 8, 24, 200))
+            d.text((x0, yy), body, font=f, fill=(255, 255, 255, 255), anchor='ls', stroke_width=st, stroke_fill=(24, 16, 40, 255))
+            if q: d.text((x0 + f.getlength(body), yy), '?', font=f, fill=soru + (255,), anchor='ls', stroke_width=st, stroke_fill=(24, 16, 40, 255))
             yy += size * (.12 if isdev else .1)
         sh = sh.filter(ImageFilter.GaussianBlur(14))
         sh.alpha_composite(im)
@@ -658,9 +659,15 @@ def _paste(frame, arr, x, y, alpha):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('dir'); ap.add_argument('--stills'); ap.add_argument('--scale', type=float, default=1.0)
+    ap.add_argument('--cues', action='store_true', help='audio/cues.json yaz (mix.py icin) ve cik')
     ap.add_argument('--out'); ap.add_argument('--t0', type=float, default=0); ap.add_argument('--t1', type=float)
     a = ap.parse_args()
     v = Video(a.dir)
+    if a.cues:
+        os.makedirs(os.path.join(v.dir, 'audio'), exist_ok=True)
+        cj = {'DUR': v.dur, 'cues': sorted(v.story.get('cues', []), key=lambda c: c['t'])}
+        json.dump(cj, open(os.path.join(v.dir, 'audio', 'cues.json'), 'w'), ensure_ascii=False, indent=1)
+        print('cues', len(cj['cues'])); sys.exit(0)
     if a.stills:
         for p in v.render(None, a.scale, [float(x) for x in a.stills.split(',')]): print(p)
     else:
