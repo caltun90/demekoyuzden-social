@@ -287,6 +287,11 @@ Yapıldı: Kapı eşiği etkisi (pilot, psikoloji); Zeigarnik etkisi (psikoloji)
 Planlandı (yeni görünümün ilk videosu, Claude 29 Kasım'da üretti): Venedik suyun üstünde nasıl duruyor? (yer, 30 Kasım 12:00). Yeniden üretme.
 30 KASIM 2026 NOTU: o günün 12:00 dilimi DOLUDUR. Venedik TikTok ve Instagram'a Buffer'dan, YouTube'a (Buffer'ın günde 2 sınırı yüzünden)
 yt_upload.py ile doğrudan 12:00'ye planlandı; Buffer'da YouTube 12:00 boş görünse de o dilime video ekleme. 30 Kasım'da yalnızca 19:00 Short'u üretilir.
+7 ARALIK 2026 NOTU (Cem 6 Aralık'ta izleyip onayladı: "tamam olmuş"): 7 Aralık 12:00 Short'u HAZIR, yeniden üretme:
+`videos/2026-12-07-pisa-dikey.mp4` (hikâye `yumurta/stories/2026-12-07-pisa/`, çizgi stili, 38 sn). Günlük görev bunu üç kanala 12:00'ye
+planlar; YouTube başlığı "Pisa Kulesi nasıl hâlâ ayakta?", açıklama 2-3 cümlelik kanca + soru + "Müzik: Parallel Universe (Andrewkn, CC0)"
++ etiketler; log.json'a {date 2026-12-07, slug pisa, dilim 12:00, konu, baslik, kaynaklar (SCRIPT.md), sure_sn 38.7, iskelet v1, stil cizgi}
+ekler ve Konu havuzunda Pisa'yı "Yapıldı"ya taşır. O gün yalnızca 19:00 için yeni video üretilir.
 Sırada (Cem 29 Kasım 2026'da onayladı; 12:00 dilimine "Yerler" listesinden, 19:00 dilimine "Dertler" listesinden sıradaki konu):
 Yerler ve mühendislik (12:00):
 1. Pisa Kulesi neden yıkılmıyor?
