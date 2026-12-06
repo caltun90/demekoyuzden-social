@@ -3,9 +3,31 @@
 Viral çizgi sayfalarındaki gibi 2B, kalın konturlu, düz renkli karakterler ve resimli mekânlar. Karakterleri ve
 arka planları **ChatGPT (gpt-image)** çizer; ağız, göz kırpma, nefes, kahkaha, yürüme/uçma, kamera, efekt ve altyazıyı
 bu motor kodla canlandırır. Ses, kelime saatleri ve müzik yumurta akışındakiyle aynıdır (`yumurta/tools/ses.py`,
-`hizala.yml`, `muzik.yml`). Şu an DENEME aşamasında: Cem onay verene kadar günlük görev yumurta stiliyle devam eder.
+`hizala.yml`, `muzik.yml`). Cem 6 Aralık 2026'da onayladı: günlük Short'lar bu stilde üretilir (KIT.md "ÇİZGİ STİLİ").
 
 Örnek: `cizgi/ornek/2026-12-04-sivrisinek/cizgi.py` (yumurta/stories/2026-12-04-sivrisinek sesiyle, 36 sn).
+
+## Günlük Short akışı (sırayla, hiçbirini atlama)
+Örnek: `yumurta/stories/2026-12-07-pisa/` (ilk yayınlanan çizgi Short'u). Hikâye klasörü `yumurta/stories/<YYYY-MM-DD>-<slug>/`.
+1. Konu, kaynaklar (`SCRIPT.md` iddia/kaynak tablosu), senaryo `voice/script.txt`: KIT.md ve görev talimatındaki iskelet.
+2. Ses: `cd yumurta && python3 tools/ses.py tts stories/<ad> Achird`, `ses.py check`, `ses.py build --tempo 1.1-1.25 --kanca 1.1-1.5`
+   (kanca 2,0 sn'nin altında bitmeli; süre ANALIZ.md'deki aralıkta). `pip install --break-system-packages soundfile librosa`.
+3. `voice/voice.ogg`, `voice/words.json`, `voice/env.json`, `voice/script.txt` dosyalarını `git add -f` ile ekle, push et;
+   `hizala.yml` (yumurta/README.md 3b) ile WhisperX hizalaması, sonra ölçülen `words.json`'u geri al.
+4. Kadro ve mekân: gerekenleri belirle (bütçe: en fazla 8 yeni görsel). Yeni görselleri "Görsel üretimi" bölümündeki gibi
+   iste; hepsini tek SQL'de başlat, 1 dakika sonra durumlarına bak, tek `gorsel/istek/<tarih>-<slug>.json` ile indir.
+   Yeni konuşan pozların noktalarını `isaretle.py` ile işaretle, `karakter.json`'a yaz ve ağız/göz varyantlarını kontrol et.
+5. `cizgi.py` yaz (örnekleri kopyala): plan sınırları satır başlarında, olaylar `W('kelime')`'ye bağlı, kapak, sarsıntı, kart,
+   `cues` (her plan başında whoosh; çarpma/deprem/ısırık anında boom). `bash cizgi/kur.sh`.
+6. Kare kontrolü: `python3 cizgi/motor.py yumurta/stories/<ad> --stills 0,0.5,1.0,1.9,<her plandan bir kare> --scale 0.35`,
+   kareleri tek kontakt sayfasında Read ile aç (taşma, yazı-yüz çakışması, yanlış poz, kesik karakter, boş kare). Düzelt, tekrar bak.
+   İlk kareyi 3:4'e kırpıp ayrıca aç (KIT.md kapak güvenli alanı).
+7. `python3 cizgi/motor.py yumurta/stories/<ad> --cues`, `audio/cues.json`'u commit edip push et, `muzik.yml` ile CC0 müzik
+   (yumurta/README.md 6. adım), sonra `cd yumurta && python3 engine/audio/mix.py stories/<ad>` (`audio/mix.wav`).
+8. Render: `python3 cizgi/motor.py yumurta/stories/<ad> --out videos/<YYYY-MM-DD>-<slug>-dikey.mp4` (30 sn yaklaşık 1,5-2 dk).
+   Son kontrol: süre, ses, konuşan karakterin ağzı replikte oynuyor mu (replik ortasından 2 kare), 0,0/0,5/1,0/1,9 sn kareleri.
+9. Commit: hikâye klasörü (cizgi.py, SCRIPT.md, voice/ metin-json-ogg, audio/cues.json, audio/muzik.*), yeni `karakter/` ve
+   `arkaplan/` dosyaları, `gorsel/istek/` dosyası, video, log.json, `yumurta/muzik-kullanilan.json`. wav ve `out/` girmez.
 
 ## Katmanlar
 1. **Kadro (bir kez):** `karakter/<ad>/<poz>.png` (şeffaf arka plan, tam boy) ve `karakter/<ad>/karakter.json`
