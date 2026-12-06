@@ -1,1 +1,3 @@
-
+TAMAM marka/avatar-a.png (gpt-image-2.6-sunburst)
+TAMAM marka/avatar-b.png (gpt-image-2.6-sunburst)
+TAMAM marka/avatar-c.png (gpt-image-2.6-sunburst)
