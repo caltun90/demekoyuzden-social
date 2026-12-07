@@ -1,0 +1,11 @@
+WhisperX hizalama (tr, ses: voice.ogg): 75 kelime, 10/10 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.43 sn
+00 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.08 sn | Düdüklüde su yüz derecede kaynamaz.
+01 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.18 sn | Açık tencerede su yüz dereceye gelince kaynar, daha fazla ısınmaz.
+02 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.22 sn | Düdüklünün kapağı ise çevrilip kilitlenir.
+03 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.16 sn | Buhar kaçamaz, içerideki basınç yükselir.
+04 tamam  skor 0.86  ort. fark 0.18 sn  en büyük 0.28 sn | Tepedeki valf fazlasını ıslık çalarak dışarı atar.
+05 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.20 sn | Parçalarına ayırınca sır görünüyor: lastik conta ve valf.
+06 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.29 sn | Conta buharı hapseder, valf basıncı yaklaşık iki katında tutar.
+07 tamam  skor 0.87  ort. fark 0.23 sn  en büyük 0.43 sn | Bu basınçta su ancak yüz yirmi derecede kaynar.
+08 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.22 sn | Daha sıcak suda yemek yarı, hatta dörtte bir sürede pişer.
+09 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.18 sn | Yani düdüklü ateşi artırmaz, suyun kaynama noktasını yükseltir.
