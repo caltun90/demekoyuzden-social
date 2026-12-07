@@ -1,2 +1,6 @@
-TAMAM arkaplan/parmak-el-uc.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/parmak-kesit-kivrik.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-kuyu.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-kopuk.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-regulator.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-fren.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-1854.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/asansor-kabin.png (gpt-image-2.6-sunburst)
