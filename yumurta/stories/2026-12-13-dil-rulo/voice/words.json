@@ -1,0 +1,462 @@
+{
+"words": [
+{
+"word": "Dilini",
+"start": 0.042,
+"end": 0.333
+},
+{
+"word": "rulo",
+"start": 0.333,
+"end": 0.539
+},
+{
+"word": "yapabiliyor",
+"start": 0.539,
+"end": 1.002
+},
+{
+"word": "musun?",
+"start": 1.002,
+"end": 1.208
+},
+{
+"word": "Şimdi",
+"start": 1.208,
+"end": 1.414
+},
+{
+"word": "dene.",
+"start": 1.414,
+"end": 1.62
+},
+{
+"word": "Okulda",
+"start": 1.836,
+"end": 2.23
+},
+{
+"word": "bunun",
+"start": 2.23,
+"end": 2.508
+},
+{
+"word": "tek",
+"start": 2.508,
+"end": 2.671
+},
+{
+"word": "bir",
+"start": 2.671,
+"end": 2.833
+},
+{
+"word": "genle",
+"start": 2.833,
+"end": 3.111
+},
+{
+"word": "geçtiği",
+"start": 3.111,
+"end": 3.505
+},
+{
+"word": "anlatılır.",
+"start": 3.505,
+"end": 4.015
+},
+{
+"word": "Annen",
+"start": 4.231,
+"end": 4.491
+},
+{
+"word": "ya",
+"start": 4.491,
+"end": 4.642
+},
+{
+"word": "da",
+"start": 4.642,
+"end": 4.793
+},
+{
+"word": "baban",
+"start": 4.793,
+"end": 5.053
+},
+{
+"word": "yapabiliyorsa",
+"start": 5.053,
+"end": 5.745
+},
+{
+"word": "sen",
+"start": 5.745,
+"end": 5.896
+},
+{
+"word": "de",
+"start": 5.896,
+"end": 6.047
+},
+{
+"word": "yaparsın,",
+"start": 6.047,
+"end": 6.415
+},
+{
+"word": "denir.",
+"start": 6.665,
+"end": 6.927
+},
+{
+"word": "Ama",
+"start": 7.143,
+"end": 7.504
+},
+{
+"word": "1952'de",
+"start": 7.504,
+"end": 7.714
+},
+{
+"word": "bir",
+"start": 7.714,
+"end": 7.924
+},
+{
+"word": "araştırmacı",
+"start": 7.924,
+"end": 8.735
+},
+{
+"word": "tek",
+"start": 8.735,
+"end": 8.945
+},
+{
+"word": "yumurta",
+"start": 8.945,
+"end": 9.456
+},
+{
+"word": "ikizlerine",
+"start": 9.456,
+"end": 10.267
+},
+{
+"word": "baktı.",
+"start": 10.267,
+"end": 10.627
+},
+{
+"word": "Bu",
+"start": 10.844,
+"end": 10.996
+},
+{
+"word": "ikizlerin",
+"start": 10.996,
+"end": 11.477
+},
+{
+"word": "genleri",
+"start": 11.477,
+"end": 11.848
+},
+{
+"word": "birbirinin",
+"start": 11.848,
+"end": 12.328
+},
+{
+"word": "aynısıdır.",
+"start": 12.328,
+"end": 12.808
+},
+{
+"word": "Yine",
+"start": 13.025,
+"end": 13.291
+},
+{
+"word": "de",
+"start": 13.291,
+"end": 13.446
+},
+{
+"word": "33",
+"start": 13.446,
+"end": 13.602
+},
+{
+"word": "çiftin",
+"start": 13.602,
+"end": 13.868
+},
+{
+"word": "7'sinde",
+"start": 13.868,
+"end": 14.134
+},
+{
+"word": "biri",
+"start": 14.134,
+"end": 14.401
+},
+{
+"word": "yapabiliyor,",
+"start": 14.401,
+"end": 15.0
+},
+{
+"word": "öbürü",
+"start": 15.241,
+"end": 15.88
+},
+{
+"word": "yapamıyordu.",
+"start": 15.88,
+"end": 16.894
+},
+{
+"word": "Tek",
+"start": 17.111,
+"end": 17.289
+},
+{
+"word": "bir",
+"start": 17.289,
+"end": 17.467
+},
+{
+"word": "gen",
+"start": 17.467,
+"end": 17.646
+},
+{
+"word": "yönetseydi",
+"start": 17.646,
+"end": 18.207
+},
+{
+"word": "bu",
+"start": 18.207,
+"end": 18.385
+},
+{
+"word": "imkânsız",
+"start": 18.385,
+"end": 18.819
+},
+{
+"word": "olurdu.",
+"start": 18.819,
+"end": 19.252
+},
+{
+"word": "Yapamayan",
+"start": 19.469,
+"end": 19.906
+},
+{
+"word": "anne",
+"start": 19.906,
+"end": 20.145
+},
+{
+"word": "babaların",
+"start": 20.145,
+"end": 20.582
+},
+{
+"word": "yapabilen",
+"start": 20.582,
+"end": 21.02
+},
+{
+"word": "çocukları",
+"start": 21.02,
+"end": 21.457
+},
+{
+"word": "da",
+"start": 21.457,
+"end": 21.596
+},
+{
+"word": "bulundu.",
+"start": 21.596,
+"end": 21.934
+},
+{
+"word": "Bugün",
+"start": 22.151,
+"end": 22.427
+},
+{
+"word": "biyologlar",
+"start": 22.427,
+"end": 22.935
+},
+{
+"word": "bunun",
+"start": 22.935,
+"end": 23.212
+},
+{
+"word": "basit",
+"start": 23.212,
+"end": 23.488
+},
+{
+"word": "bir",
+"start": 23.488,
+"end": 23.65
+},
+{
+"word": "gen",
+"start": 23.65,
+"end": 23.811
+},
+{
+"word": "özelliği",
+"start": 23.811,
+"end": 24.319
+},
+{
+"word": "olmadığını",
+"start": 24.319,
+"end": 24.942
+},
+{
+"word": "söylüyor.",
+"start": 24.942,
+"end": 25.334
+},
+{
+"word": "Hatta",
+"start": 25.55,
+"end": 25.844
+},
+{
+"word": "bazı",
+"start": 25.844,
+"end": 26.137
+},
+{
+"word": "insanlar",
+"start": 26.137,
+"end": 26.553
+},
+{
+"word": "biraz",
+"start": 26.553,
+"end": 26.847
+},
+{
+"word": "alıştırmayla",
+"start": 26.847,
+"end": 27.507
+},
+{
+"word": "öğrenebiliyor.",
+"start": 27.507,
+"end": 28.29
+},
+{
+"word": "Yani",
+"start": 28.507,
+"end": 28.824
+},
+{
+"word": "dilin",
+"start": 28.824,
+"end": 29.141
+},
+{
+"word": "rulo",
+"start": 29.141,
+"end": 29.458
+},
+{
+"word": "olmuyorsa,",
+"start": 29.458,
+"end": 30.04
+},
+{
+"word": "suçu",
+"start": 30.29,
+"end": 30.52
+},
+{
+"word": "genlerine",
+"start": 30.52,
+"end": 30.942
+},
+{
+"word": "atma.",
+"start": 30.942,
+"end": 31.173
+}
+],
+"lines": [
+{
+"text": "Dilini rulo yapabiliyor musun? Şimdi dene.",
+"start": 0.042,
+"end": 1.62
+},
+{
+"text": "Okulda bunun tek bir genle geçtiği anlatılır.",
+"start": 1.836,
+"end": 4.015
+},
+{
+"text": "Annen ya da baban yapabiliyorsa sen de yaparsın, denir.",
+"start": 4.231,
+"end": 6.927
+},
+{
+"text": "Ama 1952'de bir araştırmacı tek yumurta ikizlerine baktı.",
+"start": 7.143,
+"end": 10.627
+},
+{
+"text": "Bu ikizlerin genleri birbirinin aynısıdır.",
+"start": 10.844,
+"end": 12.808
+},
+{
+"text": "Yine de 33 çiftin 7'sinde biri yapabiliyor, öbürü yapamıyordu.",
+"start": 13.025,
+"end": 16.894
+},
+{
+"text": "Tek bir gen yönetseydi bu imkânsız olurdu.",
+"start": 17.111,
+"end": 19.252
+},
+{
+"text": "Yapamayan anne babaların yapabilen çocukları da bulundu.",
+"start": 19.469,
+"end": 21.934
+},
+{
+"text": "Bugün biyologlar bunun basit bir gen özelliği olmadığını söylüyor.",
+"start": 22.151,
+"end": 25.334
+},
+{
+"text": "Hatta bazı insanlar biraz alıştırmayla öğrenebiliyor.",
+"start": 25.55,
+"end": 28.29
+},
+{
+"text": "Yani dilin rulo olmuyorsa, suçu genlerine atma.",
+"start": 28.507,
+"end": 31.173
+}
+],
+"duration": 31.389
+}
