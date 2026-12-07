@@ -56,6 +56,10 @@ node anatomi/skill/scripts/new-project.mjs /tmp/ic-<slug>      # şablonu kopyal
   günlük X görevi log.json'dan kendisi atar. Video bilgi için Cem'e gönderilir; beğenmezse Buffer'dan silebilir.
 - `anatomi/bekleyen.json`: yarım kalan (render ya da kota yüzünden bitmeyen) iş `{date, slug, durum, not}` olarak
   buraya yazılır; sonraki çalışma önce onu tamamlar.
+- HAFTADA BİR (Cem, 7 Aralık 2026: "haftalık plan erken bitebilir, yayınlar aksamasın"; İçi Nasıl? bazen haftanın
+  başında öne çekilip ileri tarihe planlanıyor): işe başlamadan log.json'da `"tur": "ic-nasil"` olan ve tarihi bu
+  haftaya (Pazartesi-Pazar, Europe/Istanbul) düşen bir kayıt varsa yeni video üretme, Buffer'a gönderi ekleme ve
+  mesaj gönderme; dur. Öne çekilen çalışmada kaydın `date` alanı videonun yayın günüdür (ör. Pazar).
 
 ## Öğrenilenler
 - Termos (2026-11-29): Buffer YouTube'a günde en fazla 2 gönderi kabul ediyor (`LimitReachedError`), günlük iki Short varken 16:00 Short'u YouTube'a gidemedi (TikTok ve Instagram gitti); içi boş silindir kabuk dışbükey çıtalarla kurulur (dışta yay, içte kiriş; `sector()` örneği hikâyenin `anatomi/geometry.mjs` dosyasında), patlatmada çıtalar yalnızca yatayda (z=0) kaymalı yoksa üstteki halkaya geçer; render iki işlemde (`--from/--to`, aynı `out/blur`) 32 sn film için 27 dk sürdü; `birlestir.py` altyazı bitişi 0,02 sn erken alındı (art arda iki kelime tek karede üst üste biniyordu).
