@@ -1,0 +1,522 @@
+{
+"words": [
+{
+"word": "Metro",
+"start": 0.038,
+"end": 0.214
+},
+{
+"word": "tünelini",
+"start": 0.214,
+"end": 0.537
+},
+{
+"word": "insanlar",
+"start": 0.537,
+"end": 0.786
+},
+{
+"word": "değil,",
+"start": 0.786,
+"end": 0.962
+},
+{
+"word": "dev",
+"start": 1.077,
+"end": 1.187
+},
+{
+"word": "bir",
+"start": 1.187,
+"end": 1.297
+},
+{
+"word": "makine",
+"start": 1.297,
+"end": 1.565
+},
+{
+"word": "kazar.",
+"start": 1.565,
+"end": 1.753
+},
+{
+"word": "Önden",
+"start": 1.953,
+"end": 2.219
+},
+{
+"word": "bakınca",
+"start": 2.219,
+"end": 2.595
+},
+{
+"word": "tünel",
+"start": 2.595,
+"end": 2.861
+},
+{
+"word": "genişliğinde",
+"start": 2.861,
+"end": 3.459
+},
+{
+"word": "dönen",
+"start": 3.459,
+"end": 3.725
+},
+{
+"word": "bir",
+"start": 3.725,
+"end": 3.88
+},
+{
+"word": "kesici",
+"start": 3.88,
+"end": 4.256
+},
+{
+"word": "kafa",
+"start": 4.256,
+"end": 4.522
+},
+{
+"word": "görürsün.",
+"start": 4.522,
+"end": 4.898
+},
+{
+"word": "Kafa",
+"start": 5.098,
+"end": 5.428
+},
+{
+"word": "döndükçe",
+"start": 5.428,
+"end": 5.895
+},
+{
+"word": "üstündeki",
+"start": 5.895,
+"end": 6.5
+},
+{
+"word": "dişler",
+"start": 6.5,
+"end": 6.83
+},
+{
+"word": "toprağı",
+"start": 6.83,
+"end": 7.297
+},
+{
+"word": "ve",
+"start": 7.297,
+"end": 7.49
+},
+{
+"word": "kayayı",
+"start": 7.49,
+"end": 7.957
+},
+{
+"word": "kazır.",
+"start": 7.957,
+"end": 8.287
+},
+{
+"word": "Ama",
+"start": 8.487,
+"end": 8.793
+},
+{
+"word": "yumuşak",
+"start": 8.793,
+"end": 9.227
+},
+{
+"word": "toprakta",
+"start": 9.227,
+"end": 9.661
+},
+{
+"word": "asıl",
+"start": 9.661,
+"end": 9.968
+},
+{
+"word": "sorun",
+"start": 9.968,
+"end": 10.274
+},
+{
+"word": "kazmak",
+"start": 10.274,
+"end": 10.581
+},
+{
+"word": "değil,",
+"start": 10.581,
+"end": 10.887
+},
+{
+"word": "tünelin",
+"start": 11.148,
+"end": 11.563
+},
+{
+"word": "çökmemesi.",
+"start": 11.563,
+"end": 12.099
+},
+{
+"word": "Makine",
+"start": 12.299,
+"end": 12.711
+},
+{
+"word": "kazdığı",
+"start": 12.711,
+"end": 13.122
+},
+{
+"word": "toprağı",
+"start": 13.122,
+"end": 13.533
+},
+{
+"word": "önünde",
+"start": 13.533,
+"end": 13.944
+},
+{
+"word": "basınçla",
+"start": 13.944,
+"end": 14.355
+},
+{
+"word": "tutar,",
+"start": 14.355,
+"end": 14.646
+},
+{
+"word": "böylece",
+"start": 14.861,
+"end": 15.305
+},
+{
+"word": "yer",
+"start": 15.305,
+"end": 15.488
+},
+{
+"word": "çökmez.",
+"start": 15.488,
+"end": 15.802
+},
+{
+"word": "Kazılan",
+"start": 16.002,
+"end": 16.428
+},
+{
+"word": "toprak",
+"start": 16.428,
+"end": 16.729
+},
+{
+"word": "arkaya",
+"start": 16.729,
+"end": 17.155
+},
+{
+"word": "bir",
+"start": 17.155,
+"end": 17.33
+},
+{
+"word": "helezonla",
+"start": 17.33,
+"end": 17.881
+},
+{
+"word": "ve",
+"start": 17.881,
+"end": 18.057
+},
+{
+"word": "bantla",
+"start": 18.057,
+"end": 18.357
+},
+{
+"word": "taşınır.",
+"start": 18.357,
+"end": 18.783
+},
+{
+"word": "Hemen",
+"start": 18.983,
+"end": 19.271
+},
+{
+"word": "arkada",
+"start": 19.271,
+"end": 19.678
+},
+{
+"word": "bir",
+"start": 19.678,
+"end": 19.845
+},
+{
+"word": "robot",
+"start": 19.845,
+"end": 20.133
+},
+{
+"word": "kol",
+"start": 20.133,
+"end": 20.3
+},
+{
+"word": "kavisli",
+"start": 20.3,
+"end": 20.707
+},
+{
+"word": "beton",
+"start": 20.707,
+"end": 20.995
+},
+{
+"word": "parçaları",
+"start": 20.995,
+"end": 21.521
+},
+{
+"word": "yerleştirir.",
+"start": 21.521,
+"end": 22.048
+},
+{
+"word": "Parçalar",
+"start": 22.248,
+"end": 22.72
+},
+{
+"word": "halka",
+"start": 22.72,
+"end": 23.053
+},
+{
+"word": "olur,",
+"start": 23.053,
+"end": 23.387
+},
+{
+"word": "halkalar",
+"start": 23.633,
+"end": 23.869
+},
+{
+"word": "arka",
+"start": 23.869,
+"end": 24.036
+},
+{
+"word": "arkaya",
+"start": 24.036,
+"end": 24.273
+},
+{
+"word": "dizilip",
+"start": 24.273,
+"end": 24.509
+},
+{
+"word": "tüneli",
+"start": 24.509,
+"end": 24.746
+},
+{
+"word": "örer.",
+"start": 24.746,
+"end": 24.913
+},
+{
+"word": "Makine",
+"start": 25.113,
+"end": 25.58
+},
+{
+"word": "de",
+"start": 25.58,
+"end": 25.773
+},
+{
+"word": "bu",
+"start": 25.773,
+"end": 25.965
+},
+{
+"word": "halkalara",
+"start": 25.965,
+"end": 26.57
+},
+{
+"word": "pistonlarla",
+"start": 26.57,
+"end": 27.175
+},
+{
+"word": "dayanıp",
+"start": 27.175,
+"end": 27.642
+},
+{
+"word": "kendini",
+"start": 27.642,
+"end": 28.11
+},
+{
+"word": "ileri",
+"start": 28.11,
+"end": 28.577
+},
+{
+"word": "iter.",
+"start": 28.577,
+"end": 28.907
+},
+{
+"word": "Kazar,",
+"start": 29.107,
+"end": 29.707
+},
+{
+"word": "örer,",
+"start": 29.946,
+"end": 30.253
+},
+{
+"word": "iter;",
+"start": 30.469,
+"end": 30.523
+},
+{
+"word": "sonra",
+"start": 30.569,
+"end": 30.663
+},
+{
+"word": "baştan.",
+"start": 30.663,
+"end": 30.757
+},
+{
+"word": "Yani",
+"start": 30.957,
+"end": 31.057
+},
+{
+"word": "tüneli",
+"start": 31.057,
+"end": 31.199
+},
+{
+"word": "kazan",
+"start": 31.199,
+"end": 31.3
+},
+{
+"word": "makine,",
+"start": 31.3,
+"end": 31.442
+},
+{
+"word": "arkasında",
+"start": 31.903,
+"end": 32.69
+},
+{
+"word": "tüneli",
+"start": 32.69,
+"end": 33.298
+},
+{
+"word": "de",
+"start": 33.298,
+"end": 33.549
+},
+{
+"word": "kendisi",
+"start": 33.549,
+"end": 34.157
+},
+{
+"word": "örüyor.",
+"start": 34.157,
+"end": 34.765
+}
+],
+"lines": [
+{
+"text": "Metro tünelini insanlar değil, dev bir makine kazar.",
+"start": 0.038,
+"end": 1.753
+},
+{
+"text": "Önden bakınca tünel genişliğinde dönen bir kesici kafa görürsün.",
+"start": 1.953,
+"end": 4.898
+},
+{
+"text": "Kafa döndükçe üstündeki dişler toprağı ve kayayı kazır.",
+"start": 5.098,
+"end": 8.287
+},
+{
+"text": "Ama yumuşak toprakta asıl sorun kazmak değil, tünelin çökmemesi.",
+"start": 8.487,
+"end": 12.099
+},
+{
+"text": "Makine kazdığı toprağı önünde basınçla tutar, böylece yer çökmez.",
+"start": 12.299,
+"end": 15.802
+},
+{
+"text": "Kazılan toprak arkaya bir helezonla ve bantla taşınır.",
+"start": 16.002,
+"end": 18.783
+},
+{
+"text": "Hemen arkada bir robot kol kavisli beton parçaları yerleştirir.",
+"start": 18.983,
+"end": 22.048
+},
+{
+"text": "Parçalar halka olur, halkalar arka arkaya dizilip tüneli örer.",
+"start": 22.248,
+"end": 24.913
+},
+{
+"text": "Makine de bu halkalara pistonlarla dayanıp kendini ileri iter.",
+"start": 25.113,
+"end": 28.907
+},
+{
+"text": "Kazar, örer, iter; sonra baştan.",
+"start": 29.107,
+"end": 30.757
+},
+{
+"text": "Yani tüneli kazan makine, arkasında tüneli de kendisi örüyor.",
+"start": 30.957,
+"end": 34.765
+}
+],
+"duration": 34.965
+}
