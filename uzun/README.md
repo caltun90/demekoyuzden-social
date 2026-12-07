@@ -91,3 +91,4 @@ gemini-3.1-flash-tts-preview günde 10 istek, ~11:00 İstanbul'da sıfırlanır.
 
 ## Öğrenilenler
 - 3 Aralık 2026: YT_REFRESH_TOKEN yalnızca yükleme kapsamında; videos.update (yapay zeka etiketi) 403 insufficientPermissions veriyor. İlk 403'te dur, kalan videoları deneme; etiket Studio'dan elle konur ya da anahtar "youtube" kapsamıyla yenilenir.
+- 7 Aralık 2026: dokum/hizalama/muzik dallarını `git ls-tree` + `git show` ile alırken komutu deponun KÖKÜNDEN çalıştır; alt klasörde ls-tree boş döner ve dosya inmiyor gibi görünür. 3.1 TTS iki blokta boş döndü (KeyError 'content'), o bloklar 3.8 ile üretilip `ses.py kes` ile sorunsuz kesildi.

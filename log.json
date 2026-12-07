@@ -1057,5 +1057,38 @@
       "instagram": "Buffer 2026-12-07 19:00 (isAiGenerated: true)"
     },
     "not": "Günlük görev üretti. 5 yeni görsel (el düz, el üç parmak kalkık, kesit, kesit kıvrık, koşucular); el görselleri indirildikten sonra 200 piksel yukarı kaydırıldı. Bağımsızlığı beyindeki kontrol de sınırlar; videoda yalnızca mekanik bağ anlatıldı, tek sebep denmedi. Ses tek istekte üretildi, iki satır sınırı elle düzeltildi. İlk müzik araması oda gürültüsü getirdi, ikinci aramayla değiştirildi. Kaynaklar arama özetlerinden doğrulandı. YouTube yapay zeka etiketi API ile eklenemiyor (403, yetki kapsamı yetersiz); Buffer gönderisinde isAiGenerated true verildi."
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "bedenin-bir-gunu",
+    "tur": "uzun",
+    "kaynak_tur": "derinlik",
+    "format": "bir günün hikâyesi",
+    "baslik": "Akşam Neden Sabahkinden Kısasın? Bedeninin Her Gün Yaptığı 6 Tuhaf Şey",
+    "yatay_youtube": "bvCs-dAOdec",
+    "sure_sn": 543.2,
+    "stil": "yumurta",
+    "muzik": "Chill Beat (Seth_Makes_Sounds, CC0)",
+    "kaynaklar": [
+      "Tyrrell, Reilly ve Troup 1985, Spine",
+      "Chang ve ark. 2016, Spine (NASA)",
+      "Monk ve ark. 1996; Monk 2005",
+      "Bazar, Yun ve Lee 2004, Medical Hypotheses",
+      "Murphy ve ark. 2016, eLife",
+      "Reyner ve ark. 2012, Physiology & Behavior",
+      "Nahm ve ark. 2013, Int J Trichology",
+      "Sun ve ark. 2023, Nature",
+      "Zhang ve ark. 2020, Nature",
+      "Rosenberg ve ark. 2021, eLife",
+      "Hamilton 1942, Am J Anat; StatPearls",
+      "Orentreich 1959, Ann N Y Acad Sci",
+      "Nyholt ve ark. 2003, J Invest Dermatol",
+      "Cleveland Clinic; AAO",
+      "Vingerhoets ve Bylsma 2016, Emotion Review",
+      "CDC; van Breugel ve ark. 2015",
+      "De Obaldia ve ark. 2022, Cell",
+      "Fernández-Grandon ve ark. 2015, PLOS ONE"
+    ],
+    "not": "Derinlik: son uzun videodan beri yalnızca 3 Short olduğu için son derinlik videosundan (28 Kasım) beri yayınlanan 6 beden Short'u alındı. Yapay zeka etiketi API ile eklenemedi (403); Studio'dan elle işaretlenmeli. claude/uzun-log.json bu oturumdan erişilemedi."
   }
 ]
