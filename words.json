@@ -1,0 +1,563 @@
+{
+"words": [
+{
+"word": "Uçak",
+"start": 0.04,
+"end": 0.181
+},
+{
+"word": "inerken",
+"start": 0.201,
+"end": 0.482
+},
+{
+"word": "kulağın",
+"start": 0.542,
+"end": 0.763
+},
+{
+"word": "tıkanmıyor,",
+"start": 0.783,
+"end": 1.165
+},
+{
+"word": "zarın",
+"start": 1.245,
+"end": 1.426
+},
+{
+"word": "itiliyor.",
+"start": 1.466,
+"end": 1.748
+},
+{
+"word": "Kulak",
+"start": 2.209,
+"end": 2.41
+},
+{
+"word": "zarının",
+"start": 2.45,
+"end": 2.691
+},
+{
+"word": "arkasında",
+"start": 2.731,
+"end": 3.113
+},
+{
+"word": "hava",
+"start": 3.173,
+"end": 3.374
+},
+{
+"word": "dolu",
+"start": 3.394,
+"end": 3.555
+},
+{
+"word": "küçük",
+"start": 3.575,
+"end": 3.816
+},
+{
+"word": "bir",
+"start": 3.856,
+"end": 3.936
+},
+{
+"word": "oda",
+"start": 3.976,
+"end": 4.117
+},
+{
+"word": "var:",
+"start": 4.137,
+"end": 4.298
+},
+{
+"word": "orta",
+"start": 4.559,
+"end": 4.759
+},
+{
+"word": "kulak.",
+"start": 4.8,
+"end": 5.0
+},
+{
+"word": "Normalde",
+"start": 5.502,
+"end": 5.864
+},
+{
+"word": "içerideki",
+"start": 5.904,
+"end": 6.306
+},
+{
+"word": "hava",
+"start": 6.346,
+"end": 6.507
+},
+{
+"word": "basıncı",
+"start": 6.527,
+"end": 6.908
+},
+{
+"word": "dışarıdakiyle",
+"start": 7.009,
+"end": 7.551
+},
+{
+"word": "eşittir.",
+"start": 7.591,
+"end": 7.892
+},
+{
+"word": "Uçak",
+"start": 8.636,
+"end": 8.858
+},
+{
+"word": "alçaldıkça",
+"start": 8.938,
+"end": 9.563
+},
+{
+"word": "kabindeki",
+"start": 9.683,
+"end": 10.086
+},
+{
+"word": "havanın",
+"start": 10.126,
+"end": 10.408
+},
+{
+"word": "basıncı",
+"start": 10.449,
+"end": 10.751
+},
+{
+"word": "artar.",
+"start": 10.831,
+"end": 11.073
+},
+{
+"word": "Dıştaki",
+"start": 11.656,
+"end": 11.997
+},
+{
+"word": "hava",
+"start": 12.037,
+"end": 12.298
+},
+{
+"word": "zarı",
+"start": 12.439,
+"end": 12.64
+},
+{
+"word": "içeri",
+"start": 12.72,
+"end": 12.961
+},
+{
+"word": "bastırır,",
+"start": 12.981,
+"end": 13.443
+},
+{
+"word": "içerideki",
+"start": 13.644,
+"end": 14.046
+},
+{
+"word": "hava",
+"start": 14.066,
+"end": 14.247
+},
+{
+"word": "ise",
+"start": 14.267,
+"end": 14.407
+},
+{
+"word": "aynı",
+"start": 14.488,
+"end": 14.668
+},
+{
+"word": "kalır.",
+"start": 14.689,
+"end": 14.869
+},
+{
+"word": "Zar",
+"start": 15.19,
+"end": 15.371
+},
+{
+"word": "gerilir:",
+"start": 15.431,
+"end": 15.853
+},
+{
+"word": "o",
+"start": 16.153,
+"end": 16.214
+},
+{
+"word": "dolgunluk",
+"start": 16.354,
+"end": 16.856
+},
+{
+"word": "ve",
+"start": 16.896,
+"end": 16.976
+},
+{
+"word": "boğuk",
+"start": 17.056,
+"end": 17.317
+},
+{
+"word": "ses",
+"start": 17.337,
+"end": 17.518
+},
+{
+"word": "bundan.",
+"start": 17.558,
+"end": 17.839
+},
+{
+"word": "Orta",
+"start": 18.643,
+"end": 18.824
+},
+{
+"word": "kulağı",
+"start": 18.844,
+"end": 19.106
+},
+{
+"word": "boğaza",
+"start": 19.166,
+"end": 19.468
+},
+{
+"word": "bağlayan",
+"start": 19.488,
+"end": 19.851
+},
+{
+"word": "ince",
+"start": 19.952,
+"end": 20.173
+},
+{
+"word": "bir",
+"start": 20.193,
+"end": 20.274
+},
+{
+"word": "boru",
+"start": 20.314,
+"end": 20.495
+},
+{
+"word": "var:",
+"start": 20.515,
+"end": 20.676
+},
+{
+"word": "östaki",
+"start": 20.837,
+"end": 21.139
+},
+{
+"word": "borusu.",
+"start": 21.16,
+"end": 21.462
+},
+{
+"word": "Çoğu",
+"start": 21.903,
+"end": 22.064
+},
+{
+"word": "zaman",
+"start": 22.084,
+"end": 22.284
+},
+{
+"word": "kapalı",
+"start": 22.304,
+"end": 22.545
+},
+{
+"word": "durur,",
+"start": 22.585,
+"end": 22.806
+},
+{
+"word": "yutkununca",
+"start": 23.047,
+"end": 23.589
+},
+{
+"word": "bir",
+"start": 23.649,
+"end": 23.729
+},
+{
+"word": "anlığına",
+"start": 23.789,
+"end": 24.11
+},
+{
+"word": "açılır.",
+"start": 24.151,
+"end": 24.411
+},
+{
+"word": "Şimdi",
+"start": 24.713,
+"end": 24.894
+},
+{
+"word": "yutkun:",
+"start": 24.935,
+"end": 25.237
+},
+{
+"word": "bazıları",
+"start": 25.56,
+"end": 25.922
+},
+{
+"word": "kulağında",
+"start": 25.963,
+"end": 26.285
+},
+{
+"word": "hafif",
+"start": 26.326,
+"end": 26.568
+},
+{
+"word": "bir",
+"start": 26.588,
+"end": 26.689
+},
+{
+"word": "tık",
+"start": 26.729,
+"end": 26.89
+},
+{
+"word": "duyar.",
+"start": 26.931,
+"end": 27.172
+},
+{
+"word": "Uçakta",
+"start": 27.756,
+"end": 28.097
+},
+{
+"word": "da",
+"start": 28.137,
+"end": 28.237
+},
+{
+"word": "bu",
+"start": 28.317,
+"end": 28.397
+},
+{
+"word": "açılışla",
+"start": 28.458,
+"end": 28.938
+},
+{
+"word": "hava",
+"start": 29.019,
+"end": 29.219
+},
+{
+"word": "içeri",
+"start": 29.259,
+"end": 29.519
+},
+{
+"word": "dolar,",
+"start": 29.54,
+"end": 29.82
+},
+{
+"word": "basınç",
+"start": 30.0,
+"end": 30.261
+},
+{
+"word": "eşitlenir.",
+"start": 30.321,
+"end": 30.702
+},
+{
+"word": "O",
+"start": 31.244,
+"end": 31.304
+},
+{
+"word": "pıt",
+"start": 31.425,
+"end": 31.566
+},
+{
+"word": "sesi,",
+"start": 31.606,
+"end": 31.908
+},
+{
+"word": "zarın",
+"start": 32.069,
+"end": 32.331
+},
+{
+"word": "yerine",
+"start": 32.371,
+"end": 32.632
+},
+{
+"word": "dönmesidir.",
+"start": 32.652,
+"end": 33.095
+},
+{
+"word": "Yani",
+"start": 33.597,
+"end": 33.818
+},
+{
+"word": "kulağını",
+"start": 33.878,
+"end": 34.239
+},
+{
+"word": "açan",
+"start": 34.28,
+"end": 34.5
+},
+{
+"word": "şey,",
+"start": 34.541,
+"end": 34.721
+},
+{
+"word": "her",
+"start": 34.962,
+"end": 35.123
+},
+{
+"word": "gün",
+"start": 35.163,
+"end": 35.283
+},
+{
+"word": "farkında",
+"start": 35.343,
+"end": 35.745
+},
+{
+"word": "olmadan",
+"start": 35.825,
+"end": 36.146
+},
+{
+"word": "yaptığın",
+"start": 36.186,
+"end": 36.548
+},
+{
+"word": "bir",
+"start": 36.568,
+"end": 36.668
+},
+{
+"word": "yutkunma.",
+"start": 36.708,
+"end": 37.13
+}
+],
+"lines": [
+{
+"text": "Uçak inerken kulağın tıkanmıyor, zarın itiliyor.",
+"start": 0.038,
+"end": 1.748
+},
+{
+"text": "Kulak zarının arkasında hava dolu küçük bir oda var: orta kulak.",
+"start": 1.948,
+"end": 5.061
+},
+{
+"text": "Normalde içerideki hava basıncı dışarıdakiyle eşittir.",
+"start": 5.261,
+"end": 8.194
+},
+{
+"text": "Uçak alçaldıkça kabindeki havanın basıncı artar.",
+"start": 8.394,
+"end": 11.154
+},
+{
+"text": "Dıştaki hava zarı içeri bastırır, içerideki hava ise aynı kalır.",
+"start": 11.354,
+"end": 14.95
+},
+{
+"text": "Zar gerilir: o dolgunluk ve boğuk ses bundan.",
+"start": 15.15,
+"end": 18.1
+},
+{
+"text": "Orta kulağı boğaza bağlayan ince bir boru var: östaki borusu.",
+"start": 18.3,
+"end": 21.442
+},
+{
+"text": "Çoğu zaman kapalı durur, yutkununca bir anlığına açılır.",
+"start": 21.642,
+"end": 24.492
+},
+{
+"text": "Şimdi yutkun: bazıları kulağında hafif bir tık duyar.",
+"start": 24.692,
+"end": 27.536
+},
+{
+"text": "Uçakta da bu açılışla hava içeri dolar, basınç eşitlenir.",
+"start": 27.736,
+"end": 30.782
+},
+{
+"text": "O pıt sesi, zarın yerine dönmesidir.",
+"start": 30.982,
+"end": 33.156
+},
+{
+"text": "Yani kulağını açan şey, her gün farkında olmadan yaptığın bir yutkunma.",
+"start": 33.356,
+"end": 37.11
+}
+],
+"duration": 37.31,
+"hizalama": "whisperx-tr"
+}

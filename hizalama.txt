@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 99 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.84 sn
+00 tamam  skor 0.77  ort. fark 0.03 sn  en büyük 0.07 sn | Uçak inerken kulağın tıkanmıyor, zarın itiliyor.
+01 tamam  skor 0.93  ort. fark 0.12 sn  en büyük 0.26 sn | Kulak zarının arkasında hava dolu küçük bir oda var: orta kulak.
+02 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.24 sn | Normalde içerideki hava basıncı dışarıdakiyle eşittir.
+03 tamam  skor 0.93  ort. fark 0.19 sn  en büyük 0.37 sn | Uçak alçaldıkça kabindeki havanın basıncı artar.
+04 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.30 sn | Dıştaki hava zarı içeri bastırır, içerideki hava ise aynı kalır.
+05 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.16 sn | Zar gerilir: o dolgunluk ve boğuk ses bundan.
+06 tamam  skor 0.85  ort. fark 0.14 sn  en büyük 0.34 sn | Orta kulağı boğaza bağlayan ince bir boru var: östaki borusu.
+07 tamam  skor 0.79  ort. fark 0.13 sn  en büyük 0.26 sn | Çoğu zaman kapalı durur, yutkununca bir anlığına açılır.
+08 tamam  skor 0.88  ort. fark 0.18 sn  en büyük 0.35 sn | Şimdi yutkun: bazıları kulağında hafif bir tık duyar.
+09 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.11 sn | Uçakta da bu açılışla hava içeri dolar, basınç eşitlenir.
+10 tamam  skor 0.90  ort. fark 0.52 sn  en büyük 0.84 sn | O pıt sesi, zarın yerine dönmesidir.
+11 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.24 sn | Yani kulağını açan şey, her gün farkında olmadan yaptığın bir yutkunma.
