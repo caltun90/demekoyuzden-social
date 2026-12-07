@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 98 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.37 sn
+00 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.17 sn | Bir kova su tuvaleti kendi kendine çeker.
+01 tamam  skor 0.85  ort. fark 0.02 sn  en büyük 0.08 sn | Ama bardak bardak dökersen hiçbir şey olmaz.
+02 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.18 sn | Çünkü fazlası, porselenin içindeki kıvrık borunun üstünden taşıp gider.
+03 tamam  skor 0.83  ort. fark 0.15 sn  en büyük 0.31 sn | Bu boru ters bir U gibi: önce yukarı çıkar, sonra aşağı iner.
+04 tamam  skor 0.92  ort. fark 0.26 sn  en büyük 0.37 sn | Su yavaş gelirse kıvrımdan azar azar taşar.
+05 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.20 sn | Hızlı gelirse boruyu ağzına kadar doldurur.
+06 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.28 sn | Aşağı inen su, arkasındaki her şeyi peşinden çeker: işte sifon budur.
+07 tamam  skor 0.88  ort. fark 0.21 sn  en büyük 0.32 sn | Rezervuarın tek işi de bu kovayı yaklaşık üç saniyede boşaltmak.
+08 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.34 sn | Klozet boşalınca boruya hava girer, çekiş kopar: o son gurultu bu.
+09 tamam  skor 0.90  ort. fark 0.23 sn  en büyük 0.34 sn | Kıvrımda kalan su ise kanalizasyon kokusunu içeri sokmaz.
+10 tamam  skor 0.86  ort. fark 0.17 sn  en büyük 0.35 sn | Yani asıl sifon düğme değil, porselenin içindeki o kıvrık boru.
