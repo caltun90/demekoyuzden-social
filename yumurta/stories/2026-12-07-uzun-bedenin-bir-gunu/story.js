@@ -288,7 +288,7 @@ function drawViz(c, w, h, mode, k = 1, ph = 0) {
   else if (M === 13) { [0, .5, 1].forEach((q, i) => follicleAt(c, w * (.2 + i * .3), cy + h * .05, u * .55, 0, '#3a2a24', null, q * k)); arrow(c, w * .1, h * .9, w * .9, h * .9, RED, u * .012); inkText(c, 'HER DÖNGÜDE', cx, h * .1, u * .06, '#5a5070', { stroke: null }); }
   else if (M === 14) { headTop(c, cx, cy + h * .04, u * .38, 1, k); }
   else if (M === 15) { barsAt(c, w * .15, h * .05, w * .7, h * .9, [['GENLER', 81, BLUE], ['DİĞER', 19, GRAY]], k, '%'); }
-  else if (M === 16) { eyeNose(c, cx, cy, u * .3, k, ph > 0 ? clamp01(k * 2 - 1) : 0, Math.abs(ph)); }
+  else if (M === 16) { eyeNose(c, cx, cy - h * .04, u * .38, k, ph > 0 ? clamp01(k * 2 - 1) : 0, Math.abs(ph)); }
   else if (M === 17) { mosqAt(c, w * .14, cy, u * .08, ph);
     [['NEFES', '10 m+', .38, BLUE], ['ISI', 'cm', .62, ORANGE], ['TEN KOKUSU', 'yakın', .86, GREEN]].forEach(([a, b, q, col], i) => { if (k < i * .33) return; c.fillStyle = col; c.globalAlpha = .25; c.beginPath(); c.arc(w * q, cy, u * .14, 0, 6.29); c.fill(); c.globalAlpha = 1;
       inkText(c, a, w * q, cy - u * .03, u * .06, PLUM, { stroke: null, maxW: w * .22 }); inkText(c, b, w * q, cy + u * .06, u * .055, col, { stroke: null }); }); }
@@ -303,10 +303,10 @@ function drawMarks(c, w, h, mode, k) {
   for (let y = 20; y < h; y += h / 40) { const big = Math.round(y / (h / 40)) % 5 === 0; c.strokeStyle = '#8a7a6a'; c.lineWidth = big ? 5 : 2; c.beginPath(); c.moveTo(0, y); c.lineTo(big ? w * .3 : w * .16, y); c.stroke(); }
   const M = Math.round(mode);
   const mark = (y, col, lab, a = 1) => { c.globalAlpha = a; c.strokeStyle = col; c.lineWidth = 12; c.beginPath(); c.moveTo(w * .05, y); c.lineTo(w * .95, y); c.stroke(); inkText(c, lab, w * .6, y - h * .035, w * .17, col, { stroke: '#ffffff', lw: .25 }); c.globalAlpha = 1; };
-  for (const [y, lab] of [[.72, '8 YAŞ'], [.55, '12 YAŞ']]) mark(h * y, '#a08a7a', lab, .8);
-  mark(h * .36, M === 1 ? RED : '#6a5a7a', 'AKŞAM');
-  if (M >= 2) mark(h * .3, GREEN, 'SABAH');
-  if (M === 3) { arrow(c, w * .78, h * .3, w * .78, h * (.3 + .07 * k), RED, w * .05); }
+  for (const [y, lab] of [[.84, '8 YAŞ'], [.66, '12 YAŞ']]) mark(h * y, '#a08a7a', lab, .8);
+  mark(h * .46, M === 1 ? RED : '#6a5a7a', 'AKŞAM');
+  if (M >= 2) mark(h * .2, GREEN, 'SABAH');
+  if (M === 3) { arrow(c, w * .25, h * .22, w * .25, h * (.22 + .2 * k), RED, w * .06); }
 }
 function drawClock(c, w, h, hh, mm) {
   c.fillStyle = '#ffffff'; c.strokeStyle = PLUM; c.lineWidth = w * .05; c.beginPath(); c.arc(w / 2, h / 2, w * .44, 0, 6.29); c.fill(); c.stroke();
@@ -326,7 +326,7 @@ function drawFilm(c, w, h, close, ph, night) {
 }
 // the barber mirror: your reflection (egg face), a white strand ring in S3
 function drawMirror(c, w, h, mode, ph) {
-  const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#d8eef8'); g.addColorStop(1, '#a8cce0'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+  const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#a8c8dc'); g.addColorStop(1, '#6e98b4'); c.fillStyle = g; c.fillRect(0, 0, w, h);
   c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 14; c.beginPath(); c.moveTo(w * .08, h * .3); c.lineTo(w * .2, h * .1); c.moveTo(w * .85, h * .9); c.lineTo(w * .95, h * .75); c.stroke();
   const cx = w * .5, cy = h * .55, r = h * .3;
   c.fillStyle = '#f6f2ea'; c.strokeStyle = PLUM; c.lineWidth = 8; c.beginPath(); c.roundRect(cx - r * 1.1, cy + r * .7, r * 2.2, r * 1.2, r * .5); c.fill(); c.stroke();
@@ -341,7 +341,7 @@ function drawMirror(c, w, h, mode, ph) {
 function mosqCard(c, w, h, ph) { mosqAt(c, w / 2, h / 2, h * .32, ph); }
 
 // ---------------------------------------------------------------- EV (x = 0): bedroom + living room
-const EV = { door: { x: 1.4, z: -2.75 }, me: { x: 1.4, z: -2.35 }, bed: { x: -2.7, z: -1.9 }, sofa: { x: 4.6, z: -.45 }, tv: { x: 4.6, z: -3.1 } };
+const EV = { door: { x: 1.4, z: -2.75 }, me: { x: 1.35, z: -2.35 }, bed: { x: -2.7, z: -1.9 }, sofa: { x: 4.6, z: -.45 }, tv: { x: 4.6, z: -3.1 } };
 function buildEv(scene) {
   const g = new THREE.Group(); g.position.x = OX.ev; scene.add(g);
   const fl = new THREE.Mesh(new THREE.PlaneGeometry(16, 10), painted(woodTex({ base: '#c49a6c', rep: [8, 5] }))); fl.rotation.x = -Math.PI / 2; g.add(fl);
@@ -364,7 +364,7 @@ function buildEv(scene) {
   const D = EV.door, fr = flat('#f6f2ea');
   box(g, 1.3, 2.25, .05, flat('#3a3050'), D.x, 1.125, -3.17);
   for (const s of [-1, 1]) box(g, .14, 2.3, .16, fr, D.x + s * .72, 1.15, -3.1); box(g, 1.58, .14, .16, fr, D.x, 2.32, -3.1);
-  dyn.marks = dynSign(g, .3, 1.05, drawMarks, [D.x - .72, 1.55, -3.01], { pw: 300, steps: 20, glowK: .15 });
+  dyn.marks = dynSign(g, .42, 1.25, drawMarks, [D.x + .72, 1.5, -3.0], { pw: 360, steps: 20, glowK: .15 });
   // living room: TV, sofa, coffee table, floor lamp
   const T = EV.tv; box(g, 1.9, 1.15, .08, flat('#1a1a24'), T.x, 1.65, T.z); box(g, 1.6, .45, .45, wood, T.x, .225, T.z + .25);
   dyn.tv = dynSign(g, 1.8, 1.05, drawFilm, [T.x, 1.65, T.z + .05], { pw: 640, steps: 10, glowK: .9 });
@@ -429,7 +429,7 @@ function buildBerber(scene) {
   const front = new THREE.Mesh(new THREE.PlaneGeometry(12, 3.4), painted(stoneTex({ base: '#a8dcd0', seam: '#94ccc0', bw: 64, bh: 64, rep: [9, 2.6] }))); front.position.set(0, 1.7, 2.6); front.rotation.y = Math.PI; g.add(front);
   for (const s of [-1, 1]) { const sw = new THREE.Mesh(new THREE.PlaneGeometry(6, 3.4), flat('#98ccc0')); sw.position.set(s * 4.5, 1.7, -.3); sw.rotation.y = -s * Math.PI / 2; g.add(sw); }
   // mirror + counter (back wall)
-  box(g, 2.6, 1.5, .06, flat('#c8a050'), 0, 1.8, -3.16); dyn.mirror = dynSign(g, 2.45, 1.35, drawMirror, [0, 1.8, -3.12], { pw: 800, steps: 10, glowK: .35 });
+  box(g, 2.6, 1.5, .06, flat('#c8a050'), 0, 1.8, -3.16); dyn.mirror = dynSign(g, 2.45, 1.35, drawMirror, [0, 1.8, -3.12], { pw: 800, steps: 10, glowK: .05 });
   box(g, 3.2, .85, .5, painted(woodTex({ base: '#8a5a3a' })), 0, .425, -2.95); box(g, 3.3, .05, .55, flat('#f6f2ea'), 0, .87, -2.95);
   for (const [x, col] of [[-1.2, BLUE], [-1.05, GREEN], [-.9, RED], [1.0, YEL], [1.15, TEAL]]) { cyl(g, .045, .05, .2, flat(col), x, .99, -2.9, 12); cyl(g, .015, .015, .05, flat('#3a3a4a'), x, 1.11, -2.9, 6); }
   // front wall (seen behind the hero): shop window + barber pole + door
@@ -454,7 +454,7 @@ function buildBerber(scene) {
   key.castShadow = true; key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -6, right: 6, top: 5, bottom: -4, near: .5, far: 20 }); key.shadow.bias = -.0008; key.shadow.normalBias = .03; key.shadow.radius = 3;
   L.add(key); L.add(key.target);
   const warm = new THREE.PointLight('#ffb070', 4, 7, 1.4); warm.position.set(0, 2.4, 1.8); L.add(warm);
-  const mir = new THREE.PointLight('#d0f0ff', 3, 5, 1.5); mir.position.set(0, 1.8, -2.5); L.add(mir);
+  const mir = new THREE.PointLight('#d0f0ff', 1.2, 5, 1.5); mir.position.set(0, 1.8, -2.5); L.add(mir);
   L.position.x = OX.berber; scene.add(L); sets.berber = { g, L }; dyn.brKey = V(OX.berber - 2, 5, -4);
   shadows(g);
 }
@@ -467,7 +467,7 @@ function buildLab(scene) {
   const wall = new THREE.Mesh(new THREE.PlaneGeometry(12, 3.6), painted(stoneTex({ base: '#b4dcd8', seam: '#9ccac6', bw: 64, bh: 64, rep: [9, 2.7] }))); wall.position.set(0, 1.8, -3.2); g.add(wall);
   const band = new THREE.Mesh(new THREE.BoxGeometry(12, .26, .04), painted(tileTex({ a: '#3f86d6', b: '#f2ead8', rep: [36, 1] }))); band.position.set(0, .95, -3.16); g.add(band);
   box(g, 2.75, 1.65, .1, flat('#2a2a3a'), 0, 2.15, -3.12);
-  dyn.monitor = dynSign(g, 2.6, 1.5, (c, w, h, ...a) => { c.fillStyle = '#f6f2ea'; c.fillRect(0, 0, w, h); drawViz(c, w, h, ...a); c.strokeStyle = TEAL; c.lineWidth = 10; c.strokeRect(5, 5, w - 10, h - 10); }, [0, 2.15, -3.06], { pw: 900, steps: 20, glowK: .6 });
+  dyn.monitor = dynSign(g, 2.6, 1.5, (c, w, h, ...a) => { c.fillStyle = '#f6f2ea'; c.fillRect(0, 0, w, h); drawViz(c, w, h, ...a); c.strokeStyle = TEAL; c.lineWidth = 10; c.strokeRect(5, 5, w - 10, h - 10); }, [0, 2.15, -3.06], { pw: 900, steps: 20, glowK: .12 });
   const wood = painted(woodTex({ base: '#b88a5a' })), T = LB.table;
   box(g, 1.9, .06, .9, wood, T.x, .8, T.z); for (const [x, z] of [[-.88, -.38], [.88, -.38], [-.88, .38], [.88, .38]]) box(g, .05, .8, .05, wood, T.x + x, .4, T.z + z);
   // spine model (5 vertebrae + 4 discs that squeeze)
@@ -548,13 +548,13 @@ export const LOOK = {
 // ---------------------------------------------------------------- CAMERA
 const SHOTS = {
   ev: {
-    hook: { pos: [1.95, 1.62, -.95], look: [1.25, 1.58, -2.75], fov: 46 },
+    hook: { pos: [1.5, 1.66, -.55], look: [1.66, 1.68, -2.75], fov: 42 },
     door: { pos: [.85, 1.55, .9], look: [1.35, 1.3, -2.6], fov: 42 },
-    marks: { pos: [1.05, 1.72, -1.35], look: [1.05, 1.62, -2.9], fov: 38 },
+    marks: { pos: [2.0, 1.62, -1.75], look: [2.08, 1.55, -2.95], fov: 40 },
     wide: { pos: [-.2, 2.2, 4.6], look: [-.2, 1.2, -2.0], fov: 52 },
     bed: { pos: [-1.6, 1.55, 1.0], look: [-2.3, 1.0, -1.9], fov: 46 },
     sofa: { pos: [4.6, 1.32, -2.35], look: [4.6, 1.05, -.4], fov: 46 },
-    close: { pos: [4.45, 1.38, -1.55], look: [4.55, 1.3, -.4], fov: 36 },
+    close: { pos: [4.4, 1.36, -2.05], look: [4.6, 1.22, -.4], fov: 38 },
     tv: { pos: [4.0, 1.55, 1.3], look: [4.6, 1.5, -3.0], fov: 44 },
   },
   ofis: {
@@ -580,11 +580,11 @@ const SHOTS = {
     box: { pos: [2.55, 1.4, .3], look: [2.9, 1.1, -1.7], fov: 38 },
   },
   balkon: {
-    wide: { pos: [0, 1.9, -3.4], look: [0, 1.25, .6], fov: 54 },
-    two: { pos: [0, 1.5, -2.4], look: [0, 1.3, .2], fov: 46 },
-    hero: { pos: [-.35, 1.42, -1.55], look: [-.65, 1.35, .2], fov: 40 },
-    komsu: { pos: [.4, 1.45, -1.55], look: [.7, 1.38, .2], fov: 40 },
-    mosq: { pos: [-.5, 1.55, -.95], look: [-.65, 1.5, .2], fov: 36 },
+    wide: { pos: [0, 1.75, -3.4], look: [0, 1.05, .6], fov: 54 },
+    two: { pos: [0, 1.35, -2.5], look: [0, 1.05, .2], fov: 46 },
+    hero: { pos: [-.4, 1.25, -1.6], look: [-.65, 1.1, .2], fov: 40 },
+    komsu: { pos: [.45, 1.25, -1.6], look: [.7, 1.1, .2], fov: 40 },
+    mosq: { pos: [-.5, 1.22, -1.05], look: [-.65, 1.15, .2], fov: 38 },
   },
 };
 const PLAN = [
@@ -680,7 +680,7 @@ export async function setup(ctx) {
   scene.background = new THREE.Color('#1e2456');
   buildEv(scene); buildOfis(scene); buildBerber(scene); buildLab(scene); buildBalkon(scene);
   for (const [n, l] of Object.entries(LOOK)) cast[n] = new Toon(l, scene);
-  dyn.mosq = []; for (let i = 0; i < 6; i++) dyn.mosq.push(dynCard(scene, .14, .11, mosqCard, { pw: 160, steps: 6 }));
+  dyn.mosq = []; for (let i = 0; i < 6; i++) dyn.mosq.push(dynCard(scene, .22, .17, mosqCard, { pw: 200, steps: 6 }));
   PF = new Parcaciklar(scene);
   PF.ekle('parilti', { t: WF(56, 'beyaz') + .05, pos: [OX.berber + BR.chair.x + .12, 1.62, BR.chair.z - .2], olcek: .6, sure: 1.4 });
   PF.ekle('kivilcim', { t: WF(125, 'seçtiriyor') + .05, pos: [OX.balkon + BK.me.x, 1.95, BK.me.z - .1], olcek: .7 });
@@ -713,7 +713,7 @@ export function frame(t, ctx) {
   if (set === 'ev') {
     const night = s === 5 || inL(t, 7) || inL(t, 92);
     dyn.evPane.material.color.copy(night ? HDR(.12, .16, .4) : HDR(1.7, 1.5, 1.1));
-    dyn.evSun.intensity = night ? .25 : 2.6; dyn.evHemi.intensity = night ? 1.1 : 2.2; dyn.evLamp.intensity = night ? 6 : 0; dyn.evTvL.intensity = night ? 5 : 1.5;
+    dyn.evSun.intensity = night ? .4 : 2.6; dyn.evHemi.intensity = night ? 1.6 : 2.2; dyn.evLamp.intensity = night ? 6 : 0; dyn.evTvL.intensity = night ? 5 : 1.5;
     dyn.evLampBulb.material.color.copy(night ? HDR(2.2, 1.7, 1) : HDR(.8, .7, .6));
     // alarm shakes on line 11
     const ring = inL(t, 11) && t < LE(11) + .3; dyn.alarm.rotation.z = ring ? Math.sin(t * 60) * .12 : 0;
@@ -900,9 +900,9 @@ export function overlay(g, t, ctx) {
   g.save(); g.scale(s, s);
   const W2 = Wd / s;
   // title after the intro
-  { const a = appear(t, LE(10) + .1, LS(11) - .2, .25, .3); if (a > 0) {
-    g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(30,24,60,.55)'; g.fillRect(0, 0, W2, 1080);
-    const k = backOut(clamp01((t - LE(10) - .1) / .4)); g.translate(W2 / 2, 440); g.scale(k, k);
+  { const a = appear(t, LE(10) - .3, LS(11) + 1.6, .25, .3); if (a > 0) {
+    g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(30,24,60,.45)'; g.fillRect(0, 0, W2, 1080);
+    const k = backOut(clamp01((t - LE(10) + .3) / .4)); g.translate(W2 / 2, 440); g.scale(k, k);
     inkText(g, 'BEDENİNİN BİR GÜNÜ', 0, -60, 120, YEL, { maxW: 1600 }); inkText(g, 'SABAHTAN GECEYE 6 TUHAF ŞEY', 0, 70, 70, '#ffffff', { maxW: 1500 });
     g.restore(); } }
   // clock cards (top left) at each section
