@@ -1295,5 +1295,27 @@
    "instagram": "6b16d866b0836c702cfdc9b1"
   },
   "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "ic-duduklu",
+  "dilim": "16:00",
+  "konu": "İçi Nasıl? Düdüklü tencere neden daha hızlı pişirir? (açık tencerede su 100 °C'de kaynar ve daha fazla ısınmaz; kapak çevrilip kilitlenir, lastik conta buharı hapseder, basınç yaklaşık iki katına çıkar, ağırlıklı valf fazlasını ıslıkla salar; bu basınçta su yaklaşık 120 °C'de kaynar ve pişme süresi yarıya, hatta dörtte bire iner). Anatomy-reveal filmi, 67 parça.",
+  "baslik": "Düdüklü tencere neden bu kadar hızlı pişirir? Su 100 derecede kaynamıyor",
+  "sure_sn": 31.2,
+  "muzik": "sweet music box loop.wav (ZHRØ, CC0)",
+  "kaynaklar": [
+   "Wikipedia, Pressure cooker (açık kapta 100 °C sınırı; conta gaz geçirmez; 1 bar/15 psi fazla basınçta yaklaşık 120-121 °C; ağırlık buharla kalkıp fazlasını salar; çevirerek kilitlenen kapak; süre yarı ile dörtte bir arası; emniyet valfi): https://en.wikipedia.org/wiki/Pressure_cooker",
+   "HyperPhysics, Pressure Cooker (yaklaşık 15 psi fazla, mutlak basınç yaklaşık iki katı, kaynama yaklaşık 121 °C): https://hyperphysics.gsu.edu/hbase/thermo/precook.html",
+   "Modernist Cuisine, How Pressure Cookers Work (açık kapta 100 °C; conta; bayonet kilit; 0,7-1 bar fazla, 114-121 °C; risotto 25 yerine 6 dk): https://modernistcuisine.com/mc/how-pressure-cookers-work/",
+   "ScienceABC, How does a pressure cooker work (lastik halka buharı tutar; valf kalkınca ıslık; emniyet valfi): https://www.scienceabc.com/innovation/pressure-cooker-work.html"
+  ],
+  "buffer": {
+   "youtube": "6b16df53d2b93f464ce76f54",
+   "tiktok": "6b16df546e5e5c39660ee6dd",
+   "instagram": "6b16df54d9995ed1b1559c83"
+  },
+  "not": "7 Aralık'ta öne çekilen üretim (haftanın İçi Nasıl?'ı)",
+  "tur": "ic-nasil"
  }
 ]
