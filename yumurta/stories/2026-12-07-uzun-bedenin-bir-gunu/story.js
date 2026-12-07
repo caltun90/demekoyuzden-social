@@ -158,7 +158,7 @@ function curve(c, x, y, w, h, k, dip = true) {
   ['07', '13', '19'].forEach((s, i) => inkText(c, s, x + w * (.08 + i * .42), y + h + 28, 26, PLUM, { stroke: null }));
   c.strokeStyle = BLUE; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath();
   const n = Math.max(2, Math.round(60 * clamp01(k)));
-  for (let i = 0; i <= n; i++) { const u = i / 60, X = x + u * w; let v = .2 + .55 * Math.sin(u * Math.PI * .9); if (dip) v -= .28 * Math.exp(-((u - .55) / .09) ** 2); const Y = y + h - v * h; i ? c.lineTo(X, Y) : c.moveTo(X, Y); }
+  for (let i = 0; i <= n; i++) { const u = i / 60, X = x + u * w; let v = .2 + .55 * Math.sin(u * Math.PI * .9); if (dip) v -= .28 * Math.exp(-(((u - .55) / .09) ** 2)); const Y = y + h - v * h; i ? c.lineTo(X, Y) : c.moveTo(X, Y); }
   c.stroke(); c.restore();
 }
 function barsAt(c, x, y, w, h, items, k, unit = null, max = 100) {

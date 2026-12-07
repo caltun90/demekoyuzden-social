@@ -1,0 +1,131 @@
+000 tamam 1.00 2.12 sn | Şu an sabahkinden daha kısasın.
+001 tamam 1.00 3.26 sn | Evet, sen, şu an bu videoyu izleyen kişi.
+002 tamam 1.00 3.75 sn | Bu sabah yataktan kalktığında boyun biraz daha uzundu.
+003 tamam 1.00 3.96 sn | Bedenin gün boyunca bunun gibi beş tuhaf şey daha yapıyor.
+004 tamam 1.00 2.95 sn | Öğle yemeğinden sonra çöken o ağır uyku.
+005 tamam 1.00 2.35 sn | Aynada bir anda beliren beyaz tel.
+006 tamam 1.00 2.08 sn | Hep tepeden başlayan kellik.
+007 tamam 1.00 2.09 sn | Hüzünlü bir filmde akan burun.
+008 tamam 1.00 3.93 sn | Ve gece balkonda, herkesi bırakıp seni bulan sivrisinek.
+009 tamam 1.00 5.76 sn | Senin bir gününü sabahtan geceye izleyeceğiz ve her birinin nedenini deneylerle göreceğiz.
+010 tamam 1.00 5.73 sn | Hatta sonda, koku genleri kapatılmış sivrisineklerin bile seni yine seçtiğini göreceksin.
+011 tamam 1.00 2.91 sn | Saat sabahın yedisi, alarm çalıyor.
+012 tamam 1.00 3.97 sn | Yataktan kalkıp kapı pervazındaki boy çizgisinin önüne geçiyorsun.
+013 tamam 1.00 4.08 sn | Annen bu çizgiyi yıllar önce hep akşam yemeğinden sonra çekerdi.
+014 tamam 1.00 3.73 sn | Bu sabah ölçüyorsun ve çizginin biraz üstündesin.
+015 tamam 1.00 2.13 sn | "Uzamışım!" diye seviniyorsun.
+016 tamam 1.00 3.57 sn | Ama akşam aynı yere geçtiğinde o fark kaybolacak.
+017 tamam 1.00 5.60 sn | Çünkü omurgan, üst üste dizilmiş kemiklerden ve aralarındaki yumuşak disklerden oluşuyor.
+018 tamam 1.00 3.38 sn | Bu diskler, içi suyla dolu küçük süngerler gibi.
+019 tamam 1.00 6.05 sn | Gün boyunca ayakta durdukça, yürüdükçe, oturdukça vücudunun ağırlığı onları sıkıyor.
+020 tamam 1.00 3.95 sn | Sıkılan süngerden su çıkıyor ve diskler biraz inceliyor.
+021 tamam 1.00 4.77 sn | Gece uzandığında yük kalkıyor, diskler suyu geri çekiyor.
+022 tamam 0.93 4.69 sn | Bin dokuz yüz seksen beşte İngiltere'de bir ekip, gönüllülerin boyunu gün boyunca defalarca ölçtü.
+023 tamam 1.00 5.49 sn | Kayıp ortalama on dokuz milimetreydi, yani boyun yaklaşık yüzde biri.
+024 tamam 1.00 2.95 sn | Asıl şaşırtıcı olan ise zamanlamasıydı.
+025 tamam 1.00 5.13 sn | Bu kaybın yarısından fazlası, yataktan kalktıktan sonraki ilk bir saatte oluyordu.
+026 tamam 1.00 4.23 sn | Yani kahvaltı masasına oturduğunda çoktan kısalmaya başlamışsın.
+027 tamam 1.00 2.56 sn | Peki yerçekimi hiç olmasaydı?
+028 tamam 0.90 3.92 sn | Nasa'ya göre uzaydaki astronotların boyu yüzde üçe kadar uzuyor.
+029 tamam 1.00 3.34 sn | Dünyaya dönünce birkaç ay içinde eski boylarına iniyorlar.
+030 tamam 1.00 6.38 sn | Bu neden önemli? Çünkü iki kişinin boyunu karşılaştırırken ikisini de aynı saatte ölçmek gerekiyor.
+031 tamam 0.92 5.03 sn | Ama bedenin asıl numarasını öğlen yapacak, hem de hiç yemek yemesen bile.
+032 tamam 1.00 2.91 sn | Saat bir buçuk, lokantadan yeni döndün.
+033 tamam 1.00 3.97 sn | Masana oturuyorsun ve göz kapakların kurşun gibi ağırlaşıyor.
+034 tamam 1.00 4.02 sn | Patron yanından geçerken sırıtıyor: "Kan mideye kaçtı, değil mi?"
+035 tamam 1.00 5.49 sn | Herkesin bildiği açıklama bu: yemek sindirilirken kan mideye gidiyor, beyne az kalıyor.
+036 tamam 1.00 2.81 sn | Ama bu açıklamayı destekleyen sağlam bir kanıt yok.
+037 tamam 0.92 4.27 sn | Beden, beyne giden kanı çok sıkı korur, mide dolsa da beyin aç kalmaz.
+038 tamam 0.86 2.27 sn | Peki o zaman bu uyku nereden geliyor?
+039 tamam 1.00 2.98 sn | İlk ipucu, öğle yemeği yemeyen insanlardan geldi.
+040 tamam 1.00 5.31 sn | Bir deneyde gönüllülere öğle yemeği verilmedi, onun yerine saat başı küçük sıvı öğünler içtiler.
+041 tamam 1.00 2.71 sn | Yine de öğleden sonra dikkatleri düştü.
+042 tamam 1.00 3.74 sn | Çünkü vücut saatin, öğleden sonra uyanıklığı zaten biraz kısıyor.
+043 tamam 1.00 3.73 sn | Bu düşüşün bir adı bile var: öğleden sonra çukuru.
+044 tamam 1.00 2.86 sn | İkinci ipucu ise meyve sineklerinden geldi.
+045 tamam 0.94 4.95 sn | İki bin on altıda Amerika'daki bir ekip, sineklerin her yudumunu ve her uykusunu tek tek kaydetti.
+046 tamam 1.00 3.51 sn | Sinekler yemekten sonra yirmi ila kırk dakika daha fazla uyudu.
+047 tamam 1.00 1.46 sn | Öğün büyüdükçe uyku da uzadı.
+048 tamam 1.00 4.41 sn | En çok uyutanlar protein ve tuzdu, şeker ise belirgin bir fark yaratmadı.
+049 tamam 1.00 2.63 sn | İnsanlarda da benzer bir iz var.
+050 tamam 1.00 6.46 sn | Az uyumuş gençlerle yapılan bir sürüş deneyinde, ağır öğle yemeği yiyenler hafif yiyenlerden daha çok şeritten kaydı.
+051 tamam 0.88 5.20 sn | Yani suçlu tek başına yemek değil: vücut saati kapıyı aralıyor, büyük bir tabak da içeri itiyor.
+052 tamam 1.00 5.80 sn | Bu neden önemli? Çünkü öğleden sonraki o ağırlık tembellik değil, çoğumuzun vücut saatinde yazılı.
+053 tamam 0.90 4.03 sn | Akşamüstü berberin aynasında, bir gecede olduğunu sandığın bir şey göreceksin.
+054 tamam 1.00 2.58 sn | Saat beş, berber koltuğundasın.
+055 tamam 0.80 4.86 sn | Berber usta makası durduruyor ve bir teli parmaklarının arasında tutuyor.
+056 tamam 1.00 1.97 sn | "Bak, beyaz geliyor," diyor.
+057 tamam 1.00 3.04 sn | Sen aynaya eğiliyorsun: dün yoktu bu!
+058 tamam 1.00 2.84 sn | Aslında vardı, sadece sen yeni fark ettin.
+059 tamam 1.00 4.18 sn | Çünkü saç teli, kafa derisinden çıktığı anda artık canlı değil.
+060 tamam 1.00 3.68 sn | Rengini kökteki boya hücrelerinden, daha uzarken alıyor.
+061 tamam 1.00 4.01 sn | Bir kez dışarı çıktıktan sonra ne koyulaşıyor ne beyazlıyor.
+062 tamam 1.00 6.24 sn | Yaş ilerledikçe kökteki boya hücrelerinin kaynağı tükeniyor ve yeni çıkan tel boyasız geliyor.
+063 tamam 0.92 4.69 sn | İki bin yirmi üçte farelerle yapılan bir çalışma bunun nasıl olduğunu gösterdi.
+064 tamam 0.92 5.00 sn | Boya üreten kök hücreler normalde kökün içinde iki bölme arasında gidip geliyor.
+065 tamam 1.00 5.02 sn | Yaşlandıkça bir kısmı bir bölmede sıkışıp kalıyor ve boya hücresine dönüşemiyor.
+066 tamam 1.00 2.63 sn | Peki stres saçı beyazlatır mı?
+067 tamam 0.90 8.95 sn | İki bin yirmide Harvırd'daki bir fare deneyinde, ani stresin sinirleri harekete geçirdiği ve boya kök hücrelerini birkaç günde tükettiği görüldü.
+068 tamam 1.00 2.61 sn | O farelerin tüyleri kalıcı olarak beyazladı.
+069 tamam 1.00 2.87 sn | İnsanlarda ise tablo daha ilginç.
+070 tamam 0.91 4.43 sn | Kolambiya Üniversitesi'nde on dört kişinin saç telleri milim milim incelendi.
+071 tamam 0.94 7.01 sn | Bazı tellerde beyazlayan kısım yeniden koyulaşmıştı ve bu, birkaç kişide daha sakin bir döneme denk geliyordu.
+072 tamam 1.00 6.63 sn | Ama bu yalnızca beyazlamanın eşiğindeki birkaç telde görüldü, yıllardır beyaz olan saç geri dönmüyor.
+073 tamam 1.00 4.96 sn | Bu neden önemli? Çünkü dışarı çıkmış bir tel, bir gecede rengini kaybedemez.
+074 tamam 1.00 3.20 sn | Berber usta bu kez başka bir yere bakıyor: tepene.
+075 tamam 0.86 3.65 sn | Aynayı arkana tutuyor ve tependeki seyrelmeyi gösteriyor.
+076 tamam 1.00 3.09 sn | "Dedenden geçmiş," diyor, "ama bak, ensen gür."
+077 tamam 1.00 3.70 sn | Peki neden hep tepe ve alın, neden hiç ense değil?
+078 tamam 0.83 4.11 sn | Bin dokuz yüz kırk ikide yayımlanan bir araştırma çarpıcı bir şey gösterdi.
+079 tamam 1.00 5.31 sn | Ergenlikten önce erkeklik hormonu üretemeyen erkeklerde bu tür kellik hiç görülmüyordu.
+080 tamam 1.00 3.72 sn | Yani kelliğin başlaması için erkeklik hormonları şarttı.
+081 tamam 0.82 6.20 sn | Bu hormonlardan biri olan testosteron, kökte bir enzimle De Ha Te denen daha güçlü bir hormona dönüşüyor.
+082 tamam 1.00 3.01 sn | Tepedeki ve alındaki kökler bu hormona hassas.
+083 tamam 1.00 5.58 sn | Her saç döngüsünde biraz küçülüyorlar, tel inceliyor, kısalıyor ve sonunda görünmez oluyor.
+084 tamam 1.00 5.15 sn | Ensedeki ve yanlardaki kökler ise bu hormona neredeyse aldırmıyor.
+085 tamam 0.91 3.45 sn | Bin dokuz yüz elli dokuzda bir dermatolog bunu ters yönden sınadı.
+086 tamam 1.00 2.92 sn | Enseden aldığı kökleri kel tepeye taşıdı.
+087 tamam 1.00 3.75 sn | Taşınan kökler yeni yerlerinde de gür çıkmaya devam etti.
+088 tamam 1.00 5.66 sn | Buna bağışçı baskınlığı deniyor: kök, nereye giderse gitsin kendi karakterini taşıyor.
+089 tamam 1.00 5.46 sn | Yani saçın kaderi kafanın neresinde durduğunda değil, kökün kendisinde yazılı.
+090 tamam 0.94 8.20 sn | O kökü de büyük ölçüde genler belirliyor: ikizlerle yapılan bir çalışmada kellikteki farkların yaklaşık yüzde sekseni genlerle açıklandı.
+091 tamam 0.94 7.55 sn | Bu neden önemli? Çünkü kellik bir bakım hatası değil, kökün hormona ne kadar hassas olduğuyla ilgili.
+092 tamam 1.00 3.58 sn | Akşam evdesin ve birazdan bir film, burnunu akıtacak.
+093 tamam 1.00 3.72 sn | Saat dokuz, kanepede hüzünlü bir film izliyorsun.
+094 tamam 1.00 4.34 sn | Filmde yaşlı bir adam, eski evinin kapısını son kez kapatıyor.
+095 tamam 1.00 5.10 sn | Gözlerin doluyor, iki damla yanağından iniyor, ama asıl sorun burnunda.
+096 tamam 0.80 3.16 sn | Ağlıyorsun, peki burnun neden akıyor?
+097 tamam 1.00 3.67 sn | Çünkü gözyaşı aslında hiç durmadan akan bir sistem.
+098 tamam 1.00 6.28 sn | Gözünün yüzeyinde her an yalnızca altı yedi mikrolitre gözyaşı var, minicik bir damlacık kadar.
+099 tamam 1.00 4.24 sn | Göz kapağının iç köşesinde iğne ucu kadar iki delik bulunuyor.
+100 tamam 1.00 5.22 sn | Kullanılmış gözyaşı bu deliklerden bir kanala, oradan da burnunun içine akıyor.
+101 tamam 1.00 5.16 sn | Her göz kırptığında bu kanal küçük bir pompa gibi çalışıp gözyaşını aşağı çekiyor.
+102 tamam 1.00 3.59 sn | Normalde bu akış o kadar az ki hiç fark etmiyorsun.
+103 tamam 1.00 3.45 sn | Ama ağladığında gözyaşı üretimi kat kat artıyor.
+104 tamam 1.00 5.26 sn | Kanal yetişemiyor, fazlası yanaklarına taşıyor, kanala girenler de burnunu dolduruyor.
+105 tamam 1.00 4.01 sn | Yani burnundan akan şeyin bir kısmı aslında gözyaşı.
+106 tamam 1.00 4.98 sn | Bilim insanlarının bildiği kadarıyla, duygudan gözyaşı döken tek canlı da insan.
+107 tamam 1.00 5.39 sn | Bu neden önemli? Çünkü gözün ve burnun aslında tek bir sistemin iki ucu.
+108 tamam 1.00 5.52 sn | Film bitti, balkona çıkıyorsun ve günün son tuhaflığı vızıldayarak geliyor.
+109 tamam 1.00 2.87 sn | Saat on bir, balkonda komşunla oturuyorsun.
+110 tamam 0.86 3.05 sn | Komşun şortla oturuyor, sen uzun kollu giydin.
+111 tamam 1.00 3.09 sn | Yine de sivrisinekler onu bırakıp seni buluyor.
+112 tamam 1.00 2.75 sn | Komşun kıkırdıyor: "Senin kanın tatlı!"
+113 tamam 1.00 4.65 sn | Ama tatlı kan diye bir şey yok, sivrisinek seni kanından önce burnuyla seçiyor.
+114 tamam 1.00 4.97 sn | Bu arada ısıran yalnızca dişi sivrisinek, yumurtaları için kandaki proteine ihtiyacı var.
+115 tamam 1.00 3.58 sn | Önce nefesindeki karbondioksiti metrelerce öteden alıyor.
+116 tamam 1.00 4.07 sn | Yaklaştıkça vücut ısını ve ten kokunu takip ediyor.
+117 tamam 0.81 5.80 sn | İki bin yirmi ikide Nüyork'taki Rakfeller Üniversitesi'nde altmış dört gönüllü, kollarına naylon çorap giydi.
+118 tamam 1.00 4.05 sn | Çoraplar sivrisineklere iki kapılı bir koku düzeneğinde koklatıldı.
+119 tamam 1.00 4.88 sn | Otuz üç numaralı gönüllü, en az çekici kişiden yüz kat fazla sivrisinek çekti.
+120 tamam 1.00 2.27 sn | Üstelik bu fark üç yıl boyunca değişmedi.
+121 tamam 1.00 3.55 sn | Farkı yaratan, cildin yağından gelen karboksilik asitlerdi.
+122 tamam 1.00 3.63 sn | Sonra araştırmacılar sivrisineklerin koku alma genlerini kapattı.
+123 tamam 0.91 4.28 sn | Sinekler insanları biraz daha zor buldu ama yine aynı kişileri seçti.
+124 tamam 1.00 4.95 sn | İkizlerle yapılan başka bir deneyde de bu çekiciliğin büyük ölçüde kalıtsal olduğu görüldü.
+125 tamam 1.00 4.07 sn | Yani sivrisinek seni rastgele bulmuyor, cildinin kokusu seni seçtiriyor.
+126 tamam 1.00 5.05 sn | Bu neden önemli? Çünkü tatlı kan yok, ama bazı insanlar gerçekten sivrisinek mıknatısı.
+127 tamam 1.00 6.78 sn | Sabah uzundun, öğlen uykun geldi, akşam aynada bir tel beyazladı, gece sivrisinek seni seçti.
+128 tamam 1.00 1.30 sn | Hiçbiri tesadüf değildi.
+129 tamam 1.00 4.36 sn | Bedenin her gün aynı programı çalıştırıyor, sen sadece ilk kez fark ettin.
+130 tamam 1.00 2.31 sn | Bir sonraki videoda görüşmek üzere!
