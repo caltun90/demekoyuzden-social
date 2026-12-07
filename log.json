@@ -1245,5 +1245,30 @@
    "instagram": "6b16d380c6a419312f0f9f8e"
   },
   "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "metro-tunel",
+  "dilim": "12:00",
+  "konu_turu": "yerler ve mühendislik",
+  "konu": "Metro tünelini yerin altında nasıl kazıyorlar? (TBM: dönen kesici kafa, toprak basıncı dengesiyle çökmeyi önleme, helezon ve bant, segment yerleştirici kolla beton halkalar, pistonlarla halkalara dayanıp ilerleme). Çizgi stili, kalıp B: şehir kesiti, kesici kafa, segment kolu, TBM yan kesiti.",
+  "baslik": "Metro tünelini nasıl kazıyorlar? Makine tüneli de kendisi örüyor",
+  "kaynaklar": [
+   "Metrolinx: Tunnel boring",
+   "Enerpac: Tunnel Boring Machines, how they work",
+   "South Australia T2D Project: TBM fact sheet",
+   "Wiley: Mechanised Shield Tunnelling (excerpt)",
+   "Wikipedia: Tunnel boring machine"
+  ],
+  "sure_sn": 35.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Fun Background Song (Seth_Makes_Sounds, CC0)",
+  "buffer": {
+   "youtube": "6b16d6efc6a419312f11913f",
+   "tiktok": "6b16d6f04eb18e4ff9649055",
+   "instagram": "6b16d6f09802808538318836"
+  },
+  "not": "7 Aralık'ta genel müdür ön üretimi"
  }
 ]
