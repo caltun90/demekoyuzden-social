@@ -1,0 +1,543 @@
+{
+"words": [
+{
+"word": "Yüzük",
+"start": 0.061,
+"end": 0.263
+},
+{
+"word": "parmağını",
+"start": 0.283,
+"end": 0.709
+},
+{
+"word": "tek",
+"start": 0.729,
+"end": 0.85
+},
+{
+"word": "başına",
+"start": 0.891,
+"end": 1.093
+},
+{
+"word": "kaldıramazsın.",
+"start": 1.113,
+"end": 1.599
+},
+{
+"word": "Dene:",
+"start": 1.846,
+"end": 2.066
+},
+{
+"word": "elini",
+"start": 2.388,
+"end": 2.589
+},
+{
+"word": "masaya",
+"start": 2.629,
+"end": 2.91
+},
+{
+"word": "koy,",
+"start": 2.95,
+"end": 3.191
+},
+{
+"word": "orta",
+"start": 3.492,
+"end": 3.673
+},
+{
+"word": "parmağını",
+"start": 3.693,
+"end": 4.115
+},
+{
+"word": "içe",
+"start": 4.175,
+"end": 4.335
+},
+{
+"word": "kıvır.",
+"start": 4.356,
+"end": 4.556
+},
+{
+"word": "Şimdi",
+"start": 4.863,
+"end": 5.126
+},
+{
+"word": "öbür",
+"start": 5.288,
+"end": 5.45
+},
+{
+"word": "parmaklarını",
+"start": 5.49,
+"end": 5.996
+},
+{
+"word": "sırayla",
+"start": 6.056,
+"end": 6.38
+},
+{
+"word": "kaldır.",
+"start": 6.42,
+"end": 6.683
+},
+{
+"word": "Başparmak",
+"start": 6.99,
+"end": 7.412
+},
+{
+"word": "kalkar,",
+"start": 7.452,
+"end": 7.773
+},
+{
+"word": "işaret",
+"start": 8.174,
+"end": 8.475
+},
+{
+"word": "parmağı",
+"start": 8.515,
+"end": 8.796
+},
+{
+"word": "kalkar,",
+"start": 8.816,
+"end": 9.157
+},
+{
+"word": "serçe",
+"start": 9.498,
+"end": 9.759
+},
+{
+"word": "parmak",
+"start": 9.799,
+"end": 10.039
+},
+{
+"word": "da",
+"start": 10.059,
+"end": 10.12
+},
+{
+"word": "kalkar.",
+"start": 10.16,
+"end": 10.441
+},
+{
+"word": "Yüzük",
+"start": 10.726,
+"end": 10.988
+},
+{
+"word": "parmağıysa",
+"start": 11.028,
+"end": 11.55
+},
+{
+"word": "masaya",
+"start": 11.671,
+"end": 12.033
+},
+{
+"word": "yapışmış",
+"start": 12.093,
+"end": 12.535
+},
+{
+"word": "gibi",
+"start": 12.555,
+"end": 12.696
+},
+{
+"word": "kalır.",
+"start": 12.736,
+"end": 12.937
+},
+{
+"word": "Peki",
+"start": 13.224,
+"end": 13.426
+},
+{
+"word": "onu",
+"start": 13.568,
+"end": 13.709
+},
+{
+"word": "tutan",
+"start": 13.77,
+"end": 14.053
+},
+{
+"word": "ne?",
+"start": 14.073,
+"end": 14.174
+},
+{
+"word": "Parmaklarını",
+"start": 14.722,
+"end": 15.183
+},
+{
+"word": "kaldıran",
+"start": 15.224,
+"end": 15.585
+},
+{
+"word": "kas",
+"start": 15.605,
+"end": 15.886
+},
+{
+"word": "ön",
+"start": 16.066,
+"end": 16.147
+},
+{
+"word": "kolunda",
+"start": 16.187,
+"end": 16.488
+},
+{
+"word": "durur,",
+"start": 16.508,
+"end": 16.728
+},
+{
+"word": "ele",
+"start": 17.029,
+"end": 17.19
+},
+{
+"word": "uzun",
+"start": 17.35,
+"end": 17.571
+},
+{
+"word": "tendonlarla",
+"start": 17.611,
+"end": 18.153
+},
+{
+"word": "iner.",
+"start": 18.193,
+"end": 18.374
+},
+{
+"word": "İşaret",
+"start": 18.899,
+"end": 19.22
+},
+{
+"word": "ve",
+"start": 19.24,
+"end": 19.32
+},
+{
+"word": "serçe",
+"start": 19.34,
+"end": 19.62
+},
+{
+"word": "parmağın",
+"start": 19.64,
+"end": 20.001
+},
+{
+"word": "birer",
+"start": 20.041,
+"end": 20.321
+},
+{
+"word": "kası",
+"start": 20.361,
+"end": 20.562
+},
+{
+"word": "daha",
+"start": 20.602,
+"end": 20.742
+},
+{
+"word": "var,",
+"start": 20.782,
+"end": 20.902
+},
+{
+"word": "yüzük",
+"start": 20.942,
+"end": 21.463
+},
+{
+"word": "parmağının",
+"start": 21.483,
+"end": 21.904
+},
+{
+"word": "yok.",
+"start": 21.944,
+"end": 22.144
+},
+{
+"word": "Üstelik",
+"start": 22.631,
+"end": 22.932
+},
+{
+"word": "onun",
+"start": 23.032,
+"end": 23.193
+},
+{
+"word": "tendonu,",
+"start": 23.233,
+"end": 23.675
+},
+{
+"word": "iki",
+"start": 23.856,
+"end": 23.996
+},
+{
+"word": "komşusuna",
+"start": 24.037,
+"end": 24.499
+},
+{
+"word": "ince",
+"start": 24.659,
+"end": 24.86
+},
+{
+"word": "bantlarla",
+"start": 24.921,
+"end": 25.322
+},
+{
+"word": "bağlı.",
+"start": 25.362,
+"end": 25.644
+},
+{
+"word": "Orta",
+"start": 26.091,
+"end": 26.271
+},
+{
+"word": "parmak",
+"start": 26.292,
+"end": 26.573
+},
+{
+"word": "kıvrılınca",
+"start": 26.633,
+"end": 27.115
+},
+{
+"word": "bant",
+"start": 27.276,
+"end": 27.517
+},
+{
+"word": "gerilir,",
+"start": 27.577,
+"end": 27.979
+},
+{
+"word": "yüzük",
+"start": 28.22,
+"end": 28.441
+},
+{
+"word": "parmağını",
+"start": 28.462,
+"end": 28.863
+},
+{
+"word": "aşağıda",
+"start": 28.964,
+"end": 29.265
+},
+{
+"word": "tutar.",
+"start": 29.285,
+"end": 29.506
+},
+{
+"word": "Tıpkı",
+"start": 30.033,
+"end": 30.294
+},
+{
+"word": "ayakları",
+"start": 30.434,
+"end": 30.776
+},
+{
+"word": "birbirine",
+"start": 30.796,
+"end": 31.117
+},
+{
+"word": "bağlı",
+"start": 31.157,
+"end": 31.418
+},
+{
+"word": "iki",
+"start": 31.478,
+"end": 31.618
+},
+{
+"word": "koşucu",
+"start": 31.638,
+"end": 31.919
+},
+{
+"word": "gibi:",
+"start": 31.939,
+"end": 32.12
+},
+{
+"word": "biri",
+"start": 32.481,
+"end": 32.622
+},
+{
+"word": "çömelirse",
+"start": 32.642,
+"end": 33.143
+},
+{
+"word": "öbürü",
+"start": 33.384,
+"end": 33.605
+},
+{
+"word": "zıplayamaz.",
+"start": 33.625,
+"end": 34.127
+},
+{
+"word": "Yani",
+"start": 34.553,
+"end": 34.775
+},
+{
+"word": "yüzük",
+"start": 34.855,
+"end": 35.076
+},
+{
+"word": "parmağın",
+"start": 35.096,
+"end": 35.458
+},
+{
+"word": "güçsüz",
+"start": 35.518,
+"end": 35.84
+},
+{
+"word": "değil:",
+"start": 35.88,
+"end": 36.101
+},
+{
+"word": "hiç",
+"start": 36.443,
+"end": 36.624
+},
+{
+"word": "tek",
+"start": 36.684,
+"end": 36.805
+},
+{
+"word": "başına",
+"start": 36.845,
+"end": 37.066
+},
+{
+"word": "değil.",
+"start": 37.106,
+"end": 37.267
+}
+],
+"lines": [
+{
+"text": "Yüzük parmağını tek başına kaldıramazsın.",
+"start": 0.039,
+"end": 1.58
+},
+{
+"text": "Dene: elini masaya koy, orta parmağını içe kıvır.",
+"start": 1.785,
+"end": 4.637
+},
+{
+"text": "Şimdi öbür parmaklarını sırayla kaldır.",
+"start": 4.842,
+"end": 6.745
+},
+{
+"text": "Başparmak kalkar, işaret parmağı kalkar, serçe parmak da kalkar.",
+"start": 6.95,
+"end": 10.501
+},
+{
+"text": "Yüzük parmağıysa masaya yapışmış gibi kalır.",
+"start": 10.706,
+"end": 13.018
+},
+{
+"text": "Peki onu tutan ne?",
+"start": 13.223,
+"end": 14.276
+},
+{
+"text": "Parmaklarını kaldıran kas ön kolunda durur, ele uzun tendonlarla iner.",
+"start": 14.481,
+"end": 18.434
+},
+{
+"text": "İşaret ve serçe parmağın birer kası daha var, yüzük parmağının yok.",
+"start": 18.639,
+"end": 22.164
+},
+{
+"text": "Üstelik onun tendonu, iki komşusuna ince bantlarla bağlı.",
+"start": 22.369,
+"end": 25.624
+},
+{
+"text": "Orta parmak kıvrılınca bant gerilir, yüzük parmağını aşağıda tutar.",
+"start": 25.829,
+"end": 29.567
+},
+{
+"text": "Tıpkı ayakları birbirine bağlı iki koşucu gibi: biri çömelirse öbürü zıplayamaz.",
+"start": 29.772,
+"end": 34.127
+},
+{
+"text": "Yani yüzük parmağın güçsüz değil: hiç tek başına değil.",
+"start": 34.332,
+"end": 37.187
+}
+],
+"duration": 37.391,
+"hizalama": "whisperx-tr"
+}
