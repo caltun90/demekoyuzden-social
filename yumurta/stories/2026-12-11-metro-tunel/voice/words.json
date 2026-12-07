@@ -318,147 +318,147 @@
 {
 "word": "halkalar",
 "start": 23.633,
-"end": 23.869
+"end": 23.974
 },
 {
 "word": "arka",
-"start": 23.869,
-"end": 24.036
+"start": 23.974,
+"end": 24.215
 },
 {
 "word": "arkaya",
-"start": 24.036,
-"end": 24.273
+"start": 24.215,
+"end": 24.556
 },
 {
 "word": "dizilip",
-"start": 24.273,
-"end": 24.509
+"start": 24.556,
+"end": 24.898
 },
 {
 "word": "tüneli",
-"start": 24.509,
-"end": 24.746
+"start": 24.898,
+"end": 25.239
 },
 {
 "word": "örer.",
-"start": 24.746,
-"end": 24.913
+"start": 25.239,
+"end": 25.48
 },
 {
 "word": "Makine",
-"start": 25.113,
-"end": 25.58
+"start": 25.68,
+"end": 26.06
 },
 {
 "word": "de",
-"start": 25.58,
-"end": 25.773
+"start": 26.06,
+"end": 26.216
 },
 {
 "word": "bu",
-"start": 25.773,
-"end": 25.965
+"start": 26.216,
+"end": 26.372
 },
 {
 "word": "halkalara",
-"start": 25.965,
-"end": 26.57
+"start": 26.372,
+"end": 26.864
 },
 {
 "word": "pistonlarla",
-"start": 26.57,
-"end": 27.175
+"start": 26.864,
+"end": 27.355
 },
 {
 "word": "dayanıp",
-"start": 27.175,
-"end": 27.642
+"start": 27.355,
+"end": 27.735
 },
 {
 "word": "kendini",
-"start": 27.642,
-"end": 28.11
+"start": 27.735,
+"end": 28.115
 },
 {
 "word": "ileri",
-"start": 28.11,
-"end": 28.577
+"start": 28.115,
+"end": 28.495
 },
 {
 "word": "iter.",
-"start": 28.577,
-"end": 28.907
+"start": 28.495,
+"end": 28.763
 },
 {
 "word": "Kazar,",
-"start": 29.107,
-"end": 29.707
+"start": 28.963,
+"end": 29.563
 },
 {
 "word": "örer,",
-"start": 29.946,
-"end": 30.253
+"start": 29.801,
+"end": 30.109
 },
 {
 "word": "iter;",
-"start": 30.469,
-"end": 30.523
+"start": 30.324,
+"end": 30.517
 },
 {
 "word": "sonra",
-"start": 30.569,
-"end": 30.663
+"start": 30.663,
+"end": 30.931
 },
 {
 "word": "baştan.",
-"start": 30.663,
-"end": 30.757
-},
-{
-"word": "Yani",
-"start": 30.957,
-"end": 31.057
-},
-{
-"word": "tüneli",
-"start": 31.057,
+"start": 30.931,
 "end": 31.199
 },
 {
-"word": "kazan",
-"start": 31.199,
-"end": 31.3
-},
-{
-"word": "makine,",
-"start": 31.3,
-"end": 31.442
-},
-{
-"word": "arkasında",
-"start": 31.903,
-"end": 32.69
+"word": "Yani",
+"start": 31.399,
+"end": 31.677
 },
 {
 "word": "tüneli",
-"start": 32.69,
-"end": 33.298
+"start": 31.677,
+"end": 32.072
+},
+{
+"word": "kazan",
+"start": 32.072,
+"end": 32.35
+},
+{
+"word": "makine,",
+"start": 32.35,
+"end": 32.745
+},
+{
+"word": "arkasında",
+"start": 32.968,
+"end": 33.368
+},
+{
+"word": "tüneli",
+"start": 33.368,
+"end": 33.676
 },
 {
 "word": "de",
-"start": 33.298,
-"end": 33.549
+"start": 33.676,
+"end": 33.803
 },
 {
 "word": "kendisi",
-"start": 33.549,
-"end": 34.157
+"start": 33.803,
+"end": 34.112
 },
 {
 "word": "örüyor.",
-"start": 34.157,
-"end": 34.765
+"start": 34.112,
+"end": 34.421
 }
 ],
 "lines": [
@@ -500,23 +500,23 @@
 {
 "text": "Parçalar halka olur, halkalar arka arkaya dizilip tüneli örer.",
 "start": 22.248,
-"end": 24.913
+"end": 25.48
 },
 {
 "text": "Makine de bu halkalara pistonlarla dayanıp kendini ileri iter.",
-"start": 25.113,
-"end": 28.907
+"start": 25.68,
+"end": 28.763
 },
 {
 "text": "Kazar, örer, iter; sonra baştan.",
-"start": 29.107,
-"end": 30.757
+"start": 28.963,
+"end": 31.199
 },
 {
 "text": "Yani tüneli kazan makine, arkasında tüneli de kendisi örüyor.",
-"start": 30.957,
-"end": 34.765
+"start": 31.399,
+"end": 34.421
 }
 ],
-"duration": 34.965
+"duration": 34.621
 }
