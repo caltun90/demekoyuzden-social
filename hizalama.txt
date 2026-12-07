@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 96 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.10 sn, en büyük 0.26 sn
+00 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.13 sn | Bu köprü yazın yarım metre uzuyor.
+01 tamam  skor 0.94  ort. fark 0.11 sn  en büyük 0.21 sn | Çelik ısınınca genleşir: her metresi her derecede milimetrenin yüzde biri kadar.
+02 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.11 sn | Kulağa az geliyor, ama bir kilometrelik köprüde bu toplanır.
+03 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.22 sn | Kıştan yaza 40 derecelik fark, yaklaşık 48 santim eder.
+04 tamam  skor 0.93  ort. fark 0.12 sn  en büyük 0.23 sn | Peki köprünün iki ucu sımsıkı sabit olsaydı?
+05 tamam  skor 0.94  ort. fark 0.09 sn  en büyük 0.20 sn | Uzayan çelik itecek yer bulamaz, köprü kamburlaşır ya da çatlar.
+06 tamam  skor 0.93  ort. fark 0.12 sn  en büyük 0.22 sn | Bu yüzden köprünün ucunda o demir dişler var: genleşme derzi.
+07 tamam  skor 0.96  ort. fark 0.09 sn  en büyük 0.25 sn | Dişler iç içe geçer; yazın birbirine yaklaşır, kışın açılır.
+08 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.25 sn | Köprü de ayaklarının üstünde kayabilen mesnetlere oturur.
+09 tamam  skor 0.94  ort. fark 0.05 sn  en büyük 0.16 sn | Üstünden geçerken duyduğun o tak tak sesi bu dişler.
+10 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.26 sn | Yani o boşluk bir kusur değil, köprünün nefes payı.

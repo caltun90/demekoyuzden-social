@@ -1,0 +1,542 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.04,
+"end": 0.189
+},
+{
+"word": "köprü",
+"start": 0.189,
+"end": 0.444
+},
+{
+"word": "yazın",
+"start": 0.444,
+"end": 0.699
+},
+{
+"word": "yarım",
+"start": 0.699,
+"end": 0.954
+},
+{
+"word": "metre",
+"start": 0.954,
+"end": 1.21
+},
+{
+"word": "uzuyor.",
+"start": 1.21,
+"end": 1.571
+},
+{
+"word": "Çelik",
+"start": 1.779,
+"end": 2.093
+},
+{
+"word": "ısınınca",
+"start": 2.093,
+"end": 2.67
+},
+{
+"word": "genleşir:",
+"start": 2.67,
+"end": 3.115
+},
+{
+"word": "her",
+"start": 3.467,
+"end": 3.63
+},
+{
+"word": "metresi",
+"start": 3.63,
+"end": 4.027
+},
+{
+"word": "her",
+"start": 4.027,
+"end": 4.191
+},
+{
+"word": "derecede",
+"start": 4.191,
+"end": 4.704
+},
+{
+"word": "milimetrenin",
+"start": 4.704,
+"end": 5.334
+},
+{
+"word": "yüzde",
+"start": 5.334,
+"end": 5.614
+},
+{
+"word": "biri",
+"start": 5.614,
+"end": 5.894
+},
+{
+"word": "kadar.",
+"start": 5.894,
+"end": 6.175
+},
+{
+"word": "Kulağa",
+"start": 6.383,
+"end": 6.728
+},
+{
+"word": "az",
+"start": 6.728,
+"end": 6.87
+},
+{
+"word": "geliyor,",
+"start": 6.87,
+"end": 7.215
+},
+{
+"word": "ama",
+"start": 7.471,
+"end": 7.735
+},
+{
+"word": "bir",
+"start": 7.735,
+"end": 7.889
+},
+{
+"word": "kilometrelik",
+"start": 7.889,
+"end": 8.483
+},
+{
+"word": "köprüde",
+"start": 8.483,
+"end": 8.858
+},
+{
+"word": "bu",
+"start": 8.858,
+"end": 9.012
+},
+{
+"word": "toplanır.",
+"start": 9.012,
+"end": 9.386
+},
+{
+"word": "Kıştan",
+"start": 9.594,
+"end": 9.943
+},
+{
+"word": "yaza",
+"start": 9.943,
+"end": 10.292
+},
+{
+"word": "40",
+"start": 10.292,
+"end": 10.495
+},
+{
+"word": "derecelik",
+"start": 10.495,
+"end": 11.134
+},
+{
+"word": "fark,",
+"start": 11.134,
+"end": 11.338
+},
+{
+"word": "yaklaşık",
+"start": 11.53,
+"end": 12.029
+},
+{
+"word": "48",
+"start": 12.029,
+"end": 12.234
+},
+{
+"word": "santim",
+"start": 12.234,
+"end": 12.586
+},
+{
+"word": "eder.",
+"start": 12.586,
+"end": 12.938
+},
+{
+"word": "Peki",
+"start": 13.146,
+"end": 13.461
+},
+{
+"word": "köprünün",
+"start": 13.461,
+"end": 13.908
+},
+{
+"word": "iki",
+"start": 13.908,
+"end": 14.223
+},
+{
+"word": "ucu",
+"start": 14.223,
+"end": 14.539
+},
+{
+"word": "sımsıkı",
+"start": 14.539,
+"end": 14.985
+},
+{
+"word": "sabit",
+"start": 14.985,
+"end": 15.301
+},
+{
+"word": "olsaydı?",
+"start": 15.301,
+"end": 15.747
+},
+{
+"word": "Uzayan",
+"start": 15.955,
+"end": 16.369
+},
+{
+"word": "çelik",
+"start": 16.369,
+"end": 16.661
+},
+{
+"word": "itecek",
+"start": 16.661,
+"end": 17.075
+},
+{
+"word": "yer",
+"start": 17.075,
+"end": 17.246
+},
+{
+"word": "bulamaz,",
+"start": 17.246,
+"end": 17.659
+},
+{
+"word": "köprü",
+"start": 17.923,
+"end": 18.239
+},
+{
+"word": "kamburlaşır",
+"start": 18.239,
+"end": 18.818
+},
+{
+"word": "ya",
+"start": 18.818,
+"end": 19.002
+},
+{
+"word": "da",
+"start": 19.002,
+"end": 19.187
+},
+{
+"word": "çatlar.",
+"start": 19.187,
+"end": 19.502
+},
+{
+"word": "Bu",
+"start": 19.71,
+"end": 19.888
+},
+{
+"word": "yüzden",
+"start": 19.888,
+"end": 20.191
+},
+{
+"word": "köprünün",
+"start": 20.191,
+"end": 20.622
+},
+{
+"word": "ucunda",
+"start": 20.622,
+"end": 21.052
+},
+{
+"word": "o",
+"start": 21.052,
+"end": 21.229
+},
+{
+"word": "demir",
+"start": 21.229,
+"end": 21.533
+},
+{
+"word": "dişler",
+"start": 21.533,
+"end": 21.837
+},
+{
+"word": "var:",
+"start": 21.837,
+"end": 22.014
+},
+{
+"word": "genleşme",
+"start": 22.334,
+"end": 22.834
+},
+{
+"word": "derzi.",
+"start": 22.834,
+"end": 23.186
+},
+{
+"word": "Dişler",
+"start": 23.394,
+"end": 23.702
+},
+{
+"word": "iç",
+"start": 23.702,
+"end": 23.882
+},
+{
+"word": "içe",
+"start": 23.882,
+"end": 24.19
+},
+{
+"word": "geçer;",
+"start": 24.19,
+"end": 24.498
+},
+{
+"word": "yazın",
+"start": 24.786,
+"end": 25.04
+},
+{
+"word": "birbirine",
+"start": 25.04,
+"end": 25.506
+},
+{
+"word": "yaklaşır,",
+"start": 25.506,
+"end": 25.866
+},
+{
+"word": "kışın",
+"start": 26.082,
+"end": 26.341
+},
+{
+"word": "açılır.",
+"start": 26.341,
+"end": 26.708
+},
+{
+"word": "Köprü",
+"start": 26.916,
+"end": 27.18
+},
+{
+"word": "de",
+"start": 27.18,
+"end": 27.334
+},
+{
+"word": "ayaklarının",
+"start": 27.334,
+"end": 27.929
+},
+{
+"word": "üstünde",
+"start": 27.929,
+"end": 28.304
+},
+{
+"word": "kayabilen",
+"start": 28.304,
+"end": 28.788
+},
+{
+"word": "mesnetlere",
+"start": 28.788,
+"end": 29.273
+},
+{
+"word": "oturur.",
+"start": 29.273,
+"end": 29.647
+},
+{
+"word": "Üstünden",
+"start": 29.855,
+"end": 30.319
+},
+{
+"word": "geçerken",
+"start": 30.319,
+"end": 30.782
+},
+{
+"word": "duyduğun",
+"start": 30.782,
+"end": 31.245
+},
+{
+"word": "o",
+"start": 31.245,
+"end": 31.436
+},
+{
+"word": "tak",
+"start": 31.436,
+"end": 31.626
+},
+{
+"word": "tak",
+"start": 31.626,
+"end": 31.817
+},
+{
+"word": "sesi",
+"start": 31.817,
+"end": 32.144
+},
+{
+"word": "bu",
+"start": 32.144,
+"end": 32.335
+},
+{
+"word": "dişler.",
+"start": 32.335,
+"end": 32.662
+},
+{
+"word": "Yani",
+"start": 32.87,
+"end": 33.198
+},
+{
+"word": "o",
+"start": 33.198,
+"end": 33.39
+},
+{
+"word": "boşluk",
+"start": 33.39,
+"end": 33.718
+},
+{
+"word": "bir",
+"start": 33.718,
+"end": 33.909
+},
+{
+"word": "kusur",
+"start": 33.909,
+"end": 34.238
+},
+{
+"word": "değil,",
+"start": 34.238,
+"end": 34.566
+},
+{
+"word": "köprünün",
+"start": 34.87,
+"end": 35.252
+},
+{
+"word": "nefes",
+"start": 35.252,
+"end": 35.522
+},
+{
+"word": "payı.",
+"start": 35.522,
+"end": 35.792
+}
+],
+"lines": [
+{
+"text": "Bu köprü yazın yarım metre uzuyor.",
+"start": 0.04,
+"end": 1.571
+},
+{
+"text": "Çelik ısınınca genleşir: her metresi her derecede milimetrenin yüzde biri kadar.",
+"start": 1.779,
+"end": 6.175
+},
+{
+"text": "Kulağa az geliyor, ama bir kilometrelik köprüde bu toplanır.",
+"start": 6.383,
+"end": 9.386
+},
+{
+"text": "Kıştan yaza 40 derecelik fark, yaklaşık 48 santim eder.",
+"start": 9.594,
+"end": 12.938
+},
+{
+"text": "Peki köprünün iki ucu sımsıkı sabit olsaydı?",
+"start": 13.146,
+"end": 15.747
+},
+{
+"text": "Uzayan çelik itecek yer bulamaz, köprü kamburlaşır ya da çatlar.",
+"start": 15.955,
+"end": 19.502
+},
+{
+"text": "Bu yüzden köprünün ucunda o demir dişler var: genleşme derzi.",
+"start": 19.71,
+"end": 23.186
+},
+{
+"text": "Dişler iç içe geçer; yazın birbirine yaklaşır, kışın açılır.",
+"start": 23.394,
+"end": 26.708
+},
+{
+"text": "Köprü de ayaklarının üstünde kayabilen mesnetlere oturur.",
+"start": 26.916,
+"end": 29.647
+},
+{
+"text": "Üstünden geçerken duyduğun o tak tak sesi bu dişler.",
+"start": 29.855,
+"end": 32.662
+},
+{
+"text": "Yani o boşluk bir kusur değil, köprünün nefes payı.",
+"start": 32.87,
+"end": 35.792
+}
+],
+"duration": 36.0
+}
