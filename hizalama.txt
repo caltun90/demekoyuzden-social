@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 97 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.65 sn
+00 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.14 sn | Parmağını çıtlat, sonra hemen bir daha dene.
+01 tamam  skor 0.75  ort. fark 0.07 sn  en büyük 0.18 sn | İkinci seferde ses çıkmıyor, değil mi?
+02 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.14 sn | Çoğu kişi bu sesin kemiklerden geldiğini sanır.
+03 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.19 sn | Ama kemikler birbirine hiç çarpmaz.
+04 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.36 sn | Eklemin içi kaygan bir sıvıyla dolu, iki kemik onun içinde kayar.
+05 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.24 sn | Parmağı çekince kemikler aniden ayrılır, sıvının basıncı düşer.
+06 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.28 sn | Sıvıda çözünmüş gaz bir anda boşluk açar: o çıt sesi bu.
+07 tamam  skor 0.90  ort. fark 0.22 sn  en büyük 0.65 sn | 2015'te bir ekip, çekilen bir parmağı MR cihazında filme aldı.
+08 tamam  skor 0.94  ort. fark 0.29 sn  en büyük 0.44 sn | Boşluk tam ses çıktığı anda oluştu ve sonra da yerinde kaldı.
+09 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.35 sn | İkinci kez çıtlatamaman bundan: o gazın sıvıya geri karışması zaman alır.
+10 tamam  skor 0.91  ort. fark 0.18 sn  en büyük 0.32 sn | Yani o ses kırılan bir şey değil, açılan bir boşluk.
