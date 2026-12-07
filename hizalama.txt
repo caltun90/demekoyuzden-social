@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 94 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.19 sn, en büyük 1.77 sn
+00 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.17 sn | Sen durdun, ama kulağındaki sıvı hâlâ dönüyor.
+01 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.28 sn | Dönme dolaptan inince dünya neden dönmeye devam eder?
+02 tamam  skor 0.85  ort. fark 0.12 sn  en büyük 0.28 sn | İç kulağında sıvı dolu üç küçük halka var.
+03 tamam  skor 0.95  ort. fark 0.06 sn  en büyük 0.18 sn | Her biri başının bir yöne dönüşünü algılar.
+04 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.28 sn | Halkaların içinde, sıvıyla eğilen minik tüyler var.
+05 tamam  skor 0.91  ort. fark 0.81 sn  en büyük 1.77 sn | Dönmeye başlayınca sıvı geride kalır, tüyler eğilir, beyin "dönüyoruz" der.
+06 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.26 sn | Ama durunca sıvı hemen durmaz, birkaç saniye daha akar.
+07 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.24 sn | Tüyler bu sefer öbür yöne eğilir; beynin hâlâ döndüğünü sanır.
+08 tamam  skor 0.85  ort. fark 0.11 sn  en büyük 0.28 sn | Bir çay bardağıyla dene: bardağı çevir, sonra aniden durdur.
+09 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.26 sn | Bardak durur, içindeki çay dönmeye devam eder.
+10 tamam  skor 0.87  ort. fark 0.10 sn  en büyük 0.26 sn | Kulağındaki sıvı da tam böyle davranır.
+11 tamam  skor 0.83  ort. fark 0.16 sn  en büyük 0.28 sn | Yani dönen dünya değil, kulağındaki sıvı.
