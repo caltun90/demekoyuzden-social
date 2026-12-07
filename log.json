@@ -1193,5 +1193,31 @@
    "instagram": "6b16d0cf61e966098b0998ac"
   },
   "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "kopru-derz",
+  "dilim": "12:00",
+  "konu_turu": "yerler ve mühendislik",
+  "konu": "Köprüler yazın neden uzar? (çelik metre başına derece başına ~0,012 mm genleşir; 1 km çelik köprü 40 °C farkta ~48 cm; uçlar sabit olsa kamburlaşır/çatlar; dişli genleşme derzi ve kayan mesnetler; tak tak sesi). Çizgi stili, kalıp B: güneşte köprü, kamburlaşan köprü (komik an), köprü ucu kesiti, dişli derz.",
+  "baslik": "Köprüler yazın neden uzar? O demir dişler kusur değil, nefes payı",
+  "kaynaklar": [
+   "JoVE: Thermal expansion (Golden Gate örneği)",
+   "Iowa DOT LRFD Bridge Design Manual 5.8.3",
+   "Wisconsin DOT Bridge Manual ch. 28",
+   "Tennessee DOT SDG 9 Joints and Bearings",
+   "Wikipedia: Expansion joint",
+   "NCHRP 20-07/106"
+  ],
+  "sure_sn": 36.4,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Amicitia (Vrymaa, CC0)",
+  "buffer": {
+   "youtube": "6b16d3054eb18e4ff9622e96",
+   "tiktok": "6b16d306d5a2cbf2d23a6166",
+   "instagram": "6b16d306c891c1ac41ef6591"
+  },
+  "not": "7 Aralık'ta genel müdür ön üretimi"
  }
 ]
