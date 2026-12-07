@@ -1,3 +1,2 @@
-TAMAM arkaplan/parmak-el-duz.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/parmak-kesit.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/parmak-kosucular.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/parmak-el-uc.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/parmak-kesit-kivrik.png (gpt-image-2.6-sunburst)
