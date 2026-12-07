@@ -1,5 +1,2 @@
-TAMAM arkaplan/banyo.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/klozet-kesit.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/rezervuar-kesit.png (gpt-image-2.6-sunburst)
-TAMAM karakter/emre/bardak.png (gpt-image-2.6-sunburst)
-TAMAM karakter/emre/kova.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/cilek.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/goz-koni.png (gpt-image-2.6-sunburst)
