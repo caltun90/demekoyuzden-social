@@ -1,0 +1,552 @@
+{
+"words": [
+{
+"word": "Bir",
+"start": 0.04,
+"end": 0.184
+},
+{
+"word": "kova",
+"start": 0.184,
+"end": 0.431
+},
+{
+"word": "su",
+"start": 0.431,
+"end": 0.575
+},
+{
+"word": "tuvaleti",
+"start": 0.575,
+"end": 1.027
+},
+{
+"word": "kendi",
+"start": 1.027,
+"end": 1.274
+},
+{
+"word": "kendine",
+"start": 1.274,
+"end": 1.623
+},
+{
+"word": "çeker.",
+"start": 1.623,
+"end": 1.87
+},
+{
+"word": "Ama",
+"start": 2.078,
+"end": 2.39
+},
+{
+"word": "bardak",
+"start": 2.39,
+"end": 2.702
+},
+{
+"word": "bardak",
+"start": 2.702,
+"end": 3.014
+},
+{
+"word": "dökersen",
+"start": 3.014,
+"end": 3.456
+},
+{
+"word": "hiçbir",
+"start": 3.456,
+"end": 3.768
+},
+{
+"word": "şey",
+"start": 3.768,
+"end": 3.95
+},
+{
+"word": "olmaz.",
+"start": 3.95,
+"end": 4.262
+},
+{
+"word": "Çünkü",
+"start": 4.47,
+"end": 4.9
+},
+{
+"word": "fazlası,",
+"start": 4.9,
+"end": 5.51
+},
+{
+"word": "porselenin",
+"start": 5.774,
+"end": 6.252
+},
+{
+"word": "içindeki",
+"start": 6.252,
+"end": 6.731
+},
+{
+"word": "kıvrık",
+"start": 6.731,
+"end": 6.992
+},
+{
+"word": "borunun",
+"start": 6.992,
+"end": 7.361
+},
+{
+"word": "üstünden",
+"start": 7.361,
+"end": 7.731
+},
+{
+"word": "taşıp",
+"start": 7.731,
+"end": 7.992
+},
+{
+"word": "gider.",
+"start": 7.992,
+"end": 8.253
+},
+{
+"word": "Bu",
+"start": 8.461,
+"end": 8.659
+},
+{
+"word": "boru",
+"start": 8.659,
+"end": 8.998
+},
+{
+"word": "ters",
+"start": 8.998,
+"end": 9.197
+},
+{
+"word": "bir",
+"start": 9.197,
+"end": 9.395
+},
+{
+"word": "U",
+"start": 9.395,
+"end": 9.593
+},
+{
+"word": "gibi:",
+"start": 9.593,
+"end": 9.933
+},
+{
+"word": "önce",
+"start": 10.285,
+"end": 10.519
+},
+{
+"word": "yukarı",
+"start": 10.519,
+"end": 10.85
+},
+{
+"word": "çıkar,",
+"start": 10.85,
+"end": 11.085
+},
+{
+"word": "sonra",
+"start": 11.245,
+"end": 11.473
+},
+{
+"word": "aşağı",
+"start": 11.473,
+"end": 11.796
+},
+{
+"word": "iner.",
+"start": 11.796,
+"end": 12.024
+},
+{
+"word": "Su",
+"start": 12.232,
+"end": 12.448
+},
+{
+"word": "yavaş",
+"start": 12.448,
+"end": 12.818
+},
+{
+"word": "gelirse",
+"start": 12.818,
+"end": 13.342
+},
+{
+"word": "kıvrımdan",
+"start": 13.342,
+"end": 13.866
+},
+{
+"word": "azar",
+"start": 13.866,
+"end": 14.236
+},
+{
+"word": "azar",
+"start": 14.236,
+"end": 14.607
+},
+{
+"word": "taşar.",
+"start": 14.607,
+"end": 14.977
+},
+{
+"word": "Hızlı",
+"start": 15.185,
+"end": 15.524
+},
+{
+"word": "gelirse",
+"start": 15.524,
+"end": 16.005
+},
+{
+"word": "boruyu",
+"start": 16.005,
+"end": 16.485
+},
+{
+"word": "ağzına",
+"start": 16.485,
+"end": 16.966
+},
+{
+"word": "kadar",
+"start": 16.966,
+"end": 17.305
+},
+{
+"word": "doldurur.",
+"start": 17.305,
+"end": 17.785
+},
+{
+"word": "Aşağı",
+"start": 17.993,
+"end": 18.492
+},
+{
+"word": "inen",
+"start": 18.492,
+"end": 18.844
+},
+{
+"word": "su,",
+"start": 18.844,
+"end": 19.049
+},
+{
+"word": "arkasındaki",
+"start": 19.177,
+"end": 19.802
+},
+{
+"word": "her",
+"start": 19.802,
+"end": 19.964
+},
+{
+"word": "şeyi",
+"start": 19.964,
+"end": 20.242
+},
+{
+"word": "peşinden",
+"start": 20.242,
+"end": 20.636
+},
+{
+"word": "çeker:",
+"start": 20.636,
+"end": 20.913
+},
+{
+"word": "işte",
+"start": 21.273,
+"end": 21.558
+},
+{
+"word": "sifon",
+"start": 21.558,
+"end": 21.843
+},
+{
+"word": "budur.",
+"start": 21.843,
+"end": 22.128
+},
+{
+"word": "Rezervuarın",
+"start": 22.336,
+"end": 23.015
+},
+{
+"word": "tek",
+"start": 23.015,
+"end": 23.191
+},
+{
+"word": "işi",
+"start": 23.191,
+"end": 23.493
+},
+{
+"word": "de",
+"start": 23.493,
+"end": 23.669
+},
+{
+"word": "bu",
+"start": 23.669,
+"end": 23.846
+},
+{
+"word": "kovayı",
+"start": 23.846,
+"end": 24.273
+},
+{
+"word": "yaklaşık",
+"start": 24.273,
+"end": 24.701
+},
+{
+"word": "üç",
+"start": 24.701,
+"end": 24.877
+},
+{
+"word": "saniyede",
+"start": 24.877,
+"end": 25.431
+},
+{
+"word": "boşaltmak.",
+"start": 25.431,
+"end": 25.859
+},
+{
+"word": "Klozet",
+"start": 26.067,
+"end": 26.387
+},
+{
+"word": "boşalınca",
+"start": 26.387,
+"end": 26.973
+},
+{
+"word": "boruya",
+"start": 26.973,
+"end": 27.427
+},
+{
+"word": "hava",
+"start": 27.427,
+"end": 27.747
+},
+{
+"word": "girer,",
+"start": 27.747,
+"end": 28.067
+},
+{
+"word": "çekiş",
+"start": 28.275,
+"end": 28.563
+},
+{
+"word": "kopar:",
+"start": 28.563,
+"end": 28.851
+},
+{
+"word": "o",
+"start": 29.187,
+"end": 29.361
+},
+{
+"word": "son",
+"start": 29.361,
+"end": 29.535
+},
+{
+"word": "gurultu",
+"start": 29.535,
+"end": 29.957
+},
+{
+"word": "bu.",
+"start": 29.957,
+"end": 30.131
+},
+{
+"word": "Kıvrımda",
+"start": 30.339,
+"end": 30.769
+},
+{
+"word": "kalan",
+"start": 30.769,
+"end": 31.073
+},
+{
+"word": "su",
+"start": 31.073,
+"end": 31.251
+},
+{
+"word": "ise",
+"start": 31.251,
+"end": 31.554
+},
+{
+"word": "kanalizasyon",
+"start": 31.554,
+"end": 32.238
+},
+{
+"word": "kokusunu",
+"start": 32.238,
+"end": 32.795
+},
+{
+"word": "içeri",
+"start": 32.795,
+"end": 33.226
+},
+{
+"word": "sokmaz.",
+"start": 33.226,
+"end": 33.529
+},
+{
+"word": "Yani",
+"start": 33.737,
+"end": 34.115
+},
+{
+"word": "asıl",
+"start": 34.115,
+"end": 34.493
+},
+{
+"word": "sifon",
+"start": 34.493,
+"end": 34.87
+},
+{
+"word": "düğme",
+"start": 34.87,
+"end": 35.248
+},
+{
+"word": "değil,",
+"start": 35.248,
+"end": 35.625
+},
+{
+"word": "porselenin",
+"start": 35.881,
+"end": 36.345
+},
+{
+"word": "içindeki",
+"start": 36.345,
+"end": 36.808
+},
+{
+"word": "o",
+"start": 36.808,
+"end": 36.956
+},
+{
+"word": "kıvrık",
+"start": 36.956,
+"end": 37.209
+},
+{
+"word": "boru.",
+"start": 37.209,
+"end": 37.461
+}
+],
+"lines": [
+{
+"text": "Bir kova su tuvaleti kendi kendine çeker.",
+"start": 0.04,
+"end": 1.87
+},
+{
+"text": "Ama bardak bardak dökersen hiçbir şey olmaz.",
+"start": 2.078,
+"end": 4.262
+},
+{
+"text": "Çünkü fazlası, porselenin içindeki kıvrık borunun üstünden taşıp gider.",
+"start": 4.47,
+"end": 8.253
+},
+{
+"text": "Bu boru ters bir U gibi: önce yukarı çıkar, sonra aşağı iner.",
+"start": 8.461,
+"end": 12.024
+},
+{
+"text": "Su yavaş gelirse kıvrımdan azar azar taşar.",
+"start": 12.232,
+"end": 14.977
+},
+{
+"text": "Hızlı gelirse boruyu ağzına kadar doldurur.",
+"start": 15.185,
+"end": 17.785
+},
+{
+"text": "Aşağı inen su, arkasındaki her şeyi peşinden çeker: işte sifon budur.",
+"start": 17.993,
+"end": 22.128
+},
+{
+"text": "Rezervuarın tek işi de bu kovayı yaklaşık üç saniyede boşaltmak.",
+"start": 22.336,
+"end": 25.859
+},
+{
+"text": "Klozet boşalınca boruya hava girer, çekiş kopar: o son gurultu bu.",
+"start": 26.067,
+"end": 30.131
+},
+{
+"text": "Kıvrımda kalan su ise kanalizasyon kokusunu içeri sokmaz.",
+"start": 30.339,
+"end": 33.529
+},
+{
+"text": "Yani asıl sifon düğme değil, porselenin içindeki o kıvrık boru.",
+"start": 33.737,
+"end": 37.461
+}
+],
+"duration": 37.669
+}
