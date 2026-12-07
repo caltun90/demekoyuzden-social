@@ -1,0 +1,492 @@
+{
+"words": [
+{
+"word": "Asansörün",
+"start": 0.04,
+"end": 0.382
+},
+{
+"word": "halatı",
+"start": 0.382,
+"end": 0.646
+},
+{
+"word": "koptu,",
+"start": 0.646,
+"end": 0.832
+},
+{
+"word": "ama",
+"start": 0.984,
+"end": 1.192
+},
+{
+"word": "asansör",
+"start": 1.192,
+"end": 1.487
+},
+{
+"word": "düşmüyor.",
+"start": 1.487,
+"end": 1.782
+},
+{
+"word": "Çünkü",
+"start": 1.99,
+"end": 2.257
+},
+{
+"word": "asansör",
+"start": 2.257,
+"end": 2.636
+},
+{
+"word": "tek",
+"start": 2.636,
+"end": 2.792
+},
+{
+"word": "bir",
+"start": 2.792,
+"end": 2.947
+},
+{
+"word": "halata",
+"start": 2.947,
+"end": 3.326
+},
+{
+"word": "asılı",
+"start": 3.326,
+"end": 3.705
+},
+{
+"word": "değil.",
+"start": 3.705,
+"end": 3.972
+},
+{
+"word": "Çoğunda",
+"start": 4.18,
+"end": 4.621
+},
+{
+"word": "dört",
+"start": 4.621,
+"end": 4.802
+},
+{
+"word": "ila",
+"start": 4.802,
+"end": 5.113
+},
+{
+"word": "sekiz",
+"start": 5.113,
+"end": 5.424
+},
+{
+"word": "çelik",
+"start": 5.424,
+"end": 5.735
+},
+{
+"word": "halat",
+"start": 5.735,
+"end": 6.047
+},
+{
+"word": "var,",
+"start": 6.047,
+"end": 6.228
+},
+{
+"word": "her",
+"start": 6.532,
+"end": 6.679
+},
+{
+"word": "biri",
+"start": 6.679,
+"end": 6.932
+},
+{
+"word": "dolu",
+"start": 6.932,
+"end": 7.184
+},
+{
+"word": "kabini",
+"start": 7.184,
+"end": 7.542
+},
+{
+"word": "tek",
+"start": 7.542,
+"end": 7.689
+},
+{
+"word": "başına",
+"start": 7.689,
+"end": 8.046
+},
+{
+"word": "taşır.",
+"start": 8.046,
+"end": 8.299
+},
+{
+"word": "Peki",
+"start": 8.507,
+"end": 8.836
+},
+{
+"word": "hepsi",
+"start": 8.836,
+"end": 9.166
+},
+{
+"word": "birden",
+"start": 9.166,
+"end": 9.495
+},
+{
+"word": "koparsa?",
+"start": 9.495,
+"end": 9.962
+},
+{
+"word": "Tepede,",
+"start": 10.17,
+"end": 10.746
+},
+{
+"word": "kabinle",
+"start": 10.874,
+"end": 11.227
+},
+{
+"word": "aynı",
+"start": 11.227,
+"end": 11.476
+},
+{
+"word": "hızda",
+"start": 11.476,
+"end": 11.725
+},
+{
+"word": "dönen",
+"start": 11.725,
+"end": 11.974
+},
+{
+"word": "küçük",
+"start": 11.974,
+"end": 12.223
+},
+{
+"word": "bir",
+"start": 12.223,
+"end": 12.368
+},
+{
+"word": "makara",
+"start": 12.368,
+"end": 12.721
+},
+{
+"word": "var:",
+"start": 12.721,
+"end": 12.866
+},
+{
+"word": "hız",
+"start": 13.17,
+"end": 13.309
+},
+{
+"word": "regülatörü.",
+"start": 13.309,
+"end": 13.846
+},
+{
+"word": "Kabin",
+"start": 14.054,
+"end": 14.345
+},
+{
+"word": "fazla",
+"start": 14.345,
+"end": 14.635
+},
+{
+"word": "hızlanınca",
+"start": 14.635,
+"end": 15.168
+},
+{
+"word": "içindeki",
+"start": 15.168,
+"end": 15.7
+},
+{
+"word": "ağırlıklar",
+"start": 15.7,
+"end": 16.232
+},
+{
+"word": "dışa",
+"start": 16.232,
+"end": 16.523
+},
+{
+"word": "savrulur,",
+"start": 16.523,
+"end": 16.934
+},
+{
+"word": "makarayı",
+"start": 17.198,
+"end": 17.69
+},
+{
+"word": "kilitler.",
+"start": 17.69,
+"end": 18.069
+},
+{
+"word": "Makara",
+"start": 18.277,
+"end": 18.676
+},
+{
+"word": "durunca",
+"start": 18.676,
+"end": 19.074
+},
+{
+"word": "kabinin",
+"start": 19.074,
+"end": 19.473
+},
+{
+"word": "altındaki",
+"start": 19.473,
+"end": 19.988
+},
+{
+"word": "paraşüt",
+"start": 19.988,
+"end": 20.387
+},
+{
+"word": "fren",
+"start": 20.387,
+"end": 20.551
+},
+{
+"word": "çalışır,",
+"start": 20.551,
+"end": 20.949
+},
+{
+"word": "pabuçlar",
+"start": 21.213,
+"end": 21.607
+},
+{
+"word": "raylara",
+"start": 21.607,
+"end": 22.0
+},
+{
+"word": "kenetlenir.",
+"start": 22.0,
+"end": 22.509
+},
+{
+"word": "Bu",
+"start": 22.717,
+"end": 22.99
+},
+{
+"word": "fikir",
+"start": 22.99,
+"end": 23.457
+},
+{
+"word": "1854'te",
+"start": 23.457,
+"end": 23.73
+},
+{
+"word": "New",
+"start": 23.73,
+"end": 24.003
+},
+{
+"word": "York'ta",
+"start": 24.003,
+"end": 24.471
+},
+{
+"word": "denendi:",
+"start": 24.471,
+"end": 25.133
+},
+{
+"word": "mucit,",
+"start": 25.501,
+"end": 25.845
+},
+{
+"word": "bindiği",
+"start": 25.933,
+"end": 26.332
+},
+{
+"word": "platformun",
+"start": 26.332,
+"end": 26.731
+},
+{
+"word": "halatını",
+"start": 26.731,
+"end": 27.248
+},
+{
+"word": "baltayla",
+"start": 27.248,
+"end": 27.647
+},
+{
+"word": "kestirdi.",
+"start": 27.647,
+"end": 28.046
+},
+{
+"word": "Platform",
+"start": 28.254,
+"end": 28.63
+},
+{
+"word": "yalnızca",
+"start": 28.63,
+"end": 29.163
+},
+{
+"word": "birkaç",
+"start": 29.163,
+"end": 29.539
+},
+{
+"word": "santim",
+"start": 29.539,
+"end": 29.915
+},
+{
+"word": "düştü",
+"start": 29.915,
+"end": 30.291
+},
+{
+"word": "ve",
+"start": 30.291,
+"end": 30.51
+},
+{
+"word": "durdu.",
+"start": 30.51,
+"end": 30.886
+},
+{
+"word": "Yani",
+"start": 31.094,
+"end": 31.409
+},
+{
+"word": "halat",
+"start": 31.409,
+"end": 31.724
+},
+{
+"word": "kopsa",
+"start": 31.724,
+"end": 32.039
+},
+{
+"word": "bile",
+"start": 32.039,
+"end": 32.354
+},
+{
+"word": "asansörü",
+"start": 32.354,
+"end": 32.932
+},
+{
+"word": "raylar",
+"start": 32.932,
+"end": 33.246
+},
+{
+"word": "tutar.",
+"start": 33.246,
+"end": 33.561
+}
+],
+"lines": [
+{
+"text": "Asansörün halatı koptu, ama asansör düşmüyor.",
+"start": 0.04,
+"end": 1.782
+},
+{
+"text": "Çünkü asansör tek bir halata asılı değil.",
+"start": 1.99,
+"end": 3.972
+},
+{
+"text": "Çoğunda dört ila sekiz çelik halat var, her biri dolu kabini tek başına taşır.",
+"start": 4.18,
+"end": 8.299
+},
+{
+"text": "Peki hepsi birden koparsa?",
+"start": 8.507,
+"end": 9.962
+},
+{
+"text": "Tepede, kabinle aynı hızda dönen küçük bir makara var: hız regülatörü.",
+"start": 10.17,
+"end": 13.846
+},
+{
+"text": "Kabin fazla hızlanınca içindeki ağırlıklar dışa savrulur, makarayı kilitler.",
+"start": 14.054,
+"end": 18.069
+},
+{
+"text": "Makara durunca kabinin altındaki paraşüt fren çalışır, pabuçlar raylara kenetlenir.",
+"start": 18.277,
+"end": 22.509
+},
+{
+"text": "Bu fikir 1854'te New York'ta denendi: mucit, bindiği platformun halatını baltayla kestirdi.",
+"start": 22.717,
+"end": 28.047
+},
+{
+"text": "Platform yalnızca birkaç santim düştü ve durdu.",
+"start": 28.255,
+"end": 30.886
+},
+{
+"text": "Yani halat kopsa bile asansörü raylar tutar.",
+"start": 31.094,
+"end": 33.561
+}
+],
+"duration": 33.769
+}
