@@ -140,7 +140,7 @@ def kur(s):
     P.append(Plan(c[9], c[10], KESIT, [(c[9], 700, 1450, 1.4), (c[10], 690, 1470, 1.5)],
         efektler=[lambda o, t, cam: ef_yukselen(o, t, [GIDER], c[9], c[10] + .1, guc=1.8, renk=(150, 200, 80), cam=cam, boy=340),
                   lambda o, t, cam: ef_vurgu(o, t, W('Kıvrımda') - .1, c[10] + .1, KILIT_SU, cam, MAVI),
-                  lambda o, t, cam: ef_etiket(o, t, W('kokusunu') - .1, c[10] + .1, (450, 1260), 'koku geçemez', cam, YESIL, 52)]))
+                  lambda o, t, cam: ef_etiket(o, t, W('kokusunu') - .1, c[10] + .1, (540, 1260), 'koku geçemez', cam, YESIL, 52)]))
 
     # 10) Döngü: kancadaki kadraja dön. Asıl sifon düğme değil, o kıvrık boru.
     P.append(Plan(c[10], son, KESIT, [(c[10], 660, 1160, 1.15), (son, 640, 1120, 1.05)],
