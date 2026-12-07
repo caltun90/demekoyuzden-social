@@ -120,7 +120,7 @@ def kur(s):
 
     # 7) Parçalar halka olur, halkalar dizilip tüneli örer: tünelin derinine bakış.
     P.append(Plan(c[7], c[8], SEGMENT, [(c[7], 680, 700, 1.3), (c[8], 1050, 1050, 1.15)],
-        efektler=[lambda o, t, cam: ef_etiket(o, t, W('halka') - .1, c[8] + .1, (1050, 640), 'halka halka tünel', cam, KOYU, 56)]))
+        efektler=[lambda o, t, cam: ef_etiket(o, t, W('halka') - .1, c[8] + .1, (860, 640), 'halka halka tünel', cam, KOYU, 56)]))
 
     # 8) Halkalara pistonlarla dayanıp kendini ileri iter.
     P.append(Plan(c[8], c[9], TBM, [(c[8], 500, 960, 1.05), (W('pistonlarla') - .1, 420, 940, 1.3), (c[9], 560, 940, 1.15)],
