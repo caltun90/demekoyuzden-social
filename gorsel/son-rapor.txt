@@ -1,2 +1,6 @@
-TAMAM arkaplan/cilek.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/goz-koni.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/kopru-yaz.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/kopru-derz.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/kopru-mesnet.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/kopru-kambur.png (gpt-image-2.6-sunburst)
+TAMAM karakter/emre/citlat.png (gpt-image-2.6-sunburst)
+TAMAM arkaplan/eklem-kesit.png (gpt-image-2.6-sunburst)
