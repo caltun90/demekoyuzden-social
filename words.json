@@ -1,0 +1,498 @@
+{
+"words": [
+{
+"word": "Ortadaki",
+"start": 0.06,
+"end": 0.362
+},
+{
+"word": "noktaya",
+"start": 0.382,
+"end": 0.623
+},
+{
+"word": "bak",
+"start": 0.663,
+"end": 0.804
+},
+{
+"word": "ve",
+"start": 0.864,
+"end": 0.944
+},
+{
+"word": "gözünü",
+"start": 0.984,
+"end": 1.225
+},
+{
+"word": "kırpma.",
+"start": 1.266,
+"end": 1.527
+},
+{
+"word": "Bu",
+"start": 1.776,
+"end": 1.876
+},
+{
+"word": "turkuaz",
+"start": 1.957,
+"end": 2.36
+},
+{
+"word": "çilek",
+"start": 2.42,
+"end": 2.662
+},
+{
+"word": "birazdan",
+"start": 2.762,
+"end": 3.145
+},
+{
+"word": "kırmızıya",
+"start": 3.185,
+"end": 3.588
+},
+{
+"word": "dönecek.",
+"start": 3.608,
+"end": 3.91
+},
+{
+"word": "Gözünün",
+"start": 4.461,
+"end": 4.763
+},
+{
+"word": "arkasında",
+"start": 4.804,
+"end": 5.267
+},
+{
+"word": "renkleri",
+"start": 5.327,
+"end": 5.71
+},
+{
+"word": "algılayan",
+"start": 5.79,
+"end": 6.193
+},
+{
+"word": "üç",
+"start": 6.354,
+"end": 6.475
+},
+{
+"word": "tür",
+"start": 6.535,
+"end": 6.676
+},
+{
+"word": "koni",
+"start": 6.737,
+"end": 6.958
+},
+{
+"word": "hücresi",
+"start": 6.978,
+"end": 7.28
+},
+{
+"word": "var.",
+"start": 7.301,
+"end": 7.401
+},
+{
+"word": "Kimi",
+"start": 7.651,
+"end": 7.832
+},
+{
+"word": "kırmızıya,",
+"start": 7.852,
+"end": 8.396
+},
+{
+"word": "kimi",
+"start": 8.517,
+"end": 8.698
+},
+{
+"word": "yeşile,",
+"start": 8.718,
+"end": 9.121
+},
+{
+"word": "kimi",
+"start": 9.282,
+"end": 9.504
+},
+{
+"word": "maviye",
+"start": 9.544,
+"end": 9.907
+},
+{
+"word": "en",
+"start": 9.987,
+"end": 10.068
+},
+{
+"word": "çok",
+"start": 10.088,
+"end": 10.209
+},
+{
+"word": "tepki",
+"start": 10.249,
+"end": 10.451
+},
+{
+"word": "verir.",
+"start": 10.471,
+"end": 10.652
+},
+{
+"word": "Aynı",
+"start": 11.304,
+"end": 11.506
+},
+{
+"word": "renge",
+"start": 11.526,
+"end": 11.767
+},
+{
+"word": "uzun",
+"start": 11.868,
+"end": 12.069
+},
+{
+"word": "bakınca",
+"start": 12.11,
+"end": 12.492
+},
+{
+"word": "o",
+"start": 12.694,
+"end": 12.754
+},
+{
+"word": "renge",
+"start": 12.774,
+"end": 13.016
+},
+{
+"word": "çalışan",
+"start": 13.036,
+"end": 13.358
+},
+{
+"word": "koniler",
+"start": 13.419,
+"end": 13.781
+},
+{
+"word": "yorulur.",
+"start": 13.801,
+"end": 14.103
+},
+{
+"word": "Duyarlılıkları",
+"start": 14.393,
+"end": 14.956
+},
+{
+"word": "düşer,",
+"start": 15.017,
+"end": 15.359
+},
+{
+"word": "sinyalleri",
+"start": 15.52,
+"end": 15.963
+},
+{
+"word": "zayıflar.",
+"start": 16.003,
+"end": 16.345
+},
+{
+"word": "Şimdi",
+"start": 16.915,
+"end": 17.156
+},
+{
+"word": "beyaza",
+"start": 17.176,
+"end": 17.437
+},
+{
+"word": "bak!",
+"start": 17.457,
+"end": 17.577
+},
+{
+"word": "Beyaz",
+"start": 18.187,
+"end": 18.407
+},
+{
+"word": "ışıkta",
+"start": 18.447,
+"end": 18.768
+},
+{
+"word": "yorgun",
+"start": 18.848,
+"end": 19.188
+},
+{
+"word": "koniler",
+"start": 19.229,
+"end": 19.589
+},
+{
+"word": "az,",
+"start": 19.749,
+"end": 19.97
+},
+{
+"word": "dinlenmiş",
+"start": 20.15,
+"end": 20.571
+},
+{
+"word": "olanlar",
+"start": 20.611,
+"end": 20.931
+},
+{
+"word": "çok",
+"start": 20.972,
+"end": 21.132
+},
+{
+"word": "sinyal",
+"start": 21.172,
+"end": 21.452
+},
+{
+"word": "yollar.",
+"start": 21.472,
+"end": 21.713
+},
+{
+"word": "Beynin",
+"start": 22.262,
+"end": 22.543
+},
+{
+"word": "bu",
+"start": 22.603,
+"end": 22.683
+},
+{
+"word": "farkı",
+"start": 22.723,
+"end": 23.044
+},
+{
+"word": "tam",
+"start": 23.165,
+"end": 23.325
+},
+{
+"word": "ters",
+"start": 23.385,
+"end": 23.626
+},
+{
+"word": "renk",
+"start": 23.646,
+"end": 23.806
+},
+{
+"word": "olarak",
+"start": 23.826,
+"end": 24.047
+},
+{
+"word": "görür.",
+"start": 24.087,
+"end": 24.308
+},
+{
+"word": "Turkuaz",
+"start": 24.517,
+"end": 24.92
+},
+{
+"word": "yerine",
+"start": 24.94,
+"end": 25.161
+},
+{
+"word": "kırmızı,",
+"start": 25.202,
+"end": 25.645
+},
+{
+"word": "pembe",
+"start": 25.826,
+"end": 26.128
+},
+{
+"word": "yerine",
+"start": 26.149,
+"end": 26.39
+},
+{
+"word": "yeşil.",
+"start": 26.41,
+"end": 26.753
+},
+{
+"word": "Buna",
+"start": 27.182,
+"end": 27.382
+},
+{
+"word": "ardıl",
+"start": 27.543,
+"end": 27.823
+},
+{
+"word": "görüntü",
+"start": 27.843,
+"end": 28.124
+},
+{
+"word": "denir,",
+"start": 28.144,
+"end": 28.344
+},
+{
+"word": "birkaç",
+"start": 28.565,
+"end": 28.805
+},
+{
+"word": "saniyede",
+"start": 28.825,
+"end": 29.126
+},
+{
+"word": "kaybolur.",
+"start": 29.166,
+"end": 29.507
+},
+{
+"word": "Yani",
+"start": 30.057,
+"end": 30.298
+},
+{
+"word": "o",
+"start": 30.378,
+"end": 30.439
+},
+{
+"word": "kırmızı",
+"start": 30.519,
+"end": 30.84
+},
+{
+"word": "çilek",
+"start": 30.881,
+"end": 31.162
+},
+{
+"word": "ekranda",
+"start": 31.282,
+"end": 31.624
+},
+{
+"word": "hiç",
+"start": 31.664,
+"end": 31.825
+},
+{
+"word": "olmadı,",
+"start": 31.885,
+"end": 32.187
+},
+{
+"word": "gözündeydi.",
+"start": 32.408,
+"end": 32.87
+}
+],
+"lines": [
+{
+"text": "Ortadaki noktaya bak ve gözünü kırpma.",
+"start": 0.04,
+"end": 1.527
+},
+{
+"text": "Bu turkuaz çilek birazdan kırmızıya dönecek.",
+"start": 1.735,
+"end": 3.971
+},
+{
+"text": "Gözünün arkasında renkleri algılayan üç tür koni hücresi var.",
+"start": 4.179,
+"end": 7.442
+},
+{
+"text": "Kimi kırmızıya, kimi yeşile, kimi maviye en çok tepki verir.",
+"start": 7.65,
+"end": 10.693
+},
+{
+"text": "Aynı renge uzun bakınca o renge çalışan koniler yorulur.",
+"start": 10.901,
+"end": 14.144
+},
+{
+"text": "Duyarlılıkları düşer, sinyalleri zayıflar.",
+"start": 14.352,
+"end": 16.386
+},
+{
+"text": "Şimdi beyaza bak!",
+"start": 16.593,
+"end": 17.638
+},
+{
+"text": "Beyaz ışıkta yorgun koniler az, dinlenmiş olanlar çok sinyal yollar.",
+"start": 17.846,
+"end": 21.753
+},
+{
+"text": "Beynin bu farkı tam ters renk olarak görür.",
+"start": 21.961,
+"end": 24.308
+},
+{
+"text": "Turkuaz yerine kırmızı, pembe yerine yeşil.",
+"start": 24.516,
+"end": 26.673
+},
+{
+"text": "Buna ardıl görüntü denir, birkaç saniyede kaybolur.",
+"start": 26.881,
+"end": 29.527
+},
+{
+"text": "Yani o kırmızı çilek ekranda hiç olmadı, gözündeydi.",
+"start": 29.735,
+"end": 32.83
+}
+],
+"duration": 33.038,
+"hizalama": "whisperx-tr"
+}

@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 86 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.40 sn
+00 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.08 sn | Ortadaki noktaya bak ve gözünü kırpma.
+01 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.16 sn | Bu turkuaz çilek birazdan kırmızıya dönecek.
+02 tamam  skor 0.88  ort. fark 0.18 sn  en büyük 0.28 sn | Gözünün arkasında renkleri algılayan üç tür koni hücresi var.
+03 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.09 sn | Kimi kırmızıya, kimi yeşile, kimi maviye en çok tepki verir.
+04 tamam  skor 0.91  ort. fark 0.28 sn  en büyük 0.40 sn | Aynı renge uzun bakınca o renge çalışan koniler yorulur.
+05 tamam  skor 0.95  ort. fark 0.04 sn  en büyük 0.09 sn | Duyarlılıkları düşer, sinyalleri zayıflar.
+06 tamam  skor 0.76  ort. fark 0.19 sn  en büyük 0.32 sn | Şimdi beyaza bak!
+07 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.34 sn | Beyaz ışıkta yorgun koniler az, dinlenmiş olanlar çok sinyal yollar.
+08 tamam  skor 0.91  ort. fark 0.29 sn  en büyük 0.38 sn | Beynin bu farkı tam ters renk olarak görür.
+09 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.07 sn | Turkuaz yerine kırmızı, pembe yerine yeşil.
+10 tamam  skor 0.86  ort. fark 0.16 sn  en büyük 0.33 sn | Buna ardıl görüntü denir, birkaç saniyede kaybolur.
+11 tamam  skor 0.93  ort. fark 0.20 sn  en büyük 0.32 sn | Yani o kırmızı çilek ekranda hiç olmadı, gözündeydi.
