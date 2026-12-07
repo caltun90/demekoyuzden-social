@@ -1317,5 +1317,100 @@
   },
   "not": "7 Aralık'ta öne çekilen üretim (haftanın İçi Nasıl?'ı)",
   "tur": "ic-nasil"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "panama-kanali",
+  "dilim": "12:00",
+  "konu_turu": "yerler",
+  "konu": "Panama Kanalı'nda gemiler dağı nasıl aşıyor? (Gatun Gölü deniz seviyesinden 26 m yüksekte; gemiler kilit havuzlarıyla basamak basamak çıkar; havuzlar pompasız, gölden yer çekimiyle dolar). Çizgi stili, kalıp B.",
+  "baslik": "Panama'da gemi dağı nasıl aşıyor? Onu bir göl kaldırıyor",
+  "kaynaklar": [
+   "Panama Kanal İdaresi (ACP): This is the Canal",
+   "Britannica: Panama Canal",
+   "ASME: Panama Canal Expands to Meet Demand",
+   "Wikipedia: Panama Canal locks"
+  ],
+  "sure_sn": 32.3,
+  "muzik": "Du Hành (SieuAmThanh, CC0)",
+  "buffer": {
+   "youtube": "6b16debfcde26374dda847d8",
+   "tiktok": "6b16dec06e5e5c39660e7839",
+   "instagram": "6b16dec0b0836c702c02807f"
+  },
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "donme-bas",
+  "dilim": "19:00",
+  "konu_turu": "herkesin derdi",
+  "konu": "Dönünce başımız neden döner? (iç kulaktaki üç yarım daire kanalda sıvı ve tüy hücreler; durunca sıvı birkaç saniye daha akar, tüyler ters eğilir; çay bardağı deneyi). Çizgi stili, kalıp A.",
+  "baslik": "Dönünce başın neden dönüyor? Dönen dünya değil, kulağın",
+  "kaynaklar": [
+   "HowStuffWorks: What makes you dizzy when you spin?",
+   "Live Science: Why Does Spinning Make You Dizzy?",
+   "KidsHealth (Nemours): Semicircular Canals",
+   "Britannica: Semicircular canal"
+  ],
+  "sure_sn": 36.0,
+  "muzik": "Dark night city Keys Piano Music Dramatic Cinematic (szegvari, CC0)",
+  "youtube_dogrudan": "ogp1elpNrBE",
+  "buffer": {
+   "tiktok": "bekliyor",
+   "instagram": "bekliyor"
+  },
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "hollanda-polder",
+  "dilim": "12:00",
+  "konu_turu": "yerler",
+  "konu": "Hollanda denizden alçakken neden su altında kalmıyor? (dörtte biri deniz seviyesi altında; setler, yel değirmenleri, bugün pompa istasyonları; polder). Çizgi stili, kalıp B.",
+  "baslik": "Hollanda neden sular altında kalmıyor? Pompalar hiç durmuyor",
+  "kaynaklar": [
+   "Britannica: Netherlands",
+   "Flevolands Geheugen: Water management and polders",
+   "National Geographic Kids: Netherlands",
+   "DutchReview: Why is the Netherlands so flat?"
+  ],
+  "sure_sn": 34.0,
+  "muzik": "motorun kendi bestesi (Openverse üç sorguda uygun parça vermedi)",
+  "youtube_dogrudan": "IeGxFCxF4C4",
+  "buffer": {
+   "tiktok": "bekliyor",
+   "instagram": "bekliyor"
+  },
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "not": "7 Aralık'ta genel müdür ön üretimi"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "dil-rulo",
+  "dilim": "19:00",
+  "konu_turu": "herkesin derdi",
+  "konu": "Dil rulo yapmak genetik mi? (okulda tek gen diye anlatılır; 1952 ikiz çalışmasında 33 tek yumurta ikizi çiftinin 7'sinde biri yapabiliyor öbürü yapamıyordu; basit tek gen özelliği değil). Çizgi stili, kalıp A.",
+  "baslik": "Dil rulo genetik mi? Tek yumurta ikizleri öyle demiyor",
+  "kaynaklar": [
+   "Delaware Üniv., J. McDonald: Myths of Human Genetics, Tongue rolling",
+   "PBS NewsHour: The genetic myth textbooks get wrong",
+   "Mental Floss: Tongue rolling and other oversimplified traits"
+  ],
+  "sure_sn": 31.8,
+  "muzik": "Ukulele short chorded melody (el_boss, CC0)",
+  "youtube_dogrudan": "sxxvRB5vRKk",
+  "buffer": {
+   "tiktok": "bekliyor",
+   "instagram": "bekliyor"
+  },
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "not": "7 Aralık'ta genel müdür ön üretimi"
  }
 ]
