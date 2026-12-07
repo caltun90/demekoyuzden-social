@@ -37,7 +37,7 @@ def kur(s):
     # 3) 1952'de bir araştırmacı tek yumurta ikizlerine baktı.
     P.append(Plan(c[3], c[4], IKIZ, [(c[3], 640, 960, 1.0), (c[4], 640, 900, 1.1)],
         efektler=[lambda o, t, cam: ef_etiket(o, t, W("1952'de") - .1, c[4] + .1, (640, 160), '1952', cam, KOYU, 80),
-                  lambda o, t, cam: ef_etiket(o, t, W('ikizlerine') - .1, c[4] + .1, (640, 1180), 'tek yumurta ikizleri', cam, MAVI, 52)]))
+                  lambda o, t, cam: ef_etiket(o, t, W('ikizlerine') - .1, c[4] + .1, (640, 300), 'tek yumurta ikizleri', cam, MAVI, 52)]))
 
     # 4) Bu ikizlerin genleri birbirinin aynısıdır.
     P.append(Plan(c[4], c[5], IKIZ, [(c[4], 640, 900, 1.1), (c[5], 640, 800, 1.25)],
