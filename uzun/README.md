@@ -1,5 +1,14 @@
 # Uzun video kiti (Demek O Yüzden, 7-10 dk yatay)
 
+**ÇİZGİ STİLİ (Cem, 7 Aralık 2026; aşağıdaki YUMURTA STİLİ'nin görsel, sahne ve render adımlarının yerine geçer).**
+Cem son iki Short'u (Pisa, yüzük parmağı) izleyip uzun yatay videoların da aynı kalitede olmasını istedi. Uzun videolar
+artık `cizgi/motor.py` ile, story dosyası `cizgi.py` ve `'aspect': '16:9'` ile, 1920x1080 üretilir. Akış baştan sona
+`cizgi/README.md` "Uzun yatay video akışı" bölümündedir. Yumurta 3B sahneleri (story.js, render.mjs, yumurta-render.yml)
+uzun video için ARTIK KULLANILMAZ. Bu dosyada GEÇERLİ kalanlar: ses akışı (aşağıdaki 2-6. adımlar: script/say/ara, ses.py tts
+blokları, dokum.yml + `ses.py kes`, `ses.py build`, hizala.yml), müzik, yayın takvimi, konu seçimi, içerik formatı, kanca,
+paketleme, kaynak kuralları, YouTube yükleme ve TTS kotası (ses aracı `yumurta/tools/ses.py`). Eski çizgi adam motoru (uzun/uzun.py, uzun/ses.py, realign.py, render.py)
+zaten yasak.
+
 **YUMURTA STİLİ (Cem, 24 Kasım 2026; bu dosyadaki çizim, ses ve render adımlarının yerine geçer).** Uzun videolar da artık
 `yumurta/` motoruyla, 3B dünyada komik yumurta kafalı karakterlerle üretilir (Cem: "bundan sonraki tüm çöp adam
 animasyonlarını bu şekilde yap"). `uzun.py`, `ses.py` (uzun/), `realign.py`, `render.py` ARTIK KULLANILMAZ; eski motora

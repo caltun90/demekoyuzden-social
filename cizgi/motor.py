@@ -15,6 +15,18 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
+# Yatay (16:9) uzun video destegi (Cem, 7 Aralik 2026): hikaye 'aspect': '16:9' dondururse cikti 1920x1080 olur.
+# Dunya olcusu iki formatta da ayni kalir (arka plan yuksekligi = 1920 dunya pikseli); BAZ dunya -> ekran carpanidir.
+# Dikeyde BAZ = 1. Yatayda BAZ = 1920/2880: 1536x1024 bir arka plan zoom 1'de tam genislikte gorunur.
+BAZ = 1.0
+ASPECT = '9:16'
+
+
+def format_kur(aspect):
+    global W, H, BAZ, ASPECT
+    ASPECT = aspect or '9:16'
+    if ASPECT == '16:9': W, H, BAZ = 1920, 1080, 1920 / 2880
+    else: W, H, BAZ = 1080, 1920, 1.0
 FONT_KAPAK = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 FONT_ALTYAZI = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 RHUBARB = os.environ.get('RHUBARB', '/home/claude/araclar/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb')
@@ -572,6 +584,7 @@ class Video:
         spec = importlib.util.spec_from_file_location('cizgi_story', os.path.join(self.dir, 'cizgi.py'))
         mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
         self.story = mod.kur(self.ses)
+        format_kur(self.story.get('aspect', getattr(mod, 'ASPECT', '9:16')))
         self.dur = self.story.get('sure', self.ses.dur + .5)
         self.chunks = altyazi_parcalari(self.ses.words)
         rnd = random.Random(7)
@@ -582,7 +595,7 @@ class Video:
         if name not in self.bgs:
             im = cv2.imread(os.path.join(ROOT, 'arkaplan', name), cv2.IMREAD_COLOR)
             im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB)
-            s = H / im.shape[0]  # dunya: arka plan yuksekligi = 1920
+            s = 1920 / im.shape[0]  # dunya: arka plan yuksekligi = 1920 (iki formatta da)
             self.bgs[name] = (im, s)
         return self.bgs[name]
 
@@ -609,6 +622,7 @@ class Video:
                 k = (1 - u / .35) * guc
                 cx += math.sin(u * 90) * k; cy += math.cos(u * 77) * k
         ww, wh = img.shape[1] * s, img.shape[0] * s  # kamera arka planin disina tasmasin
+        z = max(z * BAZ, W / ww, H / wh)  # ekran zoomu (yatayda BAZ; kare her zaman arka planla dolu)
         cx = min(max(cx, W / 2 / z), ww - W / 2 / z); cy = min(max(cy, H / 2 / z), wh - H / 2 / z)
         scale = s * z
         Mbg = np.array([[scale, 0, W / 2 - cx * z], [0, scale, H / 2 - cy * z]])
@@ -702,15 +716,15 @@ class Video:
         if any(a <= t < b for a, b in gizle): return
         for (t0, t1, txt) in self.chunks:
             if t0 - .03 <= t < t1:
-                arr = self.yazi.altyazi(txt)
+                arr = self.yazi.altyazi(txt, st.get('altyazi_boyut', 86 if ASPECT == '9:16' else 74))
                 u = (t - t0) / .09
                 if 0 <= u < 1:
                     k = 1.12 - .12 * ease(u)
                     arr = cv2.resize(arr, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
-                _paste(frame, arr, int((W - arr.shape[1]) / 2), int(H * st.get('altyazi_y', .70) - arr.shape[0] / 2), 1)
+                _paste(frame, arr, int((W - arr.shape[1]) / 2), int(H * st.get('altyazi_y', .70 if ASPECT == '9:16' else .86) - arr.shape[0] / 2), 1)
                 break
 
-    def render(self, out, scale=1.0, stills=None, t0=0, t1=None):
+    def render(self, out, scale=1.0, stills=None, t0=0, t1=None, sessiz=False):
         global W, H
         t1 = t1 or self.dur
         if stills:
@@ -728,6 +742,9 @@ class Video:
         cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{ow}x{oh}', '-r', str(FPS), '-i', '-',
                '-ss', str(t0), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
                '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]
+        if sessiz:  # paralel parca: yalniz goruntu, ses en sonda tek seferde eklenir
+            cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{ow}x{oh}', '-r', str(FPS), '-i', '-',
+                   '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', out]
         pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         n = int((t1 - t0) * FPS)
         for i in range(n):
@@ -754,6 +771,8 @@ if __name__ == '__main__':
     ap.add_argument('dir'); ap.add_argument('--stills'); ap.add_argument('--scale', type=float, default=1.0)
     ap.add_argument('--cues', action='store_true', help='audio/cues.json yaz (mix.py icin) ve cik')
     ap.add_argument('--out'); ap.add_argument('--t0', type=float, default=0); ap.add_argument('--t1', type=float)
+    ap.add_argument('--sessiz', action='store_true', help='sessiz parca (paralel render icin)')
+    ap.add_argument('--parcalar', type=int, default=1, help='uzun video: N parcayi paralel render edip birlestirir')
     a = ap.parse_args()
     v = Video(a.dir)
     if a.cues:
@@ -765,5 +784,25 @@ if __name__ == '__main__':
         for p in v.render(None, a.scale, [float(x) for x in a.stills.split(',')]): print(p)
     else:
         out = a.out or os.path.join(v.dir, 'out', 'cizgi.mp4')
-        os.makedirs(os.path.dirname(out), exist_ok=True)
-        v.render(out, a.scale, t0=a.t0, t1=a.t1); print(out)
+        os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+        if a.parcalar > 1:
+            # Uzun video: sahneyi N esit parcaya bol, her parcayi ayri surecte sessiz render et, birlestir, sesi tek seferde ekle.
+            pd = os.path.join(v.dir, 'out', 'parca'); os.makedirs(pd, exist_ok=True)
+            n, T = a.parcalar, v.dur
+            # parca sinirlari kare sinirina oturur, boylece birlesimde kare kaymaz
+            sin = [round(T * i / n * FPS) / FPS for i in range(n)] + [T]
+            procs, parts = [], []
+            for i in range(n):
+                po = os.path.join(pd, f'p{i:02d}.mp4'); parts.append(po)
+                procs.append(subprocess.Popen([sys.executable, os.path.abspath(__file__), v.dir, '--sessiz', '--scale', str(a.scale),
+                                               '--t0', str(sin[i]), '--t1', str(sin[i + 1]), '--out', po]))
+            if any(p.wait() for p in procs): sys.exit('parca render hatasi')
+            lst = os.path.join(pd, 'liste.txt')
+            open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
+            audio = os.path.join(v.dir, 'audio', 'mix.wav')
+            if not os.path.exists(audio): audio = os.path.join(v.dir, 'voice', 'voice.ogg')
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', audio, '-map', '0:v', '-map', '1:a',
+                            '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
+            shutil.rmtree(pd, ignore_errors=True); print(out)
+        else:
+            v.render(out, a.scale, t0=a.t0, t1=a.t1, sessiz=a.sessiz); print(out)

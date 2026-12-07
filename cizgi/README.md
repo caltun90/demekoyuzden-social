@@ -29,6 +29,43 @@ bu motor kodla canlandırır. Ses, kelime saatleri ve müzik yumurta akışında
 9. Commit: hikâye klasörü (cizgi.py, SCRIPT.md, voice/ metin-json-ogg, audio/cues.json, audio/muzik.*), yeni `karakter/` ve
    `arkaplan/` dosyaları, `gorsel/istek/` dosyası, video, log.json, `yumurta/muzik-kullanilan.json`. wav ve `out/` girmez.
 
+## Uzun yatay video akışı (Cem, 7 Aralık 2026)
+Cem Pisa ve yüzük parmağı Short'larının görüntüsünü çok beğendi ("izleyesi geliyor insanın") ve aynı kalitenin Demek O Yüzden'in
+yatay uzun videolarına taşınmasını istedi. Uzun videolar (7-10 dk, Pzt/Per/Cmt) bu motorun 16:9 kipiyle üretilir. Takvim, konu türü
+(derinlik/yeni), içerik formatı, paketleme, kanca, kaynak ve yükleme kuralları `uzun/README.md`'de; görsel dil ve anlatım bu dosyada
+ve KIT.md "ÇİZGİ STİLİ"/"ANLATIM" maddelerinde. Klasör `yumurta/stories/<YYYY-MM-DD>-uzun-<slug>/`, sahne dosyası `cizgi.py`.
+1. Paket ve senaryo: `uzun/README.md` (başlık + kapak önce, SCRIPT.md iddia/kaynak tablosu, `voice/script.txt` 1000-1300 kelime,
+   her satır tek cümle, `say.txt`, `ara.json`). Anlatım Short'lardaki gibi: adım adım, görsel kanıtla, her satır bir öncekinin
+   sorusunu açar/cevaplar; 1-2 kısa komik an bölüm başına, ama bilgi taşıyan anlar; kahkaha/gülme satırı yok.
+2. Ses: `uzun/README.md` 3-6 (ses.py tts blokları, dokum.yml + `ses.py kes`, `ses.py build --tempo 1.0 --kanca 1.12`,
+   hizala.yml ile bütün satırlar ölçülür). `voice/voice.ogg`, `words.json`, `env.json` hikâye klasöründe olmalı.
+3. Görseller: önce `arkaplan/` ve `karakter/` içindekileri yeniden kullan. Video başına en fazla 24 yeni ChatGPT görseli
+   (bölüm başına 3-4: bir mekân, bir kesit/iç görünüm, gerekirse bir poz). Arka planlar MUTLAKA yatay `"size":"1536x1024"`
+   (dikey 1024x1536 bir arka plan 16:9 karede yüzde 50 kırpılır; Short'ların dikey mekânlarını uzun videoda kullanma, aynı
+   yerin yatay sürümünü çizdir). Stil promptu, referans görsel, "NO people", "mouth CLOSED" kuralları aynen geçerli.
+   İşleri 6'şarlı gruplar halinde başlat; indirme yine `gorsel/istek/<tarih>-uzun-<slug>.json` + gorsel.yml.
+4. `cizgi.py`: `kur(s)` sözlüğüne `'aspect': '16:9'` ekle (ya da dosyanın başına `ASPECT = '16:9'`). Dünya ölçüsü Short'larla
+   aynıdır (arka plan yüksekliği 1920); 1536x1024 arka plan dünyada 2880x1920'dir ve zoom 1'de tam genişlikte, dikeyde
+   1620 dünya pikseli görünür (üstten/alttan yaklaşık 150'şer kırpılır; ayak hizası `y` 1750'yi geçmesin). Geniş plan zoom 1-1,1,
+   yarım boy 1,6-2, yüz 2,5-3. Karakter boyu geniş planda 750-950. Motor kareyi her zaman arka planla doldurur.
+   - Plan uzunluğu 3-8 sn; aynı kadrajda 8 sn'den uzun kalma (kamera hareketi ya da kesme). Her bölüm kendi mekânında açılır.
+   - Bölüm başı: büyük başlık kartı (`kartlar`, y 0,40) ve whoosh. Her bölümde kaynak kartı (yazar, yıl, kurum) ve
+     "BU NEDEN ÖNEMLİ?" kartı; kartlar y 0,08-0,60 arası, altyazı varsayılan y 0,86 (boyut 74). Rakam ekranda kartla görünür.
+   - Kanca: ilk 2 sn videonun en çarpıcı sahnesinden (kesit ya da en tuhaf an); `kapak` = kanca yazısı (küçük harf, dev kelime).
+   - Efektler Short'lardakiyle aynı (`ef_ok`, `ef_aci`, `ef_vurgu`, `ef_dalga`, `yardimci.py`). Örnek kalite: `yumurta/stories/2026-12-07-pisa/`.
+5. Kare kontrolü: `python3 cizgi/motor.py <klasör> --stills 0,0.5,1.0,1.5,1.9,<her bölümden 4-6 kare> --scale 0.4`;
+   kontakt sayfası halinde Read ile aç (taşma, yazı-yüz çakışması, kesik karakter, boş/tekrar eden kadraj). Düzelt, tekrar bak.
+6. `--cues`, muzik.yml (CC0), `mix.py` (Short akışı 7. adım).
+7. Render bulutta yerelde, paralel: `python3 cizgi/motor.py <klasör> --parcalar 4 --out /home/claude/<YYYY-MM-DD>-uzun-<slug>.mp4`
+   (sahne eşit parçalara bölünür, her parça ayrı süreçte render edilir, ses tek seferde eklenir; 8 dk yaklaşık 15-25 dk).
+   Bitmiş mp4 main'e girmez (100 MB sınırı); yerel dosyadan doğrudan `yt_upload.py` ile yüklenir.
+8. Kapak (1280x720): kanca yazısının durduğu kareden `--stills 1.0 --scale 1` (1920x1080) al, `ffmpeg -vf scale=1280:720`.
+   Konu bir değişim/karşılaştırmaysa KIT.md VIDIQ 5'teki bölünmüş kapak. Telefon testi `scale=360:-1`.
+9. Son kontrol (`uzun/README.md` ile aynı): süre 7-10 dk, ses, 0,0/0,5/1,0/1,5/1,9 sn kareleri, rastgele 6 satırın ortasında
+   altyazıdaki kelime o an söylenen kelime mi (words.json), konuşan karakterin ağzı oynuyor mu.
+10. Commit: hikâye klasörü (cizgi.py, SCRIPT.md, voice/ metin-json-ogg, audio/cues.json, audio/muzik.*), yeni `karakter/` ve
+   `arkaplan/` dosyaları, `gorsel/istek/` dosyası, log.json. wav, `out/` ve mp4 girmez.
+
 ## Katmanlar
 1. **Kadro (bir kez):** `karakter/<ad>/<poz>.png` (şeffaf arka plan, tam boy) ve `karakter/<ad>/karakter.json`
    (gozler, agiz, ten, burun gibi noktalar). Mevcut kadro: `emre` ("sen" karakteri; dur, kasin, saskin, battaniye),

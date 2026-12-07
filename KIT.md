@@ -22,7 +22,10 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
   Günlük Short'ların (12:00 ve 19:00) hepsi bundan sonra ÇİZGİ STİLİNDE üretilir: ChatGPT'nin (gpt-image) çizdiği 2B, kalın
   konturlu, düz renkli karakterler ve resimli mekânlar; ağız (Rhubarb), göz kırpma, nefes, kahkaha, yürüme/uçma, kamera, efekt
   ve altyazı `cizgi/motor.py` ile kodla canlandırılır. Üretim yöntemi baştan sona `cizgi/README.md` "Günlük Short akışı"
-  bölümündedir; önce onu oku. Uzun videolar ve haftalık İçi Nasıl? şimdilik eski yöntemleriyle devam eder.
+  bölümündedir; önce onu oku. Haftalık İçi Nasıl? şimdilik eski yöntemiyle devam eder.
+- UZUN VİDEOLAR DA ÇİZGİ STİLİNDE (Cem, 7 Aralık 2026: Pisa ve yüzük parmağı Short'larını izleyip "bu kaliteyi yatay uzun
+  videolara da taşıyalım"). Yatay 7-10 dk videolar yumurta motoruyla DEĞİL, `cizgi/motor.py`'nin 16:9 kipiyle üretilir;
+  akış `cizgi/README.md` "Uzun yatay video akışı" bölümündedir, takvim/konu/format/yükleme kuralları `uzun/README.md`'de kalır.
 - Değişmeyenler: konu, senaryo iskeleti, ses (`yumurta/tools/ses.py`), WhisperX hizalama, CC0 müzik ve miks, kapak yazısı
   kuralları (küçük harf, dev kelime, yüzde 15-85 güvenli alan), konuya özel dünya, kesit sahnesi, kaynak kartı yüzde 45-65,
   altyazı yüzde 70, ilk 2 saniye kancası, döngü sonu, yapay zeka etiketi, dosya adı `videos/<YYYY-MM-DD>-<slug>-dikey.mp4`.
