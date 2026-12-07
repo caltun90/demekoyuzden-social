@@ -1,0 +1,428 @@
+{
+"words": [
+{
+"word": "Gözlerini",
+"start": 0.04,
+"end": 0.384
+},
+{
+"word": "kapat",
+"start": 0.405,
+"end": 0.688
+},
+{
+"word": "ve",
+"start": 0.89,
+"end": 0.971
+},
+{
+"word": "burnuna",
+"start": 1.032,
+"end": 1.295
+},
+{
+"word": "dokun.",
+"start": 1.315,
+"end": 1.537
+},
+{
+"word": "Göremediğin",
+"start": 1.819,
+"end": 2.281
+},
+{
+"word": "halde",
+"start": 2.321,
+"end": 2.582
+},
+{
+"word": "parmağın",
+"start": 2.622,
+"end": 3.044
+},
+{
+"word": "burnunu",
+"start": 3.104,
+"end": 3.365
+},
+{
+"word": "buldu.",
+"start": 3.406,
+"end": 3.606
+},
+{
+"word": "Çünkü",
+"start": 3.867,
+"end": 4.128
+},
+{
+"word": "kaslarının",
+"start": 4.189,
+"end": 4.65
+},
+{
+"word": "içinde",
+"start": 4.671,
+"end": 4.992
+},
+{
+"word": "minicik",
+"start": 5.153,
+"end": 5.494
+},
+{
+"word": "sensörler",
+"start": 5.534,
+"end": 5.996
+},
+{
+"word": "var:",
+"start": 6.016,
+"end": 6.157
+},
+{
+"word": "kas",
+"start": 6.317,
+"end": 6.498
+},
+{
+"word": "iğcikleri.",
+"start": 6.538,
+"end": 6.92
+},
+{
+"word": "Kas",
+"start": 7.08,
+"end": 7.261
+},
+{
+"word": "uzayıp",
+"start": 7.382,
+"end": 7.623
+},
+{
+"word": "kısaldıkça",
+"start": 7.663,
+"end": 8.226
+},
+{
+"word": "bu",
+"start": 8.407,
+"end": 8.488
+},
+{
+"word": "iğcikler",
+"start": 8.528,
+"end": 8.91
+},
+{
+"word": "beynine",
+"start": 8.97,
+"end": 9.272
+},
+{
+"word": "sinyal",
+"start": 9.292,
+"end": 9.594
+},
+{
+"word": "yollar.",
+"start": 9.634,
+"end": 9.895
+},
+{
+"word": "Tendonların",
+"start": 10.136,
+"end": 10.637
+},
+{
+"word": "ve",
+"start": 10.677,
+"end": 10.738
+},
+{
+"word": "eklemlerin",
+"start": 10.798,
+"end": 11.239
+},
+{
+"word": "de",
+"start": 11.279,
+"end": 11.379
+},
+{
+"word": "ne",
+"start": 11.459,
+"end": 11.519
+},
+{
+"word": "kadar",
+"start": 11.559,
+"end": 11.78
+},
+{
+"word": "gerildiğini",
+"start": 11.82,
+"end": 12.201
+},
+{
+"word": "bildirir.",
+"start": 12.221,
+"end": 12.502
+},
+{
+"word": "Beynin",
+"start": 13.045,
+"end": 13.327
+},
+{
+"word": "bunları",
+"start": 13.388,
+"end": 13.65
+},
+{
+"word": "birleştirip",
+"start": 13.67,
+"end": 14.215
+},
+{
+"word": "kolunun",
+"start": 14.396,
+"end": 14.699
+},
+{
+"word": "haritasını",
+"start": 14.739,
+"end": 15.102
+},
+{
+"word": "çıkarır.",
+"start": 15.143,
+"end": 15.405
+},
+{
+"word": "Bu",
+"start": 15.707,
+"end": 15.788
+},
+{
+"word": "duyuya",
+"start": 15.808,
+"end": 16.15
+},
+{
+"word": "altıncı",
+"start": 16.372,
+"end": 16.694
+},
+{
+"word": "his",
+"start": 16.715,
+"end": 16.835
+},
+{
+"word": "denir:",
+"start": 16.876,
+"end": 17.097
+},
+{
+"word": "propriosepsiyon.",
+"start": 17.541,
+"end": 18.266
+},
+{
+"word": "Peki",
+"start": 18.508,
+"end": 18.73
+},
+{
+"word": "bu",
+"start": 18.791,
+"end": 18.872
+},
+{
+"word": "sensörleri",
+"start": 18.892,
+"end": 19.378
+},
+{
+"word": "kandırırsan",
+"start": 19.438,
+"end": 19.964
+},
+{
+"word": "ne",
+"start": 19.985,
+"end": 20.066
+},
+{
+"word": "olur?",
+"start": 20.106,
+"end": 20.268
+},
+{
+"word": "Deneylerde",
+"start": 20.529,
+"end": 21.031
+},
+{
+"word": "pazı",
+"start": 21.112,
+"end": 21.313
+},
+{
+"word": "kası",
+"start": 21.333,
+"end": 21.513
+},
+{
+"word": "titreştirilince",
+"start": 21.533,
+"end": 22.216
+},
+{
+"word": "insanlar",
+"start": 22.497,
+"end": 22.879
+},
+{
+"word": "kollarının",
+"start": 22.919,
+"end": 23.341
+},
+{
+"word": "uzadığını",
+"start": 23.441,
+"end": 23.782
+},
+{
+"word": "sanıyor.",
+"start": 23.802,
+"end": 24.084
+},
+{
+"word": "Parmak",
+"start": 24.305,
+"end": 24.607
+},
+{
+"word": "burundayken",
+"start": 24.647,
+"end": 25.11
+},
+{
+"word": "yapılınca",
+"start": 25.13,
+"end": 25.553
+},
+{
+"word": "bazıları",
+"start": 25.774,
+"end": 26.177
+},
+{
+"word": "burnunun",
+"start": 26.237,
+"end": 26.559
+},
+{
+"word": "uzadığını",
+"start": 26.6,
+"end": 26.922
+},
+{
+"word": "hissediyor.",
+"start": 26.942,
+"end": 27.344
+},
+{
+"word": "Yani",
+"start": 27.586,
+"end": 27.827
+},
+{
+"word": "burnunu",
+"start": 27.867,
+"end": 28.189
+},
+{
+"word": "gözlerin",
+"start": 28.229,
+"end": 28.652
+},
+{
+"word": "değil,",
+"start": 28.692,
+"end": 28.913
+},
+{
+"word": "kasların",
+"start": 29.175,
+"end": 29.557
+},
+{
+"word": "buluyor.",
+"start": 29.577,
+"end": 29.819
+}
+],
+"lines": [
+{
+"text": "Gözlerini kapat ve burnuna dokun.",
+"start": 0.038,
+"end": 1.518
+},
+{
+"text": "Göremediğin halde parmağın burnunu buldu.",
+"start": 1.718,
+"end": 3.667
+},
+{
+"text": "Çünkü kaslarının içinde minicik sensörler var: kas iğcikleri.",
+"start": 3.867,
+"end": 6.92
+},
+{
+"text": "Kas uzayıp kısaldıkça bu iğcikler beynine sinyal yollar.",
+"start": 7.12,
+"end": 9.936
+},
+{
+"text": "Tendonların ve eklemlerin de ne kadar gerildiğini bildirir.",
+"start": 10.136,
+"end": 12.582
+},
+{
+"text": "Beynin bunları birleştirip kolunun haritasını çıkarır.",
+"start": 12.782,
+"end": 15.446
+},
+{
+"text": "Bu duyuya altıncı his denir: propriosepsiyon.",
+"start": 15.646,
+"end": 18.307
+},
+{
+"text": "Peki bu sensörleri kandırırsan ne olur?",
+"start": 18.507,
+"end": 20.289
+},
+{
+"text": "Deneylerde pazı kası titreştirilince insanlar kollarının uzadığını sanıyor.",
+"start": 20.489,
+"end": 24.104
+},
+{
+"text": "Parmak burundayken yapılınca bazıları burnunun uzadığını hissediyor.",
+"start": 24.304,
+"end": 27.345
+},
+{
+"text": "Yani burnunu gözlerin değil, kasların buluyor.",
+"start": 27.545,
+"end": 29.799
+}
+],
+"duration": 29.999,
+"hizalama": "whisperx-tr"
+}
