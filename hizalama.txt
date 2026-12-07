@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 80 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 1.16 sn
+00 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.15 sn | Dilini rulo yapabiliyor musun? Şimdi dene.
+01 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.13 sn | Okulda bunun tek bir genle geçtiği anlatılır.
+02 tamam  skor 0.94  ort. fark 0.03 sn  en büyük 0.08 sn | Annen ya da baban yapabiliyorsa sen de yaparsın, denir.
+03 tamam  skor 0.89  ort. fark 0.42 sn  en büyük 0.70 sn | Ama 1952'de bir araştırmacı tek yumurta ikizlerine baktı.
+04 tamam  skor 0.97  ort. fark 0.02 sn  en büyük 0.03 sn | Bu ikizlerin genleri birbirinin aynısıdır.
+05 tamam  skor 0.87  ort. fark 0.56 sn  en büyük 1.16 sn | Yine de 33 çiftin 7'sinde biri yapabiliyor, öbürü yapamıyordu.
+06 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.17 sn | Tek bir gen yönetseydi bu imkânsız olurdu.
+07 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.15 sn | Yapamayan anne babaların yapabilen çocukları da bulundu.
+08 tamam  skor 0.90  ort. fark 0.28 sn  en büyük 0.39 sn | Bugün biyologlar bunun basit bir gen özelliği olmadığını söylüyor.
+09 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.31 sn | Hatta bazı insanlar biraz alıştırmayla öğrenebiliyor.
+10 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.15 sn | Yani dilin rulo olmuyorsa, suçu genlerine atma.
