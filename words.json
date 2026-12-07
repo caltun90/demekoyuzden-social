@@ -1,0 +1,503 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.061,
+"end": 0.121
+},
+{
+"word": "tarlalar",
+"start": 0.141,
+"end": 0.465
+},
+{
+"word": "denizden",
+"start": 0.505,
+"end": 0.808
+},
+{
+"word": "daha",
+"start": 0.849,
+"end": 0.99
+},
+{
+"word": "alçakta.",
+"start": 1.01,
+"end": 1.293
+},
+{
+"word": "Hollanda'nın",
+"start": 1.495,
+"end": 1.958
+},
+{
+"word": "yaklaşık",
+"start": 1.979,
+"end": 2.342
+},
+{
+"word": "dörtte",
+"start": 2.402,
+"end": 2.684
+},
+{
+"word": "biri",
+"start": 2.725,
+"end": 2.906
+},
+{
+"word": "deniz",
+"start": 3.007,
+"end": 3.188
+},
+{
+"word": "seviyesinin",
+"start": 3.229,
+"end": 3.652
+},
+{
+"word": "altında.",
+"start": 3.693,
+"end": 4.015
+},
+{
+"word": "Peki",
+"start": 4.236,
+"end": 4.438
+},
+{
+"word": "deniz",
+"start": 4.498,
+"end": 4.78
+},
+{
+"word": "neden",
+"start": 4.8,
+"end": 5.061
+},
+{
+"word": "buraları",
+"start": 5.101,
+"end": 5.363
+},
+{
+"word": "basmıyor?",
+"start": 5.383,
+"end": 5.765
+},
+{
+"word": "Önce",
+"start": 6.287,
+"end": 6.508
+},
+{
+"word": "denizin",
+"start": 6.569,
+"end": 6.83
+},
+{
+"word": "önüne",
+"start": 6.87,
+"end": 7.03
+},
+{
+"word": "setler,",
+"start": 7.131,
+"end": 7.492
+},
+{
+"word": "yani",
+"start": 7.613,
+"end": 7.854
+},
+{
+"word": "dev",
+"start": 7.974,
+"end": 8.155
+},
+{
+"word": "toprak",
+"start": 8.195,
+"end": 8.496
+},
+{
+"word": "duvarlar",
+"start": 8.516,
+"end": 8.837
+},
+{
+"word": "yapıldı.",
+"start": 8.878,
+"end": 9.139
+},
+{
+"word": "Ama",
+"start": 9.399,
+"end": 9.519
+},
+{
+"word": "set",
+"start": 9.559,
+"end": 9.74
+},
+{
+"word": "yetmez:",
+"start": 9.76,
+"end": 10.1
+},
+{
+"word": "yağmur",
+"start": 10.361,
+"end": 10.662
+},
+{
+"word": "ve",
+"start": 10.682,
+"end": 10.762
+},
+{
+"word": "sızan",
+"start": 10.782,
+"end": 11.062
+},
+{
+"word": "su",
+"start": 11.102,
+"end": 11.243
+},
+{
+"word": "içeride",
+"start": 11.303,
+"end": 11.583
+},
+{
+"word": "birikir.",
+"start": 11.603,
+"end": 11.924
+},
+{
+"word": "Suyu",
+"start": 12.426,
+"end": 12.647
+},
+{
+"word": "dışarı",
+"start": 12.687,
+"end": 12.948
+},
+{
+"word": "atmak",
+"start": 12.989,
+"end": 13.21
+},
+{
+"word": "için",
+"start": 13.25,
+"end": 13.431
+},
+{
+"word": "yüzyıllarca",
+"start": 13.551,
+"end": 14.215
+},
+{
+"word": "yel",
+"start": 14.255,
+"end": 14.416
+},
+{
+"word": "değirmenleri",
+"start": 14.436,
+"end": 14.878
+},
+{
+"word": "çalıştı.",
+"start": 14.898,
+"end": 15.199
+},
+{
+"word": "Değirmen,",
+"start": 15.641,
+"end": 16.042
+},
+{
+"word": "alçaktaki",
+"start": 16.223,
+"end": 16.624
+},
+{
+"word": "suyu",
+"start": 16.664,
+"end": 16.844
+},
+{
+"word": "kanallara,",
+"start": 16.864,
+"end": 17.346
+},
+{
+"word": "kanallardan",
+"start": 17.526,
+"end": 17.988
+},
+{
+"word": "da",
+"start": 18.008,
+"end": 18.068
+},
+{
+"word": "denize",
+"start": 18.088,
+"end": 18.349
+},
+{
+"word": "aktardı.",
+"start": 18.389,
+"end": 18.71
+},
+{
+"word": "Böylece",
+"start": 19.172,
+"end": 19.493
+},
+{
+"word": "göl",
+"start": 19.554,
+"end": 19.755
+},
+{
+"word": "dibinden",
+"start": 19.775,
+"end": 20.136
+},
+{
+"word": "kuru",
+"start": 20.217,
+"end": 20.398
+},
+{
+"word": "tarlalar",
+"start": 20.418,
+"end": 20.8
+},
+{
+"word": "çıktı:",
+"start": 20.84,
+"end": 21.061
+},
+{
+"word": "bunlara",
+"start": 21.302,
+"end": 21.604
+},
+{
+"word": "polder",
+"start": 21.664,
+"end": 22.026
+},
+{
+"word": "denir.",
+"start": 22.046,
+"end": 22.227
+},
+{
+"word": "Bugün",
+"start": 23.03,
+"end": 23.25
+},
+{
+"word": "aynı",
+"start": 23.351,
+"end": 23.551
+},
+{
+"word": "işi",
+"start": 23.591,
+"end": 23.771
+},
+{
+"word": "elektrikli",
+"start": 23.852,
+"end": 24.212
+},
+{
+"word": "pompa",
+"start": 24.232,
+"end": 24.473
+},
+{
+"word": "istasyonları",
+"start": 24.513,
+"end": 24.974
+},
+{
+"word": "yapıyor.",
+"start": 24.994,
+"end": 25.255
+},
+{
+"word": "Setler",
+"start": 25.735,
+"end": 26.056
+},
+{
+"word": "ve",
+"start": 26.096,
+"end": 26.156
+},
+{
+"word": "pompalar",
+"start": 26.196,
+"end": 26.557
+},
+{
+"word": "olmasa",
+"start": 26.677,
+"end": 27.077
+},
+{
+"word": "ülkenin",
+"start": 27.237,
+"end": 27.538
+},
+{
+"word": "yarıdan",
+"start": 27.598,
+"end": 27.918
+},
+{
+"word": "fazlası",
+"start": 27.978,
+"end": 28.319
+},
+{
+"word": "düzenli",
+"start": 28.379,
+"end": 28.74
+},
+{
+"word": "olarak",
+"start": 28.78,
+"end": 29.0
+},
+{
+"word": "su",
+"start": 29.04,
+"end": 29.14
+},
+{
+"word": "altında",
+"start": 29.18,
+"end": 29.42
+},
+{
+"word": "kalırdı.",
+"start": 29.46,
+"end": 29.741
+},
+{
+"word": "Yani",
+"start": 30.222,
+"end": 30.422
+},
+{
+"word": "Hollanda'yı",
+"start": 30.482,
+"end": 30.943
+},
+{
+"word": "kuru",
+"start": 31.003,
+"end": 31.204
+},
+{
+"word": "tutan",
+"start": 31.224,
+"end": 31.444
+},
+{
+"word": "şey,",
+"start": 31.484,
+"end": 31.685
+},
+{
+"word": "hiç",
+"start": 31.885,
+"end": 32.065
+},
+{
+"word": "durmadan",
+"start": 32.166,
+"end": 32.566
+},
+{
+"word": "çalışan",
+"start": 32.606,
+"end": 32.907
+},
+{
+"word": "pompalar.",
+"start": 32.927,
+"end": 33.308
+}
+],
+"lines": [
+{
+"text": "Bu tarlalar denizden daha alçakta.",
+"start": 0.038,
+"end": 1.294
+},
+{
+"text": "Hollanda'nın yaklaşık dörtte biri deniz seviyesinin altında.",
+"start": 1.494,
+"end": 4.036
+},
+{
+"text": "Peki deniz neden buraları basmıyor?",
+"start": 4.236,
+"end": 5.806
+},
+{
+"text": "Önce denizin önüne setler, yani dev toprak duvarlar yapıldı.",
+"start": 6.006,
+"end": 9.179
+},
+{
+"text": "Ama set yetmez: yağmur ve sızan su içeride birikir.",
+"start": 9.379,
+"end": 11.944
+},
+{
+"text": "Suyu dışarı atmak için yüzyıllarca yel değirmenleri çalıştı.",
+"start": 12.144,
+"end": 15.24
+},
+{
+"text": "Değirmen, alçaktaki suyu kanallara, kanallardan da denize aktardı.",
+"start": 15.44,
+"end": 18.73
+},
+{
+"text": "Böylece göl dibinden kuru tarlalar çıktı: bunlara polder denir.",
+"start": 18.93,
+"end": 22.549
+},
+{
+"text": "Bugün aynı işi elektrikli pompa istasyonları yapıyor.",
+"start": 22.749,
+"end": 25.275
+},
+{
+"text": "Setler ve pompalar olmasa ülkenin yarıdan fazlası düzenli olarak su altında kalırdı.",
+"start": 25.475,
+"end": 29.761
+},
+{
+"text": "Yani Hollanda'yı kuru tutan şey, hiç durmadan çalışan pompalar.",
+"start": 29.961,
+"end": 33.348
+}
+],
+"duration": 33.548,
+"hizalama": "whisperx-tr"
+}
