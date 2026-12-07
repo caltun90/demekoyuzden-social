@@ -1,0 +1,513 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.08,
+"end": 0.14
+},
+{
+"word": "gemi",
+"start": 0.201,
+"end": 0.421
+},
+{
+"word": "dağı",
+"start": 0.482,
+"end": 0.622
+},
+{
+"word": "aşmak",
+"start": 0.662,
+"end": 0.823
+},
+{
+"word": "için",
+"start": 0.843,
+"end": 0.943
+},
+{
+"word": "asansöre",
+"start": 0.983,
+"end": 1.244
+},
+{
+"word": "biniyor.",
+"start": 1.264,
+"end": 1.445
+},
+{
+"word": "Panama",
+"start": 1.906,
+"end": 2.147
+},
+{
+"word": "Kanalı'nın",
+"start": 2.187,
+"end": 2.548
+},
+{
+"word": "ortası",
+"start": 2.648,
+"end": 2.969
+},
+{
+"word": "deniz",
+"start": 3.01,
+"end": 3.21
+},
+{
+"word": "seviyesinden",
+"start": 3.25,
+"end": 3.712
+},
+{
+"word": "26",
+"start": 3.792,
+"end": 4.254
+},
+{
+"word": "metre",
+"start": 4.294,
+"end": 4.494
+},
+{
+"word": "yüksekte.",
+"start": 4.535,
+"end": 4.856
+},
+{
+"word": "Çünkü",
+"start": 5.338,
+"end": 5.54
+},
+{
+"word": "kanalın",
+"start": 5.56,
+"end": 5.843
+},
+{
+"word": "ortasında",
+"start": 5.883,
+"end": 6.246
+},
+{
+"word": "dev",
+"start": 6.306,
+"end": 6.528
+},
+{
+"word": "bir",
+"start": 6.568,
+"end": 6.669
+},
+{
+"word": "göl",
+"start": 6.71,
+"end": 6.891
+},
+{
+"word": "var:",
+"start": 6.911,
+"end": 7.093
+},
+{
+"word": "Gatun",
+"start": 7.395,
+"end": 7.657
+},
+{
+"word": "Gölü.",
+"start": 7.698,
+"end": 7.879
+},
+{
+"word": "Gemiler",
+"start": 8.322,
+"end": 8.623
+},
+{
+"word": "göle",
+"start": 8.663,
+"end": 8.824
+},
+{
+"word": "basamak",
+"start": 8.864,
+"end": 9.166
+},
+{
+"word": "basamak,",
+"start": 9.186,
+"end": 9.508
+},
+{
+"word": "dev",
+"start": 9.629,
+"end": 9.83
+},
+{
+"word": "havuzlarla",
+"start": 9.85,
+"end": 10.292
+},
+{
+"word": "çıkar.",
+"start": 10.312,
+"end": 10.513
+},
+{
+"word": "Gemi",
+"start": 10.995,
+"end": 11.236
+},
+{
+"word": "havuza",
+"start": 11.297,
+"end": 11.578
+},
+{
+"word": "girer,",
+"start": 11.618,
+"end": 11.92
+},
+{
+"word": "arkasındaki",
+"start": 12.1,
+"end": 12.542
+},
+{
+"word": "kapılar",
+"start": 12.563,
+"end": 12.864
+},
+{
+"word": "kapanır.",
+"start": 12.884,
+"end": 13.206
+},
+{
+"word": "Havuza",
+"start": 13.447,
+"end": 13.728
+},
+{
+"word": "göldeki",
+"start": 13.768,
+"end": 14.11
+},
+{
+"word": "su",
+"start": 14.15,
+"end": 14.271
+},
+{
+"word": "dolar,",
+"start": 14.291,
+"end": 14.572
+},
+{
+"word": "gemi",
+"start": 14.773,
+"end": 14.974
+},
+{
+"word": "suyla",
+"start": 15.015,
+"end": 15.276
+},
+{
+"word": "birlikte",
+"start": 15.296,
+"end": 15.578
+},
+{
+"word": "yükselir.",
+"start": 15.618,
+"end": 15.939
+},
+{
+"word": "Ön",
+"start": 16.443,
+"end": 16.524
+},
+{
+"word": "kapı",
+"start": 16.564,
+"end": 16.746
+},
+{
+"word": "açılır,",
+"start": 16.827,
+"end": 17.13
+},
+{
+"word": "gemi",
+"start": 17.291,
+"end": 17.493
+},
+{
+"word": "bir",
+"start": 17.553,
+"end": 17.675
+},
+{
+"word": "üst",
+"start": 17.735,
+"end": 17.856
+},
+{
+"word": "havuza",
+"start": 17.876,
+"end": 18.098
+},
+{
+"word": "geçer.",
+"start": 18.119,
+"end": 18.361
+},
+{
+"word": "Üç",
+"start": 18.903,
+"end": 18.983
+},
+{
+"word": "basamakta",
+"start": 19.023,
+"end": 19.404
+},
+{
+"word": "göle",
+"start": 19.424,
+"end": 19.585
+},
+{
+"word": "çıkar,",
+"start": 19.625,
+"end": 19.906
+},
+{
+"word": "gölü",
+"start": 20.166,
+"end": 20.347
+},
+{
+"word": "geçer,",
+"start": 20.387,
+"end": 20.708
+},
+{
+"word": "öbür",
+"start": 20.968,
+"end": 21.169
+},
+{
+"word": "yanda",
+"start": 21.189,
+"end": 21.429
+},
+{
+"word": "aynı",
+"start": 21.57,
+"end": 21.81
+},
+{
+"word": "yoldan",
+"start": 21.83,
+"end": 22.091
+},
+{
+"word": "iner.",
+"start": 22.131,
+"end": 22.292
+},
+{
+"word": "İşin",
+"start": 22.794,
+"end": 22.955
+},
+{
+"word": "en",
+"start": 22.995,
+"end": 23.196
+},
+{
+"word": "şaşırtıcı",
+"start": 23.237,
+"end": 23.659
+},
+{
+"word": "yanı:",
+"start": 23.679,
+"end": 23.881
+},
+{
+"word": "bunun",
+"start": 23.901,
+"end": 24.323
+},
+{
+"word": "için",
+"start": 24.344,
+"end": 24.505
+},
+{
+"word": "tek",
+"start": 24.545,
+"end": 24.786
+},
+{
+"word": "bir",
+"start": 24.867,
+"end": 24.947
+},
+{
+"word": "pompa",
+"start": 24.988,
+"end": 25.289
+},
+{
+"word": "çalışmaz.",
+"start": 25.33,
+"end": 25.712
+},
+{
+"word": "Su,",
+"start": 26.214,
+"end": 26.434
+},
+{
+"word": "yukarıdaki",
+"start": 26.555,
+"end": 26.976
+},
+{
+"word": "gölden",
+"start": 26.996,
+"end": 27.276
+},
+{
+"word": "yer",
+"start": 27.336,
+"end": 27.517
+},
+{
+"word": "çekimiyle",
+"start": 27.537,
+"end": 27.918
+},
+{
+"word": "kendiliğinden",
+"start": 27.958,
+"end": 28.519
+},
+{
+"word": "akar.",
+"start": 28.559,
+"end": 28.72
+},
+{
+"word": "Yani",
+"start": 29.202,
+"end": 29.384
+},
+{
+"word": "gemiyi",
+"start": 29.424,
+"end": 29.686
+},
+{
+"word": "kaldıran",
+"start": 29.727,
+"end": 30.049
+},
+{
+"word": "bir",
+"start": 30.07,
+"end": 30.15
+},
+{
+"word": "makine",
+"start": 30.17,
+"end": 30.412
+},
+{
+"word": "değil,",
+"start": 30.433,
+"end": 30.654
+},
+{
+"word": "dağdaki",
+"start": 30.917,
+"end": 31.28
+},
+{
+"word": "bir",
+"start": 31.3,
+"end": 31.401
+},
+{
+"word": "göl.",
+"start": 31.441,
+"end": 31.663
+}
+],
+"lines": [
+{
+"text": "Bu gemi dağı aşmak için asansöre biniyor.",
+"start": 0.038,
+"end": 1.465
+},
+{
+"text": "Panama Kanalı'nın ortası deniz seviyesinden 26 metre yüksekte.",
+"start": 1.665,
+"end": 4.916
+},
+{
+"text": "Çünkü kanalın ortasında dev bir göl var: Gatun Gölü.",
+"start": 5.116,
+"end": 7.9
+},
+{
+"text": "Gemiler göle basamak basamak, dev havuzlarla çıkar.",
+"start": 8.1,
+"end": 10.574
+},
+{
+"text": "Gemi havuza girer, arkasındaki kapılar kapanır.",
+"start": 10.774,
+"end": 13.226
+},
+{
+"text": "Havuza göldeki su dolar, gemi suyla birlikte yükselir.",
+"start": 13.426,
+"end": 15.98
+},
+{
+"text": "Ön kapı açılır, gemi bir üst havuza geçer.",
+"start": 16.18,
+"end": 18.402
+},
+{
+"text": "Üç basamakta göle çıkar, gölü geçer, öbür yanda aynı yoldan iner.",
+"start": 18.602,
+"end": 22.352
+},
+{
+"text": "İşin en şaşırtıcı yanı: bunun için tek bir pompa çalışmaz.",
+"start": 22.552,
+"end": 25.793
+},
+{
+"text": "Su, yukarıdaki gölden yer çekimiyle kendiliğinden akar.",
+"start": 25.993,
+"end": 28.78
+},
+{
+"text": "Yani gemiyi kaldıran bir makine değil, dağdaki bir göl.",
+"start": 28.98,
+"end": 31.623
+}
+],
+"duration": 31.823,
+"hizalama": "whisperx-tr"
+}

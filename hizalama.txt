@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 90 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.09 sn, en büyük 0.30 sn
+00 tamam  skor 0.87  ort. fark 0.10 sn  en büyük 0.15 sn | Bu gemi dağı aşmak için asansöre biniyor.
+01 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.24 sn | Panama Kanalı'nın ortası deniz seviyesinden 26 metre yüksekte.
+02 tamam  skor 0.94  ort. fark 0.08 sn  en büyük 0.22 sn | Çünkü kanalın ortasında dev bir göl var: Gatun Gölü.
+03 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.22 sn | Gemiler göle basamak basamak, dev havuzlarla çıkar.
+04 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.22 sn | Gemi havuza girer, arkasındaki kapılar kapanır.
+05 tamam  skor 0.91  ort. fark 0.01 sn  en büyük 0.03 sn | Havuza göldeki su dolar, gemi suyla birlikte yükselir.
+06 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.26 sn | Ön kapı açılır, gemi bir üst havuza geçer.
+07 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.30 sn | Üç basamakta göle çıkar, gölü geçer, öbür yanda aynı yoldan iner.
+08 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.24 sn | İşin en şaşırtıcı yanı: bunun için tek bir pompa çalışmaz.
+09 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.22 sn | Su, yukarıdaki gölden yer çekimiyle kendiliğinden akar.
+10 tamam  skor 0.83  ort. fark 0.12 sn  en büyük 0.22 sn | Yani gemiyi kaldıran bir makine değil, dağdaki bir göl.
