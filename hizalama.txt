@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 92 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.45 sn
+00 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.08 sn | Metro tünelini insanlar değil, dev bir makine kazar.
+01 tamam  skor 0.94  ort. fark 0.13 sn  en büyük 0.21 sn | Önden bakınca tünel genişliğinde dönen bir kesici kafa görürsün.
+02 tamam  skor 0.86  ort. fark 0.23 sn  en büyük 0.45 sn | Kafa döndükçe üstündeki dişler toprağı ve kayayı kazır.
+03 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.22 sn | Ama yumuşak toprakta asıl sorun kazmak değil, tünelin çökmemesi.
+04 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.20 sn | Makine kazdığı toprağı önünde basınçla tutar, böylece yer çökmez.
+05 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.26 sn | Kazılan toprak arkaya bir helezonla ve bantla taşınır.
+06 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.23 sn | Hemen arkada bir robot kol kavisli beton parçaları yerleştirir.
+07 tamam  skor 0.86  ort. fark 0.10 sn  en büyük 0.20 sn | Parçalar halka olur, halkalar arka arkaya dizilip tüneli örer.
+08 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.20 sn | Makine de bu halkalara pistonlarla dayanıp kendini ileri iter.
+09 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.22 sn | Kazar, örer, iter; sonra baştan.
+10 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.19 sn | Yani tüneli kazan makine, arkasında tüneli de kendisi örüyor.
