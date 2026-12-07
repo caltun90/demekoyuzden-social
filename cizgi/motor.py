@@ -63,7 +63,17 @@ class Ses:
         self.words, self.lines, self.dur = w['words'], w.get('lines', []), w['duration']
         envp = os.path.join(d, 'voice', 'env.json')
         self.env = json.load(open(envp)) if os.path.exists(envp) else []
+        if isinstance(self.env, dict): self.env = self.env.get('*', [])  # dizivanastudio kopru.py: konusmaci basina zarf
         self.cues = self._rhubarb()
+
+    def konus(self, spk, bosluk=.35):
+        """Konusmaci kodunun (words.json 'spk', dizivanastudio kopru.py) konustugu araliklar -> Karakter(konus=...)."""
+        res = []
+        for w in self.words:
+            if w.get('spk') != spk: continue
+            if res and w['start'] - res[-1][1] < bosluk: res[-1][1] = w['end']
+            else: res.append([w['start'], w['end']])
+        return [tuple(r) for r in res]
 
     def _rhubarb(self):
         out = os.path.join(self.dir, 'voice', 'agiz.json')
@@ -736,8 +746,7 @@ class Video:
                 pth = os.path.join(self.dir, 'out', 'kare', f'{ts:06.2f}.png')
                 cv2.imwrite(pth, cv2.cvtColor(fr, cv2.COLOR_RGB2BGR)); res.append(pth)
             return res
-        audio = os.path.join(self.dir, 'audio', 'mix.wav')
-        if not os.path.exists(audio): audio = os.path.join(self.dir, 'voice', 'voice.ogg')
+        audio = ses_dosyasi(self.dir)
         ow, oh = int(W * scale) // 2 * 2, int(H * scale) // 2 * 2
         cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{ow}x{oh}', '-r', str(FPS), '-i', '-',
                '-ss', str(t0), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
@@ -754,6 +763,12 @@ class Video:
             if i % 150 == 0: print(f'  kare {i}/{n}', flush=True)
         pr.stdin.close(); pr.wait()
         return out
+
+
+def ses_dosyasi(d):
+    for p in ('audio/mix.wav', 'audio/mix.m4a', 'voice/voice.ogg', 'voice/voice.wav'):
+        if os.path.exists(os.path.join(d, p)): return os.path.join(d, p)
+    raise SystemExit('ses dosyasi yok (audio/mix.wav, audio/mix.m4a ya da voice/voice.ogg)')
 
 
 def _paste(frame, arr, x, y, alpha):
@@ -799,8 +814,7 @@ if __name__ == '__main__':
             if any(p.wait() for p in procs): sys.exit('parca render hatasi')
             lst = os.path.join(pd, 'liste.txt')
             open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
-            audio = os.path.join(v.dir, 'audio', 'mix.wav')
-            if not os.path.exists(audio): audio = os.path.join(v.dir, 'voice', 'voice.ogg')
+            audio = ses_dosyasi(v.dir)
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', audio, '-map', '0:v', '-map', '1:a',
                             '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
             shutil.rmtree(pd, ignore_errors=True); print(out)

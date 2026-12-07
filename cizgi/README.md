@@ -66,6 +66,13 @@ ve KIT.md "ÇİZGİ STİLİ"/"ANLATIM" maddelerinde. Klasör `yumurta/stories/<Y
 10. Commit: hikâye klasörü (cizgi.py, SCRIPT.md, voice/ metin-json-ogg, audio/cues.json, audio/muzik.*), yeni `karakter/` ve
    `arkaplan/` dosyaları, `gorsel/istek/` dosyası, log.json. wav, `out/` ve mp4 girmez.
 
+## Başka kanalda kullanım (dizivanastudio, 7 Aralık 2026)
+Motor tek dosyadır ve kanaldan bağımsızdır; başka bir depoya `cizgi/` klasörü olarak kopyalanabilir. Ses dosyası sırasıyla
+`audio/mix.wav`, `audio/mix.m4a`, `voice/voice.ogg` aranır. `env.json` konuşmacı başına sözlükse (`{"*": [...], "A": [...]}`,
+dizivanastudio `kopru.py`) `*` kullanılır. Diyalogda her karakterin ağzı `konus=s.konus('A')` ile yalnızca kendi replik
+aralıklarında oynar (words.json'daki `spk` alanından). Dikey ve yatay iki ayrı render: `cizgi.py` içinde
+`'aspect': os.environ.get('CIZGI_ASPECT', '9:16')` ve kamerayı `aspect`'e göre kur.
+
 ## Katmanlar
 1. **Kadro (bir kez):** `karakter/<ad>/<poz>.png` (şeffaf arka plan, tam boy) ve `karakter/<ad>/karakter.json`
    (gozler, agiz, ten, burun gibi noktalar). Mevcut kadro: `emre` ("sen" karakteri; dur, kasin, saskin, battaniye),
