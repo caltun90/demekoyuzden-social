@@ -49,7 +49,8 @@ def ef_donen_yay(o, t, t0, t1, mer, rx, ry, cam, hiz=1.6, renk=(255, 214, 64), n
         s = b + k * 360 / n
         cv2.ellipse(o, c, ax, 0, s, s + 50, (20, 14, 30, A), kalin + 12, cv2.LINE_AA)
         cv2.ellipse(o, c, ax, 0, s, s + 50, renk + (A,), kalin, cv2.LINE_AA)
-        ang = math.radians(s + 50)
+        yon = 1 if hiz >= 0 else -1
+        ang = math.radians(s + 50 if yon > 0 else s)
         p = (c[0] + ax[0] * math.cos(ang), c[1] + ax[1] * math.sin(ang))
-        d = np.array([-ax[0] * math.sin(ang), ax[1] * math.cos(ang)]); d = d / (np.linalg.norm(d) + 1e-6)
+        d = yon * np.array([-ax[0] * math.sin(ang), ax[1] * math.cos(ang)]); d = d / (np.linalg.norm(d) + 1e-6)
         cv2.arrowedLine(o, (int(p[0]), int(p[1])), (int(p[0] + d[0] * 38), int(p[1] + d[1] * 38)), renk + (A,), kalin, cv2.LINE_AA, tipLength=1.0)
