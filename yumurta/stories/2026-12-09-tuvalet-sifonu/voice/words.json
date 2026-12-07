@@ -2,493 +2,493 @@
 "words": [
 {
 "word": "Bir",
-"start": 0.04,
-"end": 0.184
+"start": 0.101,
+"end": 0.181
 },
 {
 "word": "kova",
-"start": 0.184,
-"end": 0.431
+"start": 0.221,
+"end": 0.422
 },
 {
 "word": "su",
-"start": 0.431,
-"end": 0.575
+"start": 0.462,
+"end": 0.643
 },
 {
 "word": "tuvaleti",
-"start": 0.575,
-"end": 1.027
+"start": 0.744,
+"end": 1.065
 },
 {
 "word": "kendi",
-"start": 1.027,
-"end": 1.274
+"start": 1.106,
+"end": 1.287
 },
 {
 "word": "kendine",
-"start": 1.274,
-"end": 1.623
+"start": 1.307,
+"end": 1.568
 },
 {
 "word": "çeker.",
-"start": 1.623,
-"end": 1.87
+"start": 1.588,
+"end": 1.809
 },
 {
 "word": "Ama",
-"start": 2.078,
-"end": 2.39
+"start": 2.099,
+"end": 2.22
 },
 {
 "word": "bardak",
-"start": 2.39,
-"end": 2.702
+"start": 2.362,
+"end": 2.665
 },
 {
 "word": "bardak",
-"start": 2.702,
-"end": 3.014
+"start": 2.705,
+"end": 2.988
 },
 {
 "word": "dökersen",
-"start": 3.014,
-"end": 3.456
+"start": 3.008,
+"end": 3.473
 },
 {
 "word": "hiçbir",
-"start": 3.456,
-"end": 3.768
+"start": 3.534,
+"end": 3.776
 },
 {
 "word": "şey",
-"start": 3.768,
-"end": 3.95
+"start": 3.796,
+"end": 3.918
 },
 {
 "word": "olmaz.",
-"start": 3.95,
-"end": 4.262
+"start": 3.958,
+"end": 4.261
 },
 {
 "word": "Çünkü",
-"start": 4.47,
-"end": 4.9
+"start": 4.652,
+"end": 4.893
 },
 {
 "word": "fazlası,",
-"start": 4.9,
-"end": 5.51
+"start": 4.973,
+"end": 5.517
 },
 {
 "word": "porselenin",
-"start": 5.774,
-"end": 6.252
+"start": 5.738,
+"end": 6.18
 },
 {
 "word": "içindeki",
-"start": 6.252,
-"end": 6.731
+"start": 6.241,
+"end": 6.623
 },
 {
 "word": "kıvrık",
-"start": 6.731,
-"end": 6.992
+"start": 6.703,
+"end": 6.985
 },
 {
 "word": "borunun",
-"start": 6.992,
-"end": 7.361
+"start": 7.025,
+"end": 7.307
 },
 {
 "word": "üstünden",
-"start": 7.361,
-"end": 7.731
+"start": 7.408,
+"end": 7.77
 },
 {
 "word": "taşıp",
-"start": 7.731,
-"end": 7.992
+"start": 7.79,
+"end": 8.011
 },
 {
 "word": "gider.",
-"start": 7.992,
-"end": 8.253
+"start": 8.031,
+"end": 8.212
 },
 {
 "word": "Bu",
-"start": 8.461,
-"end": 8.659
+"start": 8.743,
+"end": 8.824
 },
 {
 "word": "boru",
-"start": 8.659,
-"end": 8.998
+"start": 8.884,
+"end": 9.105
 },
 {
 "word": "ters",
-"start": 8.998,
-"end": 9.197
+"start": 9.226,
+"end": 9.468
 },
 {
 "word": "bir",
-"start": 9.197,
-"end": 9.395
+"start": 9.508,
+"end": 9.588
 },
 {
 "word": "U",
-"start": 9.395,
-"end": 9.593
+"start": 9.669,
+"end": 9.77
 },
 {
 "word": "gibi:",
-"start": 9.593,
-"end": 9.933
+"start": 9.79,
+"end": 9.971
 },
 {
 "word": "önce",
-"start": 10.285,
-"end": 10.519
+"start": 10.313,
+"end": 10.514
 },
 {
 "word": "yukarı",
-"start": 10.519,
-"end": 10.85
+"start": 10.534,
+"end": 10.796
 },
 {
 "word": "çıkar,",
-"start": 10.85,
-"end": 11.085
+"start": 10.816,
+"end": 11.118
 },
 {
 "word": "sonra",
-"start": 11.245,
-"end": 11.473
+"start": 11.279,
+"end": 11.5
 },
 {
 "word": "aşağı",
-"start": 11.473,
-"end": 11.796
+"start": 11.561,
+"end": 11.802
 },
 {
 "word": "iner.",
-"start": 11.796,
-"end": 12.024
+"start": 11.822,
+"end": 11.983
 },
 {
 "word": "Su",
-"start": 12.232,
-"end": 12.448
+"start": 12.493,
+"end": 12.693
 },
 {
 "word": "yavaş",
-"start": 12.448,
-"end": 12.818
+"start": 12.773,
+"end": 13.074
 },
 {
 "word": "gelirse",
-"start": 12.818,
-"end": 13.342
+"start": 13.114,
+"end": 13.534
 },
 {
 "word": "kıvrımdan",
-"start": 13.342,
-"end": 13.866
-},
-{
-"word": "azar",
-"start": 13.866,
-"end": 14.236
+"start": 13.655,
+"end": 14.075
 },
 {
 "word": "azar",
 "start": 14.236,
-"end": 14.607
+"end": 14.436
+},
+{
+"word": "azar",
+"start": 14.456,
+"end": 14.636
 },
 {
 "word": "taşar.",
-"start": 14.607,
-"end": 14.977
+"start": 14.656,
+"end": 14.917
 },
 {
 "word": "Hızlı",
-"start": 15.185,
-"end": 15.524
+"start": 15.387,
+"end": 15.649
 },
 {
 "word": "gelirse",
-"start": 15.524,
-"end": 16.005
+"start": 15.689,
+"end": 16.072
 },
 {
 "word": "boruyu",
-"start": 16.005,
-"end": 16.485
+"start": 16.193,
+"end": 16.475
 },
 {
 "word": "ağzına",
-"start": 16.485,
-"end": 16.966
+"start": 16.596,
+"end": 16.898
 },
 {
 "word": "kadar",
-"start": 16.966,
-"end": 17.305
+"start": 16.938,
+"end": 17.14
 },
 {
 "word": "doldurur.",
-"start": 17.305,
-"end": 17.785
+"start": 17.18,
+"end": 17.502
 },
 {
 "word": "Aşağı",
-"start": 17.993,
-"end": 18.492
+"start": 18.274,
+"end": 18.555
 },
 {
 "word": "inen",
-"start": 18.492,
-"end": 18.844
+"start": 18.615,
+"end": 18.796
 },
 {
 "word": "su,",
-"start": 18.844,
-"end": 19.049
+"start": 18.836,
+"end": 19.037
 },
 {
 "word": "arkasındaki",
-"start": 19.177,
-"end": 19.802
+"start": 19.218,
+"end": 19.719
 },
 {
 "word": "her",
-"start": 19.802,
-"end": 19.964
+"start": 19.82,
+"end": 20.0
 },
 {
 "word": "şeyi",
-"start": 19.964,
-"end": 20.242
+"start": 20.04,
+"end": 20.221
 },
 {
 "word": "peşinden",
-"start": 20.242,
-"end": 20.636
+"start": 20.261,
+"end": 20.643
 },
 {
 "word": "çeker:",
-"start": 20.636,
-"end": 20.913
+"start": 20.663,
+"end": 20.944
 },
 {
 "word": "işte",
-"start": 21.273,
-"end": 21.558
+"start": 21.285,
+"end": 21.485
 },
 {
 "word": "sifon",
-"start": 21.558,
-"end": 21.843
+"start": 21.526,
+"end": 21.847
 },
 {
 "word": "budur.",
-"start": 21.843,
-"end": 22.128
+"start": 21.887,
+"end": 22.068
 },
 {
 "word": "Rezervuarın",
-"start": 22.336,
-"end": 23.015
+"start": 22.659,
+"end": 23.222
 },
 {
 "word": "tek",
-"start": 23.015,
-"end": 23.191
+"start": 23.282,
+"end": 23.423
 },
 {
 "word": "işi",
-"start": 23.191,
-"end": 23.493
+"start": 23.484,
+"end": 23.604
 },
 {
 "word": "de",
-"start": 23.493,
-"end": 23.669
+"start": 23.645,
+"end": 23.765
 },
 {
 "word": "bu",
-"start": 23.669,
-"end": 23.846
+"start": 23.947,
+"end": 24.007
 },
 {
 "word": "kovayı",
-"start": 23.846,
-"end": 24.273
+"start": 24.047,
+"end": 24.389
 },
 {
 "word": "yaklaşık",
-"start": 24.273,
-"end": 24.701
+"start": 24.409,
+"end": 24.792
 },
 {
 "word": "üç",
-"start": 24.701,
-"end": 24.877
+"start": 24.933,
+"end": 25.013
 },
 {
 "word": "saniyede",
-"start": 24.877,
-"end": 25.431
+"start": 25.033,
+"end": 25.396
 },
 {
 "word": "boşaltmak.",
-"start": 25.431,
-"end": 25.859
+"start": 25.416,
+"end": 25.879
 },
 {
 "word": "Klozet",
-"start": 26.067,
-"end": 26.387
+"start": 26.369,
+"end": 26.691
 },
 {
 "word": "boşalınca",
-"start": 26.387,
-"end": 26.973
+"start": 26.711,
+"end": 27.214
 },
 {
 "word": "boruya",
-"start": 26.973,
-"end": 27.427
+"start": 27.315,
+"end": 27.616
 },
 {
 "word": "hava",
-"start": 27.427,
-"end": 27.747
+"start": 27.656,
+"end": 27.838
 },
 {
 "word": "girer,",
-"start": 27.747,
-"end": 28.067
+"start": 27.858,
+"end": 28.079
 },
 {
 "word": "çekiş",
-"start": 28.275,
-"end": 28.563
+"start": 28.28,
+"end": 28.562
 },
 {
 "word": "kopar:",
-"start": 28.563,
-"end": 28.851
+"start": 28.602,
+"end": 28.863
 },
 {
 "word": "o",
-"start": 29.187,
-"end": 29.361
+"start": 29.225,
+"end": 29.266
 },
 {
 "word": "son",
-"start": 29.361,
-"end": 29.535
+"start": 29.346,
+"end": 29.547
 },
 {
 "word": "gurultu",
-"start": 29.535,
-"end": 29.957
+"start": 29.648,
+"end": 29.99
 },
 {
 "word": "bu.",
-"start": 29.957,
-"end": 30.131
+"start": 30.01,
+"end": 30.09
 },
 {
 "word": "Kıvrımda",
-"start": 30.339,
-"end": 30.769
+"start": 30.68,
+"end": 31.061
 },
 {
 "word": "kalan",
-"start": 30.769,
-"end": 31.073
+"start": 31.081,
+"end": 31.302
 },
 {
 "word": "su",
-"start": 31.073,
-"end": 31.251
+"start": 31.342,
+"end": 31.463
 },
 {
 "word": "ise",
-"start": 31.251,
-"end": 31.554
+"start": 31.483,
+"end": 31.683
 },
 {
 "word": "kanalizasyon",
-"start": 31.554,
-"end": 32.238
+"start": 31.784,
+"end": 32.305
 },
 {
 "word": "kokusunu",
-"start": 32.238,
-"end": 32.795
+"start": 32.325,
+"end": 32.666
 },
 {
 "word": "içeri",
-"start": 32.795,
-"end": 33.226
+"start": 32.706,
+"end": 32.927
 },
 {
 "word": "sokmaz.",
-"start": 33.226,
-"end": 33.529
+"start": 32.947,
+"end": 33.248
 },
 {
 "word": "Yani",
-"start": 33.737,
-"end": 34.115
+"start": 33.999,
+"end": 34.241
 },
 {
 "word": "asıl",
-"start": 34.115,
-"end": 34.493
+"start": 34.462,
+"end": 34.683
 },
 {
 "word": "sifon",
-"start": 34.493,
-"end": 34.87
+"start": 34.724,
+"end": 35.086
 },
 {
 "word": "düğme",
-"start": 34.87,
-"end": 35.248
+"start": 35.146,
+"end": 35.388
 },
 {
 "word": "değil,",
-"start": 35.248,
-"end": 35.625
+"start": 35.408,
+"end": 35.69
 },
 {
 "word": "porselenin",
-"start": 35.881,
-"end": 36.345
+"start": 35.871,
+"end": 36.354
 },
 {
 "word": "içindeki",
-"start": 36.345,
-"end": 36.808
+"start": 36.394,
+"end": 36.776
 },
 {
 "word": "o",
-"start": 36.808,
-"end": 36.956
+"start": 36.877,
+"end": 36.937
 },
 {
 "word": "kıvrık",
-"start": 36.956,
-"end": 37.209
+"start": 37.038,
+"end": 37.36
 },
 {
 "word": "boru.",
-"start": 37.209,
-"end": 37.461
+"start": 37.38,
+"end": 37.541
 }
 ],
 "lines": [
@@ -548,5 +548,6 @@
 "end": 37.461
 }
 ],
-"duration": 37.669
+"duration": 37.669,
+"hizalama": "whisperx-tr"
 }
