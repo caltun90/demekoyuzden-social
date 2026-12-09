@@ -9,7 +9,11 @@
     "tiktok",
     "instagram"
    ],
-   "durum": "bekliyor"
+   "durum": "planlandi",
+   "buffer": {
+    "tiktok": "6b198d43d1f4f9e8a7fcac85",
+    "instagram": "6b198d44a338eb0dec105353"
+   }
   },
   {
    "video": "2026-12-13-hollanda-polder-dikey.mp4",
@@ -19,7 +23,11 @@
     "tiktok",
     "instagram"
    ],
-   "durum": "bekliyor"
+   "durum": "planlandi",
+   "buffer": {
+    "tiktok": "6b198d46d1f4f9e8a7fcac87",
+    "instagram": "6b198d46e3a88a11c8e2944e"
+   }
   },
   {
    "video": "2026-12-13-dil-rulo-dikey.mp4",
@@ -29,7 +37,11 @@
     "tiktok",
     "instagram"
    ],
-   "durum": "bekliyor"
+   "durum": "planlandi",
+   "buffer": {
+    "tiktok": "6b198d482105c16d0b21adc3",
+    "instagram": "6b198d4875942749f7c8e45f"
+   }
   }
  ]
 }
