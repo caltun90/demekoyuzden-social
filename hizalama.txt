@@ -1,0 +1,115 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1075 kelime, 114/114 satır ölçüldü, tahminle ortalama fark 0.28 sn, en büyük 3.46 sn
+00 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.05 sn | Bu metal, tahtadan soğuk değil.
+01 tamam  skor 0.95  ort. fark 0.12 sn  en büyük 0.24 sn | Kış sabahı durakta oturacak yer arıyorsun ve elin demir banka değince irkiliyorsun.
+02 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.16 sn | Yandaki tahta bank ise neredeyse ılık geliyor.
+03 tamam  skor 0.93  ort. fark 0.22 sn  en büyük 0.36 sn | Oysa ikisi de bütün gece aynı soğuk havada durdu.
+04 tamam  skor 0.86  ort. fark 0.23 sn  en büyük 0.47 sn | Bir termometre koysan ikisinde de aynı sayıyı görürsün.
+05 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.14 sn | Demek ki derin sana sıcaklığı söylemiyor, başka bir şey söylüyor.
+06 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.40 sn | Bu videoda derinin sana söylediği altı yanlışı, altı karşılaştırmayla çözeceğiz.
+07 tamam  skor 0.92  ort. fark 1.80 sn  en büyük 3.46 sn | Doksan derecelik saunada neden yanmadığını, aynı suyun bir ele sıcak öbür ele soğuk gelmesini ve vantilatörün odayı neden hiç soğutmadığını göreceğiz.
+08 tamam  skor 0.91  ort. fark 0.33 sn  en büyük 0.55 sn | Sonda da ılık ile serini yan yana koyunca beyninin neden "yanıyor" diye bağırdığını anlayacağız.
+09 tamam  skor 0.75  ort. fark 0.14 sn  en büyük 0.35 sn | İlk karşılaştırma: metal ile tahta.
+10 tamam  skor 0.92  ort. fark 1.51 sn  en büyük 1.96 sn | Elin otuz derece civarında, bank ise sıfır derecede.
+11 tamam  skor 0.92  ort. fark 0.25 sn  en büyük 0.35 sn | Dokunduğun anda elinden banka doğru ısı akmaya başlar.
+12 tamam  skor 0.97  ort. fark 0.08 sn  en büyük 0.21 sn | Asıl fark bu akışın hızında.
+13 tamam  skor 0.92  ort. fark 0.34 sn  en büyük 0.44 sn | Çelik ısıyı tahtadan yüzlerce kat daha hızlı iletir.
+14 tamam  skor 0.89  ort. fark 0.26 sn  en büyük 0.49 sn | Demir bank elindeki ısıyı bir boru gibi çeker ve hemen içine dağıtır.
+15 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.36 sn | Tahta ise ısıyı neredeyse yerinde tutar, dokunduğun yüzey çabucak senin sıcaklığına yaklaşır.
+16 tamam  skor 0.91  ort. fark 0.10 sn  en büyük 0.42 sn | Derindeki algılayıcılar da tam bunu ölçer: ne kadar hızlı ısı kaybettiğini.
+17 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.34 sn | Bu yüzden ısıyı hızlı çeken her şey sana daha soğuk gelir.
+18 tamam  skor 0.86  ort. fark 0.20 sn  en büyük 0.40 sn | Peki ikisi de çok sıcak olsaydı?
+19 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.29 sn | O zaman tam tersi olur: yazın güneşte kalmış metal kaydırak seni yakar, tahta bank yakmaz.
+20 tamam  skor 0.90  ort. fark 0.12 sn  en büyük 0.40 sn | Georgia Eyalet Üniversitesi'nin fizik sayfası da aynı örneği verir: sıfır derecede çelik daha soğuk, yüz derecede daha sıcak gelir.
+21 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.34 sn | Yani elin bir termometre değil, bir ısı akışı ölçeri.
+22 tamam  skor 0.87  ort. fark 0.02 sn  en büyük 0.03 sn | Bu neden önemli?
+23 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.15 sn | Çünkü bu tek fikir, birazdan göreceğin bütün tuhaflıkları açıklayacak.
+24 tamam  skor 0.86  ort. fark 0.12 sn  en büyük 0.58 sn | İkinci karşılaştırma çok daha cesur: doksan derecelik hava ile doksan derecelik su.
+25 tamam  skor 0.82  ort. fark 0.78 sn  en büyük 1.24 sn | Kuru bir saunada hava yetmiş ile doksan derece arasındadır.
+26 tamam  skor 0.88  ort. fark 0.32 sn  en büyük 0.58 sn | İnsanlar bu havada dakikalarca oturur ve yanmaz.
+27 tamam  skor 0.85  ort. fark 1.76 sn  en büyük 2.91 sn | Ama doksan derecelik suya parmağını bile sokamazsın, o su saniyeler içinde yakar.
+28 tamam  skor 0.81  ort. fark 0.89 sn  en büyük 1.34 sn | Sıcaklık aynı, sonuç neden bu kadar farklı?
+29 tamam  skor 0.82  ort. fark 0.64 sn  en büyük 0.91 sn | Cevap yine akışta.
+30 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.15 sn | Su, ısıyı havadan yaklaşık yirmi beş kat daha iyi iletir.
+31 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.18 sn | Hava ise seyrektir, cildine çarpan molekül sayısı az, taşıdıkları ısı da az.
+32 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.07 sn | Üstelik vücudun saunada bir savunma kurar: ter.
+33 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.26 sn | Ter buharlaşırken cildinden ısı çeker ve yüzeyi serin tutar.
+34 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.23 sn | Saunadaki banklar bile bu yüzden tahtadandır.
+35 tamam  skor 0.90  ort. fark 0.92 sn  en büyük 1.64 sn | Aynı saunaya metal bir bank koysalar, o bank da doksan dereceye çıkar ve oturanı yakar.
+36 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.19 sn | Fizik ders kitaplarındaki tablolar farkı açıkça gösterir: suyun ısı iletkenliği sıfır virgül altı, havanınki sıfır virgül sıfır iki üç.
+37 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.13 sn | Bu neden önemli?
+38 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.12 sn | Çünkü seni yakan şey yalnızca sıcaklık değil, sana ne kadar hızlı enerji aktığı.
+39 tamam  skor 0.88  ort. fark 0.26 sn  en büyük 0.79 sn | Peki derin aynı suyu bile farklı hissedebilir mi?
+40 tamam  skor 0.79  ort. fark 0.05 sn  en büyük 0.14 sn | Üç yüz yıldan daha eski bir deney, evet diyor.
+41 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.26 sn | Üçüncü karşılaştırma: sağ elin ile sol elin.
+42 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Önüne üç kase koy: birinde soğuk su, birinde sıcak su, ortada ılık su.
+43 tamam  skor 0.88  ort. fark 0.71 sn  en büyük 1.38 sn | Sol elini soğuk suya, sağ elini sıcak suya sok ve bir dakika bekle.
+44 tamam  skor 0.83  ort. fark 0.08 sn  en büyük 0.14 sn | Sonra iki elini birden ortadaki ılık suya daldır.
+45 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.14 sn | Sol elin suyu sıcak, sağ elin aynı suyu soğuk sanacak.
+46 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.09 sn | Tek kasede, aynı anda, iki farklı sıcaklık.
+47 tamam  skor 0.88  ort. fark 0.18 sn  en büyük 0.38 sn | Filozof John Locke bu deneyi bin altı yüz doksanda yazdı.
+48 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.12 sn | Bugün bilim dergileri onu evde denenecek bir deney olarak anlatıyor.
+49 tamam  skor 0.95  ort. fark 0.22 sn  en büyük 0.34 sn | Bunun nedeni alışma.
+50 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.29 sn | Derindeki algılayıcılar bir sıcaklıkta bir süre kalınca seslerini kısar.
+51 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.11 sn | Soğuğa alışmış el, ılık suyu daha sıcak diye bildirir.
+52 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.15 sn | Sıcağa alışmış el ise aynı suyu daha soğuk diye bildirir.
+53 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.28 sn | Yani derin sana mutlak bir sayı değil, bir önceki ana göre farkı söyler.
+54 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.16 sn | Denize ilk girdiğinde buz gibi gelen suyun beş dakika sonra güzelleşmesi de bu yüzden.
+55 tamam  skor 0.85  ort. fark 0.02 sn  en büyük 0.03 sn | Su ısınmadı, sen alıştın.
+56 tamam  skor 0.90  ort. fark 0.33 sn  en büyük 0.46 sn | Bu neden önemli?
+57 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.29 sn | Çünkü "su soğuk mu" sorusunun cevabı, elinin az önce nerede olduğuna bağlı.
+58 tamam  skor 0.87  ort. fark 0.29 sn  en büyük 0.42 sn | Şimdi bu alışmayı her yaz bozan bir aleti açalım.
+59 tamam  skor 0.91  ort. fark 0.19 sn  en büyük 0.30 sn | Evinde muhtemelen bir tane var ve sana yıllardır küçük bir yalan söylüyor.
+60 tamam  skor 0.88  ort. fark 0.68 sn  en büyük 1.39 sn | Dördüncü karşılaştırma: vantilatörlü oda ile vantilatörsüz oda.
+61 tamam  skor 0.90  ort. fark 0.19 sn  en büyük 0.47 sn | Yaz günü iki aynı odaya termometre koy, birinde vantilatör çalışsın.
+62 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.09 sn | İki termometre de aynı dereceyi gösterir.
+63 tamam  skor 0.86  ort. fark 0.90 sn  en büyük 1.56 sn | Hatta vantilatörün motoru odaya biraz ısı bile ekler.
+64 tamam  skor 0.79  ort. fark 0.57 sn  en büyük 0.69 sn | Peki önünde oturunca neden serinliyorsun?
+65 tamam  skor 0.88  ort. fark 1.67 sn  en büyük 2.79 sn | Çünkü vücudun etrafında sürekli ince, ılık bir hava tabakası taşır.
+66 tamam  skor 0.89  ort. fark 0.38 sn  en büyük 0.70 sn | Hava durgunken bu tabaka cildinin üstünde battaniye gibi durur.
+67 tamam  skor 0.88  ort. fark 0.28 sn  en büyük 0.39 sn | Vantilatör bu tabakayı süpürür ve yerine yeni hava getirir.
+68 tamam  skor 0.88  ort. fark 0.52 sn  en büyük 0.82 sn | Cildindeki ter de daha hızlı buharlaşır ve ısını alıp götürür.
+69 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.06 sn | Yani vantilatör havayı değil, seni soğutur.
+70 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.24 sn | Amerika Enerji Bakanlığı bu yüzden odadan çıkarken vantilatörü kapatmayı öneriyor.
+71 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.15 sn | Boş odada dönen vantilatör kimseyi serinletmez, sadece elektrik harcar.
+72 tamam  skor 0.87  ort. fark 0.26 sn  en büyük 0.41 sn | Klimayla birlikte kullanınca ise termostatı yaklaşık iki derece yüksek tutup aynı rahatlığı hissedebilirsin.
+73 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.04 sn | Bu neden önemli?
+74 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.14 sn | Çünkü hissettiğin serinlik odanın değil, cildinin hikâyesi.
+75 tamam  skor 0.90  ort. fark 0.39 sn  en büyük 0.92 sn | Peki aynı rüzgâr dışarıda, dondurucu soğukta eserse ne olur?
+76 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.28 sn | Birileri bunu ölçmek için Antarktika'da su dolu kaplarla aylarca uğraştı.
+77 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.08 sn | Beşinci karşılaştırma: rüzgârlı soğuk ile rüzgârsız soğuk.
+78 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.32 sn | Hava durumunda iki sayı görürsün: sıcaklık ve hissedilen sıcaklık.
+79 tamam  skor 0.88  ort. fark 0.23 sn  en büyük 0.48 sn | O ikinci sayının arkasında Antarktika'da yapılmış bir deney var.
+80 tamam  skor 0.82  ort. fark 0.10 sn  en büyük 0.24 sn | Bin dokuz yüz kırk civarında iki kâşif, Paul Siple ve Charles Passel, açık havaya su dolu kaplar bıraktı.
+81 tamam  skor 0.83  ort. fark 0.20 sn  en büyük 0.34 sn | Sonra rüzgâr hızına göre suyun ne kadar sürede donduğunu ölçtüler.
+82 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.30 sn | Hava aynı soğuklukta olsa bile rüzgâr arttıkça su çok daha çabuk dondu.
+83 tamam  skor 0.88  ort. fark 0.55 sn  en büyük 1.24 sn | Bunu farklı rüzgâr ve sıcaklıklarda defalarca, tek tek denediler.
+84 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.24 sn | Sonuçlarını bin dokuz yüz kırk beşte yayımladılar.
+85 tamam  skor 0.92  ort. fark 0.20 sn  en büyük 0.40 sn | Bu ölçümlerden rüzgârla ısı kaybını hesaplayan ilk formül çıktı.
+86 tamam  skor 0.91  ort. fark 1.06 sn  en büyük 2.65 sn | Rüzgâr, cildinin üstündeki ılık havayı ve nemi alıp götürür, yerine hep yeni soğuk hava getirir.
+87 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.23 sn | Termometre rüzgârı hissetmez ama sen hissedersin.
+88 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.28 sn | Hissedilen sıcaklık, cildinin kaybettiği ısıyı rüzgârsız bir günün derecesiyle anlatır.
+89 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.04 sn | Bu neden önemli?
+90 tamam  skor 0.85  ort. fark 0.05 sn  en büyük 0.20 sn | Çünkü soğukta asıl tehlike sayının kendisi değil, cildinden ne kadar hızlı ısı kaçtığı.
+91 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.20 sn | Şimdi son ve en tuhaf karşılaştırmaya geldik.
+92 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.15 sn | Burada hiçbir şey yakacak kadar sıcak değil, ama elin yandığını sanacak.
+93 tamam  skor 0.89  ort. fark 0.53 sn  en büyük 0.93 sn | Altıncı karşılaştırma: ılık çubuk, serin çubuk ve ikisi yan yana.
+94 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.23 sn | Çubuklardan biri kırk derece, yani sıcak bir duş kadar.
+95 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.25 sn | Öbürü yirmi derece, yani serin bir masa kadar.
+96 tamam  skor 0.84  ort. fark 0.03 sn  en büyük 0.08 sn | Tek tek dokunduğunda biri ılık, biri serin gelir.
+97 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.14 sn | Ama çubukları sırayla dizip elini hepsine birden koyunca bir şey oluyor.
+98 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.20 sn | Elin yanıyormuş gibi hissediyorsun ve çoğu kişi elini hemen çekiyor.
+99 tamam  skor 0.87  ort. fark 0.10 sn  en büyük 0.27 sn | Buna termal ızgara yanılsaması denir ve ilk kez bin sekiz yüz doksan altıda İsveçli bir hekim tarafından gösterildi.
+100 tamam  skor 0.85  ort. fark 0.17 sn  en büyük 0.33 sn | Bin dokuz yüz doksan dörtte Science dergisinde yayımlanan bir çalışma nedenini sinir kayıtlarıyla açıkladı.
+101 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.26 sn | Deriden beyne giden yollardan biri serinliği taşır, bir başkası acıyı.
+102 tamam  skor 0.80  ort. fark 0.26 sn  en büyük 0.43 sn | Normalde serinlik yolu, acı yolunu susturur.
+103 tamam  skor 0.87  ort. fark 1.12 sn  en büyük 2.26 sn | Ilık çubuklar serinlik yolunun sesini kısınca, susturulmuş acı yolu ortaya çıkar.
+104 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.25 sn | Beyin bu karışık sinyali bildiği en yakın şeye benzetir: yanık.
+105 tamam  skor 0.98  ort. fark 0.17 sn  en büyük 0.32 sn | Bu neden önemli?
+106 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.22 sn | Çünkü yanma hissi bile her zaman sıcaklıktan gelmiyor, sinyallerin dengesinden de gelebiliyor.
+107 tamam  skor 0.91  ort. fark 0.23 sn  en büyük 0.33 sn | Şimdi duraktaki banka dönelim.
+108 tamam  skor 0.92  ort. fark 0.22 sn  en büyük 0.29 sn | Demir bank tahtadan soğuk değildi.
+109 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.12 sn | Sadece elinden ısıyı daha hızlı çekiyordu.
+110 tamam  skor 0.94  ort. fark 0.14 sn  en büyük 0.45 sn | Saunadaki hava, kasedeki su, vantilatör, rüzgâr ve ızgara da aynı şeyi gösterdi.
+111 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.28 sn | Derin bir termometre değil, ısının ne kadar hızlı aktığını ve neyin değiştiğini bildiren bir haberci.
+112 tamam  skor 0.87  ort. fark 0.10 sn  en büyük 0.28 sn | Bir şey sana soğuk geldiğinde kendine şunu sor: soğuk olan o mu, yoksa ısımı hızla çalan o mu?
+113 tamam  skor 0.82  ort. fark 0.05 sn  en büyük 0.11 sn | Bir sonraki videoda görüşmek üzere!
