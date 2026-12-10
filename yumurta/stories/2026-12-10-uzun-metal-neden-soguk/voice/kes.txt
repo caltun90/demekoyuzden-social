@@ -1,0 +1,114 @@
+000 tamam 1.00 2.53 sn | Bu metal, tahtadan soğuk değil.
+001 tamam 0.92 5.99 sn | Kış sabahı durakta oturacak yer arıyorsun ve elin demir banka değince irkiliyorsun.
+002 tamam 1.00 3.55 sn | Yandaki tahta bank ise neredeyse ılık geliyor.
+003 tamam 1.00 3.45 sn | Oysa ikisi de bütün gece aynı soğuk havada durdu.
+004 tamam 1.00 4.07 sn | Bir termometre koysan ikisinde de aynı sayıyı görürsün.
+005 tamam 1.00 4.51 sn | Demek ki derin sana sıcaklığı söylemiyor, başka bir şey söylüyor.
+006 tamam 1.00 6.03 sn | Bu videoda derinin sana söylediği altı yanlışı, altı karşılaştırmayla çözeceğiz.
+007 tamam 0.95 10.41 sn | Doksan derecelik saunada neden yanmadığını, aynı suyun bir ele sıcak öbür ele soğuk gelmesini ve vantilatörün odayı neden hiç soğutmadığını göreceğiz.
+008 tamam 1.00 6.73 sn | Sonda da ılık ile serini yan yana koyunca beyninin neden "yanıyor" diye bağırdığını anlayacağız.
+009 tamam 1.00 2.37 sn | İlk karşılaştırma: metal ile tahta.
+010 tamam 1.00 4.67 sn | Elin otuz derece civarında, bank ise sıfır derecede.
+011 tamam 1.00 4.00 sn | Dokunduğun anda elinden banka doğru ısı akmaya başlar.
+012 tamam 1.00 2.52 sn | Asıl fark bu akışın hızında.
+013 tamam 1.00 4.09 sn | Çelik ısıyı tahtadan yüzlerce kat daha hızlı iletir.
+014 tamam 1.00 4.92 sn | Demir bank elindeki ısıyı bir boru gibi çeker ve hemen içine dağıtır.
+015 tamam 1.00 6.30 sn | Tahta ise ısıyı neredeyse yerinde tutar, dokunduğun yüzey çabucak senin sıcaklığına yaklaşır.
+016 tamam 1.00 5.31 sn | Derindeki algılayıcılar da tam bunu ölçer: ne kadar hızlı ısı kaybettiğini.
+017 tamam 1.00 4.30 sn | Bu yüzden ısıyı hızlı çeken her şey sana daha soğuk gelir.
+018 tamam 1.00 2.66 sn | Peki ikisi de çok sıcak olsaydı?
+019 tamam 1.00 6.52 sn | O zaman tam tersi olur: yazın güneşte kalmış metal kaydırak seni yakar, tahta bank yakmaz.
+020 tamam 0.95 8.26 sn | Corcia Eyalet Üniversitesi'nin fizik sayfası da aynı örneği verir: sıfır derecede çelik daha soğuk, yüz derecede daha sıcak gelir.
+021 tamam 1.00 4.03 sn | Yani elin bir termometre değil, bir ısı akışı ölçeri.
+022 tamam 1.00 1.33 sn | Bu neden önemli?
+023 tamam 1.00 4.35 sn | Çünkü bu tek fikir, birazdan göreceğin bütün tuhaflıkları açıklayacak.
+024 tamam 1.00 5.15 sn | İkinci karşılaştırma çok daha cesur: doksan derecelik hava ile doksan derecelik su.
+025 tamam 1.00 4.28 sn | Kuru bir saunada hava yetmiş ile doksan derece arasındadır.
+026 tamam 1.00 2.86 sn | İnsanlar bu havada dakikalarca oturur ve yanmaz.
+027 tamam 1.00 4.78 sn | Ama doksan derecelik suya parmağını bile sokamazsın, o su saniyeler içinde yakar.
+028 tamam 1.00 3.10 sn | Sıcaklık aynı, sonuç neden bu kadar farklı?
+029 tamam 1.00 2.19 sn | Cevap yine akışta.
+030 tamam 0.80 3.73 sn | Su, ısıyı havadan yaklaşık yirmi beş kat daha iyi iletir.
+031 tamam 1.00 4.70 sn | Hava ise seyrektir, cildine çarpan molekül sayısı az, taşıdıkları ısı da az.
+032 tamam 1.00 3.31 sn | Üstelik vücudun saunada bir savunma kurar: ter.
+033 tamam 1.00 3.91 sn | Ter buharlaşırken cildinden ısı çeker ve yüzeyi serin tutar.
+034 tamam 1.00 2.55 sn | Saunadaki banklar bile bu yüzden tahtadandır.
+035 tamam 1.00 5.20 sn | Aynı saunaya metal bir bank koysalar, o bank da doksan dereceye çıkar ve oturanı yakar.
+036 tamam 0.79 8.35 sn | Fizik ders kitaplarındaki tablolar farkı açıkça gösterir: suyun ısı iletkenliği sıfır virgül altı, havanınki sıfır virgül sıfır iki üç.
+037 tamam 1.00 1.30 sn | Bu neden önemli?
+038 tamam 0.92 4.92 sn | Çünkü seni yakan şey yalnızca sıcaklık değil, sana ne kadar hızlı enerji aktığı.
+039 tamam 1.00 3.80 sn | Peki derin aynı suyu bile farklı hissedebilir mi?
+040 tamam 1.00 2.25 sn | Üç yüz yıldan daha eski bir deney, evet diyor.
+041 tamam 1.00 3.61 sn | Üçüncü karşılaştırma: sağ elin ile sol elin.
+042 tamam 1.00 5.12 sn | Önüne üç kase koy: birinde soğuk su, birinde sıcak su, ortada ılık su.
+043 tamam 1.00 4.25 sn | Sol elini soğuk suya, sağ elini sıcak suya sok ve bir dakika bekle.
+044 tamam 1.00 3.27 sn | Sonra iki elini birden ortadaki ılık suya daldır.
+045 tamam 1.00 3.72 sn | Sol elin suyu sıcak, sağ elin aynı suyu soğuk sanacak.
+046 tamam 0.86 3.32 sn | Tek kasede, aynı anda, iki farklı sıcaklık.
+047 tamam 0.70 3.68 sn | Filozof Con Lok bu deneyi bin altı yüz doksanda yazdı.
+048 tamam 1.00 3.82 sn | Bugün bilim dergileri onu evde denenecek bir deney olarak anlatıyor.
+049 tamam 1.00 1.63 sn | Bunun nedeni alışma.
+050 tamam 1.00 4.64 sn | Derindeki algılayıcılar bir sıcaklıkta bir süre kalınca seslerini kısar.
+051 tamam 1.00 3.40 sn | Soğuğa alışmış el, ılık suyu daha sıcak diye bildirir.
+052 tamam 1.00 3.45 sn | Sıcağa alışmış el ise aynı suyu daha soğuk diye bildirir.
+053 tamam 1.00 5.32 sn | Yani derin sana mutlak bir sayı değil, bir önceki ana göre farkı söyler.
+054 tamam 1.00 5.29 sn | Denize ilk girdiğinde buz gibi gelen suyun beş dakika sonra güzelleşmesi de bu yüzden.
+055 tamam 1.00 2.14 sn | Su ısınmadı, sen alıştın.
+056 tamam 1.00 1.47 sn | Bu neden önemli?
+057 tamam 1.00 5.12 sn | Çünkü "su soğuk mu" sorusunun cevabı, elinin az önce nerede olduğuna bağlı.
+058 tamam 1.00 3.22 sn | Şimdi bu alışmayı her yaz bozan bir aleti açalım.
+059 tamam 1.00 4.13 sn | Evinde muhtemelen bir tane var ve sana yıllardır küçük bir yalan söylüyor.
+060 tamam 1.00 4.66 sn | Dördüncü karşılaştırma: vantilatörlü oda ile vantilatörsüz oda.
+061 tamam 0.90 4.15 sn | Yaz günü iki aynı odaya termometre koy, birinde vantilatör çalışsın.
+062 tamam 1.00 2.34 sn | İki termometre de aynı dereceyi gösterir.
+063 tamam 0.88 3.83 sn | Hatta vantilatörün motoru odaya biraz ısı bile ekler.
+064 tamam 0.80 2.38 sn | Peki önünde oturunca neden serinliyorsun?
+065 tamam 1.00 4.70 sn | Çünkü vücudun etrafında sürekli ince, ılık bir hava tabakası taşır.
+066 tamam 1.00 4.04 sn | Hava durgunken bu tabaka cildinin üstünde battaniye gibi durur.
+067 tamam 0.89 2.99 sn | Vantilatör bu tabakayı süpürür ve yerine yeni hava getirir.
+068 tamam 1.00 4.31 sn | Cildindeki ter de daha hızlı buharlaşır ve ısını alıp götürür.
+069 tamam 1.00 2.41 sn | Yani vantilatör havayı değil, seni soğutur.
+070 tamam 1.00 4.50 sn | Amerika Enerji Bakanlığı bu yüzden odadan çıkarken vantilatörü kapatmayı öneriyor.
+071 tamam 1.00 4.35 sn | Boş odada dönen vantilatör kimseyi serinletmez, sadece elektrik harcar.
+072 tamam 0.77 5.58 sn | Klimayla birlikte kullanınca ise termostatı yaklaşık iki derece yüksek tutup aynı rahatlığı hissedebilirsin.
+073 tamam 1.00 1.24 sn | Bu neden önemli?
+074 tamam 0.86 3.66 sn | Çünkü hissettiğin serinlik odanın değil, cildinin hikâyesi.
+075 tamam 0.89 3.79 sn | Peki aynı rüzgâr dışarıda, dondurucu soğukta eserse ne olur?
+076 tamam 1.00 3.89 sn | Birileri bunu ölçmek için Antarktika'da su dolu kaplarla aylarca uğraştı.
+077 tamam 0.71 3.70 sn | Beşinci karşılaştırma: rüzgârlı soğuk ile rüzgârsız soğuk.
+078 tamam 1.00 4.38 sn | Hava durumunda iki sayı görürsün: sıcaklık ve hissedilen sıcaklık.
+079 tamam 1.00 3.90 sn | O ikinci sayının arkasında Antarktika'da yapılmış bir deney var.
+080 tamam 0.72 5.36 sn | Bin dokuz yüz kırk civarında iki kâşif, Pol Saypıl ve Çarls Pasıl, açık havaya su dolu kaplar bıraktı.
+081 tamam 0.90 3.60 sn | Sonra rüzgâr hızına göre suyun ne kadar sürede donduğunu ölçtüler.
+082 tamam 0.92 4.55 sn | Hava aynı soğuklukta olsa bile rüzgâr arttıkça su çok daha çabuk dondu.
+083 tamam 0.89 3.82 sn | Bunu farklı rüzgâr ve sıcaklıklarda defalarca, tek tek denediler.
+084 tamam 0.71 2.84 sn | Sonuçlarını bin dokuz yüz kırk beşte yayımladılar.
+085 tamam 0.89 4.36 sn | Bu ölçümlerden rüzgârla ısı kaybını hesaplayan ilk formül çıktı.
+086 tamam 0.93 5.30 sn | Rüzgâr, cildinin üstündeki ılık havayı ve nemi alıp götürür, yerine hep yeni soğuk hava getirir.
+087 tamam 0.83 3.12 sn | Termometre rüzgârı hissetmez ama sen hissedersin.
+088 tamam 0.90 5.23 sn | Hissedilen sıcaklık, cildinin kaybettiği ısıyı rüzgârsız bir günün derecesiyle anlatır.
+089 tamam 1.00 1.17 sn | Bu neden önemli?
+090 tamam 1.00 5.33 sn | Çünkü soğukta asıl tehlike sayının kendisi değil, cildinden ne kadar hızlı ısı kaçtığı.
+091 tamam 1.00 2.70 sn | Şimdi son ve en tuhaf karşılaştırmaya geldik.
+092 tamam 1.00 3.81 sn | Burada hiçbir şey yakacak kadar sıcak değil, ama elin yandığını sanacak.
+093 tamam 1.00 4.58 sn | Altıncı karşılaştırma: ılık çubuk, serin çubuk ve ikisi yan yana.
+094 tamam 1.00 3.41 sn | Çubuklardan biri kırk derece, yani sıcak bir duş kadar.
+095 tamam 1.00 2.77 sn | Öbürü yirmi derece, yani serin bir masa kadar.
+096 tamam 1.00 3.08 sn | Tek tek dokunduğunda biri ılık, biri serin gelir.
+097 tamam 1.00 4.16 sn | Ama çubukları sırayla dizip elini hepsine birden koyunca bir şey oluyor.
+098 tamam 1.00 4.05 sn | Elin yanıyormuş gibi hissediyorsun ve çoğu kişi elini hemen çekiyor.
+099 tamam 0.94 6.35 sn | Buna termal ızgara yanılsaması denir ve ilk kez bin sekiz yüz doksan altıda İsveçli bir hekim tarafından gösterildi.
+100 tamam 0.71 5.12 sn | Bin dokuz yüz doksan dörtte Sayıns dergisinde yayımlanan bir çalışma nedenini sinir kayıtlarıyla açıkladı.
+101 tamam 0.90 4.26 sn | Deriden beyne giden yollardan biri serinliği taşır, bir başkası acıyı.
+102 tamam 1.00 2.58 sn | Normalde serinlik yolu, acı yolunu susturur.
+103 tamam 1.00 4.89 sn | Ilık çubuklar serinlik yolunun sesini kısınca, susturulmuş acı yolu ortaya çıkar.
+104 tamam 1.00 4.17 sn | Beyin bu karışık sinyali bildiği en yakın şeye benzetir: yanık.
+105 tamam 1.00 1.51 sn | Bu neden önemli?
+106 tamam 1.00 4.79 sn | Çünkü yanma hissi bile her zaman sıcaklıktan gelmiyor, sinyallerin dengesinden de gelebiliyor.
+107 tamam 1.00 1.81 sn | Şimdi duraktaki banka dönelim.
+108 tamam 1.00 2.06 sn | Demir bank tahtadan soğuk değildi.
+109 tamam 1.00 2.68 sn | Sadece elinden ısıyı daha hızlı çekiyordu.
+110 tamam 0.83 5.47 sn | Saunadaki hava, kasedeki su, vantilatör, rüzgâr ve ızgara da aynı şeyi gösterdi.
+111 tamam 1.00 5.20 sn | Derin bir termometre değil, ısının ne kadar hızlı aktığını ve neyin değiştiğini bildiren bir haberci.
+112 tamam 1.00 5.61 sn | Bir şey sana soğuk geldiğinde kendine şunu sor: soğuk olan o mu, yoksa ısımı hızla çalan o mu?
+113 tamam 1.00 1.78 sn | Bir sonraki videoda görüşmek üzere!
