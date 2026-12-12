@@ -11,17 +11,19 @@ KASE, DENIZ, ODA, CILT, ANT = 'uc-kase.png', 'deniz.png', 'oda-vantilator.png', 
 SOKAK, IZGARA, SINIR = 'kis-sokak.png', 'izgara.png', 'sinir-yol.png'
 YER = 1720                         # ayak hizası (dünya pikseli; 2880x1920)
 # Görsellere göre ayarlanan noktalar (dünya pikseli)
-METAL_B, TAHTA_B = (800, 1380), (2080, 1380)        # durak: demir ve tahta bank oturma yüzeyi
-PARMAK, CELIK, TAHTA = (1440, 620), (760, 1350), (2120, 1350)   # temas-kesit
-KAYDIRAK, PARK_BANK = (760, 1050), (2150, 1350)
-SOBA, SAUNA_BANK, SAUNA_TERM = (520, 1150), (1700, 1250), (2400, 600)
-HAVA_TANK, SU_TANK = (900, 900), (1980, 900)
-KASE_S, KASE_I, KASE_K = (760, 1250), (1440, 1250), (2120, 1250)
-FAN, ODA_TERM, KOLTUK = (1300, 900), (2450, 700), (2200, 1350)
-DERI_YUZ, HAVA_KAT = 1180, 1000                     # cilt-hava-kesit: deri yüzeyi ve ılık hava katmanı y
-SILINDIR, ANEMO = (1700, 1000), (900, 600)
-TURUNCU, MAVI = (1250, 1180), (1600, 1180)          # ızgara çubukları
-SINIR_EL, SINIR_BEYIN = (400, 1100), (2450, 700)
+METAL_B, TAHTA_B = (930, 1300), (1900, 1300)        # durak: demir ve tahta bank oturma yüzeyi
+PARMAK, CELIK, TAHTA = (1600, 720), (800, 1380), (2070, 1380)   # temas-kesit
+KAYDIRAK, PARK_BANK = (860, 1150), (2245, 1240)
+SOBA, SAUNA_BANK, SAUNA_TERM = (460, 1100), (1730, 1150), (2620, 350)
+HAVA_TANK, SU_TANK = (806, 935), (2070, 920)
+KASE_S, KASE_I, KASE_K = (545, 1080), (1420, 1080), (2300, 1080)
+FAN, ODA_TERM, KOLTUK = (1150, 620), (810, 560), (2477, 1077)
+DERI_YUZ, HAVA_KAT = 950, 800                     # cilt-hava-kesit: deri yüzeyi ve ılık hava katmanı y
+SILINDIR, ANEMO = (2100, 630), (1555, 330)
+TURUNCU, MAVI = (1150, 1000), (1700, 1000)
+IZG = (865, 930, 2016, 1070)                        # ızgara kutusu          # ızgara çubukları
+SINIR_EL, SINIR_BEYIN = (400, 700), (2300, 400)
+SINIR_YOL = [(400, 700), (900, 1200), (1440, 1380), (2000, 1250), (2400, 1100), (2300, 420)]
 
 
 def kur(s):
@@ -39,8 +41,8 @@ def kur(s):
         raise KeyError(f'{i}: {kelime}')
     P, kartlar, cues, sars = [], [], [], []
 
-    def emre(poz='dur', x=1440, h=900, **kw):
-        return K('emre', poz, x=x, y=YER, h=h, **kw)
+    def emre(poz='dur', x=1440, h=900, y=YER, **kw):
+        return K('emre', poz, x=x, y=y, h=h, **kw)
 
     def gen(cx=1440, cy=960, z0=1.0, z1=1.07, dx=0):            # geniş plan, yavaş itme
         return lambda a, b: [(a, cx, cy, z0), (b, cx + dx, cy, z1)]
@@ -60,7 +62,7 @@ def kur(s):
         return lambda o, t, cam: ef_etiket(o, t, a, c[i + 1] - .05, xy, yazi, cam, size=size)
 
     def baslik(i, bas, alt):
-        kartlar.append((c[i] + .1, min(c[i + 1], c[i] + 3.2) - .05, bas, alt, .30)); cues.append({'t': round(c[i], 3), 'type': 'whoosh'})
+        kartlar.append((c[i] + .1, min(c[i + 1], c[i] + 3.2) - .05, bas, alt, .24)); cues.append({'t': round(c[i], 3), 'type': 'whoosh'})
 
     def kaynak(i, bas, alt, j=None):
         kartlar.append((c[i] + .3, c[(j or i) + 1] - .08, bas, alt, .08))
@@ -86,16 +88,16 @@ def kur(s):
         return lambda o, t, cam: ef_yukselen(o, t, pts, c[i] + .2, c[i + 1] - .05, renk=renk, cam=cam, boy=200)
 
     SICAK, SOGUK = (255, 110, 60), (110, 200, 255)
-    ex_m, ex_t = METAL_B[0] + 330, TAHTA_B[0] - 330
+    ex_m, ex_t = 680, 2560
     # ---------------------------------------------------------------- GİRİŞ (0-8)
     tz = WL(0, 'tahtadan')
-    P.append(Plan(0, c[1], DURAK, [(0, 1180, 1080, 1.25), (tz, 1100, 1060, 1.42), (c[1], 1060, 1040, 1.5)],
-                  karakterler=[emre([(0, 'uzanir'), (tz, 'irkil')], x=ex_m, hareket=[(0, 'nefes'), (tz, 'titre')])],
+    P.append(Plan(0, c[1], DURAK, [(0, 1200, 990, 1.0), (tz, 1140, 1005, 1.08), (c[1], 1100, 1010, 1.12)],
+                  karakterler=[emre([(0, 'uzanir'), (tz, 'irkil')], x=ex_m, h=820, hareket=[(0, 'nefes'), (tz, 'titre')])],
                   efektler=[lambda o, t, cam: ef_patlama(o, t, tz, (METAL_B[0] + 120, METAL_B[1] - 40), 80, cam),
                             et(0, (METAL_B[0], METAL_B[1] - 260), '0 °C', t0=.55), et(0, (TAHTA_B[0], TAHTA_B[1] - 260), '0 °C', t0=.75)]))
     sars.append((tz, 22)); cues.append({'t': round(tz, 3), 'type': 'boom'})
     ir = WL(1, 'irkiliyorsun')
-    plan(1, DURAK, yak((ex_m - 150, 1250), 1.6, 1.75), [emre([(0, 'uzanir'), (ir - .1, 'irkil')], x=ex_m, hareket=[(0, 'nefes'), (ir, 'titre')])],
+    plan(1, DURAK, yak((850, 1250), 1.6, 1.75), [emre([(0, 'uzanir'), (ir - .1, 'irkil')], x=ex_m, hareket=[(0, 'nefes'), (ir, 'titre')])],
          [lambda o, t, cam: ef_patlama(o, t, ir, (METAL_B[0] + 120, METAL_B[1] - 40), 70, cam)])
     sars.append((ir, 14))
     plan(2, DURAK, kay((ex_m, 1150), (ex_t, 1150), 1.5), [emre('uzanir', x=ex_t, flip=True)], [et(2, (TAHTA_B[0], TAHTA_B[1] - 230), 'ılık?')])
@@ -109,12 +111,12 @@ def kur(s):
     plan(7, KASE, gen(1440, 1050, 1.15, 1.25), [], t0=su, t1=va)
     plan(7, ODA, gen(1440, 960, 1.1, 1.2), [], [ruzgar(7, (FAN[0] + 250, FAN[1]))], t0=va)
     cues += [{'t': round(su, 3), 'type': 'whoosh'}, {'t': round(va, 3), 'type': 'whoosh'}]
-    plan(8, IZGARA, gen(1440, 1050, 1.1, 1.3), [], [vurgu(8, (TURUNCU[0] - 400, TURUNCU[1] - 120, MAVI[0] + 400, MAVI[1] + 120), SICAK)])
+    plan(8, IZGARA, gen(1440, 1050, 1.1, 1.3), [], [vurgu(8, IZG, SICAK)])
 
     # ---------------------------------------------------------------- 1. METAL / TAHTA (9-23)
     baslik(9, '1. Metal mi, tahta mı?', 'ikisi de 0 derece')
     plan(9, DURAK, gen(1440, 1000, 1.0, 1.08), [emre('dur', x=1440)])
-    plan(10, DURAK, yak((ex_m - 150, 1250), 1.6, 1.8), [emre('uzanir', x=ex_m)],
+    plan(10, DURAK, yak((850, 1250), 1.6, 1.8), [emre('uzanir', x=ex_m)],
          [et(10, (ex_m - 120, 950), 'el: ~30 °C'), et(10, (METAL_B[0], METAL_B[1] + 80), 'bank: 0 °C', d=.9)])
     plan(11, TEMAS, gen(1440, 900, 1.0, 1.08), [], [ok(11, (PARMAK[0] - 300, PARMAK[1] + 80), (CELIK[0], CELIK[1] - 220), 'ısı', SICAK),
                                                    ok(11, (PARMAK[0] + 300, PARMAK[1] + 80), (TAHTA[0], TAHTA[1] - 220), None, SICAK, t0=c[11] + .5)])
@@ -131,7 +133,7 @@ def kur(s):
     plan(19, PARK, kay((KAYDIRAK[0] + 200, 1150), (KAYDIRAK[0] + 300, 1150), 1.4), [emre([(0, 'uzanir'), (yk, 'yandi')], x=KAYDIRAK[0] + 420, flip=True)],
          [lambda o, t, cam: ef_patlama(o, t, yk, (KAYDIRAK[0] + 120, KAYDIRAK[1] + 150), 80, cam), buhar(19, [(KAYDIRAK[0], KAYDIRAK[1]), (KAYDIRAK[0] - 150, KAYDIRAK[1] + 100)], (255, 240, 200))])
     sars.append((yk, 16)); cues.append({'t': round(yk, 3), 'type': 'boom'})
-    plan(20, PARK, gen(1440, 1000, 1.05, 1.12))
+    plan(20, PARK, kay((1000, 1000), (2000, 1050), 1.3))
     kaynak(20, 'HyperPhysics, Georgia State Üniv.', '0 °C\'de çelik daha soğuk, 100 °C\'de daha sıcak')
     plan(21, TEMAS, gen(1440, 900, 1.0, 1.1), [], [akis(21, [(PARMAK[0], PARMAK[1] + 100), (CELIK[0], CELIK[1] - 200)], SICAK, 1.0)])
     plan(22, DURAK, gen(1440, 1000, 1.1, 1.16), [emre('kasin', x=1440)])
@@ -168,13 +170,13 @@ def kur(s):
     plan(41, KASE, gen(1440, 1050, 1.0, 1.06))
     plan(42, KASE, gen(1440, 1050, 1.06, 1.12), [], [et(42, (KASE_S[0], KASE_S[1] - 250), 'soğuk'), et(42, (KASE_K[0], KASE_K[1] - 250), 'sıcak', d=.9),
                                                     et(42, (KASE_I[0], KASE_I[1] - 250), 'ılık', d=1.5)])
-    plan(43, KASE, gen(1440, 1050, 1.0, 1.05), [emre('eller', x=1440, h=950)], [ok(43, (1300, 900), (KASE_S[0], KASE_S[1] - 60), None, SOGUK),
+    plan(43, KASE, gen(1440, 1050, 1.0, 1.05), [emre('eller', x=1420, y=1600, h=1100)], [ok(43, (1300, 900), (KASE_S[0], KASE_S[1] - 60), None, SOGUK),
                                                                              ok(43, (1580, 900), (KASE_K[0], KASE_K[1] - 60), None, SICAK, t0=c[43] + .9)])
-    plan(44, KASE, yak(KASE_I, 1.3, 1.45, -250), [emre('eller', x=1440, h=950)], [ok(44, (1440, 800), (KASE_I[0], KASE_I[1] - 60), None, (255, 214, 64))])
-    plan(45, KASE, yak(KASE_I, 1.45, 1.6, -250), [emre('saskin', x=1440, h=950)], [et(45, (1150, 900), 'sol: sıcak!'), et(45, (1730, 900), 'sağ: soğuk!', d=1.2)])
-    plan(46, KASE, yak(KASE_I, 1.6, 1.7, -200), [emre('saskin', x=1440, h=950)])
+    plan(44, KASE, yak(KASE_I, 1.3, 1.45, -250), [emre('eller', x=1420, y=1600, h=1100)], [ok(44, (1440, 800), (KASE_I[0], KASE_I[1] - 60), None, (255, 214, 64))])
+    plan(45, KASE, yak(KASE_I, 1.45, 1.6, -250), [emre('saskin', x=1420, y=1600, h=1100)], [et(45, (1150, 900), 'sol: sıcak!'), et(45, (1730, 900), 'sağ: soğuk!', d=1.2)])
+    plan(46, KASE, yak(KASE_I, 1.6, 1.7, -200), [emre('saskin', x=1420, y=1600, h=1100)])
     kartlar.append((c[46] + .2, c[47] - .08, 'tek kase, iki sıcaklık', 'aynı su, aynı an', .10))
-    plan(47, KASE, gen(1440, 1050, 1.05, 1.1), [emre('kasin', x=1440, h=950)])
+    plan(47, KASE, gen(1440, 1050, 1.05, 1.1), [emre('kasin', x=1420, y=1600, h=1100)])
     kaynak(47, 'John Locke, 1690', 'İnsan Anlığı Üzerine Bir Deneme, II.8.21')
     plan(48, KASE, gen(1440, 1050, 1.1, 1.16))
     kaynak(48, 'Scientific American; Science Buddies', 'evde yapılan "soğuk mu, sıcak mı?" deneyi')
@@ -186,8 +188,8 @@ def kur(s):
     kartlar.append((c[53] + .3, c[54] - .08, 'derin farkı söyler', 'sayıyı değil', .10))
     plan(54, DENIZ, gen(1440, 1000, 1.05, 1.12), [emre('titre', x=1700, h=880, hareket='titre')])
     plan(55, DENIZ, gen(1440, 1000, 1.12, 1.2), [emre('serin', x=1700, h=880)])
-    plan(56, KASE, gen(1440, 1050, 1.1, 1.15), [emre('kasin', x=1440, h=950)])
-    plan(57, KASE, gen(1440, 1050, 1.15, 1.22), [emre('kasin', x=1440, h=950)])
+    plan(56, KASE, gen(1440, 1050, 1.1, 1.15), [emre('kasin', x=1420, y=1600, h=1100)])
+    plan(57, KASE, gen(1440, 1050, 1.15, 1.22), [emre('kasin', x=1420, y=1600, h=1100)])
     onem(56, '"su soğuk mu?" elinin az önce nerede olduğuna bağlı')
     plan(58, ODA, gen(1440, 960, 1.0, 1.08), karart=.15)
     plan(59, ODA, yak(FAN, 1.3, 1.5, 0), karart=.1)
@@ -204,7 +206,7 @@ def kur(s):
     plan(66, CILT, gen(1440, HAVA_KAT, 1.1, 1.25), [], [vurgu(66, (500, HAVA_KAT - 110, 2380, DERI_YUZ + 20), SICAK)])
     kartlar.append((c[66] + .3, c[67] - .08, 'ılık hava katmanı', 'battaniye gibi', .10))
     plan(67, CILT, gen(1440, HAVA_KAT, 1.1, 1.18), [], [akis(67, [(200, HAVA_KAT - 40), (2700, HAVA_KAT - 40)], SOGUK, .9, 8),
-                                                         ok(67, (300, HAVA_KAT - 260), (1100, HAVA_KAT - 260), 'yeni hava', SOGUK)])
+                                                         ok(67, (900, HAVA_KAT - 260), (1800, HAVA_KAT - 260), 'yeni hava', SOGUK, yy=(1100, HAVA_KAT - 360))])
     plan(68, CILT, gen(1440, 1050, 1.05, 1.15), [], [buhar(68, [(800, DERI_YUZ), (1440, DERI_YUZ), (2100, DERI_YUZ)])])
     plan(69, ODA, gen(1600, 1000, 1.2, 1.28), [emre('serin', x=FAN[0] + 650, h=880)], [ruzgar(69, (FAN[0] + 300, FAN[1]))])
     kartlar.append((c[69] + .3, c[70] - .08, 'havayı değil, seni soğutur', 'serinlik cildinde', .10))
@@ -229,7 +231,7 @@ def kur(s):
     kaynak(80, 'Siple ve Passel, Antarktika (~1940)', 'Little America III; sonuçlar 1945')
     plan(81, ANT, yak(SILINDIR, 1.6, 1.8, 0), [], [vurgu(81, (SILINDIR[0] - 140, SILINDIR[1] - 200, SILINDIR[0] + 140, SILINDIR[1] + 200), SOGUK),
                                                   ruzgar(81, (SILINDIR[0] - 300, SILINDIR[1]))])
-    plan(82, ANT, yak(SILINDIR, 1.8, 2.0, 0), [], [et(82, (SILINDIR[0], SILINDIR[1] - 330), 'rüzgâr ↑ = donma hızlı'), ruzgar(82, (SILINDIR[0] - 300, SILINDIR[1]))])
+    plan(82, ANT, yak(SILINDIR, 1.8, 2.0, 0), [], [et(82, (SILINDIR[0], SILINDIR[1] - 330), 'rüzgâr arttıkça daha hızlı donar'), ruzgar(82, (SILINDIR[0] - 300, SILINDIR[1]))])
     plan(83, ANT, yak(ANEMO, 1.5, 1.7, 0), [], [ruzgar(83, (ANEMO[0] + 300, ANEMO[1] + 200))])
     plan(84, ANT, gen(1440, 960, 1.05, 1.12), [], [ruzgar(84, (1300, 900))])
     kartlar.append((c[84] + .3, c[85] - .08, '1945', 'Siple ve Passel sonuçları yayımladı', .10))
@@ -249,22 +251,22 @@ def kur(s):
     # ---------------------------------------------------------------- 6. TERMAL IZGARA (93-106)
     baslik(93, '6. Ilık + serin = ?', 'termal ızgara')
     plan(93, IZGARA, gen(1440, 1050, 1.0, 1.06))
-    plan(94, IZGARA, yak(TURUNCU, 1.7, 1.9, -150), [], [et(94, (TURUNCU[0], TURUNCU[1] - 260), '40 °C'), vurgu(94, (TURUNCU[0] - 90, TURUNCU[1] - 120, TURUNCU[0] + 90, TURUNCU[1] + 60), SICAK)])
-    plan(95, IZGARA, yak(MAVI, 1.7, 1.9, -150), [], [et(95, (MAVI[0], MAVI[1] - 260), '20 °C'), vurgu(95, (MAVI[0] - 90, MAVI[1] - 120, MAVI[0] + 90, MAVI[1] + 60), SOGUK)])
-    plan(96, IZGARA, gen(1440, 1050, 1.1, 1.18), [emre('uzanir', x=TURUNCU[0] - 500, h=950)], [et(96, (TURUNCU[0], TURUNCU[1] - 260), 'ılık'), et(96, (MAVI[0], MAVI[1] - 260), 'serin', d=1.0)])
-    plan(97, IZGARA, gen(1440, 1050, 1.18, 1.25), [emre('uzanir', x=TURUNCU[0] - 450, h=950)])
+    plan(94, IZGARA, yak(TURUNCU, 1.7, 1.9, -150), [], [et(94, (TURUNCU[0], TURUNCU[1] - 260), '40 °C'), vurgu(94, IZG, SICAK)])
+    plan(95, IZGARA, yak(MAVI, 1.7, 1.9, -150), [], [et(95, (MAVI[0], MAVI[1] - 260), '20 °C'), vurgu(95, IZG, SOGUK)])
+    plan(96, IZGARA, gen(1440, 1050, 1.1, 1.18), [emre('uzanir', x=600, h=950)], [et(96, (TURUNCU[0], TURUNCU[1] - 260), 'ılık'), et(96, (MAVI[0], MAVI[1] - 260), 'serin', d=1.0)])
+    plan(97, IZGARA, gen(1440, 1050, 1.18, 1.25), [emre('uzanir', x=600, h=950)])
     yn = WL(98, 'yanıyormuş') - .05
-    plan(98, IZGARA, gen(1350, 1050, 1.25, 1.35), [emre([(0, 'uzanir'), (yn, 'yandi')], x=TURUNCU[0] - 450, h=950, hareket=[(0, 'nefes'), (yn, 'titre')])],
+    plan(98, IZGARA, gen(1350, 1050, 1.25, 1.35), [emre([(0, 'uzanir'), (yn, 'yandi')], x=600, h=950, hareket=[(0, 'nefes'), (yn, 'titre')])],
          [lambda o, t, cam: ef_patlama(o, t, yn, ((TURUNCU[0] + MAVI[0]) / 2, TURUNCU[1] - 60), 90, cam)])
     sars.append((yn, 24)); cues.append({'t': round(yn, 3), 'type': 'boom'})
-    plan(99, IZGARA, gen(1440, 1050, 1.05, 1.12), [emre('yandi', x=TURUNCU[0] - 450, h=950)])
+    plan(99, IZGARA, gen(1440, 1050, 1.05, 1.12), [emre('yandi', x=600, h=950)])
     kaynak(99, 'termal ızgara yanılsaması', 'ilk kez 1896, İsveçli hekim Thunberg')
     plan(100, SINIR, gen(1440, 960, 1.0, 1.08))
     kaynak(100, 'Craig ve Bushnell, 1994, Science', 'sinir kayıtlarıyla açıklama')
-    plan(101, SINIR, gen(1440, 960, 1.08, 1.14), [], [et(101, (1100, 760), 'serinlik', size=56), et(101, (1100, 1160), 'acı', d=1.0, size=56)])
-    plan(102, SINIR, gen(1440, 960, 1.1, 1.2), [], [akis(102, [SINIR_EL, (1440, 900), SINIR_BEYIN], SOGUK, .7, 8)])
-    plan(103, SINIR, gen(1440, 960, 1.15, 1.25), [], [akis(103, [SINIR_EL, (1440, 1000), SINIR_BEYIN], SICAK, .9, 9)], karart=.05)
-    plan(104, IZGARA, gen(1350, 1050, 1.2, 1.3), [emre('yandi', x=TURUNCU[0] - 450, h=950)], [et(104, (TURUNCU[0] - 450, 650), 'yanık?')])
+    plan(101, SINIR, gen(1440, 960, 1.08, 1.14), [], [et(101, (1000, 1050), 'serinlik', size=56), et(101, (1300, 1600), 'acı', d=1.0, size=56)])
+    plan(102, SINIR, gen(1440, 960, 1.1, 1.2), [], [akis(102, SINIR_YOL, SOGUK, .7, 8)])
+    plan(103, SINIR, gen(1440, 960, 1.15, 1.25), [], [akis(103, [(x, y + 40) for x, y in SINIR_YOL], SICAK, .9, 9)], karart=.05)
+    plan(104, IZGARA, gen(1350, 1050, 1.2, 1.3), [emre('yandi', x=600, h=950)], [et(104, (600, 600), 'yanık?')])
     plan(105, SINIR, gen(1440, 960, 1.05, 1.1))
     plan(106, SINIR, gen(1440, 960, 1.1, 1.18))
     onem(105, 'yanma hissi sinyallerin dengesinden de gelir')
@@ -272,7 +274,7 @@ def kur(s):
     # ---------------------------------------------------------------- KAPANIŞ (107-113)
     cues.append({'t': round(c[107], 3), 'type': 'whoosh'})
     plan(107, DURAK, gen(1440, 1000, 1.0, 1.06), [emre('dur', x=1440)])
-    plan(108, DURAK, yak((ex_m - 150, 1250), 1.5, 1.65), [emre('uzanir', x=ex_m)])
+    plan(108, DURAK, yak((850, 1250), 1.5, 1.65), [emre('uzanir', x=ex_m)])
     plan(109, TEMAS, gen(1440, 900, 1.0, 1.08), [], [akis(109, [(PARMAK[0] - 260, PARMAK[1] + 120), (CELIK[0], CELIK[1] - 200), (CELIK[0], CELIK[1] + 250)], SICAK, 1.4, 9)])
     m = [WL(110, w) - .05 for w in ('saunadaki', 'kasedeki', 'vantilatör', 'rüzgâr', 'ızgara')] + [c[111]]
     for bg, a, b in zip([SAUNA, KASE, ODA, SOKAK, IZGARA], [c[110]] + m[1:5], m[1:]):
