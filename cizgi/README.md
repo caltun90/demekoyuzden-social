@@ -84,19 +84,20 @@ aralıklarında oynar (words.json'daki `spk` alanından). Dikey ve yatay iki ayr
 3. **Konuşan video modeli (isteğe bağlı):** `KONUSAN.md`. GPU ister; Cem'in bilgisayarına göre karar verilecek.
 
 ## Görsel üretimi (ChatGPT)
-OpenAI anahtarı Supabase'te (`sirket-ceo`, project_id `eqqtmcmrapbgiscxncht`) durur, depoya ve oturuma gelmez.
+OpenAI anahtarı Supabase'te durur, depoya ve oturuma gelmez. 12 Aralık 2026'dan beri hat `barn-to-billions` projesinde
+(project_id `gmbdjjssnlvkifvqoswn`), ayrı `video` şemasında: tablo `video.gorsel_isler`, fonksiyon `gorsel-uret`, kova
+`video-gorseller`, anahtar `OPENAI_API_KEY` secret'ı (eski `sirket-ceo` ücretsiz plan sınırı yüzünden kapatıldı). O projenin
+`public` tablolarına dokunma. Projede pg_net yok: işi yalnızca INSERT ile ekle, başlatmayı gorsel.yml yapar.
 1. İşi Supabase MCP `execute_sql` ile ekle ve başlat:
    ```sql
-   with ins as (insert into public.gorsel_isler (prompt, refs, params) values
+   insert into video.gorsel_isler (prompt, refs, params) values
      ('<STİL + konu promptu>', array['<referans görselin herkese açık adresi>'],
-      '{"size":"1024x1536","quality":"high","background":"transparent","output_format":"png"}'::jsonb) returning id)
-   select id, net.http_post(url := 'https://eqqtmcmrapbgiscxncht.supabase.co/functions/v1/gorsel-uret',
-     body := jsonb_build_object('id', id), headers := '{"Content-Type":"application/json"}'::jsonb) from ins;
+      '{"size":"1024x1536","quality":"high","background":"transparent","output_format":"png"}'::jsonb) returning id;
    ```
    Arka plan için `"size":"1536x1024"` (yatay, kamera gezdirmek için) ya da `"1024x1536"`, `"background":"opaque"`.
    Referans (refs) olarak kadrodaki bir görselin `https://raw.githubusercontent.com/caltun90/demekoyuzden-social/<dal>/karakter/...`
    adresini ya da daha önceki bir işin `url` alanını ver: stil ve karakter tutarlılığını bu sağlar.
-2. 40-60 sn sonra `select id, durum, hata from public.gorsel_isler where id = '...'`.
+2. İş gorsel.yml push edilince başlar; durum: `select id, durum, hata from video.gorsel_isler where id = '...'`.
 3. Bulut oturumu Supabase depolamasına ulaşamaz; indirmeyi GitHub Actions yapar: `gorsel/istek/<ad>.json` dosyasına
    `[{"id": "<uuid>", "out": "arkaplan/<ad>.png"}]` yaz ve push et. `gorsel.yml` görselleri indirip aynı dala commit
    eder (rapor `gorsel/son-rapor.txt`). Sonra `git pull`.

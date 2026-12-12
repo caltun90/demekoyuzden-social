@@ -23,7 +23,7 @@ jobs:
         with: { fetch-depth: 2 }
       - name: Gorselleri uret ve indir
         env:
-          FN: https://eqqtmcmrapbgiscxncht.supabase.co/functions/v1/gorsel-uret
+          FN: https://gmbdjjssnlvkifvqoswn.supabase.co/functions/v1/gorsel-uret
           ISTEK: ${{ github.event.inputs.istek }}
         run: |
           set -u
