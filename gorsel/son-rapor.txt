@@ -1,5 +1,1 @@
-TAMAM arkaplan/polder-kesit.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/polder-degirmen.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/polder-pompa.png (gpt-image-2.6-sunburst)
-TAMAM karakter/emre/dil-rulo.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/ikizler-dil.png (gpt-image-2.6-sunburst)
+HATA gorsel/test/hat-testi.png: OPENAI_API_KEY yok
