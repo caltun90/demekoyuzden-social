@@ -1,0 +1,82 @@
+[
+{
+"id": "b3b94e01-ab89-4940-a844-bd8dc333a136",
+"out": "arkaplan/durak-kis.png"
+},
+{
+"id": "69d31aa3-11b6-4cd9-99e9-5e1a2ed5f788",
+"out": "arkaplan/temas-kesit.png"
+},
+{
+"id": "3fbdeb47-eb93-4380-8bcb-07aa93fca08b",
+"out": "arkaplan/park-yaz.png"
+},
+{
+"id": "3a871281-fbe5-4c55-955b-820a55ea6e62",
+"out": "arkaplan/sauna.png"
+},
+{
+"id": "77631702-6496-40b1-861e-8041473dcc19",
+"out": "arkaplan/hava-su-kesit.png"
+},
+{
+"id": "1981ebca-fd56-456d-944d-fcb7edc1443c",
+"out": "arkaplan/uc-kase.png"
+},
+{
+"id": "2a219750-eb3b-4952-9139-5d3b52c02d39",
+"out": "arkaplan/deniz.png"
+},
+{
+"id": "2fb9be75-b7ae-4b8f-ab68-010036aa4c46",
+"out": "arkaplan/oda-vantilator.png"
+},
+{
+"id": "c1b2fce9-fe16-478d-852a-a8ba1f47fa80",
+"out": "arkaplan/cilt-hava-kesit.png"
+},
+{
+"id": "6afbf40c-038d-4b2c-8344-e57f91c574c5",
+"out": "arkaplan/antarktika.png"
+},
+{
+"id": "aaad2a75-ca69-46b7-8fe6-155a6eee04fc",
+"out": "arkaplan/kis-sokak.png"
+},
+{
+"id": "93fcac20-0a1a-44a3-8640-3250ef498b1c",
+"out": "arkaplan/izgara.png"
+},
+{
+"id": "eabff32b-6537-46f4-bf64-3f401915b06c",
+"out": "arkaplan/sinir-yol.png"
+},
+{
+"id": "7fb047f0-c450-4a0e-8bb0-b27e28887ce1",
+"out": "karakter/emre/irkil.png"
+},
+{
+"id": "b70d847c-2b81-4e99-90dd-05ce2c4cdf21",
+"out": "karakter/emre/titre.png"
+},
+{
+"id": "d58bde13-67d1-4f1f-ad1d-d28c7465808a",
+"out": "karakter/emre/uzanir.png"
+},
+{
+"id": "47a49705-829e-414f-9887-682490ff483e",
+"out": "karakter/emre/havlu.png"
+},
+{
+"id": "88349172-8bd8-4ba7-a556-ab0d03928bb4",
+"out": "karakter/emre/eller.png"
+},
+{
+"id": "dc987830-1bb6-43d9-8973-fa4a858ea075",
+"out": "karakter/emre/serin.png"
+},
+{
+"id": "caaeee90-8f2c-4084-8c5f-aaa73da72d9a",
+"out": "karakter/emre/yandi.png"
+}
+]
