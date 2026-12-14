@@ -1,0 +1,1140 @@
+{
+"text": "Beş duyun yok. Çok daha fazlası var. Okulda hepimiz aynı listeyi ezberledik. Görme, işitme, koklama, tatma ve dokunma. Ama şimdi gözlerini kapat ve parmağınla burnunun ucuna dokun. Bunu hangi duyunla yaptın? Görmedin, duymadın, koklamadın, tatmadın. Yine de parmağın hedefi tam 12'den buldu. Bu videoda bedeninin sessizce kullandığı gizli duyuları beş sayıyla açacağız. Üç küçük kanal, sıfır göz, 2400 metre, 30 saniye ve birkaç nefes. Sonunda da gerçekte kaç duyun olduğunu birlikte sayacağız. Birinci sayı, 3. Çocukken kendi etrafında hızla döndüğünü hatırla. Durduğunda oda dönmeye devam ediyordu değil mi? Oysa duvarlar yerinden hiç oynamamıştı. Bu hissin kaynağı iç kulağında, kemiğin içine gömülü üç küçük kanal. Kanallar birbirine dik durur. Biri başını sallamayı, biri eğmeyi, biri çevirmeyi algılar. İçleri sıvıyla doludur ve her kanalın dibinde tüylü hücreler bekler. Başını çevirdiğinde sıvı biraz geride kalır ve bu tüyleri büker. Beyin tüylerin bükülmesini dönüyorum diye okur. Uzun süre dönünce sıvı da seninle aynı hızda dönmeye başlar ve tüyler düzelir. Sonra aniden durursun. Sen durdun ama sıvı bir süre daha akmaya devam eder ve tüyleri bu kez ters yöne büker. Gözlerin duruyoruz der, iç kulağınsa dönüyoruz der. Beyin bu çelişkiyi baş dönmesi olarak hisseder.",
+"words": [
+{
+"word": "Beş",
+"start": 0.371,
+"end": 0.611,
+"score": 0.921
+},
+{
+"word": "duyun",
+"start": 0.691,
+"end": 0.971,
+"score": 0.855
+},
+{
+"word": "yok.",
+"start": 1.031,
+"end": 1.292,
+"score": 0.967
+},
+{
+"word": "Çok",
+"start": 1.672,
+"end": 1.932,
+"score": 0.903
+},
+{
+"word": "daha",
+"start": 1.992,
+"end": 2.192,
+"score": 0.754
+},
+{
+"word": "fazlası",
+"start": 2.232,
+"end": 2.672,
+"score": 0.827
+},
+{
+"word": "var.",
+"start": 2.692,
+"end": 2.912,
+"score": 0.96
+},
+{
+"word": "Okulda",
+"start": 3.613,
+"end": 3.933,
+"score": 0.995
+},
+{
+"word": "hepimiz",
+"start": 3.973,
+"end": 4.333,
+"score": 0.968
+},
+{
+"word": "aynı",
+"start": 4.393,
+"end": 4.573,
+"score": 0.961
+},
+{
+"word": "listeyi",
+"start": 4.613,
+"end": 4.953,
+"score": 0.849
+},
+{
+"word": "ezberledik.",
+"start": 5.013,
+"end": 5.614,
+"score": 0.992
+},
+{
+"word": "Görme,",
+"start": 6.074,
+"end": 6.594,
+"score": 0.834
+},
+{
+"word": "işitme,",
+"start": 6.934,
+"end": 7.515,
+"score": 0.969
+},
+{
+"word": "koklama,",
+"start": 7.835,
+"end": 8.455,
+"score": 0.998
+},
+{
+"word": "tatma",
+"start": 8.795,
+"end": 9.236,
+"score": 0.996
+},
+{
+"word": "ve",
+"start": 9.496,
+"end": 9.596,
+"score": 0.987
+},
+{
+"word": "dokunma.",
+"start": 9.616,
+"end": 10.036,
+"score": 0.953
+},
+{
+"word": "Ama",
+"start": 10.836,
+"end": 10.956,
+"score": 0.784
+},
+{
+"word": "şimdi",
+"start": 10.996,
+"end": 11.277,
+"score": 0.904
+},
+{
+"word": "gözlerini",
+"start": 11.337,
+"end": 11.857,
+"score": 0.897
+},
+{
+"word": "kapat",
+"start": 11.877,
+"end": 12.257,
+"score": 0.998
+},
+{
+"word": "ve",
+"start": 12.357,
+"end": 12.477,
+"score": 0.812
+},
+{
+"word": "parmağınla",
+"start": 12.617,
+"end": 13.218,
+"score": 0.714
+},
+{
+"word": "burnunun",
+"start": 13.298,
+"end": 13.718,
+"score": 0.929
+},
+{
+"word": "ucuna",
+"start": 13.758,
+"end": 13.998,
+"score": 0.924
+},
+{
+"word": "dokun.",
+"start": 14.038,
+"end": 14.318,
+"score": 0.941
+},
+{
+"word": "Bunu",
+"start": 14.998,
+"end": 15.199,
+"score": 0.873
+},
+{
+"word": "hangi",
+"start": 15.259,
+"end": 15.559,
+"score": 0.994
+},
+{
+"word": "duyunla",
+"start": 15.599,
+"end": 15.939,
+"score": 0.832
+},
+{
+"word": "yaptın?",
+"start": 15.959,
+"end": 16.319,
+"score": 0.971
+},
+{
+"word": "Görmedin,",
+"start": 17.099,
+"end": 17.72,
+"score": 0.894
+},
+{
+"word": "duymadın,",
+"start": 18.12,
+"end": 18.68,
+"score": 0.897
+},
+{
+"word": "koklamadın,",
+"start": 19.06,
+"end": 19.741,
+"score": 0.899
+},
+{
+"word": "tatmadın.",
+"start": 20.081,
+"end": 20.541,
+"score": 0.824
+},
+{
+"word": "Yine",
+"start": 21.201,
+"end": 21.482,
+"score": 0.76
+},
+{
+"word": "de",
+"start": 21.522,
+"end": 21.622,
+"score": 0.842
+},
+{
+"word": "parmağın",
+"start": 21.702,
+"end": 22.282,
+"score": 0.763
+},
+{
+"word": "hedefi",
+"start": 22.342,
+"end": 22.742,
+"score": 0.921
+},
+{
+"word": "tam",
+"start": 22.862,
+"end": 23.142,
+"score": 0.874
+},
+{
+"word": "12'den",
+"start": 23.303,
+"end": 23.743,
+"score": 0.868
+},
+{
+"word": "buldu.",
+"start": 23.783,
+"end": 24.023,
+"score": 0.942
+},
+{
+"word": "Bu",
+"start": 24.965,
+"end": 25.045,
+"score": 1.0
+},
+{
+"word": "videoda",
+"start": 25.085,
+"end": 25.485,
+"score": 0.937
+},
+{
+"word": "bedeninin",
+"start": 25.665,
+"end": 26.146,
+"score": 0.9
+},
+{
+"word": "sessizce",
+"start": 26.206,
+"end": 26.766,
+"score": 0.869
+},
+{
+"word": "kullandığı",
+"start": 26.806,
+"end": 27.347,
+"score": 0.928
+},
+{
+"word": "gizli",
+"start": 27.407,
+"end": 27.747,
+"score": 0.951
+},
+{
+"word": "duyuları",
+"start": 27.787,
+"end": 28.227,
+"score": 0.92
+},
+{
+"word": "beş",
+"start": 28.367,
+"end": 28.547,
+"score": 0.858
+},
+{
+"word": "sayıyla",
+"start": 28.587,
+"end": 28.988,
+"score": 0.69
+},
+{
+"word": "açacağız.",
+"start": 29.028,
+"end": 29.528,
+"score": 0.936
+},
+{
+"word": "Üç",
+"start": 30.228,
+"end": 30.368,
+"score": 1.0
+},
+{
+"word": "küçük",
+"start": 30.408,
+"end": 30.669,
+"score": 0.898
+},
+{
+"word": "kanal,",
+"start": 30.729,
+"end": 31.069,
+"score": 0.902
+},
+{
+"word": "sıfır",
+"start": 31.589,
+"end": 31.909,
+"score": 0.876
+},
+{
+"word": "göz,",
+"start": 31.949,
+"end": 33.09,
+"score": 0.934
+},
+{
+"word": "2400",
+"start": 33.21,
+"end": 33.53,
+"score": 0.74
+},
+{
+"word": "metre,",
+"start": 33.55,
+"end": 34.451,
+"score": 0.94
+},
+{
+"word": "30",
+"start": 34.611,
+"end": 34.691,
+"score": 0.947
+},
+{
+"word": "saniye",
+"start": 34.731,
+"end": 35.232,
+"score": 0.844
+},
+{
+"word": "ve",
+"start": 35.592,
+"end": 35.672,
+"score": 0.857
+},
+{
+"word": "birkaç",
+"start": 35.712,
+"end": 36.012,
+"score": 0.966
+},
+{
+"word": "nefes.",
+"start": 36.052,
+"end": 36.412,
+"score": 0.837
+},
+{
+"word": "Sonunda",
+"start": 37.193,
+"end": 37.513,
+"score": 0.817
+},
+{
+"word": "da",
+"start": 37.553,
+"end": 37.653,
+"score": 0.996
+},
+{
+"word": "gerçekte",
+"start": 37.753,
+"end": 38.273,
+"score": 0.884
+},
+{
+"word": "kaç",
+"start": 38.354,
+"end": 38.594,
+"score": 0.917
+},
+{
+"word": "duyun",
+"start": 38.654,
+"end": 38.874,
+"score": 0.962
+},
+{
+"word": "olduğunu",
+"start": 38.934,
+"end": 39.274,
+"score": 0.754
+},
+{
+"word": "birlikte",
+"start": 39.294,
+"end": 39.674,
+"score": 0.845
+},
+{
+"word": "sayacağız.",
+"start": 39.694,
+"end": 40.215,
+"score": 0.943
+},
+{
+"word": "Birinci",
+"start": 41.015,
+"end": 41.315,
+"score": 0.922
+},
+{
+"word": "sayı,",
+"start": 41.355,
+"end": 41.636,
+"score": 0.949
+},
+{
+"word": "3.",
+"start": 42.116,
+"end": 42.356,
+"score": 1.0
+},
+{
+"word": "Çocukken",
+"start": 43.237,
+"end": 43.677,
+"score": 1.0
+},
+{
+"word": "kendi",
+"start": 43.777,
+"end": 44.057,
+"score": 0.875
+},
+{
+"word": "etrafında",
+"start": 44.097,
+"end": 44.597,
+"score": 0.93
+},
+{
+"word": "hızla",
+"start": 44.678,
+"end": 44.978,
+"score": 0.982
+},
+{
+"word": "döndüğünü",
+"start": 44.998,
+"end": 45.378,
+"score": 0.859
+},
+{
+"word": "hatırla.",
+"start": 45.418,
+"end": 45.778,
+"score": 0.941
+},
+{
+"word": "Durduğunda",
+"start": 46.519,
+"end": 47.039,
+"score": 0.923
+},
+{
+"word": "oda",
+"start": 47.159,
+"end": 47.339,
+"score": 0.852
+},
+{
+"word": "dönmeye",
+"start": 47.359,
+"end": 47.739,
+"score": 0.91
+},
+{
+"word": "devam",
+"start": 47.78,
+"end": 48.1,
+"score": 0.897
+},
+{
+"word": "ediyordu",
+"start": 48.14,
+"end": 48.44,
+"score": 0.822
+},
+{
+"word": "değil",
+"start": 48.46,
+"end": 48.6,
+"score": 0.687
+},
+{
+"word": "mi?",
+"start": 48.62,
+"end": 48.7,
+"score": 0.819
+},
+{
+"word": "Oysa",
+"start": 49.421,
+"end": 49.641,
+"score": 0.95
+},
+{
+"word": "duvarlar",
+"start": 49.701,
+"end": 50.161,
+"score": 0.899
+},
+{
+"word": "yerinden",
+"start": 50.181,
+"end": 50.561,
+"score": 0.912
+},
+{
+"word": "hiç",
+"start": 50.681,
+"end": 50.901,
+"score": 0.965
+},
+{
+"word": "oynamamıştı.",
+"start": 50.962,
+"end": 51.542,
+"score": 0.888
+},
+{
+"word": "Bu",
+"start": 52.552,
+"end": 52.612,
+"score": 0.686
+},
+{
+"word": "hissin",
+"start": 52.632,
+"end": 52.972,
+"score": 0.801
+},
+{
+"word": "kaynağı",
+"start": 53.012,
+"end": 53.452,
+"score": 0.81
+},
+{
+"word": "iç",
+"start": 53.552,
+"end": 53.753,
+"score": 0.844
+},
+{
+"word": "kulağında,",
+"start": 53.793,
+"end": 54.353,
+"score": 0.842
+},
+{
+"word": "kemiğin",
+"start": 54.633,
+"end": 55.013,
+"score": 0.838
+},
+{
+"word": "içine",
+"start": 55.053,
+"end": 55.293,
+"score": 0.993
+},
+{
+"word": "gömülü",
+"start": 55.333,
+"end": 55.694,
+"score": 0.968
+},
+{
+"word": "üç",
+"start": 55.854,
+"end": 56.014,
+"score": 0.998
+},
+{
+"word": "küçük",
+"start": 56.054,
+"end": 56.334,
+"score": 0.925
+},
+{
+"word": "kanal.",
+"start": 56.374,
+"end": 56.694,
+"score": 0.916
+},
+{
+"word": "Kanallar",
+"start": 57.454,
+"end": 57.895,
+"score": 0.888
+},
+{
+"word": "birbirine",
+"start": 57.935,
+"end": 58.355,
+"score": 0.91
+},
+{
+"word": "dik",
+"start": 58.395,
+"end": 58.495,
+"score": 0.663
+},
+{
+"word": "durur.",
+"start": 58.515,
+"end": 58.815,
+"score": 0.867
+},
+{
+"word": "Biri",
+"start": 59.275,
+"end": 59.455,
+"score": 0.919
+},
+{
+"word": "başını",
+"start": 59.495,
+"end": 59.815,
+"score": 0.76
+},
+{
+"word": "sallamayı,",
+"start": 59.835,
+"end": 60.436,
+"score": 0.914
+},
+{
+"word": "biri",
+"start": 60.796,
+"end": 60.976,
+"score": 0.852
+},
+{
+"word": "eğmeyi,",
+"start": 61.116,
+"end": 61.596,
+"score": 0.913
+},
+{
+"word": "biri",
+"start": 61.956,
+"end": 62.117,
+"score": 0.709
+},
+{
+"word": "çevirmeyi",
+"start": 62.177,
+"end": 62.697,
+"score": 0.866
+},
+{
+"word": "algılar.",
+"start": 62.737,
+"end": 63.157,
+"score": 0.814
+},
+{
+"word": "İçleri",
+"start": 63.997,
+"end": 64.278,
+"score": 0.912
+},
+{
+"word": "sıvıyla",
+"start": 64.318,
+"end": 64.818,
+"score": 0.897
+},
+{
+"word": "doludur",
+"start": 64.838,
+"end": 65.198,
+"score": 0.933
+},
+{
+"word": "ve",
+"start": 65.238,
+"end": 65.318,
+"score": 0.841
+},
+{
+"word": "her",
+"start": 65.358,
+"end": 65.598,
+"score": 0.74
+},
+{
+"word": "kanalın",
+"start": 65.638,
+"end": 66.038,
+"score": 0.937
+},
+{
+"word": "dibinde",
+"start": 66.078,
+"end": 66.419,
+"score": 0.843
+},
+{
+"word": "tüylü",
+"start": 66.459,
+"end": 66.819,
+"score": 0.839
+},
+{
+"word": "hücreler",
+"start": 66.859,
+"end": 67.279,
+"score": 0.977
+},
+{
+"word": "bekler.",
+"start": 67.319,
+"end": 67.679,
+"score": 0.956
+},
+{
+"word": "Başını",
+"start": 67.699,
+"end": 68.76,
+"score": 0.994
+},
+{
+"word": "çevirdiğinde",
+"start": 68.78,
+"end": 69.38,
+"score": 0.842
+},
+{
+"word": "sıvı",
+"start": 69.42,
+"end": 69.72,
+"score": 0.962
+},
+{
+"word": "biraz",
+"start": 69.78,
+"end": 70.12,
+"score": 0.89
+},
+{
+"word": "geride",
+"start": 70.18,
+"end": 70.48,
+"score": 0.913
+},
+{
+"word": "kalır",
+"start": 70.521,
+"end": 70.781,
+"score": 0.935
+},
+{
+"word": "ve",
+"start": 70.841,
+"end": 71.141,
+"score": 0.718
+},
+{
+"word": "bu",
+"start": 71.181,
+"end": 71.301,
+"score": 0.916
+},
+{
+"word": "tüyleri",
+"start": 71.361,
+"end": 71.741,
+"score": 0.945
+},
+{
+"word": "büker.",
+"start": 71.761,
+"end": 72.121,
+"score": 0.923
+},
+{
+"word": "Beyin",
+"start": 72.141,
+"end": 73.162,
+"score": 0.966
+},
+{
+"word": "tüylerin",
+"start": 73.202,
+"end": 73.682,
+"score": 0.906
+},
+{
+"word": "bükülmesini",
+"start": 73.722,
+"end": 74.322,
+"score": 0.919
+},
+{
+"word": "dönüyorum",
+"start": 74.382,
+"end": 75.103,
+"score": 0.971
+},
+{
+"word": "diye",
+"start": 75.163,
+"end": 75.323,
+"score": 0.892
+},
+{
+"word": "okur.",
+"start": 75.363,
+"end": 75.583,
+"score": 0.813
+},
+{
+"word": "Uzun",
+"start": 76.532,
+"end": 76.732,
+"score": 0.996
+},
+{
+"word": "süre",
+"start": 76.772,
+"end": 76.992,
+"score": 0.996
+},
+{
+"word": "dönünce",
+"start": 77.012,
+"end": 77.412,
+"score": 0.866
+},
+{
+"word": "sıvı",
+"start": 77.493,
+"end": 77.753,
+"score": 0.939
+},
+{
+"word": "da",
+"start": 77.793,
+"end": 77.873,
+"score": 0.838
+},
+{
+"word": "seninle",
+"start": 77.913,
+"end": 78.313,
+"score": 0.922
+},
+{
+"word": "aynı",
+"start": 78.453,
+"end": 78.693,
+"score": 0.95
+},
+{
+"word": "hızda",
+"start": 78.733,
+"end": 78.993,
+"score": 0.898
+},
+{
+"word": "dönmeye",
+"start": 79.033,
+"end": 79.373,
+"score": 0.946
+},
+{
+"word": "başlar",
+"start": 79.413,
+"end": 79.794,
+"score": 0.974
+},
+{
+"word": "ve",
+"start": 79.994,
+"end": 80.074,
+"score": 0.947
+},
+{
+"word": "tüyler",
+"start": 80.094,
+"end": 80.494,
+"score": 0.777
+},
+{
+"word": "düzelir.",
+"start": 80.534,
+"end": 80.914,
+"score": 0.922
+},
+{
+"word": "Sonra",
+"start": 81.595,
+"end": 81.875,
+"score": 0.795
+},
+{
+"word": "aniden",
+"start": 82.035,
+"end": 82.395,
+"score": 0.959
+},
+{
+"word": "durursun.",
+"start": 82.455,
+"end": 83.596,
+"score": 0.817
+},
+{
+"word": "Sen",
+"start": 83.636,
+"end": 83.816,
+"score": 0.927
+},
+{
+"word": "durdun",
+"start": 83.856,
+"end": 84.196,
+"score": 0.894
+},
+{
+"word": "ama",
+"start": 84.416,
+"end": 84.556,
+"score": 0.931
+},
+{
+"word": "sıvı",
+"start": 84.616,
+"end": 84.896,
+"score": 0.91
+},
+{
+"word": "bir",
+"start": 84.996,
+"end": 85.096,
+"score": 0.864
+},
+{
+"word": "süre",
+"start": 85.116,
+"end": 85.337,
+"score": 0.917
+},
+{
+"word": "daha",
+"start": 85.377,
+"end": 85.537,
+"score": 0.988
+},
+{
+"word": "akmaya",
+"start": 85.597,
+"end": 85.917,
+"score": 0.973
+},
+{
+"word": "devam",
+"start": 85.957,
+"end": 86.257,
+"score": 0.927
+},
+{
+"word": "eder",
+"start": 86.297,
+"end": 86.537,
+"score": 0.98
+},
+{
+"word": "ve",
+"start": 86.717,
+"end": 86.777,
+"score": 0.998
+},
+{
+"word": "tüyleri",
+"start": 86.817,
+"end": 87.238,
+"score": 0.832
+},
+{
+"word": "bu",
+"start": 87.258,
+"end": 87.338,
+"score": 0.992
+},
+{
+"word": "kez",
+"start": 87.378,
+"end": 87.598,
+"score": 0.961
+},
+{
+"word": "ters",
+"start": 87.658,
+"end": 87.938,
+"score": 0.817
+},
+{
+"word": "yöne",
+"start": 87.958,
+"end": 88.118,
+"score": 0.919
+},
+{
+"word": "büker.",
+"start": 88.158,
+"end": 88.458,
+"score": 0.822
+},
+{
+"word": "Gözlerin",
+"start": 89.279,
+"end": 89.719,
+"score": 0.924
+},
+{
+"word": "duruyoruz",
+"start": 89.879,
+"end": 90.359,
+"score": 0.866
+},
+{
+"word": "der,",
+"start": 90.399,
+"end": 90.599,
+"score": 0.822
+},
+{
+"word": "iç",
+"start": 90.999,
+"end": 91.14,
+"score": 0.885
+},
+{
+"word": "kulağınsa",
+"start": 91.2,
+"end": 91.68,
+"score": 0.828
+},
+{
+"word": "dönüyoruz",
+"start": 91.84,
+"end": 92.34,
+"score": 0.842
+},
+{
+"word": "der.",
+"start": 92.36,
+"end": 92.54,
+"score": 0.657
+},
+{
+"word": "Beyin",
+"start": 93.281,
+"end": 93.561,
+"score": 0.853
+},
+{
+"word": "bu",
+"start": 93.641,
+"end": 93.721,
+"score": 0.97
+},
+{
+"word": "çelişkiyi",
+"start": 93.761,
+"end": 94.321,
+"score": 0.947
+},
+{
+"word": "baş",
+"start": 94.381,
+"end": 94.581,
+"score": 0.996
+},
+{
+"word": "dönmesi",
+"start": 94.621,
+"end": 94.961,
+"score": 0.869
+},
+{
+"word": "olarak",
+"start": 95.001,
+"end": 95.282,
+"score": 0.792
+},
+{
+"word": "hisseder.",
+"start": 95.302,
+"end": 95.702,
+"score": 0.822
+}
+],
+"duration": 96.0
+}

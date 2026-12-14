@@ -1,0 +1,113 @@
+000 tamam 1.00 2.98 sn | Beş duyun yok, çok daha fazlası var.
+001 tamam 1.00 7.17 sn | Okulda hepimiz aynı listeyi ezberledik: görme, işitme, koklama, tatma ve dokunma.
+002 tamam 1.00 4.22 sn | Ama şimdi gözlerini kapat ve parmağınla burnunun ucuna dokun.
+003 tamam 1.00 2.05 sn | Bunu hangi duyunla yaptın?
+004 tamam 1.00 4.15 sn | Görmedin, duymadın, koklamadın, tatmadın.
+005 tamam 0.88 3.65 sn | Yine de parmağın hedefi tam on ikiden buldu.
+006 tamam 1.00 5.38 sn | Bu videoda bedeninin sessizce kullandığı gizli duyuları beş sayıyla açacağız.
+007 tamam 1.00 6.93 sn | Üç küçük kanal, sıfır göz, iki bin dört yüz metre, otuz saniye ve birkaç nefes.
+008 tamam 1.00 3.80 sn | Sonunda da gerçekte kaç duyun olduğunu birlikte sayacağız.
+009 tamam 1.00 2.21 sn | Birinci sayı: üç.
+010 tamam 1.00 3.32 sn | Çocukken kendi etrafında hızla döndüğünü hatırla.
+011 tamam 1.00 2.92 sn | Durduğunda oda dönmeye devam ediyordu, değil mi?
+012 tamam 1.00 2.98 sn | Oysa duvarlar yerinden hiç oynamamıştı.
+013 tamam 1.00 5.02 sn | Bu hissin kaynağı iç kulağında, kemiğin içine gömülü üç küçük kanal.
+014 tamam 1.00 6.53 sn | Kanallar birbirine dik durur, biri başını sallamayı, biri eğmeyi, biri çevirmeyi algılar.
+015 tamam 1.00 3.92 sn | İçleri sıvıyla doludur ve her kanalın dibinde tüylü hücreler bekler.
+016 tamam 1.00 4.43 sn | Başını çevirdiğinde sıvı biraz geride kalır ve bu tüyleri büker.
+017 tamam 1.00 4.11 sn | Beyin tüylerin bükülmesini "dönüyorum" diye okur.
+018 tamam 1.00 5.20 sn | Uzun süre dönünce sıvı da seninle aynı hızda dönmeye başlar ve tüyler düzelir.
+019 tamam 1.00 1.98 sn | Sonra aniden durursun.
+020 tamam 1.00 5.62 sn | Sen durdun ama sıvı bir süre daha akmaya devam eder ve tüyleri bu kez ters yöne büker.
+021 tamam 0.75 4.05 sn | Gözlerin "duruyoruz" der, iç kulağın ise "dönüyoruz" der.
+022 tamam 1.00 3.01 sn | Beyin bu çelişkiyi baş dönmesi olarak hisseder.
+023 tamam 1.00 5.96 sn | Yani baş dönmesi bir arıza değil, iki doğru ölçümün birbiriyle çarpışması.
+024 tamam 0.91 5.13 sn | Lunaparkta dönen fincanlardan inince birkaç adım sendelemen de tam olarak bundan.
+025 tamam 1.00 4.43 sn | Bu duyunun adı denge duyusu, yani vestibüler sistem.
+026 tamam 1.00 1.58 sn | Bu neden önemli?
+027 tamam 1.00 6.99 sn | Çünkü yürürken, merdiven inerken, hatta otobüste ayakta dururken düşmemeni bu üç kanal sağlıyor.
+028 tamam 1.00 2.35 sn | İkinci sayı: sıfır.
+029 tamam 1.00 3.90 sn | Burnunu bulurken kullandığın göz sayısı tam olarak bu.
+030 tamam 1.00 2.71 sn | Peki parmağın yolu nasıl biliyor?
+031 tamam 0.88 4.45 sn | Kaslarının içinde kas iğciği denen minicik algılayıcılar var.
+032 tamam 1.00 4.65 sn | Her biri kasın ne kadar gerildiğini ve ne hızla uzadığını ölçer.
+033 tamam 1.00 4.99 sn | Kirişlerindeki başka algılayıcılar da kasın ne kadar güçle çektiğini bildirir.
+034 tamam 1.00 5.21 sn | Beyin bu sayıları birleştirip kolunun havada tam olarak nerede durduğunu hesaplar.
+035 tamam 0.86 4.18 sn | Buna propriosepsiyon, yani vücut konumu duyusu denir.
+036 tamam 1.00 5.52 sn | Gözlerin kapalıyken ellerini çırpabilmen ya da ayakkabını bağlayabilmen de bu duyunun işi.
+037 tamam 0.70 4.06 sn | Adını bin dokuz yüzlerin başında İngiliz fizyolog Çarls Şerinktın koydu.
+038 tamam 1.00 5.40 sn | Bu duyunun ne kadar önemli olduğunu, onu kaybedenler gösterdi.
+039 tamam 1.00 4.32 sn | On dokuz yaşında bir genç, ağır bir grip sonrası boynundan aşağısında bu duyuyu kaybetti.
+040 tamam 1.00 5.15 sn | Kasları çalışıyordu ama nerede olduklarını hissetmediği için ayağa bile kalkamıyordu.
+041 tamam 1.00 5.68 sn | Yıllarca çalışıp her hareketini gözleriyle izleyerek yeniden yürümeyi öğrendi.
+042 tamam 1.00 3.67 sn | Bu yüzden ışıklar sönünce dengesini hemen kaybediyordu.
+043 tamam 1.00 3.99 sn | Sen ise karanlıkta merdiven çıkarken bunu hiç düşünmüyorsun.
+044 tamam 1.00 1.59 sn | Bu neden önemli?
+045 tamam 1.00 5.99 sn | Çünkü çatal ağzına, ayağın basamağa, parmağın burnuna bu sessiz duyu sayesinde ulaşıyor.
+046 tamam 1.00 2.89 sn | Şimdi bu duyuları bulutların üstüne çıkaralım.
+047 tamam 1.00 3.01 sn | Üçüncü sayı: iki bin dört yüz metre.
+048 tamam 1.00 5.90 sn | Uçak on kilometre yükseklikte uçarken içindeki hava o yüksekliğin havası değildir.
+049 tamam 1.00 5.96 sn | Orada dışarıdaki hava o kadar seyrektir ki pencereyi açabilsen nefes almakta zorlanırdın.
+050 tamam 1.00 3.83 sn | Kabin basınçlandırılır, ama deniz seviyesine kadar değil.
+051 tamam 1.00 9.09 sn | Amerikan havacılık kuralları, normal uçuşta kabin basıncının yaklaşık iki bin dört yüz metrelik bir dağın tepesindeki basınçtan düşük olmamasını ister.
+052 tamam 1.00 5.27 sn | Yani uçak yükselirken sen koltuğunda oturarak bir dağa tırmanmış olursun.
+053 tamam 1.00 4.55 sn | Kulak zarının arkasında hava dolu küçük bir oda var: orta kulak.
+054 tamam 0.91 4.68 sn | Bu odayı boğazına bağlayan ince bir boru var, adı östaki borusu.
+055 tamam 1.00 4.90 sn | Uçak inerken kabindeki basınç artar ve kulak zarını içeri doğru iter.
+056 tamam 1.00 5.14 sn | Boru çoğu zaman kapalı durduğu için içerideki hava dışarıyla hemen eşitlenemez.
+057 tamam 1.00 4.55 sn | Zar gerilir, sesler boğuklaşır ve kulağın tıkanmış gibi gelir.
+058 tamam 1.00 5.67 sn | Yutkunduğunda ya da esnediğinde boru bir an açılır ve o küçük "pıt" sesi duyulur.
+059 tamam 1.00 3.36 sn | İşte o ses, iki tarafın basıncının eşitlendiği andır.
+060 tamam 1.00 3.65 sn | Kulağın burada sadece duymuyor, basınç farkını da hissediyor.
+061 tamam 1.00 2.05 sn | Bu neden önemli?
+062 tamam 1.00 5.58 sn | Çünkü inişte yutkunmak ya da sakız çiğnemek, bu küçük boruyu açmanın en kolay yolu.
+063 tamam 1.00 4.70 sn | Ama bazı duyular yorulunca sana olmayan şeyleri de gösterebilir.
+064 tamam 1.00 2.57 sn | Dördüncü sayı: otuz saniye.
+065 tamam 1.00 5.29 sn | Kırmızı bir çileğin ortasındaki noktaya otuz saniye boyunca gözünü ayırmadan bak.
+066 tamam 1.00 2.86 sn | Sonra gözünü hemen beyaz bir duvara çevir.
+067 tamam 1.00 4.24 sn | Duvarda aynı biçimde, ama mavi yeşil renkte bir çilek belirir.
+068 tamam 1.00 4.27 sn | Üstelik baktığın yere göre o hayalet çilek de seninle birlikte kayar.
+069 tamam 1.00 4.14 sn | Duvar bembeyaz, orada çilek yok, ama sen onu görüyorsun.
+070 tamam 1.00 3.90 sn | Bunun nedeni gözünün arkasındaki renk hücreleri.
+071 tamam 1.00 8.29 sn | Retinanda renkleri ayıran üç tür koni hücresi var: biri kırmızıya, biri yeşile, biri maviye en duyarlı.
+072 tamam 1.00 5.82 sn | Kırmızıya uzun süre bakınca kırmızıya duyarlı koniler yorulur ve seslerini kısar.
+073 tamam 1.00 6.04 sn | Beyaz ışık her rengi içerir, ama yorgun koniler artık kırmızı payını tam bildiremez.
+074 tamam 1.00 3.86 sn | Geriye kalan sinyal beyne mavi yeşil gibi gelir.
+075 tamam 1.00 2.88 sn | Bu yanılsamaya ardıl görüntü denir.
+076 tamam 1.00 5.62 sn | Aynı deneyi yeşil bir yaprakla yaparsan, bu kez duvarda pembe mor bir yaprak görürsün.
+077 tamam 1.00 5.32 sn | Koniler birkaç saniye içinde dinlenir ve hayalet çilek yavaşça kaybolur.
+078 tamam 1.00 6.17 sn | Okul deneylerinde bakış süresi değiştirilir: beş, on, otuz, altmış saniye.
+079 tamam 1.00 3.70 sn | Ne kadar uzun bakarsan hayalet de o kadar uzun kalır.
+080 tamam 1.00 1.48 sn | Bu neden önemli?
+081 tamam 1.00 5.75 sn | Çünkü gördüğün renk, dünyadaki ışık kadar gözünün o anki yorgunluğuna da bağlı.
+082 tamam 1.00 2.20 sn | Yorulan tek duyu göz değil.
+083 tamam 1.00 3.23 sn | Burnun her gün kendi evinde aynı şeyi yapıyor.
+084 tamam 1.00 2.50 sn | Beşinci sayı: birkaç nefes.
+085 tamam 1.00 4.07 sn | Bir arkadaşının evine girdiğinde o evin kokusunu hemen alırsın.
+086 tamam 1.00 3.32 sn | Ama kendi evinin kokusunu neredeyse hiç alamazsın.
+087 ZAYIF 0.67 2.34 sn | Oysa senin evin de kokusuz değil.
+088 tamam 1.00 5.72 sn | Burnundaki koku hücreleri aynı kokuyla karşılaşınca kısa sürede yanıtlarını azaltır.
+089 tamam 0.78 4.00 sn | Beyin de değişmeyen kokuyu önemsiz sayıp arka plana atar.
+090 tamam 1.00 5.62 sn | Bu alışma çok hızlıdır: yeni bir kokuyu birkaç nefes içinde fark etmemeye başlayabilirsin.
+091 tamam 1.00 4.97 sn | Bilim insanları buna koku alışması diyor, halk arasında da burun körlüğü deniyor.
+092 tamam 1.00 5.12 sn | Yani burnun kapanmadı, sadece aynı haberi tekrar tekrar vermeyi bıraktı.
+093 tamam 0.94 7.52 sn | Koku araştırmacısı Pamela Daltın'a göre beyin yeni kokulara odaklanır, çünkü değişen bir koku tehlike habercisi olabilir.
+094 tamam 1.00 4.73 sn | Duman kokusu yeni ve önemlidir, her sabah aynı olan kahve kokusu değil.
+095 tamam 0.91 4.59 sn | Birkaç gün tatile gidip döndüğünde kendi evinin kokusunu bir anlığına alırsın.
+096 tamam 1.00 3.37 sn | Çünkü burnun o kokuya olan alışkanlığını kaybetmiştir.
+097 tamam 1.00 4.97 sn | Aynı şey üstündeki parfüm için de geçerli: sen alamazsın, yanındaki alır.
+098 tamam 1.00 1.43 sn | Bu neden önemli?
+099 tamam 1.00 5.13 sn | Çünkü fark etmediğin bir koku yok demek değil, misafirin onu ilk saniyede alıyor.
+100 tamam 1.00 1.24 sn | Şimdi sayalım.
+101 tamam 1.00 5.25 sn | Görme, işitme, koklama, tatma ve dokunma, okuldaki beşli.
+102 tamam 0.83 2.83 sn | Buna iç kulağındaki denge duyusunu ekle.
+103 tamam 0.80 2.74 sn | Kaslarındaki vücut konumu duyusunu ekle.
+104 tamam 1.00 3.51 sn | Derindeki sıcaklık ve ağrı algılayıcılarını da ekle.
+105 tamam 0.86 5.93 sn | Mühendis ve yazar Con Henşo, duyular üzerine yazdığı kitabında bu şekilde dokuz duyu sayar.
+106 ZAYIF 0.62 3.49 sn | Bazı araştırmacılar ise listeyi yirminin de üstüne çıkarıyor.
+107 tamam 1.00 5.14 sn | Kimi listeye açlığı, susuzluğu, hatta kalp atışını hissetmeyi bile ekliyor.
+108 tamam 1.00 3.81 sn | Yani doğru cevap, duyuyu nasıl tanımladığına göre değişiyor.
+109 tamam 1.00 3.53 sn | Ama kesin olan bir şey var: beş, eksik bir sayı.
+110 tamam 1.00 6.59 sn | Bedenin her saniye, senin haberin olmadan dengeyi, konumu, basıncı ve değişimi ölçüyor.
+111 tamam 0.92 6.15 sn | Bir dahaki sefere gözlerin kapalıyken burnunu bulduğunda, bunu hangi duyunla yaptığını artık biliyorsun.
+112 tamam 1.00 2.04 sn | Bir sonraki videoda görüşmek üzere!
