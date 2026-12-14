@@ -1,0 +1,443 @@
+{
+"words": [
+{
+"word": "Gökdelenin",
+"start": 0.06,
+"end": 0.442
+},
+{
+"word": "tepesinde",
+"start": 0.482,
+"end": 0.903
+},
+{
+"word": "neden",
+"start": 0.964,
+"end": 1.204
+},
+{
+"word": "dev",
+"start": 1.224,
+"end": 1.365
+},
+{
+"word": "bir",
+"start": 1.385,
+"end": 1.465
+},
+{
+"word": "top",
+"start": 1.485,
+"end": 1.666
+},
+{
+"word": "var?",
+"start": 1.686,
+"end": 1.807
+},
+{
+"word": "Rüzgâr",
+"start": 2.093,
+"end": 2.454
+},
+{
+"word": "ve",
+"start": 2.494,
+"end": 2.574
+},
+{
+"word": "deprem",
+"start": 2.635,
+"end": 3.016
+},
+{
+"word": "yüksek",
+"start": 3.156,
+"end": 3.477
+},
+{
+"word": "binayı",
+"start": 3.517,
+"end": 3.878
+},
+{
+"word": "yana",
+"start": 3.918,
+"end": 4.118
+},
+{
+"word": "iter,",
+"start": 4.158,
+"end": 4.439
+},
+{
+"word": "tepesi",
+"start": 4.74,
+"end": 5.121
+},
+{
+"word": "salınır.",
+"start": 5.141,
+"end": 5.462
+},
+{
+"word": "Bina",
+"start": 5.848,
+"end": 6.089
+},
+{
+"word": "buna",
+"start": 6.129,
+"end": 6.309
+},
+{
+"word": "dayanır",
+"start": 6.349,
+"end": 6.669
+},
+{
+"word": "ama",
+"start": 6.689,
+"end": 6.91
+},
+{
+"word": "üst",
+"start": 7.15,
+"end": 7.29
+},
+{
+"word": "katta",
+"start": 7.33,
+"end": 7.611
+},
+{
+"word": "bardaktaki",
+"start": 7.671,
+"end": 8.231
+},
+{
+"word": "su",
+"start": 8.271,
+"end": 8.372
+},
+{
+"word": "çalkalanır,",
+"start": 8.412,
+"end": 9.072
+},
+{
+"word": "insanın",
+"start": 9.253,
+"end": 9.593
+},
+{
+"word": "başı",
+"start": 9.653,
+"end": 9.853
+},
+{
+"word": "döner.",
+"start": 9.873,
+"end": 10.114
+},
+{
+"word": "Çözüm,",
+"start": 10.4,
+"end": 10.781
+},
+{
+"word": "tepeye",
+"start": 11.062,
+"end": 11.383
+},
+{
+"word": "asılmış",
+"start": 11.463,
+"end": 11.924
+},
+{
+"word": "dev",
+"start": 12.024,
+"end": 12.225
+},
+{
+"word": "bir",
+"start": 12.305,
+"end": 12.425
+},
+{
+"word": "sarkaç.",
+"start": 12.466,
+"end": 12.927
+},
+{
+"word": "Taipei",
+"start": 13.495,
+"end": 13.913
+},
+{
+"word": "101'deki",
+"start": 13.913,
+"end": 14.401
+},
+{
+"word": "top",
+"start": 14.441,
+"end": 14.662
+},
+{
+"word": "660",
+"start": 14.884,
+"end": 15.709
+},
+{
+"word": "ton",
+"start": 15.749,
+"end": 15.93
+},
+{
+"word": "ağırlığında.",
+"start": 15.97,
+"end": 16.413
+},
+{
+"word": "Bina",
+"start": 16.72,
+"end": 16.961
+},
+{
+"word": "bir",
+"start": 17.021,
+"end": 17.142
+},
+{
+"word": "yana",
+"start": 17.162,
+"end": 17.343
+},
+{
+"word": "yatınca",
+"start": 17.363,
+"end": 17.804
+},
+{
+"word": "top",
+"start": 17.965,
+"end": 18.146
+},
+{
+"word": "öbür",
+"start": 18.266,
+"end": 18.467
+},
+{
+"word": "yana",
+"start": 18.507,
+"end": 18.668
+},
+{
+"word": "sallanır",
+"start": 18.708,
+"end": 19.129
+},
+{
+"word": "ve",
+"start": 19.189,
+"end": 19.29
+},
+{
+"word": "binayı",
+"start": 19.35,
+"end": 19.752
+},
+{
+"word": "geri",
+"start": 19.792,
+"end": 19.952
+},
+{
+"word": "çeker.",
+"start": 19.992,
+"end": 20.273
+},
+{
+"word": "Altındaki",
+"start": 20.842,
+"end": 21.264
+},
+{
+"word": "pistonlar",
+"start": 21.304,
+"end": 21.807
+},
+{
+"word": "da",
+"start": 21.867,
+"end": 21.947
+},
+{
+"word": "bu",
+"start": 22.028,
+"end": 22.108
+},
+{
+"word": "salınımı",
+"start": 22.149,
+"end": 22.51
+},
+{
+"word": "frenleyip",
+"start": 22.551,
+"end": 23.073
+},
+{
+"word": "enerjisini",
+"start": 23.214,
+"end": 23.737
+},
+{
+"word": "ısıya",
+"start": 23.857,
+"end": 24.098
+},
+{
+"word": "çevirir.",
+"start": 24.139,
+"end": 24.42
+},
+{
+"word": "Yapımcısına",
+"start": 25.008,
+"end": 25.51
+},
+{
+"word": "göre",
+"start": 25.53,
+"end": 25.751
+},
+{
+"word": "sallanma",
+"start": 25.832,
+"end": 26.293
+},
+{
+"word": "yüzde",
+"start": 26.354,
+"end": 26.615
+},
+{
+"word": "kırka",
+"start": 26.695,
+"end": 26.996
+},
+{
+"word": "kadar",
+"start": 27.036,
+"end": 27.257
+},
+{
+"word": "azalıyor.",
+"start": 27.297,
+"end": 27.639
+},
+{
+"word": "Yani",
+"start": 28.065,
+"end": 28.306
+},
+{
+"word": "o",
+"start": 28.426,
+"end": 28.506
+},
+{
+"word": "dev",
+"start": 28.586,
+"end": 28.787
+},
+{
+"word": "top",
+"start": 28.827,
+"end": 29.047
+},
+{
+"word": "süs",
+"start": 29.087,
+"end": 29.368
+},
+{
+"word": "değil,",
+"start": 29.408,
+"end": 29.668
+},
+{
+"word": "binanın",
+"start": 29.889,
+"end": 30.249
+},
+{
+"word": "tepesindeki",
+"start": 30.289,
+"end": 30.85
+},
+{
+"word": "denge",
+"start": 30.971,
+"end": 31.271
+},
+{
+"word": "ağırlığı.",
+"start": 31.331,
+"end": 31.692
+}
+],
+"lines": [
+{
+"text": "Gökdelenin tepesinde neden dev bir top var?",
+"start": 0.043,
+"end": 1.847
+},
+{
+"text": "Rüzgâr ve deprem yüksek binayı yana iter, tepesi salınır.",
+"start": 2.073,
+"end": 5.562
+},
+{
+"text": "Bina buna dayanır ama üst katta bardaktaki su çalkalanır, insanın başı döner.",
+"start": 5.788,
+"end": 10.174
+},
+{
+"text": "Çözüm, tepeye asılmış dev bir sarkaç.",
+"start": 10.4,
+"end": 12.967
+},
+{
+"text": "Taipei 101'deki top 660 ton ağırlığında.",
+"start": 13.193,
+"end": 16.474
+},
+{
+"text": "Bina bir yana yatınca top öbür yana sallanır ve binayı geri çeker.",
+"start": 16.7,
+"end": 20.334
+},
+{
+"text": "Altındaki pistonlar da bu salınımı frenleyip enerjisini ısıya çevirir.",
+"start": 20.56,
+"end": 24.521
+},
+{
+"text": "Yapımcısına göre sallanma yüzde kırka kadar azalıyor.",
+"start": 24.747,
+"end": 27.659
+},
+{
+"text": "Yani o dev top süs değil, binanın tepesindeki denge ağırlığı.",
+"start": 27.885,
+"end": 31.672
+}
+],
+"duration": 31.898,
+"hizalama": "whisperx-tr"
+}
