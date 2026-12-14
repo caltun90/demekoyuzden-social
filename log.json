@@ -1461,6 +1461,12 @@
   "sure_sn": 35.3,
   "muzik": "Double bass thriller tense music loop (elzozo, CC0)",
   "iskelet": "v1",
-  "stil": "cizgi"
+  "stil": "cizgi",
+  "buffer": {
+   "youtube": "6b1fa3c85764005428cab2b6",
+   "tiktok": "6b1fa3c8bee0e9daae2f4ae3",
+   "instagram": "6b1fa3c94e5641fbcc1238ff"
+  },
+  "not": "Buffer gönderilerinde isAiGenerated true. YouTube API ile yapay zeka etiketi eklenemedi (403, yetki kapsamı yetersiz)."
  }
 ]
