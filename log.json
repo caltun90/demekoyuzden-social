@@ -1420,5 +1420,23 @@
   "baslik": "Metal Neden Tahtadan Soğuk Gelir? Aslında İkisi de Aynı Sıcaklıkta",
   "yatay_youtube": "B4E1vP6puTU",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "gokdelen-sarkac",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Gökdelenin tepesinde neden dev bir top var? (ayarlı kütle sönümleyici; Taipei 101'deki 660 tonluk sarkaç binanın tersine sallanır, pistonlar enerjiyi ısıya çevirir, üreticiye göre hareket %40'a kadar azalır). Çizgi stili, kalıp B.",
+  "baslik": "Gökdelenin tepesinde neden dev bir top var? Bina sallanınca o ters yöne sallanıyor",
+  "kaynaklar": [
+   "Guinness World Records: Largest tuned mass damper",
+   "MIT DSpace: Structural systems and tuned mass dampers of super-tall buildings, case study of Taipei 101",
+   "Business Insider: This 660-ton pendulum protects Taiwan's tallest skyscraper",
+   "Wikiversity: Tuned Mass Damper"
+  ],
+  "sure_sn": 32.3,
+  "muzik": "Weird Dimension.wav (staticpony1, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi"
  }
 ]
