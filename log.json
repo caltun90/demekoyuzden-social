@@ -1437,6 +1437,30 @@
   "sure_sn": 32.3,
   "muzik": "Weird Dimension.wav (staticpony1, CC0)",
   "iskelet": "v1",
+  "stil": "cizgi",
+  "buffer": {
+   "youtube": "6b1fa261cc218f1d97f6396b",
+   "tiktok": "6b1fa2625f81751efe589af0",
+   "instagram": "6b1fa262cc218f1d97f639fb"
+  },
+  "not": "Buffer gönderilerinde isAiGenerated true. YouTube API ile yapay zeka etiketi eklenemedi (403, yetki kapsamı yetersiz)."
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "kulak-oynatma",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Kulaklarını neden oynatamazsın? (üç körelmiş kulak kası; yaklaşık 25 milyon yıl önce işlevini yitirdi; 2020 eLife çalışmasında sesin geldiği taraftaki kaslar kasılıyor, hareket çoğu zaman gözle görülmeyecek kadar küçük). Çizgi stili, kalıp A.",
+  "baslik": "Kulağını oynatamıyor musun? Her seste kımıldıyor, sadece görmüyorsun",
+  "kaynaklar": [
+   "Strauss ve ark. 2020, eLife 9:e54536 (Vestigial auriculomotor activity indicates the direction of auditory attention in humans)",
+   "eLife digest: Perk up your ears",
+   "PubMed 32618268",
+   "Saarland Üniversitesi basın bülteni (idw-online)"
+  ],
+  "sure_sn": 35.3,
+  "muzik": "Double bass thriller tense music loop (elzozo, CC0)",
+  "iskelet": "v1",
   "stil": "cizgi"
  }
 ]
