@@ -16,7 +16,7 @@ YER = 1720                          # ayak hizası (dünya pikseli; 2880x1920)
 KANAL = (1320, 600)                 # ic-kulak: üç kanalın ortası
 KANAL_UST, KANAL_ARKA, KANAL_YAN = (1430, 250), (780, 610), (1910, 430)
 SIVI_YOL = [(1250, 730), (1130, 250), (1430, 110), (1670, 370), (1550, 850)]
-ZAR, ORTA, BORU = (175, 1270), (565, 1090), (300, 1780)       # ic-kulak solu: kulak zarı, orta kulak, boru (aşağı)
+ZAR, ORTA, BORU = (260, 1160), (565, 1090), (300, 1780)       # ic-kulak solu: kulak zarı, orta kulak, boru (aşağı)
 SALYANGOZ = (2090, 1390)
 IGCIK, TENDON = (1000, 830), (1980, 1500)                  # kas-igcigi
 CILEK_N = (1420, 1000)              # çileğin ortası
@@ -25,7 +25,7 @@ KONI = (2270, 760)                  # retina büyütme dairesi
 GOZ_ISIK = [(0, 1000), (560, 1000), (1100, 1000), (1570, 1000)]
 KOKU_YOL = [(160, 1550), (530, 1310), (890, 1060), (1250, 880)]
 KOKU_HUC, BEYIN = (1430, 730), (1790, 370)
-KAHVE = (2300, 780)                # ev-giris: mutfaktaki cezve/kahve
+KAHVE = (2330, 600)                # ev-giris: mutfaktaki cezve/kahve
 
 
 def kur(s):
@@ -187,7 +187,7 @@ def kur(s):
     plan(52, UCAK, gen(1440, 960, 1.08, 1.16), [emre('kulak-tut', x=1700, h=880)])
     plan(53, ICK, yak(ORTA, 1.6, 1.8), [], [vurgu(53, kutu(ORTA, 200, 180), SARI)])
     plan(54, ICK, kay(ORTA, BORU, 1.5), [], [et(54, (BORU[0] + 300, BORU[1] - 100), 'östaki borusu', d=.8)])
-    plan(55, ICK, yak(ZAR, 1.7, 1.9), [], [ok(55, (ZAR[0] + 120, ZAR[1] - 480), (ZAR[0] + 20, ZAR[1] - 80), 'basınç', KIRMIZI)])
+    plan(55, ICK, yak(ZAR, 1.7, 1.9), [], [ok(55, (ZAR[0] + 300, ZAR[1] - 260), (ZAR[0] + 40, ZAR[1] - 40), 'basınç', KIRMIZI)])
     plan(56, ICK, yak(BORU, 1.5, 1.6), [], [vurgu(56, kutu(BORU, 160, 160), KIRMIZI)])
     plan(57, UCAK, yak((1700, 900), 1.5, 1.7), [emre('kulak-tut', x=1700, h=880)])
     pi = WL(58, 'pıt')
@@ -204,7 +204,7 @@ def kur(s):
     # ---------------------------------------------------------------- 4. OTUZ SANİYE (64-83)
     baslik(64, '4. sayı: 30 saniye', 'gözün yorulunca ne görür?')
     plan(64, CILEK, gen(1440, 1000, 1.0, 1.06))
-    plan(65, CILEK, yak(CILEK_N, 1.4, 1.9), [], [et(65, (CILEK_N[0], CILEK_N[1] - 420), '30 saniye bak', size=60)])
+    plan(65, CILEK, yak(CILEK_N, 1.4, 1.9), [], [et(65, (CILEK_N[0] + 520, CILEK_N[1] + 150), '30 saniye bak', size=60)])
     cv = WL(66, 'beyaz')
     plan(66, CILEK, yak(CILEK_N, 1.9, 2.0), [], t1=cv)
     plan(66, HAYALET, gen(1440, 960, 1.0, 1.04), [], t0=cv)
@@ -216,7 +216,7 @@ def kur(s):
     ko = [WL(71, w) for w in ('kırmızıya', 'yeşile', 'maviye')]
     plan(71, RETINA, yak(KONI, 1.4, 1.55), [], [et(71, (KONI[0] - 300 + 300 * k, KONI[1] - 380), w, t0=a, size=50) for k, (w, a) in enumerate(zip(['kırmızı', 'yeşil', 'mavi'], ko))])
     kaynak(71, 'retinada üç tür koni', 'Science News Explores; Science Buddies')
-    plan(72, RETINA, yak(KONI, 1.6, 1.75), [], [vurgu(72, kutu(KONI, 260, 200), KIRMIZI), et(72, (KONI[0], KONI[1] + 330), 'kırmızı koniler yoruldu')])
+    plan(72, RETINA, yak(KONI, 1.6, 1.75), [], [vurgu(72, kutu(KONI, 260, 200), KIRMIZI), et(72, (KONI[0], KONI[1] - 300), 'kırmızı koniler yoruldu')])
     plan(73, CILEK, yak(CILEK_N, 1.3, 1.4), [], [et(73, (CILEK_N[0], CILEK_N[1] - 420), 'beyaz ışık = bütün renkler')])
     plan(74, HAYALET, yak(HAYALET_N, 1.3, 1.45), [], [et(74, (HAYALET_N[0], HAYALET_N[1] - 420), 'kırmızısız beyaz = mavi yeşil', size=54)])
     plan(75, HAYALET, gen(1440, 960, 1.05, 1.12))
