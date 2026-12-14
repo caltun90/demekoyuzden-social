@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 85 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 0.71 sn
+00 tamam  skor 0.84  ort. fark 0.08 sn  en büyük 0.15 sn | Şu an kulaklarını oynatmayı dene.
+01 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.10 sn | Çoğumuzun kulağı hiç kımıldamıyor.
+02 tamam  skor 0.89  ort. fark 0.26 sn  en büyük 0.39 sn | Oysa kedi bir ses duyunca kulağını hemen o yana çevirir.
+03 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.34 sn | Bizim kulağımızda da bunun için üç küçük kas var.
+04 tamam  skor 0.88  ort. fark 0.27 sn  en büyük 0.59 sn | Yaklaşık 25 milyon yıl önce atalarımız başını çevirmeye başlayınca bu kaslar köreldi.
+05 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.32 sn | Asıl şaşırtan şu: o kaslar hâlâ çalışıyor.
+06 tamam  skor 0.88  ort. fark 0.37 sn  en büyük 0.71 sn | 2020'de araştırmacılar kulakların çevresine sensör yapıştırdı.
+07 tamam  skor 0.90  ort. fark 0.27 sn  en büyük 0.40 sn | Sağdan bir ses gelince sağ kulağın kasları kasıldı.
+08 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.26 sn | Kulak, kedi gibi sese dönmeye çalışıyordu.
+09 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.26 sn | Ama bu hareket çoğu zaman gözle görülmeyecek kadar küçük.
+10 tamam  skor 0.87  ort. fark 0.17 sn  en büyük 0.29 sn | Yani kulağın oynamıyor değil, her seste hâlâ dönmeye çalışıyor.
