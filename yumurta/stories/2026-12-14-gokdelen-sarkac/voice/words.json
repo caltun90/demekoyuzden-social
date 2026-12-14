@@ -2,393 +2,393 @@
 "words": [
 {
 "word": "Gökdelenin",
-"start": 0.043,
-"end": 0.516
+"start": 0.06,
+"end": 0.442
 },
 {
 "word": "tepesinde",
-"start": 0.516,
-"end": 0.988
+"start": 0.482,
+"end": 0.903
 },
 {
 "word": "neden",
-"start": 0.988,
-"end": 1.246
+"start": 0.964,
+"end": 1.204
 },
 {
 "word": "dev",
-"start": 1.246,
-"end": 1.396
+"start": 1.224,
+"end": 1.365
 },
 {
 "word": "bir",
-"start": 1.396,
-"end": 1.546
+"start": 1.385,
+"end": 1.465
 },
 {
 "word": "top",
-"start": 1.546,
-"end": 1.697
+"start": 1.485,
+"end": 1.666
 },
 {
 "word": "var?",
-"start": 1.697,
-"end": 1.847
+"start": 1.686,
+"end": 1.807
 },
 {
 "word": "Rüzgâr",
-"start": 2.073,
-"end": 2.405
+"start": 2.093,
+"end": 2.454
 },
 {
 "word": "ve",
-"start": 2.405,
-"end": 2.598
+"start": 2.494,
+"end": 2.574
 },
 {
 "word": "deprem",
-"start": 2.598,
-"end": 2.93
+"start": 2.635,
+"end": 3.016
 },
 {
 "word": "yüksek",
-"start": 2.93,
-"end": 3.261
+"start": 3.156,
+"end": 3.477
 },
 {
 "word": "binayı",
-"start": 3.261,
-"end": 3.731
+"start": 3.517,
+"end": 3.878
 },
 {
 "word": "yana",
-"start": 3.731,
-"end": 4.063
+"start": 3.918,
+"end": 4.118
 },
 {
 "word": "iter,",
-"start": 4.063,
-"end": 4.395
+"start": 4.158,
+"end": 4.439
 },
 {
 "word": "tepesi",
-"start": 4.751,
-"end": 5.157
+"start": 4.74,
+"end": 5.121
 },
 {
 "word": "salınır.",
-"start": 5.157,
-"end": 5.562
+"start": 5.141,
+"end": 5.462
 },
 {
 "word": "Bina",
-"start": 5.788,
-"end": 5.898
+"start": 5.848,
+"end": 6.089
 },
 {
 "word": "buna",
-"start": 5.898,
-"end": 6.007
+"start": 6.129,
+"end": 6.309
 },
 {
 "word": "dayanır",
-"start": 6.007,
-"end": 6.162
+"start": 6.349,
+"end": 6.669
 },
 {
 "word": "ama",
-"start": 6.162,
-"end": 6.272
-},
-{
-"word": "üst",
-"start": 6.272,
-"end": 6.335
-},
-{
-"word": "katta",
-"start": 6.335,
-"end": 6.445
-},
-{
-"word": "bardaktaki",
-"start": 6.445,
-"end": 6.645
-},
-{
-"word": "su",
-"start": 6.645,
-"end": 6.709
-},
-{
-"word": "çalkalanır,",
-"start": 6.709,
+"start": 6.689,
 "end": 6.91
 },
 {
+"word": "üst",
+"start": 7.15,
+"end": 7.29
+},
+{
+"word": "katta",
+"start": 7.33,
+"end": 7.611
+},
+{
+"word": "bardaktaki",
+"start": 7.671,
+"end": 8.231
+},
+{
+"word": "su",
+"start": 8.271,
+"end": 8.372
+},
+{
+"word": "çalkalanır,",
+"start": 8.412,
+"end": 9.072
+},
+{
 "word": "insanın",
-"start": 7.11,
-"end": 8.38
+"start": 9.253,
+"end": 9.593
 },
 {
 "word": "başı",
-"start": 8.38,
-"end": 9.277
+"start": 9.653,
+"end": 9.853
 },
 {
 "word": "döner.",
-"start": 9.277,
-"end": 10.174
+"start": 9.873,
+"end": 10.114
 },
 {
 "word": "Çözüm,",
 "start": 10.4,
-"end": 10.783
+"end": 10.781
 },
 {
 "word": "tepeye",
-"start": 11.061,
-"end": 11.601
+"start": 11.062,
+"end": 11.383
 },
 {
 "word": "asılmış",
-"start": 11.601,
-"end": 12.141
+"start": 11.463,
+"end": 11.924
 },
 {
 "word": "dev",
-"start": 12.141,
-"end": 12.363
+"start": 12.024,
+"end": 12.225
 },
 {
 "word": "bir",
-"start": 12.363,
-"end": 12.586
+"start": 12.305,
+"end": 12.425
 },
 {
 "word": "sarkaç.",
-"start": 12.586,
-"end": 12.967
+"start": 12.466,
+"end": 12.927
 },
 {
 "word": "Taipei",
-"start": 13.193,
-"end": 14.073
+"start": 13.495,
+"end": 13.913
 },
 {
 "word": "101'deki",
-"start": 14.073,
-"end": 14.553
+"start": 13.913,
+"end": 14.401
 },
 {
 "word": "top",
-"start": 14.553,
-"end": 14.833
+"start": 14.441,
+"end": 14.662
 },
 {
 "word": "660",
-"start": 14.833,
-"end": 15.113
+"start": 14.884,
+"end": 15.709
 },
 {
 "word": "ton",
-"start": 15.113,
-"end": 15.393
+"start": 15.749,
+"end": 15.93
 },
 {
 "word": "ağırlığında.",
-"start": 15.393,
-"end": 16.474
+"start": 15.97,
+"end": 16.413
 },
 {
 "word": "Bina",
-"start": 16.7,
-"end": 17.003
+"start": 16.72,
+"end": 16.961
 },
 {
 "word": "bir",
-"start": 17.003,
-"end": 17.179
+"start": 17.021,
+"end": 17.142
 },
 {
 "word": "yana",
-"start": 17.179,
-"end": 17.482
+"start": 17.162,
+"end": 17.343
 },
 {
 "word": "yatınca",
-"start": 17.482,
-"end": 17.911
+"start": 17.363,
+"end": 17.804
 },
 {
 "word": "top",
-"start": 17.911,
-"end": 18.088
+"start": 17.965,
+"end": 18.146
 },
 {
 "word": "öbür",
-"start": 18.088,
-"end": 18.391
+"start": 18.266,
+"end": 18.467
 },
 {
 "word": "yana",
-"start": 18.391,
-"end": 18.694
+"start": 18.507,
+"end": 18.668
 },
 {
 "word": "sallanır",
-"start": 18.694,
-"end": 19.123
+"start": 18.708,
+"end": 19.129
 },
 {
 "word": "ve",
-"start": 19.123,
-"end": 19.299
+"start": 19.189,
+"end": 19.29
 },
 {
 "word": "binayı",
-"start": 19.299,
-"end": 19.728
+"start": 19.35,
+"end": 19.752
 },
 {
 "word": "geri",
-"start": 19.728,
-"end": 20.031
+"start": 19.792,
+"end": 19.952
 },
 {
 "word": "çeker.",
-"start": 20.031,
-"end": 20.334
+"start": 19.992,
+"end": 20.273
 },
 {
 "word": "Altındaki",
-"start": 20.56,
-"end": 21.13
+"start": 20.842,
+"end": 21.264
 },
 {
 "word": "pistonlar",
-"start": 21.13,
-"end": 21.57
+"start": 21.304,
+"end": 21.807
 },
 {
 "word": "da",
-"start": 21.57,
-"end": 21.751
+"start": 21.867,
+"end": 21.947
 },
 {
 "word": "bu",
-"start": 21.751,
-"end": 21.932
+"start": 22.028,
+"end": 22.108
 },
 {
 "word": "salınımı",
-"start": 21.932,
-"end": 22.502
+"start": 22.149,
+"end": 22.51
 },
 {
 "word": "frenleyip",
-"start": 22.502,
-"end": 22.942
+"start": 22.551,
+"end": 23.073
 },
 {
 "word": "enerjisini",
-"start": 22.942,
-"end": 23.641
+"start": 23.214,
+"end": 23.737
 },
 {
 "word": "ısıya",
-"start": 23.641,
-"end": 24.081
+"start": 23.857,
+"end": 24.098
 },
 {
 "word": "çevirir.",
-"start": 24.081,
-"end": 24.521
+"start": 24.139,
+"end": 24.42
 },
 {
 "word": "Yapımcısına",
-"start": 24.747,
-"end": 25.437
+"start": 25.008,
+"end": 25.51
 },
 {
 "word": "göre",
-"start": 25.437,
-"end": 25.743
+"start": 25.53,
+"end": 25.751
 },
 {
 "word": "sallanma",
-"start": 25.743,
-"end": 26.178
+"start": 25.832,
+"end": 26.293
 },
 {
 "word": "yüzde",
-"start": 26.178,
-"end": 26.484
+"start": 26.354,
+"end": 26.615
 },
 {
 "word": "kırka",
-"start": 26.484,
-"end": 26.791
+"start": 26.695,
+"end": 26.996
 },
 {
 "word": "kadar",
-"start": 26.791,
-"end": 27.097
+"start": 27.036,
+"end": 27.257
 },
 {
 "word": "azalıyor.",
-"start": 27.097,
-"end": 27.659
+"start": 27.297,
+"end": 27.639
 },
 {
 "word": "Yani",
-"start": 27.885,
-"end": 28.293
+"start": 28.065,
+"end": 28.306
 },
 {
 "word": "o",
-"start": 28.293,
-"end": 28.53
+"start": 28.426,
+"end": 28.506
 },
 {
 "word": "dev",
-"start": 28.53,
-"end": 28.768
+"start": 28.586,
+"end": 28.787
 },
 {
 "word": "top",
-"start": 28.768,
-"end": 29.005
+"start": 28.827,
+"end": 29.047
 },
 {
 "word": "süs",
-"start": 29.005,
-"end": 29.243
+"start": 29.087,
+"end": 29.368
 },
 {
 "word": "değil,",
-"start": 29.243,
-"end": 29.65
+"start": 29.408,
+"end": 29.668
 },
 {
 "word": "binanın",
-"start": 29.859,
-"end": 30.254
+"start": 29.889,
+"end": 30.249
 },
 {
 "word": "tepesindeki",
-"start": 30.254,
-"end": 30.882
+"start": 30.289,
+"end": 30.85
 },
 {
 "word": "denge",
-"start": 30.882,
-"end": 31.161
+"start": 30.971,
+"end": 31.271
 },
 {
 "word": "ağırlığı.",
-"start": 31.161,
-"end": 31.672
+"start": 31.331,
+"end": 31.692
 }
 ],
 "lines": [
@@ -438,5 +438,6 @@
 "end": 31.672
 }
 ],
-"duration": 31.898
+"duration": 31.898,
+"hizalama": "whisperx-tr"
 }
