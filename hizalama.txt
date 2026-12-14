@@ -1,0 +1,114 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1023 kelime, 113/113 satır ölçüldü, tahminle ortalama fark 0.21 sn, en büyük 2.63 sn
+00 tamam  skor 0.81  ort. fark 0.03 sn  en büyük 0.07 sn | Beş duyun yok, çok daha fazlası var.
+01 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.27 sn | Okulda hepimiz aynı listeyi ezberledik: görme, işitme, koklama, tatma ve dokunma.
+02 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.20 sn | Ama şimdi gözlerini kapat ve parmağınla burnunun ucuna dokun.
+03 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.06 sn | Bunu hangi duyunla yaptın?
+04 tamam  skor 0.88  ort. fark 0.02 sn  en büyük 0.06 sn | Görmedin, duymadın, koklamadın, tatmadın.
+05 tamam  skor 0.89  ort. fark 0.24 sn  en büyük 0.40 sn | Yine de parmağın hedefi tam on ikiden buldu.
+06 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.10 sn | Bu videoda bedeninin sessizce kullandığı gizli duyuları beş sayıyla açacağız.
+07 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.24 sn | Üç küçük kanal, sıfır göz, iki bin dört yüz metre, otuz saniye ve birkaç nefes.
+08 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.25 sn | Sonunda da gerçekte kaç duyun olduğunu birlikte sayacağız.
+09 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.06 sn | Birinci sayı: üç.
+10 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.18 sn | Çocukken kendi etrafında hızla döndüğünü hatırla.
+11 tamam  skor 0.93  ort. fark 0.69 sn  en büyük 1.20 sn | Durduğunda oda dönmeye devam ediyordu, değil mi?
+12 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.14 sn | Oysa duvarlar yerinden hiç oynamamıştı.
+13 tamam  skor 0.92  ort. fark 0.17 sn  en büyük 0.48 sn | Bu hissin kaynağı iç kulağında, kemiğin içine gömülü üç küçük kanal.
+14 tamam  skor 0.85  ort. fark 0.04 sn  en büyük 0.11 sn | Kanallar birbirine dik durur, biri başını sallamayı, biri eğmeyi, biri çevirmeyi algılar.
+15 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.13 sn | İçleri sıvıyla doludur ve her kanalın dibinde tüylü hücreler bekler.
+16 tamam  skor 0.86  ort. fark 0.52 sn  en büyük 0.94 sn | Başını çevirdiğinde sıvı biraz geride kalır ve bu tüyleri büker.
+17 tamam  skor 0.88  ort. fark 0.55 sn  en büyük 0.92 sn | Beyin tüylerin bükülmesini "dönüyorum" diye okur.
+18 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.36 sn | Uzun süre dönünce sıvı da seninle aynı hızda dönmeye başlar ve tüyler düzelir.
+19 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.13 sn | Sonra aniden durursun.
+20 tamam  skor 0.89  ort. fark 0.26 sn  en büyük 0.61 sn | Sen durdun ama sıvı bir süre daha akmaya devam eder ve tüyleri bu kez ters yöne büker.
+21 tamam  skor 0.77  ort. fark 0.13 sn  en büyük 0.40 sn | Gözlerin "duruyoruz" der, iç kulağın ise "dönüyoruz" der.
+22 tamam  skor 0.81  ort. fark 0.22 sn  en büyük 0.30 sn | Beyin bu çelişkiyi baş dönmesi olarak hisseder.
+23 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.32 sn | Yani baş dönmesi bir arıza değil, iki doğru ölçümün birbiriyle çarpışması.
+24 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.20 sn | Lunaparkta dönen fincanlardan inince birkaç adım sendelemen de tam olarak bundan.
+25 tamam  skor 0.87  ort. fark 0.18 sn  en büyük 0.33 sn | Bu duyunun adı denge duyusu, yani vestibüler sistem.
+26 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.06 sn | Bu neden önemli?
+27 tamam  skor 0.91  ort. fark 1.07 sn  en büyük 2.63 sn | Çünkü yürürken, merdiven inerken, hatta otobüste ayakta dururken düşmemeni bu üç kanal sağlıyor.
+28 tamam  skor 0.97  ort. fark 0.13 sn  en büyük 0.33 sn | İkinci sayı: sıfır.
+29 tamam  skor 0.85  ort. fark 0.23 sn  en büyük 0.36 sn | Burnunu bulurken kullandığın göz sayısı tam olarak bu.
+30 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.19 sn | Peki parmağın yolu nasıl biliyor?
+31 tamam  skor 0.90  ort. fark 0.32 sn  en büyük 0.49 sn | Kaslarının içinde kas iğciği denen minicik algılayıcılar var.
+32 tamam  skor 0.88  ort. fark 0.27 sn  en büyük 0.36 sn | Her biri kasın ne kadar gerildiğini ve ne hızla uzadığını ölçer.
+33 tamam  skor 0.85  ort. fark 0.21 sn  en büyük 0.32 sn | Kirişlerindeki başka algılayıcılar da kasın ne kadar güçle çektiğini bildirir.
+34 tamam  skor 0.88  ort. fark 0.13 sn  en büyük 0.21 sn | Beyin bu sayıları birleştirip kolunun havada tam olarak nerede durduğunu hesaplar.
+35 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.24 sn | Buna propriosepsiyon, yani vücut konumu duyusu denir.
+36 tamam  skor 0.85  ort. fark 0.32 sn  en büyük 0.51 sn | Gözlerin kapalıyken ellerini çırpabilmen ya da ayakkabını bağlayabilmen de bu duyunun işi.
+37 tamam  skor 0.74  ort. fark 0.09 sn  en büyük 0.22 sn | Adını bin dokuz yüzlerin başında İngiliz fizyolog Çarls Şerrinkton koydu.
+38 tamam  skor 0.87  ort. fark 0.92 sn  en büyük 2.00 sn | Bu duyunun ne kadar önemli olduğunu, onu kaybedenler gösterdi.
+39 tamam  skor 0.84  ort. fark 0.13 sn  en büyük 0.33 sn | On dokuz yaşında bir genç, ağır bir grip sonrası boynundan aşağısında bu duyuyu kaybetti.
+40 tamam  skor 0.85  ort. fark 0.57 sn  en büyük 0.84 sn | Kasları çalışıyordu ama nerede olduklarını hissetmediği için ayağa bile kalkamıyordu.
+41 tamam  skor 0.90  ort. fark 0.74 sn  en büyük 1.04 sn | Yıllarca çalışıp her hareketini gözleriyle izleyerek yeniden yürümeyi öğrendi.
+42 tamam  skor 0.93  ort. fark 0.20 sn  en büyük 0.36 sn | Bu yüzden ışıklar sönünce dengesini hemen kaybediyordu.
+43 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.40 sn | Sen ise karanlıkta merdiven çıkarken bunu hiç düşünmüyorsun.
+44 tamam  skor 0.82  ort. fark 0.36 sn  en büyük 0.47 sn | Bu neden önemli?
+45 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.32 sn | Çünkü çatal ağzına, ayağın basamağa, parmağın burnuna bu sessiz duyu sayesinde ulaşıyor.
+46 tamam  skor 0.92  ort. fark 0.19 sn  en büyük 0.26 sn | Şimdi bu duyuları bulutların üstüne çıkaralım.
+47 tamam  skor 0.94  ort. fark 0.03 sn  en büyük 0.09 sn | Üçüncü sayı: iki bin dört yüz metre.
+48 tamam  skor 0.89  ort. fark 0.28 sn  en büyük 0.54 sn | Uçak on kilometre yükseklikte uçarken içindeki hava o yüksekliğin havası değildir.
+49 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.36 sn | Orada dışarıdaki hava o kadar seyrektir ki pencereyi açabilsen nefes almakta zorlanırdın.
+50 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.36 sn | Kabin basınçlandırılır, ama deniz seviyesine kadar değil.
+51 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.38 sn | Amerikan havacılık kuralları, normal uçuşta kabin basıncının yaklaşık iki bin dört yüz metrelik bir dağın tepesindeki basınçtan düşük olmamasını ister.
+52 tamam  skor 0.88  ort. fark 0.24 sn  en büyük 0.41 sn | Yani uçak yükselirken sen koltuğunda oturarak bir dağa tırmanmış olursun.
+53 tamam  skor 0.89  ort. fark 0.23 sn  en büyük 0.48 sn | Kulak zarının arkasında hava dolu küçük bir oda var: orta kulak.
+54 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.34 sn | Bu odayı boğazına bağlayan ince bir boru var, adı östaki borusu.
+55 tamam  skor 0.88  ort. fark 0.26 sn  en büyük 0.40 sn | Uçak inerken kabindeki basınç artar ve kulak zarını içeri doğru iter.
+56 tamam  skor 0.89  ort. fark 0.20 sn  en büyük 0.36 sn | Boru çoğu zaman kapalı durduğu için içerideki hava dışarıyla hemen eşitlenemez.
+57 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.32 sn | Zar gerilir, sesler boğuklaşır ve kulağın tıkanmış gibi gelir.
+58 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.42 sn | Yutkunduğunda ya da esnediğinde boru bir an açılır ve o küçük "pıt" sesi duyulur.
+59 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.32 sn | İşte o ses, iki tarafın basıncının eşitlendiği andır.
+60 tamam  skor 0.57  ort. fark 1.30 sn  en büyük 1.86 sn | Kulağın burada sadece duymuyor, basınç farkını da hissediyor.
+61 tamam  skor 0.92  ort. fark 0.88 sn  en büyük 1.16 sn | Bu neden önemli?
+62 tamam  skor 0.92  ort. fark 0.19 sn  en büyük 0.38 sn | Çünkü inişte yutkunmak ya da sakız çiğnemek, bu küçük boruyu açmanın en kolay yolu.
+63 tamam  skor 0.88  ort. fark 0.37 sn  en büyük 0.49 sn | Ama bazı duyular yorulunca sana olmayan şeyleri de gösterebilir.
+64 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Dördüncü sayı: otuz saniye.
+65 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.44 sn | Kırmızı bir çileğin ortasındaki noktaya otuz saniye boyunca gözünü ayırmadan bak.
+66 tamam  skor 0.89  ort. fark 0.19 sn  en büyük 0.36 sn | Sonra gözünü hemen beyaz bir duvara çevir.
+67 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.21 sn | Duvarda aynı biçimde, ama mavi yeşil renkte bir çilek belirir.
+68 tamam  skor 0.86  ort. fark 0.22 sn  en büyük 0.36 sn | Üstelik baktığın yere göre o hayalet çilek de seninle birlikte kayar.
+69 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.10 sn | Duvar bembeyaz, orada çilek yok, ama sen onu görüyorsun.
+70 tamam  skor 0.90  ort. fark 0.22 sn  en büyük 0.30 sn | Bunun nedeni gözünün arkasındaki renk hücreleri.
+71 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.42 sn | Retinanda renkleri ayıran üç tür koni hücresi var: biri kırmızıya, biri yeşile, biri maviye en duyarlı.
+72 tamam  skor 0.93  ort. fark 0.15 sn  en büyük 0.36 sn | Kırmızıya uzun süre bakınca kırmızıya duyarlı koniler yorulur ve seslerini kısar.
+73 tamam  skor 0.94  ort. fark 0.18 sn  en büyük 0.36 sn | Beyaz ışık her rengi içerir, ama yorgun koniler artık kırmızı payını tam bildiremez.
+74 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.34 sn | Geriye kalan sinyal beyne mavi yeşil gibi gelir.
+75 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.30 sn | Bu yanılsamaya ardıl görüntü denir.
+76 tamam  skor 0.94  ort. fark 0.14 sn  en büyük 0.36 sn | Aynı deneyi yeşil bir yaprakla yaparsan, bu kez duvarda pembe mor bir yaprak görürsün.
+77 tamam  skor 0.88  ort. fark 0.17 sn  en büyük 0.37 sn | Koniler birkaç saniye içinde dinlenir ve hayalet çilek yavaşça kaybolur.
+78 tamam  skor 0.93  ort. fark 0.16 sn  en büyük 0.42 sn | Okul deneylerinde bakış süresi değiştirilir: beş, on, otuz, altmış saniye.
+79 tamam  skor 0.89  ort. fark 0.21 sn  en büyük 0.32 sn | Ne kadar uzun bakarsan hayalet de o kadar uzun kalır.
+80 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.12 sn | Bu neden önemli?
+81 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.26 sn | Çünkü gördüğün renk, dünyadaki ışık kadar gözünün o anki yorgunluğuna da bağlı.
+82 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.11 sn | Yorulan tek duyu göz değil.
+83 tamam  skor 0.81  ort. fark 0.10 sn  en büyük 0.17 sn | Burnun her gün kendi evinde aynı şeyi yapıyor.
+84 tamam  skor 0.92  ort. fark 0.18 sn  en büyük 0.36 sn | Beşinci sayı: birkaç nefes.
+85 tamam  skor 0.93  ort. fark 0.26 sn  en büyük 0.38 sn | Bir arkadaşının evine girdiğinde o evin kokusunu hemen alırsın.
+86 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.07 sn | Ama kendi evinin kokusunu neredeyse hiç alamazsın.
+87 tamam  skor 0.85  ort. fark 0.17 sn  en büyük 0.32 sn | Oysa senin evin de kokusuz değil.
+88 tamam  skor 0.88  ort. fark 0.25 sn  en büyük 0.39 sn | Burnundaki koku hücreleri aynı kokuyla karşılaşınca kısa sürede yanıtlarını azaltır.
+89 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.28 sn | Beyin de değişmeyen kokuyu önemsiz sayıp arka plana atar.
+90 tamam  skor 0.93  ort. fark 0.15 sn  en büyük 0.34 sn | Bu alışma çok hızlıdır: yeni bir kokuyu birkaç nefes içinde fark etmemeye başlayabilirsin.
+91 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.36 sn | Bilim insanları buna koku alışması diyor, halk arasında da burun körlüğü deniyor.
+92 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.16 sn | Yani burnun kapanmadı, sadece aynı haberi tekrar tekrar vermeyi bıraktı.
+93 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.29 sn | Koku araştırmacısı Pamela Dalton'a göre beyin yeni kokulara odaklanır, çünkü değişen bir koku tehlike habercisi olabilir.
+94 tamam  skor 0.95  ort. fark 0.10 sn  en büyük 0.22 sn | Duman kokusu yeni ve önemlidir, her sabah aynı olan kahve kokusu değil.
+95 tamam  skor 0.92  ort. fark 0.19 sn  en büyük 0.31 sn | Birkaç gün tatile gidip döndüğünde kendi evinin kokusunu bir anlığına alırsın.
+96 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.28 sn | Çünkü burnun o kokuya olan alışkanlığını kaybetmiştir.
+97 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.33 sn | Aynı şey üstündeki parfüm için de geçerli: sen alamazsın, yanındaki alır.
+98 tamam  skor 0.96  ort. fark 0.01 sn  en büyük 0.01 sn | Bu neden önemli?
+99 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.30 sn | Çünkü fark etmediğin bir koku yok demek değil, misafirin onu ilk saniyede alıyor.
+100 tamam  skor 0.90  ort. fark 0.32 sn  en büyük 0.39 sn | Şimdi sayalım.
+101 tamam  skor 0.95  ort. fark 0.09 sn  en büyük 0.26 sn | Görme, işitme, koklama, tatma ve dokunma, okuldaki beşli.
+102 tamam  skor 0.85  ort. fark 0.22 sn  en büyük 0.35 sn | Buna iç kulağındaki denge duyusunu ekle.
+103 tamam  skor 0.81  ort. fark 0.14 sn  en büyük 0.20 sn | Kaslarındaki vücut konumu duyusunu ekle.
+104 tamam  skor 0.87  ort. fark 0.21 sn  en büyük 0.38 sn | Derindeki sıcaklık ve ağrı algılayıcılarını da ekle.
+105 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.24 sn | Mühendis ve yazar Con Henşo, duyular üzerine yazdığı kitabında bu şekilde dokuz duyu sayar.
+106 tamam  skor 0.84  ort. fark 0.18 sn  en büyük 0.23 sn | Bazı araştırmacılar ise listeyi yirminin de üstüne çıkarıyor.
+107 tamam  skor 0.88  ort. fark 0.78 sn  en büyük 1.85 sn | Kimi listeye açlığı, susuzluğu, hatta kalp atışını hissetmeyi bile ekliyor.
+108 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.38 sn | Yani doğru cevap, duyuyu nasıl tanımladığına göre değişiyor.
+109 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.10 sn | Ama kesin olan bir şey var: beş, eksik bir sayı.
+110 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.72 sn | Bedenin her saniye, senin haberin olmadan dengeyi, konumu, basıncı ve değişimi ölçüyor.
+111 tamam  skor 0.87  ort. fark 0.07 sn  en büyük 0.26 sn | Bir dahaki sefere gözlerin kapalıyken burnunu bulduğunda, bunu hangi duyunla yaptığını artık biliyorsun.
+112 tamam  skor 0.91  ort. fark 0.27 sn  en büyük 0.40 sn | Bir sonraki videoda görüşmek üzere!
