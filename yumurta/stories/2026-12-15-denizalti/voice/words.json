@@ -2,443 +2,443 @@
 "words": [
 {
 "word": "Denizaltı",
-"start": 0.04,
-"end": 0.496
+"start": 0.101,
+"end": 0.587
 },
 {
 "word": "dalmak",
-"start": 0.496,
-"end": 0.745
+"start": 0.627,
+"end": 0.89
 },
 {
 "word": "için",
-"start": 0.745,
-"end": 0.994
+"start": 0.931,
+"end": 1.072
 },
 {
 "word": "deniz",
-"start": 0.994,
-"end": 1.243
+"start": 1.113,
+"end": 1.295
 },
 {
 "word": "suyu",
-"start": 1.243,
-"end": 1.492
+"start": 1.335,
+"end": 1.457
 },
 {
 "word": "içer.",
-"start": 1.492,
-"end": 1.741
+"start": 1.497,
+"end": 1.679
 },
 {
 "word": "Gövdesinin",
 "start": 1.949,
-"end": 2.513
+"end": 2.432
 },
 {
 "word": "iki",
-"start": 2.513,
-"end": 2.821
+"start": 2.512,
+"end": 2.653
 },
 {
 "word": "yanında",
-"start": 2.821,
-"end": 3.258
+"start": 2.693,
+"end": 3.035
 },
 {
 "word": "dev",
-"start": 3.258,
-"end": 3.437
+"start": 3.096,
+"end": 3.337
 },
 {
 "word": "tanklar",
-"start": 3.437,
-"end": 3.745
+"start": 3.377,
+"end": 3.759
 },
 {
 "word": "var;",
-"start": 3.745,
-"end": 3.925
+"start": 3.799,
+"end": 3.98
 },
 {
 "word": "yüzerken",
-"start": 4.293,
-"end": 4.713
+"start": 4.282,
+"end": 4.704
 },
 {
 "word": "içleri",
-"start": 4.713,
-"end": 5.133
+"start": 4.745,
+"end": 5.046
 },
 {
 "word": "havayla",
-"start": 5.133,
-"end": 5.554
+"start": 5.086,
+"end": 5.388
 },
 {
 "word": "dolu.",
-"start": 5.554,
-"end": 5.851
+"start": 5.408,
+"end": 5.589
 },
 {
 "word": "Dalış",
-"start": 6.059,
-"end": 6.417
+"start": 6.44,
+"end": 6.681
 },
 {
 "word": "başlayınca",
-"start": 6.417,
-"end": 7.073
+"start": 6.721,
+"end": 7.262
 },
 {
 "word": "üstteki",
-"start": 7.073,
-"end": 7.58
+"start": 7.443,
+"end": 7.744
 },
 {
 "word": "kapaklar",
-"start": 7.58,
-"end": 8.087
+"start": 7.764,
+"end": 8.185
 },
 {
 "word": "açılır,",
-"start": 8.087,
-"end": 8.595
+"start": 8.265,
+"end": 8.606
 },
 {
 "word": "hava",
-"start": 8.875,
-"end": 9.121
+"start": 8.846,
+"end": 9.027
 },
 {
 "word": "kaçar.",
-"start": 9.121,
-"end": 9.368
+"start": 9.047,
+"end": 9.328
 },
 {
 "word": "Alttaki",
-"start": 9.576,
-"end": 9.943
+"start": 9.597,
+"end": 9.921
 },
 {
 "word": "deliklerden",
-"start": 9.943,
-"end": 10.417
+"start": 9.941,
+"end": 10.447
 },
 {
 "word": "içeri",
-"start": 10.417,
-"end": 10.784
+"start": 10.507,
+"end": 10.77
 },
 {
 "word": "deniz",
-"start": 10.784,
-"end": 11.043
+"start": 10.851,
+"end": 11.074
 },
 {
 "word": "suyu",
-"start": 11.043,
-"end": 11.301
+"start": 11.094,
+"end": 11.276
 },
 {
 "word": "dolar.",
-"start": 11.301,
-"end": 11.56
+"start": 11.296,
+"end": 11.519
 },
 {
 "word": "Denizaltı",
 "start": 11.768,
-"end": 12.385
+"end": 12.169
 },
 {
 "word": "ağırlaşır",
-"start": 12.385,
-"end": 13.003
+"start": 12.309,
+"end": 12.911
 },
 {
 "word": "ve",
-"start": 13.003,
-"end": 13.199
+"start": 12.951,
+"end": 13.031
 },
 {
 "word": "batmaya",
-"start": 13.199,
-"end": 13.676
+"start": 13.071,
+"end": 13.392
 },
 {
 "word": "başlar.",
-"start": 13.676,
-"end": 14.013
+"start": 13.432,
+"end": 13.732
 },
 {
 "word": "Ama",
-"start": 14.221,
-"end": 14.496
+"start": 14.241,
+"end": 14.402
 },
 {
 "word": "fazla",
-"start": 14.496,
-"end": 14.771
+"start": 14.462,
+"end": 14.763
 },
 {
 "word": "su",
-"start": 14.771,
-"end": 14.932
+"start": 14.783,
+"end": 14.883
 },
 {
 "word": "alırsa",
-"start": 14.932,
-"end": 15.322
+"start": 14.964,
+"end": 15.305
 },
 {
 "word": "taş",
-"start": 15.322,
-"end": 15.483
+"start": 15.425,
+"end": 15.666
 },
 {
 "word": "gibi",
-"start": 15.483,
-"end": 15.758
+"start": 15.686,
+"end": 15.826
 },
 {
 "word": "dibe",
-"start": 15.758,
-"end": 16.033
+"start": 15.866,
+"end": 16.027
 },
 {
 "word": "gider.",
-"start": 16.033,
-"end": 16.308
+"start": 16.047,
+"end": 16.248
 },
 {
 "word": "O",
-"start": 16.516,
-"end": 16.688
+"start": 16.536,
+"end": 16.597
 },
 {
 "word": "yüzden",
-"start": 16.688,
-"end": 16.983
+"start": 16.637,
+"end": 16.898
 },
 {
 "word": "küçük",
-"start": 16.983,
-"end": 17.278
+"start": 16.938,
+"end": 17.179
 },
 {
 "word": "tanklarla",
-"start": 17.278,
-"end": 17.696
+"start": 17.219,
+"end": 17.702
 },
 {
 "word": "ağırlık",
-"start": 17.696,
-"end": 18.113
+"start": 17.822,
+"end": 18.164
 },
 {
 "word": "ince",
-"start": 18.113,
-"end": 18.408
+"start": 18.264,
+"end": 18.525
 },
 {
 "word": "ayarlanır,",
-"start": 18.408,
-"end": 18.948
+"start": 18.565,
+"end": 18.987
 },
 {
 "word": "denizaltı",
-"start": 19.356,
-"end": 19.88
+"start": 19.349,
+"end": 19.771
 },
 {
 "word": "suda",
-"start": 19.88,
-"end": 20.166
+"start": 19.811,
+"end": 20.032
 },
 {
 "word": "asılı",
-"start": 20.166,
-"end": 20.57
+"start": 20.092,
+"end": 20.293
 },
 {
 "word": "kalır.",
-"start": 20.57,
-"end": 20.856
+"start": 20.333,
+"end": 20.514
 },
 {
 "word": "Çıkmak",
-"start": 21.064,
-"end": 21.383
+"start": 21.446,
+"end": 21.727
 },
 {
 "word": "için",
-"start": 21.383,
-"end": 21.701
+"start": 21.767,
+"end": 21.928
 },
 {
 "word": "tanklara",
-"start": 21.701,
-"end": 22.153
+"start": 22.008,
+"end": 22.39
 },
 {
 "word": "basınçlı",
-"start": 22.153,
-"end": 22.604
+"start": 22.47,
+"end": 22.811
 },
 {
 "word": "hava",
-"start": 22.604,
-"end": 22.923
+"start": 22.831,
+"end": 22.992
 },
 {
 "word": "üflenir.",
-"start": 22.923,
-"end": 23.374
+"start": 23.012,
+"end": 23.313
 },
 {
 "word": "Hava",
-"start": 23.582,
-"end": 23.835
+"start": 23.583,
+"end": 23.804
 },
 {
 "word": "suyu",
-"start": 23.835,
-"end": 24.089
+"start": 23.885,
+"end": 24.106
 },
 {
 "word": "dışarı",
-"start": 24.089,
-"end": 24.448
+"start": 24.147,
+"end": 24.409
 },
 {
 "word": "iter,",
-"start": 24.448,
-"end": 24.702
+"start": 24.449,
+"end": 24.771
 },
 {
 "word": "denizaltı",
-"start": 25.078,
-"end": 25.544
+"start": 25.074,
+"end": 25.477
 },
 {
 "word": "hafifler",
-"start": 25.544,
-"end": 25.904
+"start": 25.517,
+"end": 25.96
 },
 {
 "word": "ve",
-"start": 25.904,
-"end": 26.052
+"start": 26.0,
+"end": 26.101
 },
 {
 "word": "yüzeye",
-"start": 26.052,
-"end": 26.412
+"start": 26.121,
+"end": 26.383
 },
 {
 "word": "çıkar.",
-"start": 26.412,
-"end": 26.666
+"start": 26.424,
+"end": 26.645
 },
 {
 "word": "Tıpkı",
-"start": 26.874,
-"end": 27.174
+"start": 27.215,
+"end": 27.456
 },
 {
 "word": "ciğerini",
-"start": 27.174,
-"end": 27.724
+"start": 27.496,
+"end": 27.877
 },
 {
 "word": "havayla",
-"start": 27.724,
-"end": 28.149
+"start": 27.897,
+"end": 28.238
 },
 {
 "word": "doldurunca",
-"start": 28.149,
-"end": 28.698
+"start": 28.258,
+"end": 28.699
 },
 {
 "word": "suda",
-"start": 28.698,
-"end": 28.998
+"start": 28.739,
+"end": 28.94
 },
 {
 "word": "yüzmen,",
-"start": 28.998,
-"end": 29.298
+"start": 28.98,
+"end": 29.321
 },
 {
 "word": "nefesini",
-"start": 29.602,
-"end": 30.036
+"start": 29.601,
+"end": 29.942
 },
 {
 "word": "verince",
-"start": 30.036,
-"end": 30.372
+"start": 29.982,
+"end": 30.283
 },
 {
 "word": "batman",
-"start": 30.372,
-"end": 30.608
+"start": 30.303,
+"end": 30.644
 },
 {
 "word": "gibi.",
-"start": 30.608,
-"end": 30.845
+"start": 30.664,
+"end": 30.805
 },
 {
 "word": "Yani",
 "start": 31.053,
-"end": 31.325
+"end": 31.274
 },
 {
 "word": "denizaltı",
-"start": 31.325,
-"end": 31.823
+"start": 31.355,
+"end": 31.817
 },
 {
 "word": "batmak",
-"start": 31.823,
-"end": 32.094
+"start": 31.877,
+"end": 32.199
 },
 {
 "word": "için",
-"start": 32.094,
-"end": 32.366
+"start": 32.219,
+"end": 32.38
 },
 {
 "word": "su",
-"start": 32.366,
-"end": 32.524
+"start": 32.44,
+"end": 32.601
 },
 {
 "word": "içiyor,",
-"start": 32.524,
-"end": 32.909
+"start": 32.621,
+"end": 32.942
 },
 {
 "word": "çıkmak",
-"start": 33.189,
-"end": 33.443
+"start": 33.163,
+"end": 33.485
 },
 {
 "word": "için",
-"start": 33.443,
-"end": 33.696
+"start": 33.505,
+"end": 33.666
 },
 {
 "word": "hava",
-"start": 33.696,
-"end": 33.95
+"start": 33.786,
+"end": 33.967
 },
 {
 "word": "üflüyor.",
-"start": 33.95,
-"end": 34.309
+"start": 34.007,
+"end": 34.289
 }
 ],
 "lines": [
@@ -498,5 +498,6 @@
 "end": 34.309
 }
 ],
-"duration": 34.517
+"duration": 34.517,
+"hizalama": "whisperx-tr"
 }
