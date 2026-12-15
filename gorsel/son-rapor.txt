@@ -1,5 +1,8 @@
-TAMAM karakter/denizalti/yan.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/deniz-kesit-dikey.png (gpt-image-2)
-TAMAM karakter/emre/yuzuyor.png (gpt-image-2.6-sunburst)
-TAMAM karakter/fare/dur.png (gpt-image-2.6-sunburst)
-TAMAM arkaplan/lab-masa.png (gpt-image-2)
+HATA arkaplan/kulak-sensor.png: gpt-image-2: 429 {
+  "error": {
+    "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+    "type": "insufficient_quota",
+    "param": null,
+    "code": "credit_balance_exhausted"
+  }
+}
