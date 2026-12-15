@@ -1476,5 +1476,41 @@
   "baslik": "Kaç Duyun Var? Beş Değil, Bedenin Çok Daha Fazlasını Kullanıyor",
   "yatay_youtube": "vSBcQOfGCRA",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "denizalti",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Denizaltı nasıl batıp çıkar? (ana balast tankları yüzeyde hava dolu; dalışta üst havalandırma kapakları açılır, alttaki deliklerden deniz suyu dolar; trim tanklarıyla ince ayar, nötr yüzerlik; çıkışta tanklara basınçlı hava üflenir). Çizgi stili, kalıp B.",
+  "baslik": "Denizaltı nasıl batıp çıkar? Motor değil, içine aldığı deniz suyu batırıyor",
+  "kaynaklar": [
+   "Wikipedia: Ballast tank; Vent (submarine)",
+   "HowStuffWorks: How Submarines Work",
+   "MIT 12.000 ders notu: Ballasting and Trim Systems",
+   "Springer: Hydrostatics and Control (Submarine Hydrodynamics)"
+  ],
+  "sure_sn": 35.0,
+  "muzik": "Alien_Music.wav (Greego, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "kasinti",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Kaşıdıkça neden daha çok kaşınır? (kaşımak hafif acı yaratır, acı omurilikte kaşıntıyı bastırır; beyin acıyı dindirmek için serotonin salgılar, serotonin omurilikte 5HT1A üzerinden GRPR kaşıntı nöronlarını uyarır; 2014 fare çalışması). Çizgi stili, kalıp A.",
+  "baslik": "Kaşıdıkça neden daha çok kaşınır? Rahatlatan şey kaşıntıyı büyütüyor",
+  "kaynaklar": [
+   "Zhao ve ark. 2014, Neuron 84(4):821-834",
+   "Washington University School of Medicine basın bülteni, 30 Ekim 2014: Why scratching makes you itch more",
+   "ScienceDaily, 30 Ekim 2014",
+   "Scientific American: Why Does Scratching an Itch Make It Itchier?"
+  ],
+  "sure_sn": 32.0,
+  "muzik": "Marching Band Passes By (FlatHill, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi"
  }
 ]
