@@ -21,9 +21,9 @@ Neden ASLA Gidemeyeceğiz?" 2,6 milyon, "Okuduğunu Neden Unutuyorsun?" 1,6 mily
    Gezegenlerde Nasıl Ölürdün?" 1 milyon.
    - Açılış örnekleri: "Sabah uyandın ve...", "Bir anda fark ettin ki...", "Bugün hayatının en garip günü olacak.",
      "İlk başta bunun harika olduğunu düşündün." (İlk 2 saniye kancası kuralı geçerli: olay ilk cümlede başlar.)
-   - Hikâye iskeleti: 1) normal hayatın, 2) olağanüstü olay, 3) keşif, 4) ilk avantajlar, 5) beklenmeyen problem,
-     6) problem büyür, 7) bilimsel açıklamalar olayların içine doğal yerleşir, 8) karar vermek zorunda kalırsın,
-     9) başlangıçtaki düşüncen değişir, 10) akılda kalan final.
+   - Hikâye akışı serbesttir; adım sayısı ya da sabit iskelet YOK (Cem, 16 Aralık: "10 adım 6 adım falan uğraşma").
+     Tek ölçü: olay ilk cümlede başlar, izleyici merakla devam eder, ortada bir sürpriz olur, bilim olayların içinde
+     anlatılır, final baştaki soruyu cevaplar.
    - Bilimsel gerçek ile kurgusal varsayım açıkça ayrılır: varsayım "Diyelim ki..." ile kurulur; gerçek bilgilerde kaynak
      kartı çıkar, ekranda "GERÇEK" / "VARSAYIM" etiketi kullanılabilir. Gerçek bilgiler iki kaynakla doğrulanır.
    - Konu örnekleri: bir sabah 1 cm boyunda uyanmak, yerçekiminin yarıya inmesi, uykuya hiç ihtiyaç duymamak, Mars'ta
@@ -32,10 +32,8 @@ Neden ASLA Gidemeyeceğiz?" 2,6 milyon, "Okuduğunu Neden Unutuyorsun?" 1,6 mily
    - Başlık olayın başlangıcını anlatır ("Bir Sabah 1 Santim Boyunda Uyansaydın Ne Olurdu?"). Kapak olayın beklenmeyen
      sonucunu gösterir ve başlığı tekrar etmez. Kapak tek başına küçük bir hikâye anlatır; öncelik: görsel çelişki,
      beklenmeyen sonuç, karakterin yaşadığı problem, iki durumun karşılaştırılması, güçlü duygusal tepki.
-   - Senaryo kalite kontrolü (SCRIPT.md'ye cevaplarıyla yazılır; ilk üçünden biri "hayır" ise senaryo baştan yazılır):
-     izleyici kendini karakterin yerine koyabilir mi? ilk 5 saniyede olay başlıyor mu? devamını merak etmek için sebep
-     var mı? görsel olarak güçlü en az 5 sahne var mı? ortada beklenmeyen gelişme var mı? bilimsel açıklama hikâyeyi
-     destekliyor mu? final başlangıçtaki soruyu cevaplıyor mu?
+   - Yazmadan önce kendine sor: izleyici kendini karakterin yerine koyabilir mi, olay hemen başlıyor mu, devamını
+     merak ettiriyor mu? Biri "hayır" ise senaryoyu yeniden kur.
    - Bu format her uzun videoda varsayılandır. Konu ancak "sen olsaydın" kurgusuna gerçekten oturmuyorsa (ör. gündemdeki
      bir yapının mühendisliği) 1-4'teki tek konu hikâyesi kullanılır ve bunun nedeni SCRIPT.md'ye yazılır.
 
