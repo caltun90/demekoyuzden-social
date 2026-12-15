@@ -42,6 +42,32 @@
     "tiktok": "6b198d482105c16d0b21adc3",
     "instagram": "6b198d4875942749f7c8e45f"
    }
+  },
+  {
+   "video": "2026-12-15-denizalti-dikey.mp4",
+   "dueAt": "2026-12-15T12:00:00+03:00",
+   "baslik": "Denizaltı nasıl batıp çıkar? Motor değil, içine aldığı deniz suyu batırıyor",
+   "aciklama": "Denizaltını aşağı motor itmiyor. Dalmak için iki yanındaki balast tanklarına deniz suyu alıyor, ağırlaşıp batıyor. Çıkmak için tanklara basınçlı hava üflüyor, su dışarı itiliyor ve denizaltı hafifleyip yüzeye çıkıyor.\n\nDenizde nefesini tutunca daha kolay yüzdüğünü fark ettin mi? Yorumlara yaz.\nPanama Kanalı'nda gemilerin dağı nasıl aştığını merak ettiysen o video da kanalda.\n\nMüzik: Alien_Music (Greego, CC0)\n\n#demekoyuzden #shorts #denizaltı #mühendislik #bilim #nasılçalışır",
+   "kanallar": [
+    "youtube",
+    "tiktok",
+    "instagram"
+   ],
+   "durum": "bekliyor",
+   "not": "15 Aralık: Buffer API artık videoyu URL ile değil, uploads.buffer.com'a yüklenen varlık kimliğiyle (assets.video.id) alıyor; bu ortam uploads.buffer.com'a çıkamıyor (ağ ayarı). YouTube'a yt_upload.py ile doğrudan yükleme de çalışmada onaylanmadı. Buffer'ın YouTube günlük sınırı bugün 1."
+  },
+  {
+   "video": "2026-12-15-kasinti-dikey.mp4",
+   "dueAt": "2026-12-15T19:00:00+03:00",
+   "baslik": "Kaşıdıkça neden daha çok kaşınır? Rahatlatan şey kaşıntıyı büyütüyor",
+   "aciklama": "Kaşıyınca önce rahatlıyorsun, çünkü tırnaklar cildi hafifçe acıtıyor ve bu acı kaşıntı sinyalini bastırıyor. Ama beyin acıyı dindirmek için serotonin salgılıyor, serotonin de omurilikteki kaşıntı sinirlerini uyarıyor. 2014'te farelerle yapılan bir çalışma bu döngüyü gösterdi.\n\nBu videoyu izlerken bir yerin kaşındı mı? Yorumlara yaz.\nSivrisineğin neden hep seni ısırdığını merak ettiysen o video da kanalda.\n\nMüzik: Marching Band Passes By (FlatHill, CC0)\n\n#demekoyuzden #shorts #kaşıntı #beden #beyin #bilim",
+   "kanallar": [
+    "youtube",
+    "tiktok",
+    "instagram"
+   ],
+   "durum": "bekliyor",
+   "not": "Aynı sebep (bkz. denizaltı kaydı). TikTok açıklamasında #shorts kullanılmaz."
   }
  ]
 }
