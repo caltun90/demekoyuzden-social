@@ -1,0 +1,11 @@
+WhisperX hizalama (tr, ses: voice.ogg): 74 kelime, 10/10 satır ölçüldü, tahminle ortalama fark 0.23 sn, en büyük 1.04 sn
+00 tamam  skor 0.91  ort. fark 0.03 sn  en büyük 0.10 sn | Kaşımak kaşıntıyı bitirmez, büyütür.
+01 tamam  skor 0.90  ort. fark 0.63 sn  en büyük 1.04 sn | Sivrisinek ısırdı, kolun kaşınıyor ve kaşıyorsun.
+02 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.24 sn | İlk anda rahatlıyorsun, çünkü tırnakların cildi hafifçe acıtıyor.
+03 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.24 sn | Bu küçük acı, omurilikte kaşıntı sinyalini bir anlığına susturur.
+04 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.34 sn | Ama beyin acıyı dindirmek için serotonin salgılar.
+05 tamam  skor 0.88  ort. fark 0.25 sn  en büyük 0.41 sn | Serotonin omuriliğe iner ve oradaki kaşıntı sinirlerini de uyarır.
+06 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.27 sn | Kaşıntı eskisinden güçlü geri gelir, sen yine kaşırsın.
+07 tamam  skor 0.91  ort. fark 0.38 sn  en büyük 0.76 sn | 2014'te farelerle yapılan bir çalışma bu döngüyü gösterdi.
+08 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.22 sn | Serotonin üretemeyen fareler çok daha az kaşındı.
+09 tamam  skor 0.90  ort. fark 0.32 sn  en büyük 0.49 sn | Yani her kaşıyışında beyin bir sonraki kaşıntıyı hazırlıyor.
