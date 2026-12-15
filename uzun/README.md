@@ -1,4 +1,63 @@
-# Uzun video kiti (Demek O Yüzden, 7-10 dk yatay)
+# Uzun video kiti (Demek O Yüzden, 7-12 dk yatay)
+
+**POPÜLERLİK MANTIĞI (Cem, 15 Aralık 2026; konu, format, başlık ve kapak için bu dosyadaki ve KIT.md'deki eski kuralların YERİNE geçer).**
+Cem: "Uzun videolar izlenmiyor. Kapaklar daha merak uyandırıcı, konular insanların merakını çeken konular olmalı. 6 madde
+olmak zorunda değil, tamamen serbest. Popüler olsun yeter."
+
+Neden (15 Aralık analizi): 13 uzun videonun 11'i 4-180 izlenmede kaldı. Biri 13.233 izlendi: "Galatasaray'ın Çim Krizi"
+(gündemdeki somut olay). Shorts'ta kazananlar hep somut ve tek soruluk: "Saçın neden beyazlar?" 174 bin, sivrisinek 27 bin,
+Amsterdam'ın eğik evleri 18 bin, Burj Khalifa'nın tepesi 16 bin, Dubai'nin kum alması 14 bin. Uzunlarda ise soyut listeler
+("Bedeninin her gün yaptığı 6 tuhaf şey", "Beyninin oynadığı 6 oyun") ve videodan alınmış, küçük yazılı kapaklar vardı.
+Rakipler (Haziran-Aralık 2026, Türkçe): küçük kanallar bile tek, somut, büyük ölçekli bir soruyla patlıyor.
+"Neden Böyle?" (4 bin abone): "İçinde Beton Yok: Atatürk Barajı Bu Suyu Nasıl Tutuyor?" 755 bin, "Marmaray Depremde Ne Olur?"
+679 bin. "Meraklı Mami" (2,7 bin abone, bizim gibi çizgi karakterli): "İlk İnsanların Buz Devrini Atlatmak İçin Yaptığı
+İğrenç Ama Etkili Şeyler" 610 bin. Xverse: "Dünya'nın Çekirdeğine Neden Ulaşamıyoruz?" 1,2 milyon, "Farklı Gezegenlerde
+Nasıl Ölürdün?" 1 milyon. Paleoz: "Okyanusun En Güçlü Avcısı Bizi Neden Avlamıyor?" 890 bin. Barış Özcan: "Yıldızlara
+Neden ASLA Gidemeyeceğiz?" 2,6 milyon, "Okuduğunu Neden Unutuyorsun?" 1,6 milyon.
+
+1. KONU (tek konu, derin anlatım; liste yalnızca konu doğal olarak listeyse)
+   - Kanal konusu serbest: bilim, beden, psikoloji, mühendislik, doğa ve hayvanlar, uzay, tarih ve insanlık, coğrafya,
+     gündelik ekonomi. Siyaset, din, magazin, tıbbi tavsiye yok.
+   - Konu üç havuzdan seçilir (log'daki son uzun videonun "havuz" alanına bak, mümkünse farklı havuz seç; gündemde güçlü bir
+     olay varsa C her zaman önceliklidir):
+     A) Kazanan Short'un büyüğü: kanalın Short'larından izlenmesi Shorts medyanının en az 3 katı olan (15 Aralık'ta medyan
+        ~1.200) ve henüz uzunu yapılmamış konu. Short'un sorusu büyütülür: daha çok örnek, deney, tarih, "peki ya ...?".
+     B) Kanıtlanmış talep: `uzun/talep.py` ile TR ve EN aramada son 3 yılda aynı konuda 4-20 dk videolardan en az biri
+        abonesinin 2 katı ya da 300 bin üstü izlenmiş olmalı. Rakibin başlığı ve anlatımı kopyalanmaz; bizim açımız,
+        bizim karakterimiz, kendi kaynaklarımız.
+     C) Gündem: Türkiye'de o hafta konuşulan bir olayın bilimi ya da mühendisliği (çim krizi, kar fırtınası, deprem, bir
+        rekor, bir keşif, bir kaza). Kesinleşmemiş bilgi tahmin gibi anlatılmaz.
+   - Konu testi (hepsi evet olmalı, yoksa konu değişir):
+     a) Kanalı hiç bilmeyen biri başlığı görünce "hadi ya?" der mi?
+     b) Başlıkta somut bir şey var mı: yer, yapı, hayvan, nesne, olay, rakam ("beyin", "beden", "6 şey" gibi soyut değil)?
+     c) Risk, ölçek, iğrençlik, para, gizem ya da "sen olsan ne olurdu" gerilimi var mı?
+     d) Tek bir dev görselle kapakta anlatılabiliyor mu?
+     e) Türkiye'den biri kendini, şehrini ya da gündemini bulabiliyor mu? (zorunlu değil, artı puan)
+   - Çalışan kalıplar: "X Neden Hâlâ ...?", "X Olursa Ne Olur?", "X Nasıl Ayakta Kalıyor?", "X'in İçinde Ne Var?",
+     "Kimsenin Bilmediği ...", "Sen ... Olsaydın Ne Yapardın?", "İlk İnsanlar ... Nasıl ...?", "... Neden ASLA ...?".
+
+2. FORMAT: serbest. Varsayılan tek konunun hikâyesi: soru, ilk yanlış cevap, ipucu, deney/kanıt, asıl cevap, "peki ya ...?"
+   uzantıları, ters köşe kapanış. 7-12 dk. Bölüm sayısı ve madde zorunluluğu YOK. İlk 2 saniye kancası, 30 saniyede vaat,
+   60-90 saniyede yeniden kanca, iki kaynakla doğrulama ve kaynak kartı kuralları aynen geçerli.
+
+3. BAŞLIK: 40-65 karakter, cevabı vermeyen tek soru ya da iddia, somut özne başta. Bir kelime büyük harf olabilir ("ASLA").
+   Kanal adı, emoji, "6 şey", "bilimsel olarak" gibi dolgu yok. Yanıltıcı olmayacak.
+
+4. KAPAK (videonun karesinden DEĞİL; ayrı çizilir):
+   - ChatGPT'de kapak için AYRI bir yatay görsel çizdir (stil promptu + "YouTube thumbnail composition, one huge focal
+     subject filling the frame, dramatic scale, saturated colors, empty space at the top for text, no text"). Gerekirse
+     Emre'nin tepki pozu (saskin, korkmus vb.) eklenir.
+   - `python3 cizgi/kapak_uzun.py --bg <görsel> --yazi "<1-3 kelime>" [--yazi2 "<en fazla 4 kelime>"] --karakter
+     karakter/emre/<poz>.png [--daire x,y,r | --ok x0,y0,x1,y1] --out <kapak>.jpg`: Anton fontu, sarı büyük harf, kalın
+     siyah kontur, üstte; varsa rakam ("8 METRE", "1.100 TON", "-60°C"). Kapak yazısı başlığı TEKRAR ETMEZ, tamamlar.
+   - Altyazı, küçük yazı, kanal adı, logo yok. Tek odak. `-telefon.jpg` çıktısını (320x180) Read ile aç: yazı ve odak
+     okunmuyorsa düzelt.
+   - Kapak görseli arkaplan/ altında `kapak-<slug>.png` adıyla commit edilir (görsel bütçesine dahil).
+
+5. KAYIT: uzun-log.json kaydına "havuz": "A" | "B" | "C" ve "talep": talep.py'de bulunan en iyi örnek (başlık, izlenme) eklenir.
+   "kaynak_tur" ve "format" alanları artık zorunlu değil.
+
+Aşağıdaki "Konu seçimi (14 Kasım)" ve "İçerik formatı" bölümleri ESKİDİR; yalnızca kaynak, kanca ve tıbbi tavsiye kuralları için okunur.
 
 **ÇİZGİ STİLİ (Cem, 7 Aralık 2026; aşağıdaki YUMURTA STİLİ'nin görsel, sahne ve render adımlarının yerine geçer).**
 Cem son iki Short'u (Pisa, yüzük parmağı) izleyip uzun yatay videoların da aynı kalitede olmasını istedi. Uzun videolar

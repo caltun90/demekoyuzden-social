@@ -59,8 +59,8 @@ ve KIT.md "ÇİZGİ STİLİ"/"ANLATIM" maddelerinde. Klasör `yumurta/stories/<Y
 7. Render bulutta yerelde, paralel: `python3 cizgi/motor.py <klasör> --parcalar 4 --out /home/claude/<YYYY-MM-DD>-uzun-<slug>.mp4`
    (sahne eşit parçalara bölünür, her parça ayrı süreçte render edilir, ses tek seferde eklenir; 8 dk yaklaşık 15-25 dk).
    Bitmiş mp4 main'e girmez (100 MB sınırı); yerel dosyadan doğrudan `yt_upload.py` ile yüklenir.
-8. Kapak (1280x720): kanca yazısının durduğu kareden `--stills 1.0 --scale 1` (1920x1080) al, `ffmpeg -vf scale=1280:720`.
-   Konu bir değişim/karşılaştırmaysa KIT.md VIDIQ 5'teki bölünmüş kapak. Telefon testi `scale=360:-1`.
+8. Kapak (1280x720): videonun karesinden DEĞİL. Kapak için ayrı çizilen tek odaklı görselden `cizgi/kapak_uzun.py` ile
+   (uzun/README.md "POPÜLERLİK MANTIĞI" 4). Telefon testi: `-telefon.jpg` çıktısını Read ile aç.
 9. Son kontrol (`uzun/README.md` ile aynı): süre 7-10 dk, ses, 0,0/0,5/1,0/1,5/1,9 sn kareleri, rastgele 6 satırın ortasında
    altyazıdaki kelime o an söylenen kelime mi (words.json), konuşan karakterin ağzı oynuyor mu.
 10. Commit: hikâye klasörü (cizgi.py, SCRIPT.md, voice/ metin-json-ogg, audio/cues.json, audio/muzik.*), yeni `karakter/` ve
