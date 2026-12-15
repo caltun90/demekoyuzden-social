@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 88 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.10 sn, en büyük 0.38 sn
+00 tamam  skor 0.87  ort. fark 0.10 sn  en büyük 0.19 sn | Denizaltı dalmak için deniz suyu içer.
+01 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.16 sn | Gövdesinin iki yanında dev tanklar var; yüzerken içleri havayla dolu.
+02 tamam  skor 0.93  ort. fark 0.22 sn  en büyük 0.38 sn | Dalış başlayınca üstteki kapaklar açılır, hava kaçar.
+03 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.09 sn | Alttaki deliklerden içeri deniz suyu dolar.
+04 tamam  skor 0.88  ort. fark 0.10 sn  en büyük 0.24 sn | Denizaltı ağırlaşır ve batmaya başlar.
+05 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.20 sn | Ama fazla su alırsa taş gibi dibe gider.
+06 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.24 sn | O yüzden küçük tanklarla ağırlık ince ayarlanır, denizaltı suda asılı kalır.
+07 tamam  skor 0.81  ort. fark 0.28 sn  en büyük 0.38 sn | Çıkmak için tanklara basınçlı hava üflenir.
+08 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.10 sn | Hava suyu dışarı iter, denizaltı hafifler ve yüzeye çıkar.
+09 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.34 sn | Tıpkı ciğerini havayla doldurunca suda yüzmen, nefesini verince batman gibi.
+10 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.12 sn | Yani denizaltı batmak için su içiyor, çıkmak için hava üflüyor.
