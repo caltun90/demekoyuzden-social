@@ -49,6 +49,13 @@ Neden ASLA Gidemeyeceğiz?" 2,6 milyon, "Okuduğunu Neden Unutuyorsun?" 1,6 mily
         bizim karakterimiz, kendi kaynaklarımız.
      C) Gündem: Türkiye'de o hafta konuşulan bir olayın bilimi ya da mühendisliği (çim krizi, kar fırtınası, deprem, bir
         rekor, bir keşif, bir kaza). Kesinleşmemiş bilgi tahmin gibi anlatılmaz.
+        Cem 16 Aralık: "Amaç izlenmek. Türkiye'deki güncel konulardan esinlenmek iyi olur." Bu yüzden her çalışmada
+        WebSearch ile o haftanın Türkiye gündemine (haber siteleri, Google Trends TR, X/YouTube'da Türkiye'de konuşulanlar)
+        bak ve aday listesine EN AZ BİR gündem adayı koy. Gündem olayı "sen olsaydın" hikâyesine çevrilir ("Bir sabah
+        İstanbul'da kar 1 metreyi buldu ve sen...", "Bu hafta konuşulan X'in içinde sen olsaydın..."). Gündem adayı
+        konu testini geçiyorsa diğerlerinden önce seçilir. Siyasi tartışma, parti, kişi hedefleme, magazin ve acı
+        olaylarda (can kaybı olan kaza/deprem) sansasyon yok; böyle olaylarda yalnızca bilimi ya da mühendisliği anlatılır,
+        sakin ve saygılı bir dille.
    - Konu testi (hepsi evet olmalı, yoksa konu değişir):
      a) Kanalı hiç bilmeyen biri başlığı görünce "hadi ya?" der mi?
      b) Başlıkta somut bir şey var mı: yer, yapı, hayvan, nesne, olay, rakam ("beyin", "beden", "6 şey" gibi soyut değil)?
