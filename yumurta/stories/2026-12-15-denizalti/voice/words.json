@@ -1,0 +1,502 @@
+{
+"words": [
+{
+"word": "Denizaltı",
+"start": 0.04,
+"end": 0.496
+},
+{
+"word": "dalmak",
+"start": 0.496,
+"end": 0.745
+},
+{
+"word": "için",
+"start": 0.745,
+"end": 0.994
+},
+{
+"word": "deniz",
+"start": 0.994,
+"end": 1.243
+},
+{
+"word": "suyu",
+"start": 1.243,
+"end": 1.492
+},
+{
+"word": "içer.",
+"start": 1.492,
+"end": 1.741
+},
+{
+"word": "Gövdesinin",
+"start": 1.949,
+"end": 2.513
+},
+{
+"word": "iki",
+"start": 2.513,
+"end": 2.821
+},
+{
+"word": "yanında",
+"start": 2.821,
+"end": 3.258
+},
+{
+"word": "dev",
+"start": 3.258,
+"end": 3.437
+},
+{
+"word": "tanklar",
+"start": 3.437,
+"end": 3.745
+},
+{
+"word": "var;",
+"start": 3.745,
+"end": 3.925
+},
+{
+"word": "yüzerken",
+"start": 4.293,
+"end": 4.713
+},
+{
+"word": "içleri",
+"start": 4.713,
+"end": 5.133
+},
+{
+"word": "havayla",
+"start": 5.133,
+"end": 5.554
+},
+{
+"word": "dolu.",
+"start": 5.554,
+"end": 5.851
+},
+{
+"word": "Dalış",
+"start": 6.059,
+"end": 6.417
+},
+{
+"word": "başlayınca",
+"start": 6.417,
+"end": 7.073
+},
+{
+"word": "üstteki",
+"start": 7.073,
+"end": 7.58
+},
+{
+"word": "kapaklar",
+"start": 7.58,
+"end": 8.087
+},
+{
+"word": "açılır,",
+"start": 8.087,
+"end": 8.595
+},
+{
+"word": "hava",
+"start": 8.875,
+"end": 9.121
+},
+{
+"word": "kaçar.",
+"start": 9.121,
+"end": 9.368
+},
+{
+"word": "Alttaki",
+"start": 9.576,
+"end": 9.943
+},
+{
+"word": "deliklerden",
+"start": 9.943,
+"end": 10.417
+},
+{
+"word": "içeri",
+"start": 10.417,
+"end": 10.784
+},
+{
+"word": "deniz",
+"start": 10.784,
+"end": 11.043
+},
+{
+"word": "suyu",
+"start": 11.043,
+"end": 11.301
+},
+{
+"word": "dolar.",
+"start": 11.301,
+"end": 11.56
+},
+{
+"word": "Denizaltı",
+"start": 11.768,
+"end": 12.385
+},
+{
+"word": "ağırlaşır",
+"start": 12.385,
+"end": 13.003
+},
+{
+"word": "ve",
+"start": 13.003,
+"end": 13.199
+},
+{
+"word": "batmaya",
+"start": 13.199,
+"end": 13.676
+},
+{
+"word": "başlar.",
+"start": 13.676,
+"end": 14.013
+},
+{
+"word": "Ama",
+"start": 14.221,
+"end": 14.496
+},
+{
+"word": "fazla",
+"start": 14.496,
+"end": 14.771
+},
+{
+"word": "su",
+"start": 14.771,
+"end": 14.932
+},
+{
+"word": "alırsa",
+"start": 14.932,
+"end": 15.322
+},
+{
+"word": "taş",
+"start": 15.322,
+"end": 15.483
+},
+{
+"word": "gibi",
+"start": 15.483,
+"end": 15.758
+},
+{
+"word": "dibe",
+"start": 15.758,
+"end": 16.033
+},
+{
+"word": "gider.",
+"start": 16.033,
+"end": 16.308
+},
+{
+"word": "O",
+"start": 16.516,
+"end": 16.688
+},
+{
+"word": "yüzden",
+"start": 16.688,
+"end": 16.983
+},
+{
+"word": "küçük",
+"start": 16.983,
+"end": 17.278
+},
+{
+"word": "tanklarla",
+"start": 17.278,
+"end": 17.696
+},
+{
+"word": "ağırlık",
+"start": 17.696,
+"end": 18.113
+},
+{
+"word": "ince",
+"start": 18.113,
+"end": 18.408
+},
+{
+"word": "ayarlanır,",
+"start": 18.408,
+"end": 18.948
+},
+{
+"word": "denizaltı",
+"start": 19.356,
+"end": 19.88
+},
+{
+"word": "suda",
+"start": 19.88,
+"end": 20.166
+},
+{
+"word": "asılı",
+"start": 20.166,
+"end": 20.57
+},
+{
+"word": "kalır.",
+"start": 20.57,
+"end": 20.856
+},
+{
+"word": "Çıkmak",
+"start": 21.064,
+"end": 21.383
+},
+{
+"word": "için",
+"start": 21.383,
+"end": 21.701
+},
+{
+"word": "tanklara",
+"start": 21.701,
+"end": 22.153
+},
+{
+"word": "basınçlı",
+"start": 22.153,
+"end": 22.604
+},
+{
+"word": "hava",
+"start": 22.604,
+"end": 22.923
+},
+{
+"word": "üflenir.",
+"start": 22.923,
+"end": 23.374
+},
+{
+"word": "Hava",
+"start": 23.582,
+"end": 23.835
+},
+{
+"word": "suyu",
+"start": 23.835,
+"end": 24.089
+},
+{
+"word": "dışarı",
+"start": 24.089,
+"end": 24.448
+},
+{
+"word": "iter,",
+"start": 24.448,
+"end": 24.702
+},
+{
+"word": "denizaltı",
+"start": 25.078,
+"end": 25.544
+},
+{
+"word": "hafifler",
+"start": 25.544,
+"end": 25.904
+},
+{
+"word": "ve",
+"start": 25.904,
+"end": 26.052
+},
+{
+"word": "yüzeye",
+"start": 26.052,
+"end": 26.412
+},
+{
+"word": "çıkar.",
+"start": 26.412,
+"end": 26.666
+},
+{
+"word": "Tıpkı",
+"start": 26.874,
+"end": 27.174
+},
+{
+"word": "ciğerini",
+"start": 27.174,
+"end": 27.724
+},
+{
+"word": "havayla",
+"start": 27.724,
+"end": 28.149
+},
+{
+"word": "doldurunca",
+"start": 28.149,
+"end": 28.698
+},
+{
+"word": "suda",
+"start": 28.698,
+"end": 28.998
+},
+{
+"word": "yüzmen,",
+"start": 28.998,
+"end": 29.298
+},
+{
+"word": "nefesini",
+"start": 29.602,
+"end": 30.036
+},
+{
+"word": "verince",
+"start": 30.036,
+"end": 30.372
+},
+{
+"word": "batman",
+"start": 30.372,
+"end": 30.608
+},
+{
+"word": "gibi.",
+"start": 30.608,
+"end": 30.845
+},
+{
+"word": "Yani",
+"start": 31.053,
+"end": 31.325
+},
+{
+"word": "denizaltı",
+"start": 31.325,
+"end": 31.823
+},
+{
+"word": "batmak",
+"start": 31.823,
+"end": 32.094
+},
+{
+"word": "için",
+"start": 32.094,
+"end": 32.366
+},
+{
+"word": "su",
+"start": 32.366,
+"end": 32.524
+},
+{
+"word": "içiyor,",
+"start": 32.524,
+"end": 32.909
+},
+{
+"word": "çıkmak",
+"start": 33.189,
+"end": 33.443
+},
+{
+"word": "için",
+"start": 33.443,
+"end": 33.696
+},
+{
+"word": "hava",
+"start": 33.696,
+"end": 33.95
+},
+{
+"word": "üflüyor.",
+"start": 33.95,
+"end": 34.309
+}
+],
+"lines": [
+{
+"text": "Denizaltı dalmak için deniz suyu içer.",
+"start": 0.04,
+"end": 1.741
+},
+{
+"text": "Gövdesinin iki yanında dev tanklar var; yüzerken içleri havayla dolu.",
+"start": 1.949,
+"end": 5.851
+},
+{
+"text": "Dalış başlayınca üstteki kapaklar açılır, hava kaçar.",
+"start": 6.059,
+"end": 9.368
+},
+{
+"text": "Alttaki deliklerden içeri deniz suyu dolar.",
+"start": 9.576,
+"end": 11.56
+},
+{
+"text": "Denizaltı ağırlaşır ve batmaya başlar.",
+"start": 11.768,
+"end": 14.013
+},
+{
+"text": "Ama fazla su alırsa taş gibi dibe gider.",
+"start": 14.221,
+"end": 16.308
+},
+{
+"text": "O yüzden küçük tanklarla ağırlık ince ayarlanır, denizaltı suda asılı kalır.",
+"start": 16.516,
+"end": 20.856
+},
+{
+"text": "Çıkmak için tanklara basınçlı hava üflenir.",
+"start": 21.064,
+"end": 23.374
+},
+{
+"text": "Hava suyu dışarı iter, denizaltı hafifler ve yüzeye çıkar.",
+"start": 23.582,
+"end": 26.666
+},
+{
+"text": "Tıpkı ciğerini havayla doldurunca suda yüzmen, nefesini verince batman gibi.",
+"start": 26.874,
+"end": 30.845
+},
+{
+"text": "Yani denizaltı batmak için su içiyor, çıkmak için hava üflüyor.",
+"start": 31.053,
+"end": 34.309
+}
+],
+"duration": 34.517
+}
