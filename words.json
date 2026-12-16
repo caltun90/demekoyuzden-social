@@ -1,0 +1,478 @@
+{
+"words": [
+{
+"word": "Yürüyen",
+"start": 0.101,
+"end": 0.362
+},
+{
+"word": "merdivenin",
+"start": 0.382,
+"end": 0.724
+},
+{
+"word": "basamakları",
+"start": 0.745,
+"end": 1.167
+},
+{
+"word": "nereye",
+"start": 1.227,
+"end": 1.449
+},
+{
+"word": "gidiyor?",
+"start": 1.469,
+"end": 1.71
+},
+{
+"word": "Merdivenin",
+"start": 1.992,
+"end": 2.394
+},
+{
+"word": "tepesindesin,",
+"start": 2.434,
+"end": 3.017
+},
+{
+"word": "basamaklar",
+"start": 3.299,
+"end": 3.761
+},
+{
+"word": "ayağının",
+"start": 3.862,
+"end": 4.204
+},
+{
+"word": "dibinde",
+"start": 4.244,
+"end": 4.566
+},
+{
+"word": "yere",
+"start": 4.606,
+"end": 4.807
+},
+{
+"word": "gömülüyor.",
+"start": 4.827,
+"end": 5.209
+},
+{
+"word": "Eğilip",
+"start": 5.47,
+"end": 5.711
+},
+{
+"word": "baksan",
+"start": 5.752,
+"end": 6.033
+},
+{
+"word": "da",
+"start": 6.053,
+"end": 6.113
+},
+{
+"word": "göremezsin,",
+"start": 6.133,
+"end": 6.635
+},
+{
+"word": "çünkü",
+"start": 6.856,
+"end": 7.077
+},
+{
+"word": "taraklı",
+"start": 7.178,
+"end": 7.499
+},
+{
+"word": "kapağın",
+"start": 7.519,
+"end": 7.84
+},
+{
+"word": "altına",
+"start": 7.88,
+"end": 8.121
+},
+{
+"word": "kayıyorlar.",
+"start": 8.162,
+"end": 8.563
+},
+{
+"word": "Her",
+"start": 9.145,
+"end": 9.286
+},
+{
+"word": "basamak",
+"start": 9.326,
+"end": 9.687
+},
+{
+"word": "bir",
+"start": 9.727,
+"end": 9.847
+},
+{
+"word": "zincire",
+"start": 9.887,
+"end": 10.229
+},
+{
+"word": "bağlı",
+"start": 10.269,
+"end": 10.509
+},
+{
+"word": "ve",
+"start": 10.73,
+"end": 10.83
+},
+{
+"word": "zincir",
+"start": 10.87,
+"end": 11.252
+},
+{
+"word": "kapalı",
+"start": 11.392,
+"end": 11.713
+},
+{
+"word": "bir",
+"start": 11.733,
+"end": 11.834
+},
+{
+"word": "halka.",
+"start": 11.874,
+"end": 12.175
+},
+{
+"word": "Tepedeki",
+"start": 12.456,
+"end": 12.818
+},
+{
+"word": "motor",
+"start": 12.838,
+"end": 13.099
+},
+{
+"word": "dişlileri",
+"start": 13.14,
+"end": 13.602
+},
+{
+"word": "çevirir,",
+"start": 13.622,
+"end": 14.004
+},
+{
+"word": "halka",
+"start": 14.225,
+"end": 14.526
+},
+{
+"word": "hiç",
+"start": 14.647,
+"end": 14.848
+},
+{
+"word": "durmadan",
+"start": 14.908,
+"end": 15.27
+},
+{
+"word": "döner.",
+"start": 15.31,
+"end": 15.592
+},
+{
+"word": "Peki",
+"start": 15.834,
+"end": 16.055
+},
+{
+"word": "düz",
+"start": 16.277,
+"end": 16.478
+},
+{
+"word": "bir",
+"start": 16.518,
+"end": 16.599
+},
+{
+"word": "bant",
+"start": 16.639,
+"end": 16.901
+},
+{
+"word": "nasıl",
+"start": 16.941,
+"end": 17.183
+},
+{
+"word": "merdivene",
+"start": 17.203,
+"end": 17.605
+},
+{
+"word": "dönüşüyor?",
+"start": 17.626,
+"end": 18.028
+},
+{
+"word": "Her",
+"start": 18.572,
+"end": 18.733
+},
+{
+"word": "basamağın",
+"start": 18.773,
+"end": 19.196
+},
+{
+"word": "iki",
+"start": 19.337,
+"end": 19.478
+},
+{
+"word": "çift",
+"start": 19.518,
+"end": 19.699
+},
+{
+"word": "tekerleği",
+"start": 19.76,
+"end": 20.203
+},
+{
+"word": "var",
+"start": 20.243,
+"end": 20.364
+},
+{
+"word": "ve",
+"start": 20.565,
+"end": 20.645
+},
+{
+"word": "iki",
+"start": 20.766,
+"end": 20.968
+},
+{
+"word": "ayrı",
+"start": 21.048,
+"end": 21.25
+},
+{
+"word": "rayda",
+"start": 21.29,
+"end": 21.531
+},
+{
+"word": "gidiyor.",
+"start": 21.552,
+"end": 21.813
+},
+{
+"word": "Eğimde",
+"start": 22.074,
+"end": 22.396
+},
+{
+"word": "raylar",
+"start": 22.436,
+"end": 22.737
+},
+{
+"word": "ayrılınca",
+"start": 22.857,
+"end": 23.319
+},
+{
+"word": "basamak",
+"start": 23.379,
+"end": 23.741
+},
+{
+"word": "dikleşir,",
+"start": 23.761,
+"end": 24.202
+},
+{
+"word": "uçlarda",
+"start": 24.503,
+"end": 24.885
+},
+{
+"word": "birleşince",
+"start": 24.905,
+"end": 25.387
+},
+{
+"word": "düzleşir.",
+"start": 25.447,
+"end": 25.868
+},
+{
+"word": "Tepede",
+"start": 26.149,
+"end": 26.451
+},
+{
+"word": "düzleşen",
+"start": 26.491,
+"end": 26.934
+},
+{
+"word": "basamak",
+"start": 26.954,
+"end": 27.296
+},
+{
+"word": "içeride",
+"start": 27.537,
+"end": 27.899
+},
+{
+"word": "ters",
+"start": 27.96,
+"end": 28.241
+},
+{
+"word": "döner",
+"start": 28.282,
+"end": 28.563
+},
+{
+"word": "ve",
+"start": 28.684,
+"end": 28.785
+},
+{
+"word": "senin",
+"start": 28.845,
+"end": 29.106
+},
+{
+"word": "altından",
+"start": 29.167,
+"end": 29.529
+},
+{
+"word": "aşağı",
+"start": 29.629,
+"end": 29.911
+},
+{
+"word": "iner.",
+"start": 29.951,
+"end": 30.112
+},
+{
+"word": "Yani",
+"start": 30.393,
+"end": 30.654
+},
+{
+"word": "tepede",
+"start": 30.795,
+"end": 31.117
+},
+{
+"word": "kaybolan",
+"start": 31.137,
+"end": 31.558
+},
+{
+"word": "basamak,",
+"start": 31.599,
+"end": 31.94
+},
+{
+"word": "altta",
+"start": 32.221,
+"end": 32.503
+},
+{
+"word": "yeniden",
+"start": 32.563,
+"end": 32.944
+},
+{
+"word": "yere",
+"start": 32.985,
+"end": 33.165
+},
+{
+"word": "çıkıyor.",
+"start": 33.206,
+"end": 33.487
+}
+],
+"lines": [
+{
+"text": "Yürüyen merdivenin basamakları nereye gidiyor?",
+"start": 0.042,
+"end": 1.731
+},
+{
+"text": "Merdivenin tepesindesin, basamaklar ayağının dibinde yere gömülüyor.",
+"start": 1.951,
+"end": 5.23
+},
+{
+"text": "Eğilip baksan da göremezsin, çünkü taraklı kapağın altına kayıyorlar.",
+"start": 5.45,
+"end": 8.644
+},
+{
+"text": "Her basamak bir zincire bağlı ve zincir kapalı bir halka.",
+"start": 8.864,
+"end": 12.235
+},
+{
+"text": "Tepedeki motor dişlileri çevirir, halka hiç durmadan döner.",
+"start": 12.456,
+"end": 15.612
+},
+{
+"text": "Peki düz bir bant nasıl merdivene dönüşüyor?",
+"start": 15.833,
+"end": 18.049
+},
+{
+"text": "Her basamağın iki çift tekerleği var ve iki ayrı rayda gidiyor.",
+"start": 18.269,
+"end": 21.834
+},
+{
+"text": "Eğimde raylar ayrılınca basamak dikleşir, uçlarda birleşince düzleşir.",
+"start": 22.054,
+"end": 25.929
+},
+{
+"text": "Tepede düzleşen basamak içeride ters döner ve senin altından aşağı iner.",
+"start": 26.149,
+"end": 30.173
+},
+{
+"text": "Yani tepede kaybolan basamak, altta yeniden yere çıkıyor.",
+"start": 30.393,
+"end": 33.447
+}
+],
+"duration": 33.667,
+"hizalama": "whisperx-tr"
+}
