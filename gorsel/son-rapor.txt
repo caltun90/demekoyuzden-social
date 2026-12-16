@@ -1,4 +1,12 @@
-HATA arkaplan/kulak-sensor.png: gpt-image-2: 429 {
+HATA arkaplan/avm-merdiven.png: gpt-image-2: 429 {
+  "error": {
+    "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+    "type": "insufficient_quota",
+    "param": null,
+    "code": "credit_balance_exhausted"
+  }
+}
+HATA karakter/emre/egil.png: gpt-image-2.6-sunburst: 429 {
   "error": {
     "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
     "type": "insufficient_quota",
