@@ -1532,5 +1532,23 @@
   "muzik": "organic metalic ambience (burning-mir, CC0)",
   "iskelet": "v1",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "troxler",
+  "dilim": "19:00",
+  "konu_turu": "algı",
+  "konu": "Bir noktaya uzun bakınca kenardaki şeyler neden kaybolur? Troxler etkisi (göz değişmeyen uyaranı haber vermeyi bırakır; sabit bakışta mikro sıçramalar azalır; önce çevredeki bulanık şekiller solar; 1804 Troxler). Çizgi stili, kalıp A, video içinde deney.",
+  "baslik": "Bir noktaya bakınca kenarlar neden kaybolur? Lekeler yerinde, onları beynin siliyor",
+  "kaynaklar": [
+   "Martinez-Conde, Macknik, Troncoso, Dyar 2006, Neuron 49(2):297-305: Microsaccades counteract visual fading during fixation",
+   "Costela ve ark. 2013, PeerJ: Microsaccades restore the visibility of minute foveal targets",
+   "Barrow Neurological Institute: The Role of Eye Movements During Visual Fixation",
+   "Alexander ve ark. 2021 (PMC7878487)"
+  ],
+  "sure_sn": 33.7,
+  "muzik": "Statusq - 3 am West End (statusq, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi"
  }
 ]
