@@ -1512,5 +1512,25 @@
   "muzik": "Marching Band Passes By (FlatHill, CC0)",
   "iskelet": "v1",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "yuruyen-merdiven",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Yürüyen merdivenin basamakları nereye gidiyor? (basamaklar kapalı zincir halkasına bağlı; tepede taraklı plakanın altına kayıp ters dönüyor, alttan geri iniyor; iki çift tekerlek iki ayrı rayda, raylar ayrılınca merdiven, birleşince düz). Çizgi stili, kalıp B; görseller kodla çizildi.",
+  "baslik": "Yürüyen merdivenin basamakları nereye gidiyor? Kaybolmuyor, altından ters dönüyor",
+  "kaynaklar": [
+   "HowStuffWorks: How Escalators Work",
+   "Encyclopedia.com: Escalator (How Products Are Made)",
+   "US2570135A Moving stairway (patent)",
+   "Designing Buildings Wiki: Escalator components",
+   "How It Works: How do escalators work?",
+   "Hackaday 2024: Tech In Plain Sight: Escalators"
+  ],
+  "sure_sn": 34.1,
+  "muzik": "organic metalic ambience (burning-mir, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi"
  }
 ]
