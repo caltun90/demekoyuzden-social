@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 94 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.15 sn, en büyük 0.78 sn
+00 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.19 sn | Marmaray'ın denizin altındaki kısmı hiç kazılmadı.
+01 tamam  skor 0.93  ort. fark 0.03 sn  en büyük 0.10 sn | Tünel, Tuzla'da kuru bir havuzda parça parça döküldü.
+02 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.35 sn | Çoğu parça bir futbol sahasından uzun, 18 bin ton kadar ağır.
+03 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.24 sn | Uçları kapatılınca içi hava dolu kaldı ve bu dev beton suda yüzdü.
+04 tamam  skor 0.90  ort. fark 0.16 sn  en büyük 0.23 sn | Römorkörler parçaları Boğaz'a çekti.
+05 tamam  skor 0.92  ort. fark 0.15 sn  en büyük 0.22 sn | Deniz dibinde önceden bir hendek kazılmıştı.
+06 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.16 sn | Parçanın içine su dolduruldu, ağırlaşan tüp hendeğe yavaşça indi.
+07 tamam  skor 0.88  ort. fark 0.52 sn  en büyük 0.78 sn | En derin yeri, deniz yüzünden 60 metre aşağıda.
+08 tamam  skor 0.90  ort. fark 0.18 sn  en büyük 0.24 sn | Peki parçalar birbirine nasıl yapıştı?
+09 tamam  skor 0.95  ort. fark 0.08 sn  en büyük 0.22 sn | Aradaki su boşaltıldı, denizin basıncı tüpü bir öncekine bastırdı.
+10 tamam  skor 0.93  ort. fark 0.20 sn  en büyük 0.32 sn | Tıpkı lavabo tıpasını suyun ağırlığının yerine oturtması gibi.
+11 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.26 sn | Altından geçtiğin tünel, aslında denize batırılmış 11 parça.
