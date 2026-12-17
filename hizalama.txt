@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 92 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 0.75 sn
+00 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Esnerken duyduğun o gürültü dışarıdan gelmiyor.
+01 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.15 sn | Şimdi esnemeye çalış ya da gözlerini sıkıca yum.
+02 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.09 sn | Kulağının içinde boğuk bir gümbürtü duyabilirsin.
+03 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.11 sn | O ses, kulağının içindeki minicik bir kasın sesi.
+04 tamam  skor 0.90  ort. fark 0.16 sn  en büyük 0.30 sn | Kulak zarının hemen arkasında duruyor, adı tensör timpani.
+05 tamam  skor 0.90  ort. fark 0.24 sn  en büyük 0.40 sn | Kasılınca kulak zarını içeri çekip geriyor.
+06 tamam  skor 0.88  ort. fark 0.13 sn  en büyük 0.30 sn | Gerilen zar daha az titrer, dışarıdaki sesler bir an boğuklaşır.
+07 tamam  skor 0.87  ort. fark 0.26 sn  en büyük 0.41 sn | Tıpkı çalan bir davulun derisine elini bastırman gibi.
+08 tamam  skor 0.89  ort. fark 0.51 sn  en büyük 0.75 sn | Bu kas çiğnerken, yutkunurken ve derin esnerken kendiliğinden kasılır.
+09 tamam  skor 0.91  ort. fark 0.27 sn  en büyük 0.32 sn | Bazı insanlar onu istediği an kasabiliyor.
+10 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.47 sn | 2021'de yapılan bir ankette, katılanların yüzde 43'ü yapabildiğini söyledi.
+11 tamam  skor 0.84  ort. fark 0.22 sn  en büyük 0.30 sn | Şimdi bir daha esne ve o gürültüyü dinle.

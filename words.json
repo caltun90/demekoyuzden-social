@@ -1,0 +1,528 @@
+{
+"words": [
+{
+"word": "Esnerken",
+"start": 0.04,
+"end": 0.382
+},
+{
+"word": "duyduğun",
+"start": 0.402,
+"end": 0.603
+},
+{
+"word": "o",
+"start": 0.664,
+"end": 0.704
+},
+{
+"word": "gürültü",
+"start": 0.724,
+"end": 1.046
+},
+{
+"word": "dışarıdan",
+"start": 1.146,
+"end": 1.428
+},
+{
+"word": "gelmiyor.",
+"start": 1.468,
+"end": 1.73
+},
+{
+"word": "Şimdi",
+"start": 1.958,
+"end": 2.22
+},
+{
+"word": "esnemeye",
+"start": 2.36,
+"end": 2.702
+},
+{
+"word": "çalış",
+"start": 2.742,
+"end": 3.064
+},
+{
+"word": "ya",
+"start": 3.164,
+"end": 3.245
+},
+{
+"word": "da",
+"start": 3.265,
+"end": 3.365
+},
+{
+"word": "gözlerini",
+"start": 3.466,
+"end": 3.848
+},
+{
+"word": "sıkıca",
+"start": 3.888,
+"end": 4.21
+},
+{
+"word": "yum.",
+"start": 4.25,
+"end": 4.37
+},
+{
+"word": "Kulağının",
+"start": 4.64,
+"end": 5.002
+},
+{
+"word": "içinde",
+"start": 5.022,
+"end": 5.304
+},
+{
+"word": "boğuk",
+"start": 5.364,
+"end": 5.666
+},
+{
+"word": "bir",
+"start": 5.707,
+"end": 5.807
+},
+{
+"word": "gümbürtü",
+"start": 5.827,
+"end": 6.27
+},
+{
+"word": "duyabilirsin.",
+"start": 6.29,
+"end": 6.793
+},
+{
+"word": "O",
+"start": 7.023,
+"end": 7.063
+},
+{
+"word": "ses,",
+"start": 7.103,
+"end": 7.386
+},
+{
+"word": "kulağının",
+"start": 7.567,
+"end": 7.93
+},
+{
+"word": "içindeki",
+"start": 7.95,
+"end": 8.293
+},
+{
+"word": "minicik",
+"start": 8.414,
+"end": 8.877
+},
+{
+"word": "bir",
+"start": 8.917,
+"end": 8.998
+},
+{
+"word": "kasın",
+"start": 9.038,
+"end": 9.28
+},
+{
+"word": "sesi.",
+"start": 9.3,
+"end": 9.542
+},
+{
+"word": "Kulak",
+"start": 10.073,
+"end": 10.295
+},
+{
+"word": "zarının",
+"start": 10.315,
+"end": 10.557
+},
+{
+"word": "hemen",
+"start": 10.617,
+"end": 10.858
+},
+{
+"word": "arkasında",
+"start": 10.879,
+"end": 11.261
+},
+{
+"word": "duruyor,",
+"start": 11.281,
+"end": 11.543
+},
+{
+"word": "adı",
+"start": 11.764,
+"end": 11.966
+},
+{
+"word": "tensör",
+"start": 12.086,
+"end": 12.489
+},
+{
+"word": "timpani.",
+"start": 12.529,
+"end": 12.891
+},
+{
+"word": "Kasılınca",
+"start": 13.402,
+"end": 13.924
+},
+{
+"word": "kulak",
+"start": 14.044,
+"end": 14.265
+},
+{
+"word": "zarını",
+"start": 14.305,
+"end": 14.526
+},
+{
+"word": "içeri",
+"start": 14.607,
+"end": 14.848
+},
+{
+"word": "çekip",
+"start": 14.868,
+"end": 15.129
+},
+{
+"word": "geriyor.",
+"start": 15.169,
+"end": 15.491
+},
+{
+"word": "Gerilen",
+"start": 16.02,
+"end": 16.362
+},
+{
+"word": "zar",
+"start": 16.402,
+"end": 16.622
+},
+{
+"word": "daha",
+"start": 16.703,
+"end": 16.863
+},
+{
+"word": "az",
+"start": 16.944,
+"end": 17.064
+},
+{
+"word": "titrer,",
+"start": 17.084,
+"end": 17.405
+},
+{
+"word": "dışarıdaki",
+"start": 17.626,
+"end": 18.007
+},
+{
+"word": "sesler",
+"start": 18.048,
+"end": 18.349
+},
+{
+"word": "bir",
+"start": 18.389,
+"end": 18.509
+},
+{
+"word": "an",
+"start": 18.549,
+"end": 18.67
+},
+{
+"word": "boğuklaşır.",
+"start": 18.71,
+"end": 19.192
+},
+{
+"word": "Tıpkı",
+"start": 19.721,
+"end": 20.022
+},
+{
+"word": "çalan",
+"start": 20.082,
+"end": 20.383
+},
+{
+"word": "bir",
+"start": 20.423,
+"end": 20.503
+},
+{
+"word": "davulun",
+"start": 20.523,
+"end": 20.824
+},
+{
+"word": "derisine",
+"start": 20.864,
+"end": 21.205
+},
+{
+"word": "elini",
+"start": 21.305,
+"end": 21.526
+},
+{
+"word": "bastırman",
+"start": 21.546,
+"end": 21.987
+},
+{
+"word": "gibi.",
+"start": 22.007,
+"end": 22.148
+},
+{
+"word": "Bu",
+"start": 22.777,
+"end": 22.858
+},
+{
+"word": "kas",
+"start": 22.878,
+"end": 23.179
+},
+{
+"word": "çiğnerken,",
+"start": 23.339,
+"end": 23.981
+},
+{
+"word": "yutkunurken",
+"start": 24.101,
+"end": 24.703
+},
+{
+"word": "ve",
+"start": 24.763,
+"end": 24.844
+},
+{
+"word": "derin",
+"start": 24.904,
+"end": 25.165
+},
+{
+"word": "esnerken",
+"start": 25.185,
+"end": 25.606
+},
+{
+"word": "kendiliğinden",
+"start": 25.646,
+"end": 26.148
+},
+{
+"word": "kasılır.",
+"start": 26.188,
+"end": 26.489
+},
+{
+"word": "Bazı",
+"start": 27.059,
+"end": 27.301
+},
+{
+"word": "insanlar",
+"start": 27.341,
+"end": 27.703
+},
+{
+"word": "onu",
+"start": 27.784,
+"end": 27.924
+},
+{
+"word": "istediği",
+"start": 28.045,
+"end": 28.468
+},
+{
+"word": "an",
+"start": 28.528,
+"end": 28.609
+},
+{
+"word": "kasabiliyor.",
+"start": 28.629,
+"end": 29.112
+},
+{
+"word": "2021'de",
+"start": 29.32,
+"end": 29.963
+},
+{
+"word": "yapılan",
+"start": 30.003,
+"end": 30.244
+},
+{
+"word": "bir",
+"start": 30.284,
+"end": 30.344
+},
+{
+"word": "ankette,",
+"start": 30.384,
+"end": 30.785
+},
+{
+"word": "katılanların",
+"start": 30.806,
+"end": 31.408
+},
+{
+"word": "yüzde",
+"start": 31.448,
+"end": 31.689
+},
+{
+"word": "43'ü",
+"start": 31.749,
+"end": 32.17
+},
+{
+"word": "yapabildiğini",
+"start": 32.231,
+"end": 32.732
+},
+{
+"word": "söyledi.",
+"start": 32.773,
+"end": 33.074
+},
+{
+"word": "Şimdi",
+"start": 33.623,
+"end": 33.844
+},
+{
+"word": "bir",
+"start": 33.904,
+"end": 33.984
+},
+{
+"word": "daha",
+"start": 34.025,
+"end": 34.185
+},
+{
+"word": "esne",
+"start": 34.245,
+"end": 34.506
+},
+{
+"word": "ve",
+"start": 34.667,
+"end": 34.747
+},
+{
+"word": "o",
+"start": 34.867,
+"end": 34.948
+},
+{
+"word": "gürültüyü",
+"start": 34.988,
+"end": 35.389
+},
+{
+"word": "dinle.",
+"start": 35.409,
+"end": 35.65
+}
+],
+"lines": [
+{
+"text": "Esnerken duyduğun o gürültü dışarıdan gelmiyor.",
+"start": 0.04,
+"end": 1.73
+},
+{
+"text": "Şimdi esnemeye çalış ya da gözlerini sıkıca yum.",
+"start": 1.938,
+"end": 4.411
+},
+{
+"text": "Kulağının içinde boğuk bir gümbürtü duyabilirsin.",
+"start": 4.619,
+"end": 6.794
+},
+{
+"text": "O ses, kulağının içindeki minicik bir kasın sesi.",
+"start": 7.002,
+"end": 9.563
+},
+{
+"text": "Kulak zarının hemen arkasında duruyor, adı tensör timpani.",
+"start": 9.771,
+"end": 12.892
+},
+{
+"text": "Kasılınca kulak zarını içeri çekip geriyor.",
+"start": 13.1,
+"end": 15.511
+},
+{
+"text": "Gerilen zar daha az titrer, dışarıdaki sesler bir an boğuklaşır.",
+"start": 15.719,
+"end": 19.232
+},
+{
+"text": "Tıpkı çalan bir davulun derisine elini bastırman gibi.",
+"start": 19.44,
+"end": 22.188
+},
+{
+"text": "Bu kas çiğnerken, yutkunurken ve derin esnerken kendiliğinden kasılır.",
+"start": 22.396,
+"end": 26.549
+},
+{
+"text": "Bazı insanlar onu istediği an kasabiliyor.",
+"start": 26.757,
+"end": 29.112
+},
+{
+"text": "2021'de yapılan bir ankette, katılanların yüzde 43'ü yapabildiğini söyledi.",
+"start": 29.32,
+"end": 33.114
+},
+{
+"text": "Şimdi bir daha esne ve o gürültüyü dinle.",
+"start": 33.322,
+"end": 35.63
+}
+],
+"duration": 35.838,
+"hizalama": "whisperx-tr"
+}
