@@ -1,0 +1,1128 @@
+{
+"text": "Ve işte o anda kendini berbat hissetmeye başlıyorsun. Connecticut Üniversitesi'ndeki araştırmacılara göre, gribin ateşi, baş ağrısı, halsizliği ve iştahsızlığı büyük ölçüde bu habercilerin işi. Yani yatağa düşmenin asıl nedeni virüsün kendisi değil, bedeninin çaldığı alarm. Bu ilk duyduğunda saçma geliyor. Beden neden kendine bunu yapsın ki? Cevap biraz sonra ateşin içinde saklı. İkinci gecenin ortası. Battaniyenin altındasın ama dişlerin birbirine vuruyor. Oda sıcak, sen buz gibisin. Annen kapıdan bakıp alnına dokunuyor ve yanıyorsun diyor. Termometreye bakıyorsun, 39 derece. Nasıl olur da ateşin varken üşürsün? Beyninin derinlerinde hipotalamus diye küçük bir bölge var. Bu bölge bedeninin termostatı gibi çalışıyor ve normalde seni 37 derece civarında tutuyor. Sitokinlerin mesajı beynine ulaşınca orada prostaglandin E2 adlı bir madde üretiliyor. Bu madde termostatın ayarını yukarı çeviriyor. Artık beynine göre doğru sıcaklık 39 derece. Sen hala 37'de desin. Yani beynine göre şu an donuyorsun. Bu yüzden kasların titremeye başlıyor. Çünkü titreme ısı üretmenin en hızlı yolu. Cildindeki damarlar büzülüyor, ellerin ve ayakların soğuyor. Sen de battaniyeye sarılıyorsun. Yani ateşi virüs yakmadı. Ateşi sen yaktın. Hem de bilerek. Bu strateji o kadar eski ki soğukkanlı hayvanlarda bile görülüyor. Peki bunun ne faydası var?",
+"words": [
+{
+"word": "Ve",
+"start": 0.051,
+"end": 0.171,
+"score": 0.903
+},
+{
+"word": "işte",
+"start": 0.211,
+"end": 0.431,
+"score": 0.886
+},
+{
+"word": "o",
+"start": 0.551,
+"end": 0.631,
+"score": 0.806
+},
+{
+"word": "anda",
+"start": 0.711,
+"end": 0.971,
+"score": 0.859
+},
+{
+"word": "kendini",
+"start": 1.011,
+"end": 1.431,
+"score": 0.894
+},
+{
+"word": "berbat",
+"start": 1.491,
+"end": 1.871,
+"score": 0.966
+},
+{
+"word": "hissetmeye",
+"start": 1.891,
+"end": 2.372,
+"score": 0.831
+},
+{
+"word": "başlıyorsun.",
+"start": 2.392,
+"end": 2.912,
+"score": 0.847
+},
+{
+"word": "Connecticut",
+"start": 3.472,
+"end": 4.112,
+"score": 0.591
+},
+{
+"word": "Üniversitesi'ndeki",
+"start": 4.132,
+"end": 4.812,
+"score": 0.762
+},
+{
+"word": "araştırmacılara",
+"start": 4.852,
+"end": 5.592,
+"score": 0.924
+},
+{
+"word": "göre,",
+"start": 5.612,
+"end": 5.893,
+"score": 0.811
+},
+{
+"word": "gribin",
+"start": 6.113,
+"end": 6.453,
+"score": 0.858
+},
+{
+"word": "ateşi,",
+"start": 6.553,
+"end": 7.013,
+"score": 0.952
+},
+{
+"word": "baş",
+"start": 7.173,
+"end": 7.393,
+"score": 0.974
+},
+{
+"word": "ağrısı,",
+"start": 7.453,
+"end": 7.913,
+"score": 0.942
+},
+{
+"word": "halsizliği",
+"start": 8.133,
+"end": 8.713,
+"score": 0.89
+},
+{
+"word": "ve",
+"start": 8.733,
+"end": 8.833,
+"score": 0.735
+},
+{
+"word": "iştahsızlığı",
+"start": 8.873,
+"end": 9.513,
+"score": 0.9
+},
+{
+"word": "büyük",
+"start": 9.593,
+"end": 9.834,
+"score": 0.963
+},
+{
+"word": "ölçüde",
+"start": 9.934,
+"end": 10.194,
+"score": 0.859
+},
+{
+"word": "bu",
+"start": 10.214,
+"end": 10.294,
+"score": 0.984
+},
+{
+"word": "habercilerin",
+"start": 10.314,
+"end": 10.834,
+"score": 0.903
+},
+{
+"word": "işi.",
+"start": 10.854,
+"end": 11.054,
+"score": 0.941
+},
+{
+"word": "Yani",
+"start": 11.654,
+"end": 11.874,
+"score": 0.866
+},
+{
+"word": "yatağa",
+"start": 11.914,
+"end": 12.194,
+"score": 0.818
+},
+{
+"word": "düşmenin",
+"start": 12.234,
+"end": 12.614,
+"score": 0.857
+},
+{
+"word": "asıl",
+"start": 12.734,
+"end": 12.994,
+"score": 0.916
+},
+{
+"word": "nedeni",
+"start": 13.034,
+"end": 13.374,
+"score": 0.917
+},
+{
+"word": "virüsün",
+"start": 13.414,
+"end": 13.755,
+"score": 0.905
+},
+{
+"word": "kendisi",
+"start": 13.775,
+"end": 14.195,
+"score": 0.759
+},
+{
+"word": "değil,",
+"start": 14.235,
+"end": 14.515,
+"score": 0.997
+},
+{
+"word": "bedeninin",
+"start": 14.815,
+"end": 15.315,
+"score": 0.957
+},
+{
+"word": "çaldığı",
+"start": 15.375,
+"end": 15.835,
+"score": 0.949
+},
+{
+"word": "alarm.",
+"start": 15.955,
+"end": 16.235,
+"score": 0.807
+},
+{
+"word": "Bu",
+"start": 16.915,
+"end": 17.035,
+"score": 0.978
+},
+{
+"word": "ilk",
+"start": 17.175,
+"end": 17.295,
+"score": 0.995
+},
+{
+"word": "duyduğunda",
+"start": 17.315,
+"end": 17.656,
+"score": 0.796
+},
+{
+"word": "saçma",
+"start": 17.676,
+"end": 17.996,
+"score": 0.892
+},
+{
+"word": "geliyor.",
+"start": 18.016,
+"end": 18.316,
+"score": 0.821
+},
+{
+"word": "Beden",
+"start": 18.676,
+"end": 18.936,
+"score": 0.971
+},
+{
+"word": "neden",
+"start": 18.976,
+"end": 19.196,
+"score": 0.912
+},
+{
+"word": "kendine",
+"start": 19.216,
+"end": 19.536,
+"score": 0.787
+},
+{
+"word": "bunu",
+"start": 19.556,
+"end": 19.676,
+"score": 0.955
+},
+{
+"word": "yapsın",
+"start": 19.716,
+"end": 19.976,
+"score": 0.856
+},
+{
+"word": "ki?",
+"start": 19.996,
+"end": 20.176,
+"score": 1.0
+},
+{
+"word": "Cevap",
+"start": 20.816,
+"end": 21.076,
+"score": 0.938
+},
+{
+"word": "biraz",
+"start": 21.156,
+"end": 21.436,
+"score": 0.828
+},
+{
+"word": "sonra",
+"start": 21.476,
+"end": 21.797,
+"score": 0.929
+},
+{
+"word": "ateşin",
+"start": 21.897,
+"end": 22.217,
+"score": 0.898
+},
+{
+"word": "içinde",
+"start": 22.237,
+"end": 22.477,
+"score": 0.864
+},
+{
+"word": "saklı.",
+"start": 22.517,
+"end": 22.817,
+"score": 0.761
+},
+{
+"word": "İkinci",
+"start": 23.733,
+"end": 24.013,
+"score": 0.828
+},
+{
+"word": "gecenin",
+"start": 24.033,
+"end": 24.373,
+"score": 0.903
+},
+{
+"word": "ortası.",
+"start": 24.413,
+"end": 24.833,
+"score": 0.931
+},
+{
+"word": "Battaniyenin",
+"start": 24.853,
+"end": 25.913,
+"score": 0.767
+},
+{
+"word": "altındasın",
+"start": 25.953,
+"end": 26.453,
+"score": 0.918
+},
+{
+"word": "ama",
+"start": 26.513,
+"end": 26.734,
+"score": 0.905
+},
+{
+"word": "dişlerin",
+"start": 26.774,
+"end": 27.234,
+"score": 0.972
+},
+{
+"word": "birbirine",
+"start": 27.274,
+"end": 27.774,
+"score": 0.933
+},
+{
+"word": "vuruyor.",
+"start": 27.834,
+"end": 28.134,
+"score": 0.94
+},
+{
+"word": "Oda",
+"start": 28.154,
+"end": 28.654,
+"score": 0.906
+},
+{
+"word": "sıcak,",
+"start": 28.694,
+"end": 29.114,
+"score": 0.921
+},
+{
+"word": "sen",
+"start": 29.134,
+"end": 29.534,
+"score": 0.995
+},
+{
+"word": "buz",
+"start": 29.574,
+"end": 29.794,
+"score": 0.998
+},
+{
+"word": "gibisin.",
+"start": 29.834,
+"end": 30.194,
+"score": 0.929
+},
+{
+"word": "Annen",
+"start": 30.214,
+"end": 31.074,
+"score": 0.925
+},
+{
+"word": "kapıdan",
+"start": 31.094,
+"end": 31.434,
+"score": 0.957
+},
+{
+"word": "bakıp",
+"start": 31.474,
+"end": 31.694,
+"score": 0.995
+},
+{
+"word": "alnına",
+"start": 31.734,
+"end": 32.054,
+"score": 0.939
+},
+{
+"word": "dokunuyor",
+"start": 32.094,
+"end": 32.474,
+"score": 0.955
+},
+{
+"word": "ve",
+"start": 32.495,
+"end": 32.595,
+"score": 0.95
+},
+{
+"word": "yanıyorsun",
+"start": 32.655,
+"end": 33.175,
+"score": 0.926
+},
+{
+"word": "diyor.",
+"start": 33.215,
+"end": 33.435,
+"score": 0.697
+},
+{
+"word": "Termometreye",
+"start": 33.455,
+"end": 34.435,
+"score": 0.9
+},
+{
+"word": "bakıyorsun,",
+"start": 34.455,
+"end": 35.295,
+"score": 0.904
+},
+{
+"word": "39",
+"start": 35.555,
+"end": 35.815,
+"score": 0.849
+},
+{
+"word": "derece.",
+"start": 35.895,
+"end": 36.255,
+"score": 0.91
+},
+{
+"word": "Nasıl",
+"start": 36.275,
+"end": 37.215,
+"score": 0.949
+},
+{
+"word": "olur",
+"start": 37.255,
+"end": 37.435,
+"score": 0.834
+},
+{
+"word": "da",
+"start": 37.475,
+"end": 37.515,
+"score": 0.5
+},
+{
+"word": "ateşin",
+"start": 37.575,
+"end": 37.835,
+"score": 0.975
+},
+{
+"word": "varken",
+"start": 37.875,
+"end": 38.175,
+"score": 0.886
+},
+{
+"word": "üşürsün?",
+"start": 38.195,
+"end": 38.576,
+"score": 0.793
+},
+{
+"word": "Beyninin",
+"start": 38.656,
+"end": 39.936,
+"score": 0.836
+},
+{
+"word": "derinlerinde",
+"start": 39.956,
+"end": 40.556,
+"score": 0.929
+},
+{
+"word": "hipotalamus",
+"start": 40.616,
+"end": 41.316,
+"score": 0.919
+},
+{
+"word": "diye",
+"start": 41.336,
+"end": 41.476,
+"score": 0.451
+},
+{
+"word": "küçük",
+"start": 41.516,
+"end": 41.756,
+"score": 0.818
+},
+{
+"word": "bir",
+"start": 41.776,
+"end": 41.856,
+"score": 0.89
+},
+{
+"word": "bölge",
+"start": 41.876,
+"end": 42.136,
+"score": 0.995
+},
+{
+"word": "var.",
+"start": 42.156,
+"end": 42.316,
+"score": 0.974
+},
+{
+"word": "Bu",
+"start": 42.336,
+"end": 42.936,
+"score": 1.0
+},
+{
+"word": "bölge",
+"start": 42.956,
+"end": 43.256,
+"score": 0.901
+},
+{
+"word": "bedeninin",
+"start": 43.336,
+"end": 43.856,
+"score": 0.927
+},
+{
+"word": "termostatı",
+"start": 43.876,
+"end": 44.417,
+"score": 0.883
+},
+{
+"word": "gibi",
+"start": 44.457,
+"end": 44.577,
+"score": 0.768
+},
+{
+"word": "çalışıyor",
+"start": 44.617,
+"end": 45.037,
+"score": 0.927
+},
+{
+"word": "ve",
+"start": 45.077,
+"end": 45.297,
+"score": 0.97
+},
+{
+"word": "normalde",
+"start": 45.377,
+"end": 45.777,
+"score": 0.907
+},
+{
+"word": "seni",
+"start": 45.797,
+"end": 45.997,
+"score": 0.797
+},
+{
+"word": "37",
+"start": 46.037,
+"end": 46.237,
+"score": 0.764
+},
+{
+"word": "derece",
+"start": 46.277,
+"end": 46.737,
+"score": 0.822
+},
+{
+"word": "civarında",
+"start": 46.777,
+"end": 47.177,
+"score": 0.9
+},
+{
+"word": "tutuyor.",
+"start": 47.217,
+"end": 47.537,
+"score": 0.848
+},
+{
+"word": "Sitokinlerin",
+"start": 47.557,
+"end": 48.777,
+"score": 0.923
+},
+{
+"word": "mesajı",
+"start": 48.817,
+"end": 49.117,
+"score": 0.991
+},
+{
+"word": "beynine",
+"start": 49.157,
+"end": 49.497,
+"score": 0.851
+},
+{
+"word": "ulaşınca",
+"start": 49.537,
+"end": 49.997,
+"score": 0.916
+},
+{
+"word": "orada",
+"start": 50.118,
+"end": 50.598,
+"score": 0.917
+},
+{
+"word": "prostaglandin",
+"start": 50.638,
+"end": 51.378,
+"score": 0.856
+},
+{
+"word": "E2",
+"start": 51.418,
+"end": 51.698,
+"score": 0.874
+},
+{
+"word": "adlı",
+"start": 51.798,
+"end": 52.018,
+"score": 0.914
+},
+{
+"word": "bir",
+"start": 52.038,
+"end": 52.118,
+"score": 0.896
+},
+{
+"word": "madde",
+"start": 52.138,
+"end": 52.358,
+"score": 0.994
+},
+{
+"word": "üretiliyor.",
+"start": 52.378,
+"end": 52.838,
+"score": 0.935
+},
+{
+"word": "Bu",
+"start": 53.419,
+"end": 53.499,
+"score": 0.78
+},
+{
+"word": "madde",
+"start": 53.539,
+"end": 53.919,
+"score": 0.972
+},
+{
+"word": "termostatın",
+"start": 53.999,
+"end": 54.599,
+"score": 0.806
+},
+{
+"word": "ayarını",
+"start": 54.719,
+"end": 55.019,
+"score": 0.897
+},
+{
+"word": "yukarı",
+"start": 55.059,
+"end": 55.3,
+"score": 0.829
+},
+{
+"word": "çeviriyor.",
+"start": 55.32,
+"end": 55.74,
+"score": 0.944
+},
+{
+"word": "Artık",
+"start": 56.42,
+"end": 56.68,
+"score": 0.911
+},
+{
+"word": "beynine",
+"start": 56.72,
+"end": 57.04,
+"score": 0.975
+},
+{
+"word": "göre",
+"start": 57.08,
+"end": 57.26,
+"score": 0.874
+},
+{
+"word": "doğru",
+"start": 57.3,
+"end": 57.52,
+"score": 0.894
+},
+{
+"word": "sıcaklık",
+"start": 57.56,
+"end": 58.0,
+"score": 0.88
+},
+{
+"word": "39",
+"start": 58.32,
+"end": 58.781,
+"score": 0.714
+},
+{
+"word": "derece.",
+"start": 58.821,
+"end": 59.181,
+"score": 0.952
+},
+{
+"word": "Sen",
+"start": 59.761,
+"end": 59.921,
+"score": 0.922
+},
+{
+"word": "hala",
+"start": 59.961,
+"end": 60.141,
+"score": 0.572
+},
+{
+"word": "37'de",
+"start": 60.181,
+"end": 60.561,
+"score": 0.749
+},
+{
+"word": "desin.",
+"start": 60.601,
+"end": 60.901,
+"score": 0.922
+},
+{
+"word": "Yani",
+"start": 61.181,
+"end": 61.421,
+"score": 0.785
+},
+{
+"word": "beynine",
+"start": 61.461,
+"end": 61.781,
+"score": 0.916
+},
+{
+"word": "göre",
+"start": 61.801,
+"end": 62.001,
+"score": 0.85
+},
+{
+"word": "şu",
+"start": 62.041,
+"end": 62.181,
+"score": 0.83
+},
+{
+"word": "an",
+"start": 62.241,
+"end": 62.362,
+"score": 0.769
+},
+{
+"word": "donuyorsun.",
+"start": 62.402,
+"end": 62.962,
+"score": 0.96
+},
+{
+"word": "Bu",
+"start": 63.622,
+"end": 63.682,
+"score": 0.999
+},
+{
+"word": "yüzden",
+"start": 63.722,
+"end": 64.022,
+"score": 0.95
+},
+{
+"word": "kasların",
+"start": 64.062,
+"end": 64.482,
+"score": 0.778
+},
+{
+"word": "titremeye",
+"start": 64.522,
+"end": 64.942,
+"score": 0.99
+},
+{
+"word": "başlıyor.",
+"start": 64.982,
+"end": 65.462,
+"score": 0.991
+},
+{
+"word": "Çünkü",
+"start": 65.642,
+"end": 65.882,
+"score": 0.816
+},
+{
+"word": "titreme",
+"start": 65.923,
+"end": 66.303,
+"score": 0.985
+},
+{
+"word": "ısı",
+"start": 66.383,
+"end": 66.563,
+"score": 0.862
+},
+{
+"word": "üretmenin",
+"start": 66.603,
+"end": 67.043,
+"score": 0.878
+},
+{
+"word": "en",
+"start": 67.183,
+"end": 67.343,
+"score": 0.816
+},
+{
+"word": "hızlı",
+"start": 67.383,
+"end": 67.663,
+"score": 0.861
+},
+{
+"word": "yolu.",
+"start": 67.683,
+"end": 67.923,
+"score": 0.845
+},
+{
+"word": "Cildindeki",
+"start": 68.563,
+"end": 69.023,
+"score": 0.923
+},
+{
+"word": "damarlar",
+"start": 69.043,
+"end": 69.524,
+"score": 0.913
+},
+{
+"word": "büzülüyor,",
+"start": 69.564,
+"end": 70.124,
+"score": 0.902
+},
+{
+"word": "ellerin",
+"start": 70.224,
+"end": 70.564,
+"score": 0.893
+},
+{
+"word": "ve",
+"start": 70.584,
+"end": 70.664,
+"score": 0.956
+},
+{
+"word": "ayakların",
+"start": 70.704,
+"end": 71.104,
+"score": 0.831
+},
+{
+"word": "soğuyor.",
+"start": 71.144,
+"end": 71.624,
+"score": 0.901
+},
+{
+"word": "Sen",
+"start": 71.884,
+"end": 72.044,
+"score": 0.836
+},
+{
+"word": "de",
+"start": 72.084,
+"end": 72.144,
+"score": 0.998
+},
+{
+"word": "battaniyeye",
+"start": 72.224,
+"end": 72.904,
+"score": 0.864
+},
+{
+"word": "sarılıyorsun.",
+"start": 72.924,
+"end": 73.465,
+"score": 0.901
+},
+{
+"word": "Yani",
+"start": 74.185,
+"end": 74.405,
+"score": 0.838
+},
+{
+"word": "ateşi",
+"start": 74.465,
+"end": 74.725,
+"score": 0.911
+},
+{
+"word": "virüs",
+"start": 74.745,
+"end": 75.025,
+"score": 0.963
+},
+{
+"word": "yakmadı.",
+"start": 75.065,
+"end": 75.485,
+"score": 0.978
+},
+{
+"word": "Ateşi",
+"start": 75.865,
+"end": 76.125,
+"score": 0.904
+},
+{
+"word": "sen",
+"start": 76.165,
+"end": 76.365,
+"score": 0.936
+},
+{
+"word": "yaktın.",
+"start": 76.385,
+"end": 77.046,
+"score": 0.986
+},
+{
+"word": "Hem",
+"start": 77.066,
+"end": 77.226,
+"score": 0.825
+},
+{
+"word": "de",
+"start": 77.266,
+"end": 77.346,
+"score": 0.857
+},
+{
+"word": "bilerek.",
+"start": 77.426,
+"end": 77.926,
+"score": 0.895
+},
+{
+"word": "Bu",
+"start": 78.606,
+"end": 78.686,
+"score": 0.968
+},
+{
+"word": "strateji",
+"start": 78.726,
+"end": 79.206,
+"score": 0.947
+},
+{
+"word": "o",
+"start": 79.246,
+"end": 79.286,
+"score": 0.961
+},
+{
+"word": "kadar",
+"start": 79.326,
+"end": 79.586,
+"score": 0.814
+},
+{
+"word": "eski",
+"start": 79.626,
+"end": 79.826,
+"score": 0.961
+},
+{
+"word": "ki",
+"start": 79.866,
+"end": 80.006,
+"score": 0.994
+},
+{
+"word": "soğukkanlı",
+"start": 80.206,
+"end": 80.687,
+"score": 0.719
+},
+{
+"word": "hayvanlarda",
+"start": 80.727,
+"end": 81.267,
+"score": 0.944
+},
+{
+"word": "bile",
+"start": 81.287,
+"end": 81.427,
+"score": 0.915
+},
+{
+"word": "görülüyor.",
+"start": 81.467,
+"end": 81.867,
+"score": 0.87
+},
+{
+"word": "Peki",
+"start": 82.443,
+"end": 82.608,
+"score": 0.891
+},
+{
+"word": "bunun",
+"start": 82.628,
+"end": 82.814,
+"score": 0.998
+},
+{
+"word": "ne",
+"start": 82.855,
+"end": 82.958,
+"score": 0.715
+},
+{
+"word": "faydası",
+"start": 82.978,
+"end": 83.37,
+"score": 0.972
+},
+{
+"word": "var?",
+"start": 83.391,
+"end": 83.535,
+"score": 0.999
+}
+],
+"duration": 83.7516875
+}
