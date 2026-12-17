@@ -94,6 +94,19 @@
    "durum": "bekliyor",
    "youtube": "kgyVSxdEq04 (yt_upload.py ile 19:00 planlı)",
    "not": "Aynı sebep (bkz. yürüyen merdiven kaydı)."
+  },
+  {
+   "video": "2026-12-17-marmaray-tup-dikey.mp4",
+   "dueAt": "2026-12-17T12:00:00+03:00",
+   "baslik": "Marmaray denizin altına nasıl yapıldı? Kazılmadı, parça parça batırıldı",
+   "aciklama": "Marmaray'ın deniz altındaki bölümü kazılmadı. Tuzla'da kuru havuzda dökülen 11 dev beton parça, uçları kapatılınca yüzdü, Boğaz'a çekildi ve içine su doldurularak deniz dibindeki hendeğe indirildi. Parçaları birbirine denizin kendi basıncı bastırdı.\n\nMarmaray'la Boğaz'ın altından geçtin mi? Yorumlara yaz.\nPanama Kanalı'nda gemilerin dağı nasıl aştığını merak ettiysen o video da kanalda.\n\nMüzik: Atmosphere Entry.wav (DeVern, CC0)\n\n#demekoyuzden #marmaray #tünel #mühendislik #istanbul #nasılçalışır",
+   "kanallar": [
+    "tiktok",
+    "instagram"
+   ],
+   "durum": "bekliyor",
+   "youtube": "_8wn3vuNG_I (yt_upload.py ile 12:00 planlı)",
+   "not": "17 Aralık: uploads.buffer.com bu ortamda hâlâ engelli (403, ağ ayarı); Buffer API videoyu yalnızca yüklenmiş varlık kimliğiyle alıyor."
   }
  ]
 }

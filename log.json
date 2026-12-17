@@ -1558,5 +1558,25 @@
   "baslik": "Grip Virüsü Burnuna Girdi: Sonraki 7 Günde İçinde Ne Olur?",
   "yatay_youtube": "B5kKjryrWg4",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "marmaray-tup",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Marmaray denizin altına nasıl yapıldı? (batırma tüp tünel: Tuzla'da kuru havuzda dökülen 11 beton parça, uçları kapatılıp yüzdürüldü, römorkörle çekildi, su balastıyla deniz dibindeki hendeğe indirildi; en derin yer yaklaşık 60 m; ekte aradaki su boşaltılınca deniz basıncı parçayı öncekine bastırır). Çizgi stili, kalıp B; görseller kodla çizildi.",
+  "baslik": "Marmaray denizin altına nasıl yapıldı? Kazılmadı, parça parça batırıldı",
+  "kaynaklar": [
+   "ITA-AITES vaka veritabanı: Marmaray (Bosphorus) Tunnel",
+   "Wikipedia: Marmaray Tunnel",
+   "Tunnels & Tunnelling: Marmaray",
+   "Railway Gazette: Marmaray tunnel completed",
+   "IMechE: Building Turkey's mega tunnel"
+  ],
+  "sure_sn": 38.1,
+  "muzik": "Atmosphere Entry.wav (DeVern, CC0)",
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "youtube": "_8wn3vuNG_I"
  }
 ]
