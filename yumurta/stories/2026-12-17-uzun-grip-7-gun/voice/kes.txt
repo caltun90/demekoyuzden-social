@@ -1,0 +1,119 @@
+000 tamam 1.00 1.96 sn | Burnuna şu an bir virüs girdi.
+001 tamam 1.00 4.02 sn | Otobüsün en arkasında biri hapşırdı ve sen tam o sırada nefes aldın.
+002 tamam 1.00 1.28 sn | Hiçbir şey hissetmedin.
+003 tamam 1.00 2.81 sn | Ne bir kaşıntı, ne bir hapşırık, ne de bir uyarı.
+004 tamam 1.00 3.80 sn | Ama önümüzdeki bir hafta boyunca bedeninin içinde bir savaş çıkacak.
+005 tamam 1.00 5.51 sn | Ve en tuhafı şu: sana en çok acı çektirecek olan virüs değil, senin kendi bedenin olacak.
+006 tamam 1.00 6.11 sn | Bu hafta Türkiye'de de grip vakalarının arttığı konuşuluyor; okullar, ofisler, otobüsler aynı öksürükle dolu.
+007 tamam 1.00 4.45 sn | Dünya Sağlık Örgütü'ne göre her yıl yaklaşık bir milyar kişi mevsimsel grip geçiriyor.
+008 tamam 1.00 3.40 sn | Peki tek bir hapşırıktan sonra içinde tam olarak neler oluyor?
+009 tamam 0.92 4.02 sn | Diyelim ki bu hikâyenin kahramanı sensin ve her şeyi gün gün izleyeceğiz.
+010 tamam 1.00 0.81 sn | İlk durak burnun.
+011 tamam 1.00 5.17 sn | Hapşırıktan çıkan minik damlacıklar havada asılı kaldı ve bir kısmı nefesinle içeri girdi.
+012 tamam 0.82 6.99 sn | A Be De Hastalık Kontrol Merkezi, gribin çoğunlukla öksürük, hapşırık ve hatta konuşurken saçılan damlacıklarla yayıldığını söylüyor.
+013 tamam 0.94 6.07 sn | Burnunun içi ıslak bir halıyla kaplı gibidir: üstte yapışkan bir mukus tabakası, altında sayısız minik tüy.
+014 tamam 1.00 4.57 sn | Bu tüyler mukusu sürekli boğazına doğru süpürür, yani çoğu yabancı zaten yutulup gider.
+015 tamam 1.00 2.14 sn | Ama grip virüsünün bir hilesi var.
+016 tamam 1.00 4.15 sn | Yüzeyindeki makasa benzeyen proteinlerle mukusu kesip içinden geçebiliyor.
+017 tamam 0.82 4.61 sn | Bu proteinin adı nöraminidaz ve grip isimlerindeki Ne harfi buradan geliyor.
+018 tamam 1.00 4.00 sn | Virüs mukusu geçti ve burnunun içini kaplayan hücrelerden birine dokundu.
+019 tamam 0.89 4.54 sn | Şimdi ikinci silahını kullanıyor: hemaglutinin, yani isimdeki Ha harfi.
+020 tamam 1.00 4.00 sn | Bu protein bir anahtar gibi hücrenin yüzeyindeki belli bir şekere oturuyor.
+021 tamam 1.00 3.83 sn | Hücre bunu tanıdık bir paket sanıp kapıyı açıyor ve virüsü içeri alıyor.
+022 tamam 1.00 5.01 sn | Burada ilk sürpriz geliyor: çoğu bilim insanına göre virüs tam anlamıyla canlı bile sayılmaz.
+023 tamam 1.00 3.09 sn | Kendi başına yiyemez, büyüyemez, çoğalamaz.
+024 tamam 1.00 2.33 sn | Elinde sadece bir talimat listesi var.
+025 tamam 1.00 3.68 sn | İçeri girdiği anda bu listeyi hücrenin üretim makinelerine veriyor.
+026 tamam 1.00 6.15 sn | Ve senin hücren, ömrü boyunca senin için çalışan o fabrika, artık virüs üretmeye başlıyor.
+027 tamam 1.00 5.69 sn | Laboratuvar çalışmalarında ilk yeni virüslerin birkaç saat içinde hücreden çıkmaya başladığı görülmüş.
+028 tamam 0.89 3.52 sn | Tek bir hücre ölmeden önce binlerce yeni virüs salabiliyor.
+029 tamam 1.00 3.13 sn | Her biri komşu hücrelere gidiyor ve aynı şeyi tekrarlıyor.
+030 tamam 1.00 3.15 sn | Bir, binlerce olur; binlerce, milyonlarca.
+031 tamam 0.86 2.70 sn | Sen bu sırada hâlâ hiçbir şey hissetmiyorsun.
+032 tamam 1.00 2.57 sn | Belki akşam yemeğini yiyor, dizi izliyorsun.
+033 tamam 1.00 4.41 sn | Gribin kuluçka süresi ortalama iki gün, bir ile dört gün arasında değişiyor.
+034 tamam 1.00 4.49 sn | İşin kötü yanı, belirtiler başlamadan bir gün önce bile virüsü başkalarına bulaştırabiliyorsun.
+035 tamam 1.00 4.42 sn | Yani sen kendini sağlıklı sanarken içinde bir virüs fabrikası çalışıyor.
+036 tamam 1.00 2.32 sn | İkinci gün, sabah.
+037 tamam 0.83 2.24 sn | Uyandın ve boğazında bir gıcık var.
+038 tamam 1.00 3.95 sn | Sonra bir yorgunluk, sanki bütün gece hiç uyumamışsın gibi.
+039 tamam 1.00 1.88 sn | İşte savaşın ilk sesleri bunlar.
+040 tamam 1.00 3.98 sn | Enfekte olan hücreler ölmeden önce etrafa alarm sinyalleri yolluyor.
+041 tamam 0.92 5.73 sn | Bu sinyallerin bir kısmına interferon deniyor, adı virüsün işine karışma görevinden geliyor.
+042 tamam 0.91 4.33 sn | Komşu hücreler bu mesajı alınca kapılarını kilitliyor ve virüsün işini zorlaştırıyor.
+043 tamam 1.00 3.62 sn | Bu arada bağışıklık sisteminin ilk savunma hattı olay yerine koşuyor.
+044 tamam 1.00 4.84 sn | Makrofajlar ve nötrofiller, yani bedeninin hızlı tepki ekibi.
+045 tamam 1.00 3.15 sn | Bu hücreler sitokin denen kimyasal haberciler salıyor.
+046 tamam 1.00 4.28 sn | Sitokinler bütün vücuda tek bir mesaj taşıyor: savaştayız.
+047 tamam 1.00 3.61 sn | Mesaj kana karışıyor ve kısa sürede beynine kadar ulaşıyor.
+048 tamam 1.00 3.19 sn | Ve işte o anda kendini berbat hissetmeye başlıyorsun.
+049 tamam 1.00 8.15 sn | Connecticut Üniversitesi'ndeki araştırmacılara göre gribin ateşi, baş ağrısı, halsizliği ve iştahsızlığı büyük ölçüde bu habercilerin işi.
+050 tamam 1.00 5.23 sn | Yani yatağa düşmenin asıl nedeni virüsün kendisi değil, bedeninin çaldığı alarm.
+051 tamam 1.00 1.90 sn | Bu ilk duyduğunda saçma geliyor.
+052 tamam 1.00 2.02 sn | Beden neden kendine bunu yapsın ki?
+053 tamam 1.00 2.78 sn | Cevap biraz sonra, ateşin içinde saklı.
+054 tamam 1.00 1.29 sn | İkinci gecenin ortası.
+055 tamam 1.00 3.58 sn | Battaniyenin altındasın ama dişlerin birbirine vuruyor.
+056 tamam 1.00 2.06 sn | Oda sıcak, sen buz gibisin.
+057 tamam 1.00 3.24 sn | Annen kapıdan bakıp alnına dokunuyor ve yanıyorsun diyor.
+058 tamam 1.00 2.31 sn | Termometreye bakıyorsun: otuz dokuz derece.
+059 tamam 1.00 2.86 sn | Nasıl olur da ateşin varken üşürsün?
+060 tamam 1.00 3.71 sn | Beyninin derinlerinde hipotalamus diye küçük bir bölge var.
+061 tamam 1.00 5.02 sn | Bu bölge bedeninin termostatı gibi çalışıyor ve normalde seni otuz yedi derece civarında tutuyor.
+062 tamam 1.00 5.79 sn | Sitokinlerin mesajı beynine ulaşınca, orada prostaglandin E iki adlı bir madde üretiliyor.
+063 tamam 1.00 2.91 sn | Bu madde termostatın ayarını yukarı çeviriyor.
+064 tamam 1.00 3.41 sn | Artık beynine göre doğru sıcaklık otuz dokuz derece.
+065 tamam 0.80 3.81 sn | Sen hâlâ otuz yedidesin, yani beynine göre şu an donuyorsun.
+066 tamam 1.00 4.98 sn | Bu yüzden kasların titremeye başlıyor, çünkü titreme ısı üretmenin en hızlı yolu.
+067 tamam 1.00 5.58 sn | Cildindeki damarlar büzülüyor, ellerin ve ayakların soğuyor, sen de battaniyeye sarılıyorsun.
+068 tamam 1.00 1.84 sn | Yani ateşi virüs yakmadı.
+069 tamam 1.00 2.53 sn | Ateşi sen yaktın, hem de bilerek.
+070 tamam 1.00 3.95 sn | Bu strateji o kadar eski ki soğukkanlı hayvanlarda bile görülüyor.
+071 tamam 1.00 1.56 sn | Peki bunun ne faydası var?
+072 tamam 1.00 4.01 sn | Bilim insanları bu soruya en ilginç cevabı bir kertenkeleden aldı.
+073 tamam 1.00 5.08 sn | Çöl iguanaları kendi vücut ısılarını üretemez, ısınmak için güneşli bir kayaya çıkarlar.
+074 tamam 1.00 5.77 sn | Enfeksiyon kapan iguanalar daha sıcak yerleri seçiyor, yani kendilerine ateş yaratıyor.
+075 tamam 1.00 5.34 sn | Sıcak yere gitmeleri engellendiğinde ise hayatta kalma oranları belirgin şekilde düştü.
+076 tamam 0.80 7.45 sn | Neyçır Rivyuz İmmünoloji dergisindeki bir derlemeye göre ateş aralığındaki sıcaklık, bağışıklık hücrelerinin birçok işini hızlandırıyor.
+077 tamam 1.00 5.65 sn | Savaşçı hücreler enfeksiyon bölgesine daha hızlı ulaşıyor, öldürücü hücreler daha etkili çalışıyor.
+078 tamam 1.00 4.02 sn | Yani ateş, bedeninin savaş alanını kendi lehine ısıtması.
+079 tamam 1.00 2.45 sn | Ama bu, ateş her zaman iyidir demek değil.
+080 tamam 1.00 5.36 sn | Çok yüksek ve uzun süren ateş tehlikeli olabilir; böyle durumlarda karar her zaman doktorundur.
+081 tamam 1.00 1.00 sn | Üçüncü gün.
+082 tamam 1.00 3.29 sn | Boynunun yanlarında küçük, ağrılı şişlikler var.
+083 tamam 1.00 4.01 sn | Bunlar lenf düğümlerin ve şu an içlerinde büyük bir hazırlık yapılıyor.
+084 tamam 0.88 3.46 sn | Burada Te hücreleri denen özel askerler göreve hazırlanıyor.
+085 tamam 1.00 3.51 sn | Her biri yalnızca tek bir düşmanı tanıyacak şekilde ayarlanmış.
+086 tamam 1.00 4.99 sn | Gribi tanıyan birkaç hücre bulunuyor ve hızla binlerce kopya halinde çoğalıyor.
+087 tamam 1.00 2.51 sn | Düğümlerin şişmesinin nedeni bu kalabalık.
+088 tamam 0.80 4.01 sn | Birkaç gün sonra bu askerler hava yollarına ve akciğerlerine ulaşıyor.
+089 tamam 1.00 4.30 sn | Görevleri acımasız: virüs üreten kendi hücrelerini bulup yok etmek.
+090 tamam 0.80 3.83 sn | Bu sırada hava yollarının yüzeyi zarar görüyor ve öksürük başlıyor.
+091 tamam 1.00 4.17 sn | Sağlıklı bir insanda bu hasar geçici, hücreler zamanla yenileniyor.
+092 tamam 0.86 2.78 sn | Aynı günlerde Be hücreleri de işe koyuluyor.
+093 tamam 0.89 3.95 sn | Bunlar antikor denen, Ye harfi şeklinde minik proteinler üretiyor.
+094 tamam 1.00 5.24 sn | Antikorlar virüsün o anahtar gibi proteinine yapışıp onu kullanılmaz hale getiriyor.
+095 tamam 1.00 2.36 sn | Artık virüs hücrelerine tutunamıyor.
+096 tamam 1.00 3.65 sn | Antikorlarla kaplanan virüsler yapışkan minik toplara dönüyor.
+097 tamam 0.90 3.59 sn | Hızlı tepki ekibi de bu topları tek tek yutup temizliyor.
+098 tamam 0.80 1.87 sn | Diyelim ki beşinci gün geldi.
+099 tamam 1.00 3.72 sn | Ateşin düşüyor ve ilk kez gerçekten acıktığını fark ediyorsun.
+100 tamam 0.94 5.81 sn | Dünya Sağlık Örgütü'ne göre çoğu insan ateş ve diğer belirtilerden bir hafta içinde kendiliğinden kurtuluyor.
+101 tamam 0.80 3.53 sn | Öksürük ise bazen iki hafta ya da daha uzun sürebiliyor.
+102 tamam 1.00 1.63 sn | Savaş kazanıldı.
+103 tamam 0.83 2.11 sn | Ama hikâyenin son bir sürprizi var.
+104 tamam 1.00 4.89 sn | Savaş bittiğinde askerlerin çoğu ölüyor, ama bir kısmı hafıza hücresi olarak kalıyor.
+105 tamam 1.00 4.61 sn | Bu hücreler yıllarca bedeninde dolaşıyor, cebinde o virüsün fotoğrafıyla.
+106 tamam 1.00 3.65 sn | Aynı virüs yeniden gelirse bu sefer çok daha hızlı tanınıyor.
+107 tamam 1.00 4.36 sn | Aşıların çalışma mantığı da bu: bedenine savaşmadan o fotoğrafı göstermek.
+108 tamam 1.00 2.80 sn | O zaman neden her kış yeniden grip oluyorsun?
+109 tamam 1.00 2.55 sn | Çünkü grip virüsü sürekli kılık değiştiriyor.
+110 tamam 1.00 5.59 sn | Çoğalırken yaptığı küçük kopyalama hataları, o anahtar proteinin şeklini yavaş yavaş değiştiriyor.
+111 tamam 1.00 4.71 sn | Buna antijenik kayma deniyor ve hafıza hücrelerindeki fotoğraf artık tam tutmuyor.
+112 tamam 1.00 2.99 sn | Grip aşılarının her yıl güncellenmesinin nedeni de bu.
+113 tamam 1.00 4.02 sn | Kısacası her grip, bedeninle hiç bitmeyen bir saklambaç oyunu.
+114 tamam 1.00 3.99 sn | Şimdi düşün, bu hafta yanında biri hapşırırsa içinde neler başlayacak?
+115 tamam 1.00 6.29 sn | Artık biliyorsun: bir fabrika, bir alarm, bilerek yakılan bir ateş ve seni hatırlayan bir ordu.
+116 tamam 0.91 4.02 sn | Sen olsan ateşin çıktığında ona nasıl bakardın, düşman mı, dost mu?
+117 tamam 1.00 1.15 sn | Yorumlara yaz.
+118 tamam 1.00 1.73 sn | Bir sonraki videoda görüşmek üzere!
