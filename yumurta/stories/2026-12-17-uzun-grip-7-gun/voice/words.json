@@ -2,5373 +2,5373 @@
 "words": [
 {
 "word": "Burnuna",
-"start": 0.05,
-"end": 0.459
+"start": 0.142,
+"end": 0.487
 },
 {
 "word": "şu",
-"start": 0.459,
-"end": 0.628
+"start": 0.527,
+"end": 0.669
 },
 {
 "word": "an",
-"start": 0.628,
-"end": 0.796
+"start": 0.73,
+"end": 0.811
 },
 {
 "word": "bir",
-"start": 0.796,
-"end": 0.965
+"start": 0.831,
+"end": 0.933
 },
 {
 "word": "virüs",
-"start": 0.965,
-"end": 1.253
+"start": 0.953,
+"end": 1.217
 },
 {
 "word": "girdi.",
-"start": 1.253,
-"end": 1.542
+"start": 1.237,
+"end": 1.5
 },
 {
 "word": "Otobüsün",
-"start": 1.802,
-"end": 2.314
+"start": 1.882,
+"end": 2.323
 },
 {
 "word": "en",
-"start": 2.314,
-"end": 2.477
+"start": 2.423,
+"end": 2.524
 },
 {
 "word": "arkasında",
-"start": 2.477,
-"end": 2.989
+"start": 2.564,
+"end": 3.004
 },
 {
 "word": "biri",
-"start": 2.989,
-"end": 3.268
+"start": 3.025,
+"end": 3.185
 },
 {
 "word": "hapşırdı",
-"start": 3.268,
-"end": 3.664
+"start": 3.225,
+"end": 3.646
 },
 {
 "word": "ve",
-"start": 3.664,
-"end": 3.826
+"start": 3.666,
+"end": 3.766
 },
 {
 "word": "sen",
-"start": 3.826,
-"end": 3.989
+"start": 3.806,
+"end": 4.026
 },
 {
 "word": "tam",
-"start": 3.989,
-"end": 4.152
+"start": 4.087,
+"end": 4.287
 },
 {
 "word": "o",
-"start": 4.152,
-"end": 4.315
+"start": 4.347,
+"end": 4.407
 },
 {
 "word": "sırada",
-"start": 4.315,
-"end": 4.711
+"start": 4.427,
+"end": 4.688
 },
 {
 "word": "nefes",
-"start": 4.711,
-"end": 4.99
+"start": 4.708,
+"end": 4.988
 },
 {
 "word": "aldın.",
-"start": 4.99,
-"end": 5.269
+"start": 5.028,
+"end": 5.229
 },
 {
 "word": "Hiçbir",
-"start": 5.529,
-"end": 5.771
+"start": 5.509,
+"end": 5.731
 },
 {
 "word": "şey",
-"start": 5.771,
-"end": 5.913
+"start": 5.751,
+"end": 5.832
 },
 {
 "word": "hissetmedin.",
-"start": 5.913,
-"end": 6.357
+"start": 5.852,
+"end": 6.296
 },
 {
 "word": "Ne",
-"start": 6.617,
-"end": 6.795
+"start": 6.638,
+"end": 6.699
 },
 {
 "word": "bir",
-"start": 6.795,
-"end": 6.974
+"start": 6.739,
+"end": 6.82
 },
 {
 "word": "kaşıntı,",
-"start": 6.974,
-"end": 7.407
+"start": 6.86,
+"end": 7.365
 },
 {
 "word": "ne",
-"start": 7.507,
-"end": 7.647
+"start": 7.506,
+"end": 7.587
 },
 {
 "word": "bir",
-"start": 7.647,
-"end": 7.787
+"start": 7.627,
+"end": 7.728
 },
 {
 "word": "hapşırık,",
-"start": 7.787,
-"end": 8.127
+"start": 7.749,
+"end": 8.213
 },
 {
 "word": "ne",
-"start": 8.237,
+"start": 8.294,
 "end": 8.374
 },
 {
 "word": "de",
-"start": 8.374,
-"end": 8.511
+"start": 8.415,
+"end": 8.496
 },
 {
 "word": "bir",
-"start": 8.511,
-"end": 8.648
+"start": 8.516,
+"end": 8.617
 },
 {
 "word": "uyarı.",
-"start": 8.648,
-"end": 8.981
+"start": 8.677,
+"end": 8.92
 },
 {
 "word": "Ama",
-"start": 9.241,
-"end": 9.503
+"start": 9.261,
+"end": 9.382
 },
 {
 "word": "önümüzdeki",
-"start": 9.503,
-"end": 10.093
+"start": 9.442,
+"end": 9.925
 },
 {
 "word": "bir",
-"start": 10.093,
-"end": 10.246
+"start": 9.965,
+"end": 10.086
 },
 {
 "word": "hafta",
-"start": 10.246,
-"end": 10.508
+"start": 10.126,
+"end": 10.407
 },
 {
 "word": "boyunca",
-"start": 10.508,
-"end": 10.879
+"start": 10.447,
+"end": 10.789
 },
 {
 "word": "bedeninin",
-"start": 10.879,
-"end": 11.36
+"start": 10.849,
+"end": 11.292
 },
 {
 "word": "içinde",
-"start": 11.36,
-"end": 11.731
+"start": 11.332,
+"end": 11.633
 },
 {
 "word": "bir",
-"start": 11.731,
-"end": 11.884
+"start": 11.653,
+"end": 11.754
 },
 {
 "word": "savaş",
-"start": 11.884,
-"end": 12.146
+"start": 11.774,
+"end": 12.075
 },
 {
 "word": "çıkacak.",
-"start": 12.146,
-"end": 12.518
+"start": 12.116,
+"end": 12.477
 },
 {
 "word": "Ve",
 "start": 12.778,
-"end": 12.903
+"end": 12.838
 },
 {
 "word": "en",
-"start": 12.903,
-"end": 13.028
+"start": 12.899,
+"end": 12.959
 },
 {
 "word": "tuhafı",
-"start": 13.028,
-"end": 13.332
+"start": 12.999,
+"end": 13.28
 },
 {
 "word": "şu:",
-"start": 13.332,
-"end": 13.458
+"start": 13.3,
+"end": 13.46
 },
 {
 "word": "sana",
-"start": 14.078,
-"end": 14.319
+"start": 14.062,
+"end": 14.262
 },
 {
 "word": "en",
-"start": 14.319,
-"end": 14.46
+"start": 14.342,
+"end": 14.423
 },
 {
 "word": "çok",
-"start": 14.46,
-"end": 14.6
+"start": 14.443,
+"end": 14.583
 },
 {
 "word": "acı",
-"start": 14.6,
-"end": 14.842
+"start": 14.643,
+"end": 14.763
 },
 {
 "word": "çektirecek",
-"start": 14.842,
-"end": 15.284
+"start": 14.783,
+"end": 15.225
 },
 {
 "word": "olan",
-"start": 15.284,
-"end": 15.525
+"start": 15.265,
+"end": 15.445
 },
 {
 "word": "virüs",
-"start": 15.525,
-"end": 15.766
+"start": 15.465,
+"end": 15.746
 },
 {
 "word": "değil,",
-"start": 15.766,
-"end": 16.008
+"start": 15.786,
+"end": 16.007
 },
 {
 "word": "senin",
-"start": 16.198,
-"end": 16.482
+"start": 16.187,
+"end": 16.448
 },
 {
 "word": "kendi",
-"start": 16.482,
-"end": 16.766
+"start": 16.508,
+"end": 16.769
 },
 {
 "word": "bedenin",
-"start": 16.766,
-"end": 17.168
+"start": 16.789,
+"end": 17.15
 },
 {
 "word": "olacak.",
-"start": 17.168,
-"end": 17.571
+"start": 17.17,
+"end": 17.45
 },
 {
 "word": "Bu",
 "start": 17.831,
-"end": 17.842
+"end": 17.891
 },
 {
 "word": "hafta",
-"start": 17.842,
-"end": 17.861
+"start": 17.931,
+"end": 18.152
 },
 {
 "word": "Türkiye'de",
-"start": 17.861,
-"end": 17.896
+"start": 18.192,
+"end": 18.573
 },
 {
 "word": "de",
-"start": 17.896,
-"end": 17.907
+"start": 18.613,
+"end": 18.673
 },
 {
 "word": "grip",
-"start": 17.907,
-"end": 17.918
+"start": 18.713,
+"end": 18.873
 },
 {
 "word": "vakalarının",
-"start": 17.918,
-"end": 17.961
+"start": 18.893,
+"end": 19.354
 },
 {
 "word": "arttığı",
-"start": 17.961,
-"end": 17.988
+"start": 19.395,
+"end": 19.635
 },
 {
 "word": "konuşuluyor;",
-"start": 17.988,
-"end": 18.031
+"start": 19.655,
+"end": 20.156
 },
 {
 "word": "okullar,",
-"start": 18.101,
-"end": 19.471
+"start": 20.637,
+"end": 21.138
 },
 {
 "word": "ofisler,",
-"start": 19.541,
-"end": 20.141
+"start": 21.178,
+"end": 21.639
 },
 {
 "word": "otobüsler",
-"start": 20.641,
-"end": 21.47
+"start": 21.68,
+"end": 22.141
 },
 {
 "word": "aynı",
-"start": 21.47,
-"end": 21.922
+"start": 22.281,
+"end": 22.501
 },
 {
 "word": "öksürükle",
-"start": 21.922,
-"end": 22.751
+"start": 22.541,
+"end": 22.942
 },
 {
 "word": "dolu.",
-"start": 22.751,
-"end": 23.203
+"start": 22.982,
+"end": 23.143
 },
 {
 "word": "Dünya",
-"start": 23.463,
-"end": 23.75
+"start": 23.563,
+"end": 23.804
 },
 {
 "word": "Sağlık",
-"start": 23.75,
-"end": 24.037
+"start": 23.844,
+"end": 24.104
 },
 {
 "word": "Örgütü'ne",
-"start": 24.037,
-"end": 24.563
+"start": 24.165,
+"end": 24.465
 },
 {
 "word": "göre",
-"start": 24.563,
-"end": 24.85
+"start": 24.485,
+"end": 24.686
 },
 {
 "word": "her",
-"start": 24.85,
-"end": 25.017
+"start": 24.726,
+"end": 24.926
 },
 {
 "word": "yıl",
-"start": 25.017,
-"end": 25.184
+"start": 24.966,
+"end": 25.066
 },
 {
 "word": "yaklaşık",
-"start": 25.184,
-"end": 25.591
+"start": 25.106,
+"end": 25.467
 },
 {
 "word": "bir",
-"start": 25.591,
-"end": 25.758
+"start": 25.547,
+"end": 25.708
 },
 {
 "word": "milyar",
-"start": 25.758,
-"end": 26.045
+"start": 25.748,
+"end": 26.068
 },
 {
 "word": "kişi",
-"start": 26.045,
-"end": 26.332
+"start": 26.088,
+"end": 26.269
 },
 {
 "word": "mevsimsel",
-"start": 26.332,
-"end": 26.738
+"start": 26.289,
+"end": 26.77
 },
 {
 "word": "grip",
-"start": 26.738,
-"end": 26.905
+"start": 26.81,
+"end": 26.99
 },
 {
 "word": "geçiriyor.",
-"start": 26.905,
-"end": 27.431
+"start": 27.03,
+"end": 27.371
 },
 {
 "word": "Peki",
-"start": 27.691,
-"end": 27.943
+"start": 27.711,
+"end": 27.892
 },
 {
 "word": "tek",
-"start": 27.943,
-"end": 28.089
+"start": 27.932,
+"end": 28.092
 },
 {
 "word": "bir",
-"start": 28.089,
-"end": 28.236
+"start": 28.132,
+"end": 28.232
 },
 {
 "word": "hapşırıktan",
-"start": 28.236,
-"end": 28.697
+"start": 28.252,
+"end": 28.753
 },
 {
 "word": "sonra",
-"start": 28.697,
-"end": 28.949
+"start": 28.793,
+"end": 29.014
 },
 {
 "word": "içinde",
-"start": 28.949,
-"end": 29.306
+"start": 29.054,
+"end": 29.315
 },
 {
 "word": "tam",
-"start": 29.306,
-"end": 29.452
+"start": 29.375,
+"end": 29.555
 },
 {
 "word": "olarak",
-"start": 29.452,
-"end": 29.809
+"start": 29.595,
+"end": 29.856
 },
 {
 "word": "neler",
-"start": 29.809,
-"end": 30.06
+"start": 29.896,
+"end": 30.116
 },
 {
 "word": "oluyor?",
-"start": 30.06,
-"end": 30.417
+"start": 30.156,
+"end": 30.357
 },
 {
 "word": "Diyelim",
-"start": 30.677,
-"end": 31.043
+"start": 30.697,
+"end": 30.939
 },
 {
 "word": "ki",
-"start": 31.043,
-"end": 31.194
+"start": 30.959,
+"end": 31.039
 },
 {
 "word": "bu",
-"start": 31.194,
-"end": 31.344
+"start": 31.059,
+"end": 31.14
 },
 {
 "word": "hikâyenin",
-"start": 31.344,
-"end": 31.818
+"start": 31.16,
+"end": 31.542
 },
 {
 "word": "kahramanı",
-"start": 31.818,
-"end": 32.292
+"start": 31.582,
+"end": 32.064
 },
 {
 "word": "sensin",
-"start": 32.292,
-"end": 32.551
+"start": 32.104,
+"end": 32.486
 },
 {
 "word": "ve",
-"start": 32.551,
-"end": 32.701
+"start": 32.526,
+"end": 32.607
 },
 {
 "word": "her",
-"start": 32.701,
-"end": 32.852
+"start": 32.687,
+"end": 32.868
 },
 {
 "word": "şeyi",
-"start": 32.852,
-"end": 33.111
+"start": 32.908,
+"end": 33.089
 },
 {
 "word": "gün",
-"start": 33.111,
-"end": 33.261
+"start": 33.129,
+"end": 33.27
 },
 {
 "word": "gün",
-"start": 33.261,
-"end": 33.412
+"start": 33.31,
+"end": 33.411
 },
 {
 "word": "izleyeceğiz.",
-"start": 33.412,
-"end": 33.994
+"start": 33.451,
+"end": 33.853
 },
 {
 "word": "İlk",
-"start": 35.854,
-"end": 35.945
+"start": 35.878,
+"end": 35.962
 },
 {
 "word": "durak",
-"start": 35.945,
-"end": 36.101
+"start": 35.983,
+"end": 36.149
 },
 {
 "word": "burnun.",
-"start": 36.101,
-"end": 36.257
+"start": 36.17,
+"end": 36.316
 },
 {
 "word": "Hapşırıktan",
-"start": 36.517,
-"end": 37.084
+"start": 37.482,
+"end": 37.944
 },
 {
 "word": "çıkan",
-"start": 37.084,
-"end": 37.393
+"start": 37.984,
+"end": 38.205
 },
 {
 "word": "minik",
-"start": 37.393,
-"end": 37.703
+"start": 38.225,
+"end": 38.406
 },
 {
 "word": "damlacıklar",
-"start": 37.703,
-"end": 38.27
+"start": 38.446,
+"end": 38.908
 },
 {
 "word": "havada",
-"start": 38.27,
-"end": 38.708
+"start": 38.948,
+"end": 39.169
 },
 {
 "word": "asılı",
-"start": 38.708,
-"end": 39.146
+"start": 39.21,
+"end": 39.431
 },
 {
 "word": "kaldı",
-"start": 39.146,
-"end": 39.456
+"start": 39.471,
+"end": 39.772
 },
 {
 "word": "ve",
-"start": 39.456,
-"end": 39.636
+"start": 39.812,
+"end": 39.913
 },
 {
 "word": "bir",
-"start": 39.636,
-"end": 39.816
+"start": 39.953,
+"end": 40.053
 },
 {
 "word": "kısmı",
-"start": 39.816,
-"end": 40.126
+"start": 40.094,
+"end": 40.375
 },
 {
 "word": "nefesinle",
-"start": 40.126,
-"end": 40.693
+"start": 40.395,
+"end": 40.877
 },
 {
 "word": "içeri",
-"start": 40.693,
-"end": 41.131
+"start": 40.917,
+"end": 41.138
 },
 {
 "word": "girdi.",
-"start": 41.131,
-"end": 41.44
+"start": 41.158,
+"end": 41.399
 },
 {
 "word": "ABD",
-"start": 41.7,
-"end": 42.013
+"start": 41.74,
+"end": 42.102
 },
 {
 "word": "Hastalık",
-"start": 42.013,
-"end": 42.774
+"start": 42.142,
+"end": 42.483
 },
 {
 "word": "Kontrol",
-"start": 42.774,
-"end": 43.31
+"start": 42.523,
+"end": 42.884
 },
 {
 "word": "Merkezi,",
-"start": 43.31,
-"end": 44.07
+"start": 42.904,
+"end": 43.326
 },
 {
 "word": "gribin",
-"start": 44.17,
-"end": 44.297
+"start": 43.366,
+"end": 43.687
 },
 {
 "word": "çoğunlukla",
-"start": 44.297,
-"end": 44.53
+"start": 43.747,
+"end": 44.229
 },
 {
 "word": "öksürük,",
-"start": 44.53,
-"end": 44.71
+"start": 44.309,
+"end": 44.811
 },
 {
 "word": "hapşırık",
-"start": 44.88,
-"end": 45.258
+"start": 44.851,
+"end": 45.373
 },
 {
 "word": "ve",
-"start": 45.258,
-"end": 45.413
+"start": 45.433,
+"end": 45.533
 },
 {
 "word": "hatta",
-"start": 45.413,
-"end": 45.68
+"start": 45.573,
+"end": 45.794
 },
 {
 "word": "konuşurken",
-"start": 45.68,
-"end": 46.168
+"start": 45.834,
+"end": 46.336
 },
 {
 "word": "saçılan",
-"start": 46.168,
-"end": 46.546
+"start": 46.356,
+"end": 46.677
 },
 {
 "word": "damlacıklarla",
-"start": 46.546,
-"end": 47.145
+"start": 46.697,
+"end": 47.299
 },
 {
 "word": "yayıldığını",
-"start": 47.145,
-"end": 47.744
+"start": 47.319,
+"end": 47.7
 },
 {
 "word": "söylüyor.",
-"start": 47.744,
-"end": 48.122
+"start": 47.72,
+"end": 48.082
 },
 {
 "word": "Burnunun",
-"start": 48.382,
-"end": 48.55
+"start": 48.422,
+"end": 48.824
 },
 {
 "word": "içi",
-"start": 48.55,
-"end": 48.669
+"start": 48.864,
+"end": 49.005
 },
 {
 "word": "ıslak",
-"start": 48.669,
-"end": 48.787
+"start": 49.065,
+"end": 49.326
 },
 {
 "word": "bir",
-"start": 48.787,
-"end": 48.857
+"start": 49.366,
+"end": 49.466
 },
 {
 "word": "halıyla",
-"start": 48.857,
-"end": 49.025
+"start": 49.486,
+"end": 49.787
 },
 {
 "word": "kaplı",
-"start": 49.025,
-"end": 49.144
+"start": 49.808,
+"end": 50.069
 },
 {
 "word": "gibidir:",
-"start": 49.144,
-"end": 49.312
+"start": 50.089,
+"end": 50.39
 },
 {
 "word": "üstte",
-"start": 49.412,
-"end": 49.575
+"start": 50.831,
+"end": 51.072
 },
 {
 "word": "yapışkan",
-"start": 49.575,
-"end": 49.805
+"start": 51.112,
+"end": 51.514
 },
 {
 "word": "bir",
-"start": 49.805,
-"end": 49.9
+"start": 51.534,
+"end": 51.614
 },
 {
 "word": "mukus",
-"start": 49.9,
-"end": 50.063
+"start": 51.634,
+"end": 51.835
 },
 {
 "word": "tabakası,",
-"start": 50.063,
-"end": 50.362
+"start": 51.875,
+"end": 52.377
 },
 {
 "word": "altında",
-"start": 50.822,
-"end": 51.81
+"start": 52.538,
+"end": 52.879
 },
 {
 "word": "sayısız",
-"start": 51.81,
-"end": 52.799
+"start": 52.919,
+"end": 53.361
 },
 {
 "word": "minik",
-"start": 52.799,
-"end": 53.496
+"start": 53.421,
+"end": 53.622
 },
 {
 "word": "tüy.",
-"start": 53.496,
-"end": 53.903
+"start": 53.682,
+"end": 53.822
 },
 {
 "word": "Bu",
 "start": 54.163,
-"end": 54.281
+"end": 54.224
 },
 {
 "word": "tüyler",
-"start": 54.281,
-"end": 54.481
+"start": 54.264,
+"end": 54.545
 },
 {
 "word": "mukusu",
-"start": 54.481,
-"end": 54.766
+"start": 54.585,
+"end": 54.886
 },
 {
 "word": "sürekli",
-"start": 54.766,
-"end": 55.05
+"start": 54.926,
+"end": 55.248
 },
 {
 "word": "boğazına",
-"start": 55.05,
-"end": 55.418
+"start": 55.268,
+"end": 55.609
 },
 {
 "word": "doğru",
-"start": 55.418,
-"end": 55.619
+"start": 55.629,
+"end": 55.83
 },
 {
 "word": "süpürür,",
-"start": 55.619,
-"end": 55.903
+"start": 55.85,
+"end": 56.211
 },
 {
 "word": "yani",
-"start": 56.003,
-"end": 56.313
+"start": 56.292,
+"end": 56.533
 },
 {
 "word": "çoğu",
-"start": 56.313,
-"end": 56.623
+"start": 56.573,
+"end": 56.814
 },
 {
 "word": "yabancı",
-"start": 56.623,
-"end": 57.061
+"start": 56.854,
+"end": 57.195
 },
 {
 "word": "zaten",
-"start": 57.061,
-"end": 57.371
+"start": 57.215,
+"end": 57.516
 },
 {
 "word": "yutulup",
-"start": 57.371,
-"end": 57.81
+"start": 57.536,
+"end": 57.818
 },
 {
 "word": "gider.",
-"start": 57.81,
-"end": 58.119
+"start": 57.858,
+"end": 58.079
 },
 {
 "word": "Ama",
-"start": 58.379,
-"end": 58.642
+"start": 58.42,
+"end": 58.561
 },
 {
 "word": "grip",
-"start": 58.642,
-"end": 58.794
+"start": 58.682,
+"end": 58.863
 },
 {
 "word": "virüsünün",
-"start": 58.794,
-"end": 59.275
+"start": 58.904,
+"end": 59.226
 },
 {
 "word": "bir",
-"start": 59.275,
-"end": 59.428
+"start": 59.246,
+"end": 59.347
 },
 {
 "word": "hilesi",
-"start": 59.428,
-"end": 59.799
+"start": 59.367,
+"end": 59.71
 },
 {
 "word": "var.",
-"start": 59.799,
-"end": 59.952
+"start": 59.73,
+"end": 59.871
 },
 {
 "word": "Yüzeyindeki",
 "start": 60.212,
-"end": 60.817
+"end": 60.733
 },
 {
 "word": "makasa",
-"start": 60.817,
-"end": 61.198
+"start": 60.773,
+"end": 61.094
 },
 {
 "word": "benzeyen",
-"start": 61.198,
-"end": 61.578
+"start": 61.114,
+"end": 61.474
 },
 {
 "word": "proteinlerle",
-"start": 61.578,
-"end": 62.183
+"start": 61.514,
+"end": 62.175
 },
 {
 "word": "mukusu",
-"start": 62.183,
-"end": 62.564
+"start": 62.215,
+"end": 62.516
 },
 {
 "word": "kesip",
-"start": 62.564,
-"end": 62.833
+"start": 62.536,
+"end": 62.856
 },
 {
 "word": "içinden",
-"start": 62.833,
-"end": 63.213
+"start": 62.896,
+"end": 63.237
 },
 {
 "word": "geçebiliyor.",
-"start": 63.213,
-"end": 63.818
+"start": 63.277,
+"end": 63.758
 },
 {
 "word": "Bu",
 "start": 64.078,
-"end": 64.247
+"end": 64.138
 },
 {
 "word": "proteinin",
-"start": 64.247,
-"end": 64.778
+"start": 64.178,
+"end": 64.659
 },
 {
 "word": "adı",
-"start": 64.778,
-"end": 65.067
+"start": 64.7,
+"end": 64.9
 },
 {
 "word": "nöraminidaz",
-"start": 65.067,
-"end": 65.719
+"start": 65.0,
+"end": 65.722
 },
 {
 "word": "ve",
-"start": 65.719,
-"end": 65.887
+"start": 65.842,
+"end": 65.942
 },
 {
 "word": "grip",
-"start": 65.887,
-"end": 66.056
+"start": 66.002,
+"end": 66.203
 },
 {
 "word": "isimlerindeki",
-"start": 66.056,
-"end": 66.828
+"start": 66.243,
+"end": 66.844
 },
 {
 "word": "N",
-"start": 66.828,
-"end": 66.997
+"start": 66.964,
+"end": 67.125
 },
 {
 "word": "harfi",
-"start": 66.997,
-"end": 67.287
+"start": 67.165,
+"end": 67.445
 },
 {
 "word": "buradan",
-"start": 67.287,
-"end": 67.697
+"start": 67.465,
+"end": 67.766
 },
 {
 "word": "geliyor.",
-"start": 67.697,
-"end": 68.107
+"start": 67.806,
+"end": 68.067
 },
 {
 "word": "Virüs",
-"start": 68.367,
-"end": 68.661
+"start": 68.688,
+"end": 68.949
 },
 {
 "word": "mukusu",
-"start": 68.661,
-"end": 69.077
+"start": 68.989,
+"end": 69.27
 },
 {
 "word": "geçti",
-"start": 69.077,
-"end": 69.371
+"start": 69.311,
+"end": 69.672
 },
 {
 "word": "ve",
-"start": 69.371,
-"end": 69.542
+"start": 69.712,
+"end": 69.792
 },
 {
 "word": "burnunun",
-"start": 69.542,
-"end": 69.958
+"start": 69.873,
+"end": 70.254
 },
 {
 "word": "içini",
-"start": 69.958,
-"end": 70.374
+"start": 70.274,
+"end": 70.475
 },
 {
 "word": "kaplayan",
-"start": 70.374,
-"end": 70.79
+"start": 70.495,
+"end": 70.876
 },
 {
 "word": "hücrelerden",
-"start": 70.79,
-"end": 71.329
+"start": 70.896,
+"end": 71.398
 },
 {
 "word": "birine",
-"start": 71.329,
-"end": 71.745
+"start": 71.438,
+"end": 71.719
 },
 {
 "word": "dokundu.",
-"start": 71.745,
-"end": 72.161
+"start": 71.739,
+"end": 72.121
 },
 {
 "word": "Şimdi",
-"start": 72.422,
-"end": 72.632
+"start": 72.421,
+"end": 72.642
 },
 {
 "word": "ikinci",
-"start": 72.632,
-"end": 72.93
+"start": 72.662,
+"end": 72.922
 },
 {
 "word": "silahını",
-"start": 72.93,
-"end": 73.316
+"start": 72.962,
+"end": 73.283
 },
 {
 "word": "kullanıyor:",
-"start": 73.316,
-"end": 73.702
+"start": 73.323,
+"end": 73.704
 },
 {
 "word": "hemaglutinin,",
-"start": 74.161,
-"end": 74.782
+"start": 74.105,
+"end": 74.806
 },
 {
 "word": "yani",
-"start": 75.102,
-"end": 75.411
+"start": 75.107,
+"end": 75.367
 },
 {
 "word": "isimdeki",
-"start": 75.411,
-"end": 75.979
+"start": 75.448,
+"end": 75.869
 },
 {
 "word": "H",
-"start": 75.979,
-"end": 76.16
+"start": 75.929,
+"end": 76.089
 },
 {
 "word": "harfi.",
-"start": 76.16,
-"end": 76.47
+"start": 76.129,
+"end": 76.43
 },
 {
 "word": "Bu",
 "start": 76.73,
-"end": 76.878
+"end": 76.79
 },
 {
 "word": "protein",
-"start": 76.878,
-"end": 77.238
+"start": 76.831,
+"end": 77.252
 },
 {
 "word": "bir",
-"start": 77.238,
-"end": 77.387
+"start": 77.292,
+"end": 77.392
 },
 {
 "word": "anahtar",
-"start": 77.387,
-"end": 77.747
+"start": 77.433,
+"end": 77.854
 },
 {
 "word": "gibi",
-"start": 77.747,
-"end": 78.001
+"start": 77.894,
+"end": 78.075
 },
 {
 "word": "hücrenin",
-"start": 78.001,
-"end": 78.361
+"start": 78.095,
+"end": 78.456
 },
 {
 "word": "yüzeyindeki",
-"start": 78.361,
-"end": 78.933
+"start": 78.476,
+"end": 78.938
 },
 {
 "word": "belli",
-"start": 78.933,
-"end": 79.187
+"start": 78.978,
+"end": 79.259
 },
 {
 "word": "bir",
-"start": 79.187,
-"end": 79.336
+"start": 79.279,
+"end": 79.359
 },
 {
 "word": "şekere",
-"start": 79.336,
-"end": 79.696
+"start": 79.399,
+"end": 79.72
 },
 {
 "word": "oturuyor.",
-"start": 79.696,
-"end": 80.162
+"start": 79.76,
+"end": 80.122
 },
 {
 "word": "Hücre",
-"start": 80.422,
-"end": 80.661
+"start": 80.443,
+"end": 80.684
 },
 {
 "word": "bunu",
-"start": 80.661,
-"end": 80.9
+"start": 80.725,
+"end": 80.906
 },
 {
 "word": "tanıdık",
-"start": 80.9,
-"end": 81.238
+"start": 80.926,
+"end": 81.208
 },
 {
 "word": "bir",
-"start": 81.238,
-"end": 81.377
+"start": 81.248,
+"end": 81.329
 },
 {
 "word": "paket",
-"start": 81.377,
-"end": 81.616
+"start": 81.349,
+"end": 81.59
 },
 {
 "word": "sanıp",
-"start": 81.616,
-"end": 81.855
+"start": 81.631,
+"end": 81.872
 },
 {
 "word": "kapıyı",
-"start": 81.855,
-"end": 82.193
+"start": 81.913,
+"end": 82.215
 },
 {
 "word": "açıyor",
-"start": 82.193,
-"end": 82.531
+"start": 82.255,
+"end": 82.637
 },
 {
 "word": "ve",
-"start": 82.531,
-"end": 82.671
+"start": 82.698,
+"end": 82.758
 },
 {
 "word": "virüsü",
-"start": 82.671,
-"end": 83.009
+"start": 82.799,
+"end": 83.06
 },
 {
 "word": "içeri",
-"start": 83.009,
-"end": 83.347
+"start": 83.101,
+"end": 83.342
 },
 {
 "word": "alıyor.",
-"start": 83.347,
-"end": 83.685
+"start": 83.382,
+"end": 83.644
 },
 {
 "word": "Burada",
 "start": 83.945,
-"end": 84.263
+"end": 84.146
 },
 {
 "word": "ilk",
-"start": 84.263,
-"end": 84.394
+"start": 84.207,
+"end": 84.307
 },
 {
 "word": "sürpriz",
-"start": 84.394,
-"end": 84.618
+"start": 84.327,
+"end": 84.629
 },
 {
 "word": "geliyor:",
-"start": 84.618,
-"end": 84.935
+"start": 84.669,
+"end": 85.594
 },
 {
 "word": "çoğu",
-"start": 85.665,
-"end": 85.895
+"start": 85.654,
+"end": 85.815
 },
 {
 "word": "bilim",
-"start": 85.895,
-"end": 86.125
+"start": 85.835,
+"end": 86.016
 },
 {
 "word": "insanına",
-"start": 86.125,
-"end": 86.547
+"start": 86.056,
+"end": 86.378
 },
 {
 "word": "göre",
-"start": 86.547,
-"end": 86.777
+"start": 86.398,
+"end": 86.579
 },
 {
 "word": "virüs",
-"start": 86.777,
-"end": 87.007
+"start": 86.599,
+"end": 86.84
 },
 {
 "word": "tam",
-"start": 87.007,
-"end": 87.141
+"start": 86.88,
+"end": 87.021
 },
 {
 "word": "anlamıyla",
-"start": 87.141,
-"end": 87.562
+"start": 87.061,
+"end": 87.403
 },
 {
 "word": "canlı",
-"start": 87.562,
-"end": 87.792
+"start": 87.443,
+"end": 87.684
 },
 {
 "word": "bile",
-"start": 87.792,
-"end": 88.022
+"start": 87.704,
+"end": 87.865
 },
 {
 "word": "sayılmaz.",
-"start": 88.022,
-"end": 88.348
+"start": 87.885,
+"end": 88.327
 },
 {
 "word": "Kendi",
-"start": 88.608,
-"end": 88.882
+"start": 88.648,
+"end": 88.849
 },
 {
 "word": "başına",
-"start": 88.882,
-"end": 89.27
+"start": 88.869,
+"end": 89.089
 },
 {
 "word": "yiyemez,",
-"start": 89.27,
-"end": 89.658
+"start": 89.169,
+"end": 89.65
 },
 {
 "word": "büyüyemez,",
-"start": 89.928,
-"end": 90.498
+"start": 89.891,
+"end": 90.512
 },
 {
 "word": "çoğalamaz.",
-"start": 90.788,
-"end": 91.474
+"start": 90.772,
+"end": 91.233
 },
 {
 "word": "Elinde",
-"start": 91.734,
-"end": 92.174
+"start": 91.755,
+"end": 92.098
 },
 {
 "word": "sadece",
-"start": 92.174,
-"end": 92.613
+"start": 92.158,
+"end": 92.643
 },
 {
 "word": "bir",
-"start": 92.613,
-"end": 92.794
+"start": 92.683,
+"end": 92.764
 },
 {
 "word": "talimat",
-"start": 92.794,
-"end": 93.234
+"start": 92.804,
+"end": 93.228
 },
 {
 "word": "listesi",
-"start": 93.234,
-"end": 93.673
+"start": 93.268,
+"end": 93.591
 },
 {
 "word": "var.",
-"start": 93.673,
-"end": 93.854
+"start": 93.631,
+"end": 93.773
 },
 {
 "word": "İçeri",
-"start": 94.114,
-"end": 94.498
+"start": 94.134,
+"end": 94.395
 },
 {
 "word": "girdiği",
-"start": 94.498,
-"end": 94.881
+"start": 94.435,
+"end": 94.876
 },
 {
 "word": "anda",
-"start": 94.881,
-"end": 95.151
+"start": 94.916,
+"end": 95.237
 },
 {
 "word": "bu",
-"start": 95.151,
-"end": 95.309
+"start": 95.277,
+"end": 95.418
 },
 {
 "word": "listeyi",
-"start": 95.309,
-"end": 95.693
+"start": 95.458,
+"end": 95.839
 },
 {
 "word": "hücrenin",
-"start": 95.693,
-"end": 96.076
+"start": 95.899,
+"end": 96.38
 },
 {
 "word": "üretim",
-"start": 96.076,
-"end": 96.459
+"start": 96.401,
+"end": 96.681
 },
 {
 "word": "makinelerine",
-"start": 96.459,
-"end": 97.181
+"start": 96.721,
+"end": 97.203
 },
 {
 "word": "veriyor.",
-"start": 97.181,
-"end": 97.564
+"start": 97.223,
+"end": 97.524
 },
 {
 "word": "Ve",
 "start": 97.824,
-"end": 98.045
+"end": 97.904
 },
 {
 "word": "senin",
-"start": 98.045,
-"end": 98.425
+"start": 97.945,
+"end": 98.265
 },
 {
 "word": "hücren,",
-"start": 98.425,
-"end": 98.804
+"start": 98.285,
+"end": 98.767
 },
 {
 "word": "ömrü",
-"start": 98.974,
-"end": 99.257
+"start": 99.007,
+"end": 99.248
 },
 {
 "word": "boyunca",
-"start": 99.257,
-"end": 99.659
+"start": 99.288,
+"end": 99.609
 },
 {
 "word": "senin",
-"start": 99.659,
-"end": 99.942
+"start": 99.649,
+"end": 99.91
 },
 {
 "word": "için",
-"start": 99.942,
-"end": 100.226
+"start": 99.95,
+"end": 100.13
 },
 {
 "word": "çalışan",
-"start": 100.226,
-"end": 100.627
+"start": 100.15,
+"end": 100.571
 },
 {
 "word": "o",
-"start": 100.627,
-"end": 100.793
+"start": 100.591,
+"end": 100.652
 },
 {
 "word": "fabrika,",
-"start": 100.793,
-"end": 101.194
+"start": 100.692,
+"end": 101.193
 },
 {
 "word": "artık",
-"start": 101.484,
-"end": 101.776
+"start": 101.534,
+"end": 101.815
 },
 {
 "word": "virüs",
-"start": 101.776,
-"end": 102.069
+"start": 101.875,
+"end": 102.115
 },
 {
 "word": "üretmeye",
-"start": 102.069,
-"end": 102.604
+"start": 102.176,
+"end": 102.537
 },
 {
 "word": "başlıyor.",
-"start": 102.604,
-"end": 103.018
+"start": 102.557,
+"end": 102.958
 },
 {
 "word": "Laboratuvar",
-"start": 103.278,
-"end": 103.924
+"start": 103.359,
+"end": 103.821
 },
 {
 "word": "çalışmalarında",
-"start": 103.924,
-"end": 104.69
+"start": 103.841,
+"end": 104.524
 },
 {
 "word": "ilk",
-"start": 104.69,
-"end": 104.858
+"start": 104.604,
+"end": 104.744
 },
 {
 "word": "yeni",
-"start": 104.858,
-"end": 105.145
+"start": 104.765,
+"end": 104.905
 },
 {
 "word": "virüslerin",
-"start": 105.145,
-"end": 105.672
+"start": 104.945,
+"end": 105.427
 },
 {
 "word": "birkaç",
-"start": 105.672,
-"end": 105.959
+"start": 105.708,
+"end": 106.09
 },
 {
 "word": "saat",
-"start": 105.959,
-"end": 106.246
+"start": 106.13,
+"end": 106.411
 },
 {
 "word": "içinde",
-"start": 106.246,
-"end": 106.653
+"start": 106.431,
+"end": 106.773
 },
 {
 "word": "hücreden",
-"start": 106.653,
-"end": 107.06
+"start": 106.813,
+"end": 107.195
 },
 {
 "word": "çıkmaya",
-"start": 107.06,
-"end": 107.467
+"start": 107.235,
+"end": 107.536
 },
 {
 "word": "başladığı",
-"start": 107.467,
-"end": 107.993
+"start": 107.556,
+"end": 107.918
 },
 {
 "word": "görülmüş.",
-"start": 107.993,
-"end": 108.4
+"start": 107.958,
+"end": 108.359
 },
 {
 "word": "Tek",
 "start": 108.66,
-"end": 108.833
+"end": 108.861
 },
 {
 "word": "bir",
-"start": 108.833,
-"end": 109.006
+"start": 108.902,
+"end": 109.022
 },
 {
 "word": "hücre",
-"start": 109.006,
-"end": 109.302
+"start": 109.042,
+"end": 109.364
 },
 {
 "word": "ölmeden",
-"start": 109.302,
-"end": 109.722
+"start": 109.485,
+"end": 109.887
 },
 {
 "word": "önce",
-"start": 109.722,
-"end": 110.018
+"start": 109.947,
+"end": 110.148
 },
 {
 "word": "binlerce",
-"start": 110.018,
-"end": 110.438
+"start": 110.209,
+"end": 110.731
 },
 {
 "word": "yeni",
-"start": 110.438,
-"end": 110.734
+"start": 110.752,
+"end": 110.892
 },
 {
 "word": "virüs",
-"start": 110.734,
-"end": 111.031
+"start": 110.912,
+"end": 111.134
 },
 {
 "word": "salabiliyor.",
-"start": 111.031,
-"end": 111.697
+"start": 111.154,
+"end": 111.636
 },
 {
 "word": "Her",
 "start": 111.957,
-"end": 112.108
+"end": 112.137
 },
 {
 "word": "biri",
-"start": 112.108,
-"end": 112.366
+"start": 112.198,
+"end": 112.358
 },
 {
 "word": "komşu",
-"start": 112.366,
-"end": 112.624
+"start": 112.398,
+"end": 112.678
 },
 {
 "word": "hücrelere",
-"start": 112.624,
-"end": 113.097
+"start": 112.698,
+"end": 113.079
 },
 {
 "word": "gidiyor",
-"start": 113.097,
-"end": 113.462
+"start": 113.119,
+"end": 113.36
 },
 {
 "word": "ve",
-"start": 113.462,
-"end": 113.613
+"start": 113.38,
+"end": 113.46
 },
 {
 "word": "aynı",
-"start": 113.613,
-"end": 113.871
+"start": 113.62,
+"end": 113.8
 },
 {
 "word": "şeyi",
-"start": 113.871,
-"end": 114.129
+"start": 113.841,
+"end": 113.981
 },
 {
 "word": "tekrarlıyor.",
-"start": 114.129,
-"end": 114.602
+"start": 114.001,
+"end": 114.522
 },
 {
 "word": "Bir,",
-"start": 114.862,
-"end": 115.132
+"start": 114.902,
+"end": 115.123
 },
 {
 "word": "binlerce",
-"start": 115.322,
-"end": 115.768
+"start": 115.304,
+"end": 115.826
 },
 {
 "word": "olur;",
-"start": 115.768,
-"end": 116.082
+"start": 115.866,
+"end": 116.087
 },
 {
 "word": "binlerce,",
-"start": 116.292,
-"end": 116.806
+"start": 116.287,
+"end": 116.769
 },
 {
 "word": "milyonlarca.",
-"start": 116.806,
-"end": 117.472
+"start": 116.789,
+"end": 117.371
 },
 {
 "word": "Sen",
-"start": 117.732,
-"end": 117.904
+"start": 117.753,
+"end": 117.954
 },
 {
 "word": "bu",
-"start": 117.904,
-"end": 118.077
+"start": 117.994,
+"end": 118.054
 },
 {
 "word": "sırada",
-"start": 118.077,
-"end": 118.496
+"start": 118.094,
+"end": 118.356
 },
 {
 "word": "hâlâ",
-"start": 118.496,
-"end": 118.791
+"start": 118.416,
+"end": 118.758
 },
 {
 "word": "hiçbir",
-"start": 118.791,
-"end": 119.087
+"start": 118.798,
+"end": 119.099
 },
 {
 "word": "şey",
-"start": 119.087,
-"end": 119.259
+"start": 119.119,
+"end": 119.24
 },
 {
 "word": "hissetmiyorsun.",
-"start": 119.259,
-"end": 119.924
+"start": 119.28,
+"end": 119.863
 },
 {
 "word": "Belki",
-"start": 120.184,
-"end": 120.223
+"start": 120.204,
+"end": 120.506
 },
 {
 "word": "akşam",
-"start": 120.223,
-"end": 120.263
+"start": 120.627,
+"end": 120.908
 },
 {
 "word": "yemeğini",
-"start": 120.263,
-"end": 120.335
+"start": 120.948,
+"end": 121.25
 },
 {
 "word": "yiyor,",
-"start": 120.335,
-"end": 120.374
+"start": 121.27,
+"end": 121.511
 },
 {
 "word": "dizi",
-"start": 120.434,
-"end": 121.07
+"start": 121.531,
+"end": 121.732
 },
 {
 "word": "izliyorsun.",
-"start": 121.07,
-"end": 122.235
+"start": 121.772,
+"end": 122.174
 },
 {
 "word": "Gribin",
 "start": 122.495,
-"end": 122.777
+"end": 122.837
 },
 {
 "word": "kuluçka",
-"start": 122.777,
-"end": 123.178
+"start": 122.877,
+"end": 123.279
 },
 {
 "word": "süresi",
-"start": 123.178,
-"end": 123.578
+"start": 123.32,
+"end": 123.641
 },
 {
 "word": "ortalama",
-"start": 123.578,
-"end": 124.097
+"start": 123.762,
+"end": 124.204
 },
 {
 "word": "iki",
-"start": 124.097,
-"end": 124.38
+"start": 124.245,
+"end": 124.385
 },
 {
 "word": "gün,",
-"start": 124.38,
-"end": 124.545
+"start": 124.405,
+"end": 124.566
 },
 {
 "word": "bir",
-"start": 124.975,
-"end": 125.102
+"start": 124.988,
+"end": 125.089
 },
 {
 "word": "ile",
-"start": 125.102,
-"end": 125.32
+"start": 125.129,
+"end": 125.25
 },
 {
 "word": "dört",
-"start": 125.32,
-"end": 125.448
+"start": 125.27,
+"end": 125.451
 },
 {
 "word": "gün",
-"start": 125.448,
-"end": 125.575
+"start": 125.471,
+"end": 125.592
 },
 {
 "word": "arasında",
-"start": 125.575,
-"end": 125.976
+"start": 125.632,
+"end": 125.933
 },
 {
 "word": "değişiyor.",
-"start": 125.976,
-"end": 126.376
+"start": 125.973,
+"end": 126.335
 },
 {
 "word": "İşin",
-"start": 126.636,
-"end": 127.33
+"start": 126.656,
+"end": 126.816
 },
 {
 "word": "kötü",
-"start": 127.33,
-"end": 128.023
+"start": 126.837,
+"end": 127.077
 },
 {
 "word": "yanı,",
-"start": 128.023,
-"end": 128.716
+"start": 127.097,
+"end": 127.337
 },
 {
 "word": "belirtiler",
-"start": 128.796,
-"end": 129.07
+"start": 127.357,
+"end": 127.878
 },
 {
 "word": "başlamadan",
-"start": 129.07,
-"end": 129.343
+"start": 127.918,
+"end": 128.459
 },
 {
 "word": "bir",
-"start": 129.343,
-"end": 129.43
+"start": 128.5,
+"end": 128.68
 },
 {
 "word": "gün",
-"start": 129.43,
-"end": 129.517
+"start": 128.74,
+"end": 128.84
 },
 {
 "word": "önce",
-"start": 129.517,
-"end": 129.666
+"start": 128.88,
+"end": 129.101
 },
 {
 "word": "bile",
-"start": 129.666,
-"end": 129.815
+"start": 129.121,
+"end": 129.281
 },
 {
 "word": "virüsü",
-"start": 129.815,
-"end": 130.027
+"start": 129.321,
+"end": 129.561
 },
 {
 "word": "başkalarına",
-"start": 130.027,
-"end": 130.362
+"start": 129.602,
+"end": 130.082
 },
 {
 "word": "bulaştırabiliyorsun.",
-"start": 130.362,
-"end": 130.884
+"start": 130.102,
+"end": 130.864
 },
 {
 "word": "Yani",
-"start": 131.144,
-"end": 131.498
+"start": 131.627,
+"end": 131.848
 },
 {
 "word": "sen",
-"start": 131.498,
-"end": 131.704
+"start": 131.888,
+"end": 132.089
 },
 {
 "word": "kendini",
-"start": 131.704,
-"end": 132.206
+"start": 132.13,
+"end": 132.471
 },
 {
 "word": "sağlıklı",
-"start": 132.206,
-"end": 132.707
+"start": 132.491,
+"end": 132.934
 },
 {
 "word": "sanarken",
-"start": 132.707,
-"end": 133.209
+"start": 132.954,
+"end": 133.557
 },
 {
 "word": "içinde",
-"start": 133.209,
-"end": 133.71
+"start": 133.879,
+"end": 134.221
 },
 {
 "word": "bir",
-"start": 133.71,
-"end": 133.916
+"start": 134.241,
+"end": 134.361
 },
 {
 "word": "virüs",
-"start": 133.916,
-"end": 134.27
+"start": 134.401,
+"end": 134.663
 },
 {
 "word": "fabrikası",
-"start": 134.27,
-"end": 134.919
+"start": 134.703,
+"end": 135.125
 },
 {
 "word": "çalışıyor.",
-"start": 134.919,
+"start": 135.145,
 "end": 135.568
 },
 {
 "word": "İkinci",
-"start": 137.428,
-"end": 138.406
+"start": 138.355,
+"end": 138.617
 },
 {
 "word": "gün,",
-"start": 138.406,
-"end": 138.808
+"start": 138.637,
+"end": 138.778
 },
 {
 "word": "sabah.",
-"start": 139.148,
-"end": 139.464
+"start": 138.819,
+"end": 139.383
 },
 {
 "word": "Uyandın",
-"start": 139.724,
-"end": 140.125
+"start": 139.765,
+"end": 140.149
 },
 {
 "word": "ve",
-"start": 140.125,
-"end": 140.29
+"start": 140.189,
+"end": 140.27
 },
 {
 "word": "boğazında",
-"start": 140.29,
-"end": 140.809
+"start": 140.31,
+"end": 140.694
 },
 {
 "word": "bir",
-"start": 140.809,
-"end": 140.974
+"start": 140.735,
+"end": 140.815
 },
 {
 "word": "gıcık",
-"start": 140.974,
-"end": 141.257
+"start": 140.876,
+"end": 141.159
 },
 {
 "word": "var.",
-"start": 141.257,
-"end": 141.422
+"start": 141.199,
+"end": 141.361
 },
 {
 "word": "Sonra",
-"start": 141.682,
-"end": 142.009
+"start": 141.723,
+"end": 141.984
 },
 {
 "word": "bir",
-"start": 142.009,
-"end": 142.2
+"start": 142.004,
+"end": 142.104
 },
 {
 "word": "yorgunluk,",
-"start": 142.2,
-"end": 142.662
+"start": 142.124,
+"end": 142.687
 },
 {
 "word": "sanki",
-"start": 143.172,
-"end": 143.457
+"start": 143.129,
+"end": 143.411
 },
 {
 "word": "bütün",
-"start": 143.457,
-"end": 143.742
+"start": 143.471,
+"end": 143.712
 },
 {
 "word": "gece",
-"start": 143.742,
-"end": 144.027
+"start": 143.752,
+"end": 143.973
 },
 {
 "word": "hiç",
-"start": 144.027,
-"end": 144.193
+"start": 144.013,
+"end": 144.194
 },
 {
 "word": "uyumamışsın",
-"start": 144.193,
-"end": 144.834
+"start": 144.255,
+"end": 144.817
 },
 {
 "word": "gibi.",
-"start": 144.834,
-"end": 145.119
+"start": 144.837,
+"end": 145.018
 },
 {
 "word": "İşte",
-"start": 145.379,
-"end": 145.666
+"start": 145.38,
+"end": 145.561
 },
 {
 "word": "savaşın",
-"start": 145.666,
-"end": 146.073
+"start": 145.602,
+"end": 145.945
 },
 {
 "word": "ilk",
-"start": 146.073,
-"end": 146.241
+"start": 145.985,
+"end": 146.167
 },
 {
 "word": "sesleri",
-"start": 146.241,
-"end": 146.648
+"start": 146.207,
+"end": 146.571
 },
 {
 "word": "bunlar.",
-"start": 146.648,
-"end": 146.935
+"start": 146.591,
+"end": 146.894
 },
 {
 "word": "Enfekte",
-"start": 147.195,
-"end": 147.668
+"start": 147.839,
+"end": 148.221
 },
 {
 "word": "olan",
-"start": 147.668,
-"end": 148.002
+"start": 148.241,
+"end": 148.442
 },
 {
 "word": "hücreler",
-"start": 148.002,
-"end": 148.476
+"start": 148.462,
+"end": 148.824
 },
 {
 "word": "ölmeden",
-"start": 148.476,
-"end": 148.949
+"start": 148.884,
+"end": 149.266
 },
 {
 "word": "önce",
-"start": 148.949,
-"end": 149.283
+"start": 149.306,
+"end": 149.487
 },
 {
 "word": "etrafa",
-"start": 149.283,
-"end": 149.756
+"start": 149.527,
+"end": 149.909
 },
 {
 "word": "alarm",
-"start": 149.756,
-"end": 150.09
+"start": 149.99,
+"end": 150.271
 },
 {
 "word": "sinyalleri",
-"start": 150.09,
-"end": 150.703
+"start": 150.311,
+"end": 150.774
 },
 {
 "word": "yolluyor.",
-"start": 150.703,
+"start": 150.794,
 "end": 151.176
 },
 {
 "word": "Bu",
 "start": 151.436,
-"end": 151.604
+"end": 151.517
 },
 {
 "word": "sinyallerin",
-"start": 151.604,
-"end": 152.133
+"start": 151.537,
+"end": 152.099
 },
 {
 "word": "bir",
-"start": 152.133,
-"end": 152.301
+"start": 152.139,
+"end": 152.24
 },
 {
 "word": "kısmına",
-"start": 152.301,
-"end": 152.709
+"start": 152.28,
+"end": 152.681
 },
 {
 "word": "interferon",
-"start": 152.709,
-"end": 153.238
+"start": 152.741,
+"end": 153.344
 },
 {
 "word": "deniyor,",
-"start": 153.238,
-"end": 153.646
+"start": 153.364,
+"end": 153.665
 },
 {
 "word": "adı",
-"start": 154.176,
-"end": 154.428
+"start": 154.207,
+"end": 154.368
 },
 {
 "word": "virüsün",
-"start": 154.428,
-"end": 154.784
+"start": 154.408,
+"end": 154.77
 },
 {
 "word": "işine",
-"start": 154.784,
-"end": 155.141
+"start": 154.79,
+"end": 155.011
 },
 {
 "word": "karışma",
-"start": 155.141,
-"end": 155.498
+"start": 155.031,
+"end": 155.392
 },
 {
 "word": "görevinden",
-"start": 155.498,
-"end": 155.959
+"start": 155.412,
+"end": 155.894
 },
 {
 "word": "geliyor.",
-"start": 155.959,
-"end": 156.316
+"start": 155.914,
+"end": 156.235
 },
 {
 "word": "Komşu",
 "start": 156.576,
-"end": 156.834
+"end": 156.898
 },
 {
 "word": "hücreler",
-"start": 156.834,
-"end": 157.199
+"start": 156.918,
+"end": 157.32
 },
 {
 "word": "bu",
-"start": 157.199,
-"end": 157.35
+"start": 157.36,
+"end": 157.441
 },
 {
 "word": "mesajı",
-"start": 157.35,
-"end": 157.715
+"start": 157.461,
+"end": 157.803
 },
 {
 "word": "alınca",
-"start": 157.715,
-"end": 158.081
+"start": 157.863,
+"end": 158.124
 },
 {
 "word": "kapılarını",
-"start": 158.081,
-"end": 158.661
+"start": 158.184,
+"end": 158.647
 },
 {
 "word": "kilitliyor",
-"start": 158.661,
-"end": 159.134
+"start": 158.667,
+"end": 159.21
 },
 {
 "word": "ve",
-"start": 159.134,
-"end": 159.285
+"start": 159.23,
+"end": 159.31
 },
 {
 "word": "virüsün",
-"start": 159.285,
-"end": 159.651
+"start": 159.33,
+"end": 159.672
 },
 {
 "word": "işini",
-"start": 159.651,
-"end": 160.016
+"start": 159.712,
+"end": 159.913
 },
 {
 "word": "zorlaştırıyor.",
-"start": 160.016,
+"start": 159.933,
 "end": 160.597
 },
 {
 "word": "Bu",
-"start": 160.857,
-"end": 161.025
+"start": 161.52,
+"end": 161.58
 },
 {
 "word": "arada",
-"start": 161.025,
-"end": 161.435
+"start": 161.64,
+"end": 161.861
 },
 {
 "word": "bağışıklık",
-"start": 161.435,
-"end": 161.965
+"start": 161.901,
+"end": 162.403
 },
 {
 "word": "sisteminin",
-"start": 161.965,
-"end": 162.495
+"start": 162.444,
+"end": 162.926
 },
 {
 "word": "ilk",
-"start": 162.495,
-"end": 162.664
+"start": 163.066,
+"end": 163.227
 },
 {
 "word": "savunma",
-"start": 162.664,
-"end": 163.074
+"start": 163.267,
+"end": 163.648
 },
 {
 "word": "hattı",
-"start": 163.074,
-"end": 163.363
+"start": 163.689,
+"end": 163.97
 },
 {
 "word": "olay",
-"start": 163.363,
-"end": 163.652
+"start": 164.01,
+"end": 164.211
 },
 {
 "word": "yerine",
-"start": 163.652,
-"end": 164.062
+"start": 164.231,
+"end": 164.371
 },
 {
 "word": "koşuyor.",
-"start": 164.062,
-"end": 164.472
+"start": 164.391,
+"end": 164.552
 },
 {
 "word": "Makrofajlar",
-"start": 164.732,
-"end": 164.874
+"start": 165.713,
+"end": 166.374
 },
 {
 "word": "ve",
-"start": 164.874,
-"end": 164.919
+"start": 166.394,
+"end": 166.494
 },
 {
 "word": "nötrofiller,",
-"start": 164.919,
-"end": 165.062
+"start": 166.534,
+"end": 167.155
 },
 {
 "word": "yani",
-"start": 165.692,
-"end": 166.275
+"start": 167.555,
+"end": 167.775
 },
 {
 "word": "bedeninin",
-"start": 166.275,
-"end": 167.344
+"start": 167.835,
+"end": 168.316
 },
 {
 "word": "hızlı",
-"start": 167.344,
-"end": 167.927
+"start": 168.456,
+"end": 168.696
 },
 {
 "word": "tepki",
-"start": 167.927,
-"end": 168.511
+"start": 168.736,
+"end": 168.997
 },
 {
 "word": "ekibi.",
-"start": 168.511,
-"end": 169.337
+"start": 169.017,
+"end": 169.257
 },
 {
 "word": "Bu",
-"start": 169.597,
-"end": 169.767
+"start": 169.617,
+"end": 169.697
 },
 {
 "word": "hücreler",
-"start": 169.767,
-"end": 170.179
+"start": 169.717,
+"end": 170.158
 },
 {
 "word": "sitokin",
-"start": 170.179,
-"end": 170.592
+"start": 170.198,
+"end": 170.599
 },
 {
 "word": "denen",
-"start": 170.592,
-"end": 170.883
+"start": 170.619,
+"end": 170.879
 },
 {
 "word": "kimyasal",
-"start": 170.883,
-"end": 171.296
+"start": 170.919,
+"end": 171.38
 },
 {
 "word": "haberciler",
-"start": 171.296,
-"end": 171.83
+"start": 171.4,
+"end": 171.841
 },
 {
 "word": "salıyor.",
-"start": 171.83,
-"end": 172.242
+"start": 171.861,
+"end": 172.182
 },
 {
 "word": "Sitokinler",
-"start": 172.502,
-"end": 173.108
+"start": 172.522,
+"end": 173.085
 },
 {
 "word": "bütün",
-"start": 173.108,
-"end": 173.439
+"start": 173.306,
+"end": 173.627
 },
 {
 "word": "vücuda",
-"start": 173.439,
-"end": 173.907
+"start": 173.667,
+"end": 174.029
 },
 {
 "word": "tek",
-"start": 173.907,
-"end": 174.1
+"start": 174.089,
+"end": 174.31
 },
 {
 "word": "bir",
-"start": 174.1,
-"end": 174.293
+"start": 174.33,
+"end": 174.411
 },
 {
 "word": "mesaj",
-"start": 174.293,
-"end": 174.624
+"start": 174.451,
+"end": 174.732
 },
 {
 "word": "taşıyor:",
-"start": 174.624,
-"end": 175.092
+"start": 174.772,
+"end": 175.134
 },
 {
 "word": "savaştayız.",
-"start": 175.572,
-"end": 176.319
+"start": 175.616,
+"end": 176.258
 },
 {
 "word": "Mesaj",
 "start": 176.579,
-"end": 176.88
+"end": 176.901
 },
 {
 "word": "kana",
-"start": 176.88,
-"end": 177.181
+"start": 176.961,
+"end": 177.142
 },
 {
 "word": "karışıyor",
-"start": 177.181,
-"end": 177.732
+"start": 177.182,
+"end": 177.644
 },
 {
 "word": "ve",
-"start": 177.732,
-"end": 177.908
+"start": 177.664,
+"end": 177.784
 },
 {
 "word": "kısa",
-"start": 177.908,
-"end": 178.209
+"start": 178.025,
+"end": 178.266
 },
 {
 "word": "sürede",
-"start": 178.209,
-"end": 178.635
+"start": 178.306,
+"end": 178.607
 },
 {
 "word": "beynine",
-"start": 178.635,
-"end": 179.061
+"start": 178.668,
+"end": 179.049
 },
 {
 "word": "kadar",
-"start": 179.061,
-"end": 179.361
+"start": 179.089,
+"end": 179.33
 },
 {
 "word": "ulaşıyor.",
-"start": 179.361,
-"end": 179.913
+"start": 179.35,
+"end": 179.732
 },
 {
 "word": "Ve",
-"start": 180.173,
-"end": 180.359
+"start": 180.213,
+"end": 180.334
 },
 {
 "word": "işte",
-"start": 180.359,
-"end": 180.678
+"start": 180.374,
+"end": 180.595
 },
 {
 "word": "o",
-"start": 180.678,
-"end": 180.864
+"start": 180.715,
+"end": 180.796
 },
 {
 "word": "anda",
-"start": 180.864,
-"end": 181.184
+"start": 180.876,
+"end": 181.137
 },
 {
 "word": "kendini",
-"start": 181.184,
-"end": 181.636
+"start": 181.177,
+"end": 181.599
 },
 {
 "word": "berbat",
-"start": 181.636,
-"end": 181.955
+"start": 181.659,
+"end": 182.041
 },
 {
 "word": "hissetmeye",
-"start": 181.955,
-"end": 182.54
+"start": 182.081,
+"end": 182.542
 },
 {
 "word": "başlıyorsun.",
-"start": 182.54,
-"end": 183.125
+"start": 182.563,
+"end": 183.044
 },
 {
 "word": "Connecticut",
-"start": 183.385,
-"end": 183.808
+"start": 183.665,
+"end": 184.306
 },
 {
 "word": "Üniversitesi'ndeki",
-"start": 183.808,
-"end": 184.616
+"start": 184.326,
+"end": 185.007
 },
 {
 "word": "araştırmacılara",
-"start": 184.616,
-"end": 185.327
-},
-{
-"word": "göre",
-"start": 185.327,
-"end": 185.558
-},
-{
-"word": "gribin",
-"start": 185.558,
+"start": 185.047,
 "end": 185.788
 },
 {
+"word": "göre",
+"start": 185.808,
+"end": 186.089
+},
+{
+"word": "gribin",
+"start": 186.309,
+"end": 186.65
+},
+{
 "word": "ateşi,",
-"start": 185.788,
-"end": 186.115
+"start": 186.75,
+"end": 187.21
 },
 {
 "word": "baş",
-"start": 186.295,
-"end": 186.829
+"start": 187.371,
+"end": 187.591
 },
 {
 "word": "ağrısı,",
-"start": 186.829,
-"end": 188.125
+"start": 187.651,
+"end": 188.112
 },
 {
 "word": "halsizliği",
-"start": 188.335,
-"end": 188.832
+"start": 188.332,
+"end": 188.913
 },
 {
 "word": "ve",
-"start": 188.832,
-"end": 188.991
+"start": 188.933,
+"end": 189.033
 },
 {
 "word": "iştahsızlığı",
-"start": 188.991,
-"end": 189.601
+"start": 189.073,
+"end": 189.694
 },
 {
 "word": "büyük",
-"start": 189.601,
-"end": 189.872
+"start": 189.794,
+"end": 190.034
 },
 {
 "word": "ölçüde",
-"start": 189.872,
-"end": 190.256
+"start": 190.134,
+"end": 190.395
 },
 {
 "word": "bu",
-"start": 190.256,
-"end": 190.415
+"start": 190.435,
+"end": 190.495
 },
 {
 "word": "habercilerin",
-"start": 190.415,
-"end": 191.025
+"start": 190.535,
+"end": 191.036
 },
 {
 "word": "işi.",
-"start": 191.025,
-"end": 191.296
+"start": 191.056,
+"end": 191.276
 },
 {
 "word": "Yani",
-"start": 191.556,
-"end": 191.869
+"start": 191.837,
+"end": 192.057
 },
 {
 "word": "yatağa",
-"start": 191.869,
-"end": 192.311
+"start": 192.097,
+"end": 192.398
 },
 {
 "word": "düşmenin",
-"start": 192.311,
-"end": 192.754
+"start": 192.418,
+"end": 192.798
 },
 {
 "word": "asıl",
-"start": 192.754,
-"end": 193.066
+"start": 192.919,
+"end": 193.179
 },
 {
 "word": "nedeni",
-"start": 193.066,
-"end": 193.509
+"start": 193.219,
+"end": 193.58
 },
 {
 "word": "virüsün",
-"start": 193.509,
-"end": 193.951
+"start": 193.62,
+"end": 193.94
 },
 {
 "word": "kendisi",
-"start": 193.951,
-"end": 194.394
+"start": 193.98,
+"end": 194.381
 },
 {
 "word": "değil,",
-"start": 194.394,
-"end": 194.706
+"start": 194.421,
+"end": 194.702
 },
 {
 "word": "bedeninin",
-"start": 194.996,
-"end": 195.638
+"start": 195.022,
+"end": 195.503
 },
 {
 "word": "çaldığı",
-"start": 195.638,
-"end": 196.135
+"start": 195.563,
+"end": 196.024
 },
 {
 "word": "alarm.",
-"start": 196.135,
-"end": 196.485
+"start": 196.144,
+"end": 196.445
 },
 {
 "word": "Bu",
-"start": 196.745,
-"end": 196.936
+"start": 197.047,
+"end": 197.188
 },
 {
 "word": "ilk",
-"start": 196.936,
-"end": 197.127
+"start": 197.309,
+"end": 197.45
 },
 {
 "word": "duyduğunda",
-"start": 197.127,
-"end": 197.726
+"start": 197.47,
+"end": 197.812
 },
 {
 "word": "saçma",
-"start": 197.726,
-"end": 198.053
+"start": 197.832,
+"end": 198.134
 },
 {
 "word": "geliyor.",
-"start": 198.053,
-"end": 198.517
+"start": 198.154,
+"end": 198.456
 },
 {
 "word": "Beden",
-"start": 198.777,
-"end": 199.04
+"start": 198.798,
+"end": 199.061
 },
 {
 "word": "neden",
-"start": 199.04,
-"end": 199.303
+"start": 199.101,
+"end": 199.324
 },
 {
 "word": "kendine",
-"start": 199.303,
-"end": 199.676
+"start": 199.364,
+"end": 199.668
 },
 {
 "word": "bunu",
-"start": 199.676,
-"end": 199.939
+"start": 199.688,
+"end": 199.829
 },
 {
 "word": "yapsın",
-"start": 199.939,
-"end": 200.202
+"start": 199.85,
+"end": 200.112
 },
 {
 "word": "ki?",
-"start": 200.202,
-"end": 200.356
+"start": 200.153,
+"end": 200.274
 },
 {
 "word": "Cevap",
-"start": 200.616,
-"end": 200.782
+"start": 200.877,
+"end": 201.158
 },
 {
 "word": "biraz",
-"start": 200.782,
-"end": 200.949
+"start": 201.218,
+"end": 201.499
 },
 {
 "word": "sonra,",
-"start": 200.949,
-"end": 201.116
+"start": 201.539,
+"end": 201.86
 },
 {
 "word": "ateşin",
-"start": 201.256,
-"end": 201.887
+"start": 201.96,
+"end": 202.281
 },
 {
 "word": "içinde",
-"start": 201.887,
-"end": 202.518
+"start": 202.301,
+"end": 202.542
 },
 {
 "word": "saklı.",
-"start": 202.518,
-"end": 202.963
+"start": 202.582,
+"end": 202.862
 },
 {
 "word": "İkinci",
-"start": 204.823,
-"end": 205.229
+"start": 205.188,
+"end": 205.471
 },
 {
 "word": "gecenin",
-"start": 205.229,
-"end": 205.634
+"start": 205.512,
+"end": 205.856
 },
 {
 "word": "ortası.",
-"start": 205.634,
-"end": 206.039
+"start": 205.896,
+"end": 206.099
 },
 {
 "word": "Battaniyenin",
-"start": 206.299,
-"end": 207.125
+"start": 207.083,
+"end": 207.666
 },
 {
 "word": "altındasın",
-"start": 207.125,
-"end": 207.798
+"start": 207.727,
+"end": 208.249
 },
 {
 "word": "ama",
-"start": 207.798,
-"end": 208.165
+"start": 208.35,
+"end": 208.511
 },
 {
 "word": "dişlerin",
-"start": 208.165,
-"end": 208.685
+"start": 208.571,
+"end": 209.013
 },
 {
 "word": "birbirine",
-"start": 208.685,
-"end": 209.358
+"start": 209.094,
+"end": 209.576
 },
 {
 "word": "vuruyor.",
-"start": 209.358,
+"start": 209.596,
 "end": 209.878
 },
 {
 "word": "Oda",
-"start": 210.138,
-"end": 210.593
+"start": 210.542,
+"end": 210.684
 },
 {
 "word": "sıcak,",
-"start": 210.593,
-"end": 211.048
+"start": 210.724,
+"end": 211.148
 },
 {
 "word": "sen",
-"start": 211.368,
-"end": 211.555
+"start": 211.37,
+"end": 211.572
 },
 {
 "word": "buz",
-"start": 211.555,
-"end": 211.743
+"start": 211.652,
+"end": 211.834
 },
 {
 "word": "gibisin.",
-"start": 211.743,
-"end": 212.198
+"start": 211.874,
+"end": 212.197
 },
 {
 "word": "Annen",
-"start": 212.458,
-"end": 212.746
+"start": 212.801,
+"end": 213.003
 },
 {
 "word": "kapıdan",
-"start": 212.746,
-"end": 213.154
+"start": 213.043,
+"end": 213.386
 },
 {
 "word": "bakıp",
-"start": 213.154,
-"end": 213.442
+"start": 213.426,
+"end": 213.648
 },
 {
 "word": "alnına",
-"start": 213.442,
-"end": 213.85
+"start": 213.729,
+"end": 214.011
 },
 {
 "word": "dokunuyor",
-"start": 213.85,
-"end": 214.378
+"start": 214.051,
+"end": 214.434
 },
 {
 "word": "ve",
-"start": 214.378,
-"end": 214.546
+"start": 214.454,
+"end": 214.575
 },
 {
 "word": "yanıyorsun",
-"start": 214.546,
-"end": 215.074
+"start": 214.636,
+"end": 215.14
 },
 {
 "word": "diyor.",
-"start": 215.074,
-"end": 215.362
+"start": 215.18,
+"end": 215.382
 },
 {
 "word": "Termometreye",
-"start": 215.622,
-"end": 216.201
+"start": 215.643,
+"end": 216.186
 },
 {
 "word": "bakıyorsun:",
-"start": 216.201,
-"end": 216.672
+"start": 216.226,
+"end": 216.649
 },
 {
 "word": "otuz",
-"start": 216.912,
-"end": 217.082
+"start": 216.93,
+"end": 217.172
 },
 {
 "word": "dokuz",
-"start": 217.082,
-"end": 217.253
+"start": 217.192,
+"end": 217.292
 },
 {
 "word": "derece.",
-"start": 217.253,
-"end": 217.494
+"start": 217.353,
+"end": 217.574
 },
 {
 "word": "Nasıl",
-"start": 217.754,
-"end": 218.199
+"start": 218.96,
+"end": 219.262
 },
 {
 "word": "olur",
-"start": 218.199,
-"end": 218.644
+"start": 219.302,
+"end": 219.463
 },
 {
 "word": "da",
-"start": 218.644,
-"end": 218.903
+"start": 219.483,
+"end": 219.563
 },
 {
 "word": "ateşin",
-"start": 218.903,
-"end": 219.533
+"start": 219.584,
+"end": 219.885
 },
 {
 "word": "varken",
-"start": 219.533,
-"end": 219.978
+"start": 219.905,
+"end": 220.187
 },
 {
 "word": "üşürsün?",
-"start": 219.978,
-"end": 220.609
+"start": 220.227,
+"end": 220.568
 },
 {
 "word": "Beyninin",
-"start": 220.869,
-"end": 221.39
+"start": 221.832,
+"end": 222.213
 },
 {
 "word": "derinlerinde",
-"start": 221.39,
-"end": 222.218
+"start": 222.253,
+"end": 222.874
 },
 {
 "word": "hipotalamus",
-"start": 222.218,
-"end": 223.046
+"start": 222.914,
+"end": 223.596
 },
 {
 "word": "diye",
-"start": 223.046,
-"end": 223.413
+"start": 223.616,
+"end": 223.757
 },
 {
 "word": "küçük",
-"start": 223.413,
-"end": 223.781
+"start": 223.797,
+"end": 224.037
 },
 {
 "word": "bir",
-"start": 223.781,
-"end": 223.996
+"start": 224.057,
+"end": 224.118
 },
 {
 "word": "bölge",
-"start": 223.996,
-"end": 224.364
+"start": 224.158,
+"end": 224.418
 },
 {
 "word": "var.",
-"start": 224.364,
-"end": 224.579
+"start": 224.438,
+"end": 224.559
 },
 {
 "word": "Bu",
-"start": 224.839,
-"end": 225.004
+"start": 225.401,
+"end": 225.462
 },
 {
 "word": "bölge",
-"start": 225.004,
-"end": 225.286
+"start": 225.502,
+"end": 225.843
 },
 {
 "word": "bedeninin",
-"start": 225.286,
-"end": 225.805
+"start": 225.963,
+"end": 226.385
 },
 {
 "word": "termostatı",
-"start": 225.805,
-"end": 226.323
+"start": 226.425,
+"end": 226.967
 },
 {
 "word": "gibi",
-"start": 226.323,
-"end": 226.606
+"start": 226.987,
+"end": 227.128
 },
 {
 "word": "çalışıyor",
-"start": 226.606,
-"end": 227.124
+"start": 227.148,
+"end": 227.589
 },
 {
 "word": "ve",
-"start": 227.124,
-"end": 227.289
+"start": 227.77,
+"end": 227.89
 },
 {
 "word": "normalde",
-"start": 227.289,
-"end": 227.69
+"start": 227.931,
+"end": 228.332
 },
 {
 "word": "seni",
-"start": 227.69,
-"end": 227.973
+"start": 228.352,
+"end": 228.553
 },
 {
 "word": "otuz",
-"start": 227.973,
-"end": 228.255
+"start": 228.593,
+"end": 228.794
 },
 {
 "word": "yedi",
-"start": 228.255,
-"end": 228.538
+"start": 228.814,
+"end": 228.974
 },
 {
 "word": "derece",
-"start": 228.538,
-"end": 228.939
+"start": 228.995,
+"end": 229.296
 },
 {
 "word": "civarında",
-"start": 228.939,
-"end": 229.457
+"start": 229.316,
+"end": 229.737
 },
 {
 "word": "tutuyor.",
-"start": 229.457,
-"end": 229.858
+"start": 229.757,
+"end": 229.938
 },
 {
 "word": "Sitokinlerin",
-"start": 230.118,
-"end": 230.183
+"start": 230.96,
+"end": 231.581
 },
 {
 "word": "mesajı",
-"start": 230.183,
-"end": 230.224
+"start": 231.621,
+"end": 231.921
 },
 {
 "word": "beynine",
-"start": 230.224,
-"end": 230.265
+"start": 231.981,
+"end": 232.302
 },
 {
 "word": "ulaşınca,",
-"start": 230.265,
-"end": 230.318
+"start": 232.322,
+"end": 232.883
 },
 {
 "word": "orada",
-"start": 230.978,
-"end": 231.783
+"start": 233.163,
+"end": 233.404
 },
 {
 "word": "prostaglandin",
-"start": 231.783,
-"end": 232.826
+"start": 233.444,
+"end": 234.185
 },
 {
 "word": "E2",
-"start": 232.826,
-"end": 233.158
+"start": 234.265,
+"end": 234.586
 },
 {
 "word": "adlı",
-"start": 233.158,
-"end": 233.727
+"start": 234.626,
+"end": 234.806
 },
 {
 "word": "bir",
-"start": 233.727,
-"end": 234.059
+"start": 234.826,
+"end": 234.906
 },
 {
 "word": "madde",
-"start": 234.059,
-"end": 234.628
+"start": 234.946,
+"end": 235.167
 },
 {
 "word": "üretiliyor.",
-"start": 234.628,
-"end": 235.908
+"start": 235.187,
+"end": 235.627
 },
 {
 "word": "Bu",
-"start": 236.168,
-"end": 236.368
+"start": 236.45,
+"end": 236.53
 },
 {
 "word": "madde",
-"start": 236.368,
-"end": 236.711
+"start": 236.57,
+"end": 236.952
 },
 {
 "word": "termostatın",
-"start": 236.711,
-"end": 237.339
+"start": 236.992,
+"end": 237.615
 },
 {
 "word": "ayarını",
-"start": 237.339,
-"end": 237.968
+"start": 237.756,
+"end": 238.058
 },
 {
 "word": "yukarı",
-"start": 237.968,
-"end": 238.454
+"start": 238.078,
+"end": 238.319
 },
 {
 "word": "çeviriyor.",
-"start": 238.454,
-"end": 239.083
+"start": 238.359,
+"end": 238.761
 },
 {
 "word": "Artık",
-"start": 239.343,
-"end": 239.684
+"start": 239.686,
+"end": 239.967
 },
 {
 "word": "beynine",
-"start": 239.684,
-"end": 240.168
+"start": 240.007,
+"end": 240.329
 },
 {
 "word": "göre",
-"start": 240.168,
-"end": 240.51
+"start": 240.35,
+"end": 240.531
 },
 {
 "word": "doğru",
-"start": 240.51,
-"end": 240.852
+"start": 240.591,
+"end": 240.792
 },
 {
 "word": "sıcaklık",
-"start": 240.852,
-"end": 241.336
+"start": 240.832,
+"end": 241.275
 },
 {
 "word": "otuz",
-"start": 241.336,
-"end": 241.678
+"start": 241.396,
+"end": 241.718
 },
 {
 "word": "dokuz",
-"start": 241.678,
-"end": 242.019
+"start": 241.778,
+"end": 242.08
 },
 {
 "word": "derece.",
-"start": 242.019,
-"end": 242.503
+"start": 242.1,
+"end": 242.462
 },
 {
 "word": "Sen",
-"start": 242.763,
-"end": 242.92
+"start": 242.783,
+"end": 242.964
 },
 {
 "word": "hâlâ",
-"start": 242.92,
-"end": 243.19
+"start": 242.984,
+"end": 243.185
 },
 {
 "word": "otuz",
-"start": 243.19,
-"end": 243.459
+"start": 243.205,
+"end": 243.386
 },
 {
 "word": "yedidesin,",
-"start": 243.459,
-"end": 243.953
+"start": 243.406,
+"end": 243.969
 },
 {
 "word": "yani",
-"start": 244.223,
-"end": 244.503
+"start": 244.23,
+"end": 244.471
 },
 {
 "word": "beynine",
-"start": 244.503,
-"end": 244.899
+"start": 244.491,
+"end": 244.812
 },
 {
 "word": "göre",
-"start": 244.899,
-"end": 245.179
+"start": 244.853,
+"end": 245.033
 },
 {
 "word": "şu",
-"start": 245.179,
-"end": 245.342
+"start": 245.073,
+"end": 245.214
 },
 {
 "word": "an",
-"start": 245.342,
-"end": 245.505
+"start": 245.294,
+"end": 245.395
 },
 {
 "word": "donuyorsun.",
-"start": 245.505,
-"end": 246.018
+"start": 245.455,
+"end": 245.977
 },
 {
 "word": "Bu",
-"start": 246.278,
-"end": 246.477
+"start": 246.579,
+"end": 246.659
 },
 {
 "word": "yüzden",
-"start": 246.477,
-"end": 246.82
+"start": 246.679,
+"end": 247.0
 },
 {
 "word": "kasların",
-"start": 246.82,
-"end": 247.305
+"start": 247.04,
+"end": 247.442
 },
 {
 "word": "titremeye",
-"start": 247.305,
-"end": 247.933
+"start": 247.482,
+"end": 247.923
 },
 {
 "word": "başlıyor,",
-"start": 247.933,
-"end": 248.418
+"start": 247.943,
+"end": 248.425
 },
 {
 "word": "çünkü",
-"start": 248.628,
-"end": 248.958
+"start": 248.605,
+"end": 248.846
 },
 {
 "word": "titreme",
-"start": 248.958,
-"end": 249.425
+"start": 248.886,
+"end": 249.267
 },
 {
 "word": "ısı",
-"start": 249.425,
-"end": 249.755
+"start": 249.347,
+"end": 249.528
 },
 {
 "word": "üretmenin",
-"start": 249.755,
-"end": 250.361
+"start": 249.588,
+"end": 250.029
 },
 {
 "word": "en",
-"start": 250.361,
-"end": 250.553
+"start": 250.17,
+"end": 250.31
 },
 {
 "word": "hızlı",
-"start": 250.553,
-"end": 250.883
+"start": 250.35,
+"end": 250.631
 },
 {
 "word": "yolu.",
-"start": 250.883,
-"end": 251.213
+"start": 250.651,
+"end": 250.892
 },
 {
 "word": "Cildindeki",
-"start": 251.473,
-"end": 252.674
+"start": 251.714,
+"end": 252.174
 },
 {
 "word": "damarlar",
-"start": 252.674,
-"end": 253.602
+"start": 252.215,
+"end": 252.675
 },
 {
 "word": "büzülüyor,",
-"start": 253.602,
-"end": 254.803
+"start": 252.715,
+"end": 253.277
 },
 {
 "word": "ellerin",
-"start": 255.033,
-"end": 255.168
+"start": 253.397,
+"end": 253.717
 },
 {
 "word": "ve",
-"start": 255.168,
-"end": 255.224
+"start": 253.757,
+"end": 253.838
 },
 {
 "word": "ayakların",
-"start": 255.224,
-"end": 255.398
+"start": 253.878,
+"end": 254.278
 },
 {
 "word": "soğuyor,",
-"start": 255.398,
-"end": 255.533
+"start": 254.318,
+"end": 254.799
 },
 {
 "word": "sen",
-"start": 255.633,
-"end": 255.741
+"start": 255.06,
+"end": 255.22
 },
 {
 "word": "de",
-"start": 255.741,
-"end": 255.849
+"start": 255.24,
+"end": 255.32
 },
 {
 "word": "battaniyeye",
-"start": 255.849,
-"end": 256.266
+"start": 255.38,
+"end": 256.062
 },
 {
 "word": "sarılıyorsun.",
-"start": 256.266,
-"end": 256.683
+"start": 256.102,
+"end": 256.603
 },
 {
 "word": "Yani",
-"start": 256.943,
-"end": 257.288
+"start": 257.244,
+"end": 257.465
 },
 {
 "word": "ateşi",
-"start": 257.288,
-"end": 257.776
+"start": 257.526,
+"end": 257.787
 },
 {
 "word": "virüs",
-"start": 257.776,
-"end": 258.121
+"start": 257.807,
+"end": 258.088
 },
 {
 "word": "yakmadı.",
-"start": 258.121,
-"end": 258.61
+"start": 258.128,
+"end": 258.529
 },
 {
 "word": "Ateşi",
-"start": 258.87,
-"end": 259.304
+"start": 258.951,
+"end": 259.213
 },
 {
 "word": "sen",
-"start": 259.304,
-"end": 259.483
+"start": 259.253,
+"end": 259.455
 },
 {
 "word": "yaktın,",
-"start": 259.483,
-"end": 259.79
+"start": 259.475,
+"end": 259.797
 },
 {
 "word": "hem",
-"start": 260.16,
-"end": 260.365
+"start": 260.139,
+"end": 260.32
 },
 {
 "word": "de",
-"start": 260.365,
-"end": 260.569
+"start": 260.361,
+"end": 260.441
 },
 {
 "word": "bilerek.",
-"start": 260.569,
-"end": 261.066
+"start": 260.502,
+"end": 261.025
 },
 {
 "word": "Bu",
-"start": 261.326,
-"end": 261.508
+"start": 261.648,
+"end": 261.728
 },
 {
 "word": "strateji",
-"start": 261.508,
-"end": 261.95
+"start": 261.748,
+"end": 262.25
 },
 {
 "word": "o",
-"start": 261.95,
-"end": 262.131
+"start": 262.291,
+"end": 262.331
 },
 {
 "word": "kadar",
-"start": 262.131,
-"end": 262.443
+"start": 262.371,
+"end": 262.632
 },
 {
 "word": "eski",
-"start": 262.443,
-"end": 262.755
+"start": 262.672,
+"end": 262.853
 },
 {
 "word": "ki",
-"start": 262.755,
-"end": 262.937
+"start": 262.893,
+"end": 263.054
 },
 {
 "word": "soğukkanlı",
-"start": 262.937,
-"end": 263.508
+"start": 263.235,
+"end": 263.757
 },
 {
 "word": "hayvanlarda",
-"start": 263.508,
-"end": 264.08
+"start": 263.777,
+"end": 264.3
 },
 {
 "word": "bile",
-"start": 264.08,
-"end": 264.391
+"start": 264.34,
+"end": 264.48
 },
 {
 "word": "görülüyor.",
-"start": 264.391,
-"end": 264.963
+"start": 264.501,
+"end": 264.902
 },
 {
 "word": "Peki",
-"start": 265.223,
-"end": 265.504
+"start": 265.224,
+"end": 265.405
 },
 {
 "word": "bunun",
-"start": 265.504,
-"end": 265.786
+"start": 265.425,
+"end": 265.606
 },
 {
 "word": "ne",
-"start": 265.786,
-"end": 265.95
+"start": 265.646,
+"end": 265.727
 },
 {
 "word": "faydası",
-"start": 265.95,
-"end": 266.349
+"start": 265.767,
+"end": 266.13
 },
 {
 "word": "var?",
-"start": 266.349,
-"end": 266.513
+"start": 266.17,
+"end": 266.291
 },
 {
 "word": "Bilim",
-"start": 266.773,
-"end": 267.117
+"start": 266.813,
+"end": 267.014
 },
 {
 "word": "insanları",
-"start": 267.117,
-"end": 267.747
+"start": 267.054,
+"end": 267.575
 },
 {
 "word": "bu",
-"start": 267.747,
-"end": 267.947
+"start": 267.655,
+"end": 267.756
 },
 {
 "word": "soruya",
-"start": 267.947,
-"end": 268.434
+"start": 267.796,
+"end": 268.157
 },
 {
 "word": "en",
-"start": 268.434,
-"end": 268.635
+"start": 268.357,
+"end": 268.477
 },
 {
 "word": "ilginç",
-"start": 268.635,
-"end": 268.979
+"start": 268.537,
+"end": 268.818
 },
 {
 "word": "cevabı",
-"start": 268.979,
-"end": 269.466
+"start": 268.858,
+"end": 269.299
 },
 {
 "word": "bir",
-"start": 269.466,
-"end": 269.666
+"start": 269.319,
+"end": 269.42
 },
 {
 "word": "kertenkeleden",
-"start": 269.666,
-"end": 270.439
+"start": 269.48,
+"end": 270.262
 },
 {
 "word": "aldı.",
-"start": 270.439,
-"end": 270.783
+"start": 270.302,
+"end": 270.502
 },
 {
 "word": "Çöl",
-"start": 271.043,
-"end": 271.211
+"start": 271.264,
+"end": 271.465
 },
 {
 "word": "iguanaları",
-"start": 271.211,
-"end": 271.98
+"start": 271.505,
+"end": 272.128
 },
 {
 "word": "kendi",
-"start": 271.98,
-"end": 272.268
+"start": 272.168,
+"end": 272.49
 },
 {
 "word": "vücut",
-"start": 272.268,
-"end": 272.556
+"start": 272.53,
+"end": 272.771
 },
 {
 "word": "ısılarını",
-"start": 272.556,
-"end": 273.205
+"start": 272.831,
+"end": 273.213
 },
 {
 "word": "üretemez,",
-"start": 273.205,
-"end": 273.733
+"start": 273.273,
+"end": 273.755
 },
 {
 "word": "ısınmak",
-"start": 274.023,
-"end": 274.415
+"start": 274.057,
+"end": 274.398
 },
 {
 "word": "için",
-"start": 274.415,
-"end": 274.691
+"start": 274.439,
+"end": 274.639
 },
 {
 "word": "güneşli",
-"start": 274.691,
-"end": 275.082
+"start": 274.74,
+"end": 275.081
 },
 {
 "word": "bir",
-"start": 275.082,
-"end": 275.243
+"start": 275.122,
+"end": 275.202
 },
 {
 "word": "kayaya",
-"start": 275.243,
-"end": 275.635
+"start": 275.222,
+"end": 275.503
 },
 {
 "word": "çıkarlar.",
-"start": 275.635,
-"end": 276.026
+"start": 275.543,
+"end": 275.945
 },
 {
 "word": "Enfeksiyon",
-"start": 276.286,
-"end": 276.894
+"start": 276.607,
+"end": 277.129
 },
 {
 "word": "kapan",
-"start": 276.894,
-"end": 277.226
+"start": 277.17,
+"end": 277.451
 },
 {
 "word": "iguanalar",
-"start": 277.226,
-"end": 277.973
+"start": 277.511,
+"end": 278.073
 },
 {
 "word": "daha",
-"start": 277.973,
-"end": 278.304
+"start": 278.274,
+"end": 278.454
 },
 {
 "word": "sıcak",
-"start": 278.304,
-"end": 278.636
+"start": 278.494,
+"end": 278.816
 },
 {
 "word": "yerleri",
-"start": 278.636,
-"end": 279.106
+"start": 278.856,
+"end": 279.197
 },
 {
 "word": "seçiyor,",
-"start": 279.106,
-"end": 279.576
+"start": 279.217,
+"end": 279.618
 },
 {
 "word": "yani",
-"start": 279.876,
-"end": 280.204
+"start": 279.859,
+"end": 280.221
 },
 {
 "word": "kendilerine",
-"start": 280.204,
-"end": 280.94
+"start": 280.361,
+"end": 280.923
 },
 {
 "word": "ateş",
-"start": 280.94,
-"end": 281.267
+"start": 281.064,
+"end": 281.365
 },
 {
 "word": "yaratıyor.",
-"start": 281.267,
-"end": 281.867
+"start": 281.405,
+"end": 281.806
 },
 {
 "word": "Sıcak",
-"start": 282.127,
-"end": 282.455
+"start": 282.429,
+"end": 282.79
 },
 {
 "word": "yere",
-"start": 282.455,
-"end": 282.782
+"start": 282.83,
+"end": 282.991
 },
 {
 "word": "gitmeleri",
-"start": 282.782,
-"end": 283.382
+"start": 283.031,
+"end": 283.453
 },
 {
 "word": "engellendiğinde",
-"start": 283.382,
-"end": 284.256
+"start": 283.533,
+"end": 284.437
 },
 {
 "word": "ise",
-"start": 284.256,
-"end": 284.583
+"start": 284.458,
+"end": 284.678
 },
 {
 "word": "hayatta",
-"start": 284.583,
-"end": 285.047
+"start": 284.739,
+"end": 285.1
 },
 {
 "word": "kalma",
-"start": 285.047,
-"end": 285.374
+"start": 285.141,
+"end": 285.422
 },
 {
 "word": "oranları",
-"start": 285.374,
-"end": 285.975
+"start": 285.462,
+"end": 285.824
 },
 {
 "word": "belirgin",
-"start": 285.975,
-"end": 286.438
+"start": 285.944,
+"end": 286.446
 },
 {
 "word": "şekilde",
-"start": 286.438,
-"end": 286.902
+"start": 286.486,
+"end": 286.848
 },
 {
 "word": "düştü.",
-"start": 286.902,
-"end": 287.23
+"start": 286.868,
+"end": 287.149
 },
 {
 "word": "Nature",
-"start": 287.49,
-"end": 287.764
+"start": 287.731,
+"end": 288.031
 },
 {
 "word": "Reviews",
-"start": 287.764,
-"end": 288.039
+"start": 288.072,
+"end": 288.412
 },
 {
 "word": "Immunology",
-"start": 288.039,
-"end": 288.395
+"start": 288.472,
+"end": 288.933
 },
 {
 "word": "dergisindeki",
-"start": 288.395,
-"end": 288.831
+"start": 288.954,
+"end": 289.515
 },
 {
 "word": "bir",
-"start": 288.831,
-"end": 288.944
+"start": 289.555,
+"end": 289.635
 },
 {
 "word": "derlemeye",
-"start": 288.944,
-"end": 289.3
+"start": 289.655,
+"end": 290.116
 },
 {
 "word": "göre",
-"start": 289.3,
-"end": 289.494
+"start": 290.156,
+"end": 290.377
 },
 {
 "word": "ateş",
-"start": 289.494,
-"end": 289.688
+"start": 290.477,
+"end": 290.978
 },
 {
 "word": "aralığındaki",
-"start": 289.688,
-"end": 290.205
+"start": 291.038,
+"end": 291.6
 },
 {
 "word": "sıcaklık,",
-"start": 290.205,
-"end": 290.48
+"start": 291.64,
+"end": 292.161
 },
 {
 "word": "bağışıklık",
-"start": 290.78,
-"end": 291.611
+"start": 292.181,
+"end": 292.762
 },
 {
 "word": "hücrelerinin",
-"start": 291.611,
-"end": 292.631
+"start": 292.782,
+"end": 293.364
 },
 {
 "word": "birçok",
-"start": 292.631,
-"end": 293.084
+"start": 293.404,
+"end": 293.724
 },
 {
 "word": "işini",
-"start": 293.084,
-"end": 293.727
+"start": 293.785,
+"end": 294.025
 },
 {
 "word": "hızlandırıyor.",
-"start": 293.727,
-"end": 294.747
+"start": 294.065,
+"end": 294.667
 },
 {
 "word": "Savaşçı",
-"start": 295.007,
-"end": 295.425
+"start": 295.027,
+"end": 295.468
 },
 {
 "word": "hücreler",
-"start": 295.425,
-"end": 295.843
+"start": 295.489,
+"end": 295.91
 },
 {
 "word": "enfeksiyon",
-"start": 295.843,
-"end": 296.384
+"start": 296.01,
+"end": 296.471
 },
 {
 "word": "bölgesine",
-"start": 296.384,
-"end": 296.925
+"start": 296.491,
+"end": 296.932
 },
 {
 "word": "daha",
-"start": 296.925,
-"end": 297.221
+"start": 297.013,
+"end": 297.233
 },
 {
 "word": "hızlı",
-"start": 297.221,
-"end": 297.516
+"start": 297.253,
+"end": 297.534
 },
 {
 "word": "ulaşıyor,",
-"start": 297.516,
-"end": 298.057
+"start": 297.574,
+"end": 298.056
 },
 {
 "word": "öldürücü",
-"start": 298.387,
-"end": 298.865
+"start": 298.396,
+"end": 298.878
 },
 {
 "word": "hücreler",
-"start": 298.865,
-"end": 299.234
+"start": 298.898,
+"end": 299.319
 },
 {
 "word": "daha",
-"start": 299.234,
-"end": 299.495
+"start": 299.359,
+"end": 299.54
 },
 {
 "word": "etkili",
-"start": 299.495,
-"end": 299.864
+"start": 299.58,
+"end": 299.84
 },
 {
 "word": "çalışıyor.",
-"start": 299.864,
-"end": 300.342
+"start": 299.86,
+"end": 300.282
 },
 {
 "word": "Yani",
-"start": 300.602,
-"end": 300.942
+"start": 300.622,
+"end": 300.883
 },
 {
 "word": "ateş,",
-"start": 300.942,
-"end": 301.282
+"start": 300.963,
+"end": 301.284
 },
 {
 "word": "bedeninin",
-"start": 301.612,
-"end": 302.146
+"start": 301.584,
+"end": 302.085
 },
 {
 "word": "savaş",
-"start": 302.146,
-"end": 302.437
+"start": 302.165,
+"end": 302.466
 },
 {
 "word": "alanını",
-"start": 302.437,
-"end": 302.971
+"start": 302.526,
+"end": 302.867
 },
 {
 "word": "kendi",
-"start": 302.971,
-"end": 303.263
+"start": 302.967,
+"end": 303.308
 },
 {
 "word": "lehine",
-"start": 303.263,
-"end": 303.675
+"start": 303.348,
+"end": 303.629
 },
 {
 "word": "ısıtması.",
-"start": 303.675,
-"end": 304.21
+"start": 303.689,
+"end": 304.13
 },
 {
 "word": "Ama",
-"start": 304.47,
-"end": 304.728
+"start": 304.49,
+"end": 304.671
 },
 {
 "word": "bu,",
-"start": 304.728,
-"end": 304.88
+"start": 304.711,
+"end": 304.851
 },
 {
 "word": "ateş",
-"start": 304.99,
-"end": 305.274
+"start": 305.012,
+"end": 305.313
 },
 {
 "word": "her",
-"start": 305.274,
-"end": 305.44
+"start": 305.393,
+"end": 305.553
 },
 {
 "word": "zaman",
-"start": 305.44,
-"end": 305.725
+"start": 305.594,
+"end": 305.814
 },
 {
 "word": "iyidir",
-"start": 305.725,
-"end": 306.128
+"start": 305.834,
+"end": 306.055
 },
 {
 "word": "demek",
-"start": 306.128,
-"end": 306.413
+"start": 306.075,
+"end": 306.296
 },
 {
 "word": "değil.",
-"start": 306.413,
-"end": 306.697
+"start": 306.336,
+"end": 306.496
 },
 {
 "word": "Çok",
-"start": 306.957,
-"end": 307.133
+"start": 307.118,
+"end": 307.359
 },
 {
 "word": "yüksek",
-"start": 307.133,
-"end": 307.434
+"start": 307.419,
+"end": 307.74
 },
 {
 "word": "ve",
-"start": 307.434,
-"end": 307.61
+"start": 307.78,
+"end": 307.88
 },
 {
 "word": "uzun",
-"start": 307.61,
-"end": 307.911
+"start": 308.001,
+"end": 308.241
 },
 {
 "word": "süren",
-"start": 307.911,
-"end": 308.212
+"start": 308.302,
+"end": 308.522
 },
 {
 "word": "ateş",
-"start": 308.212,
-"end": 308.513
+"start": 308.562,
+"end": 308.783
 },
 {
 "word": "tehlikeli",
-"start": 308.513,
-"end": 309.065
+"start": 308.823,
+"end": 309.265
 },
 {
 "word": "olabilir;",
-"start": 309.065,
-"end": 309.617
+"start": 309.305,
+"end": 309.666
 },
 {
 "word": "böyle",
 "start": 309.907,
-"end": 310.217
+"end": 310.127
 },
 {
 "word": "durumlarda",
-"start": 310.217,
-"end": 310.785
+"start": 310.167,
+"end": 310.629
 },
 {
 "word": "karar",
-"start": 310.785,
-"end": 311.095
+"start": 310.729,
+"end": 311.03
 },
 {
 "word": "her",
-"start": 311.095,
-"end": 311.276
+"start": 311.07,
+"end": 311.231
 },
 {
 "word": "zaman",
-"start": 311.276,
-"end": 311.586
+"start": 311.271,
+"end": 311.512
 },
 {
 "word": "doktorundur.",
-"start": 311.586,
-"end": 312.154
+"start": 311.532,
+"end": 312.033
 },
 {
 "word": "Üçüncü",
-"start": 314.014,
-"end": 314.371
+"start": 314.038,
+"end": 314.349
 },
 {
 "word": "gün.",
-"start": 314.371,
-"end": 314.518
+"start": 314.37,
+"end": 314.473
 },
 {
 "word": "Boynunun",
-"start": 314.778,
-"end": 315.228
+"start": 315.06,
+"end": 315.481
 },
 {
 "word": "yanlarında",
-"start": 315.228,
-"end": 315.811
+"start": 315.522,
+"end": 316.064
 },
 {
 "word": "küçük,",
-"start": 315.811,
-"end": 316.128
+"start": 316.265,
+"end": 316.626
 },
 {
 "word": "ağrılı",
-"start": 316.288,
-"end": 316.945
+"start": 316.787,
+"end": 317.088
 },
 {
 "word": "şişlikler",
-"start": 316.945,
-"end": 317.602
+"start": 317.128,
+"end": 317.611
 },
 {
 "word": "var.",
-"start": 317.602,
-"end": 317.872
+"start": 317.631,
+"end": 317.751
 },
 {
 "word": "Bunlar",
-"start": 318.132,
-"end": 318.452
+"start": 318.112,
+"end": 318.354
 },
 {
 "word": "lenf",
-"start": 318.452,
-"end": 318.638
+"start": 318.414,
+"end": 318.595
 },
 {
 "word": "düğümlerin",
-"start": 318.638,
-"end": 319.224
+"start": 318.635,
+"end": 319.017
 },
 {
 "word": "ve",
-"start": 319.224,
-"end": 319.41
+"start": 319.379,
+"end": 319.459
 },
 {
 "word": "şu",
-"start": 319.41,
-"end": 319.597
+"start": 319.5,
+"end": 319.661
 },
 {
 "word": "an",
-"start": 319.597,
-"end": 319.783
+"start": 319.721,
+"end": 319.821
 },
 {
 "word": "içlerinde",
-"start": 319.783,
-"end": 320.369
+"start": 319.902,
+"end": 320.384
 },
 {
 "word": "büyük",
-"start": 320.369,
-"end": 320.688
+"start": 320.505,
+"end": 320.847
 },
 {
 "word": "bir",
-"start": 320.688,
-"end": 320.875
+"start": 320.927,
+"end": 321.068
 },
 {
 "word": "hazırlık",
-"start": 320.875,
-"end": 321.327
+"start": 321.108,
+"end": 321.47
 },
 {
 "word": "yapılıyor.",
-"start": 321.327,
-"end": 321.913
+"start": 321.49,
+"end": 321.852
 },
 {
 "word": "Burada",
-"start": 322.173,
-"end": 322.597
+"start": 322.253,
+"end": 322.594
 },
 {
 "word": "T",
-"start": 322.597,
-"end": 322.771
+"start": 322.754,
+"end": 322.975
 },
 {
 "word": "hücreleri",
-"start": 322.771,
-"end": 323.32
+"start": 323.015,
+"end": 323.476
 },
 {
 "word": "denen",
-"start": 323.32,
-"end": 323.619
+"start": 323.496,
+"end": 323.736
 },
 {
 "word": "özel",
-"start": 323.619,
-"end": 323.919
+"start": 323.857,
+"end": 324.057
 },
 {
 "word": "askerler",
-"start": 323.919,
-"end": 324.343
+"start": 324.097,
+"end": 324.538
 },
 {
 "word": "göreve",
-"start": 324.343,
-"end": 324.767
+"start": 324.578,
+"end": 324.839
 },
 {
 "word": "hazırlanıyor.",
-"start": 324.767,
-"end": 325.44
+"start": 324.879,
+"end": 325.38
 },
 {
 "word": "Her",
-"start": 325.7,
-"end": 325.881
+"start": 325.901,
+"end": 326.101
 },
 {
 "word": "biri",
-"start": 325.881,
-"end": 326.191
+"start": 326.161,
+"end": 326.362
 },
 {
 "word": "yalnızca",
-"start": 326.191,
-"end": 326.63
+"start": 326.402,
+"end": 326.923
 },
 {
 "word": "tek",
-"start": 326.63,
-"end": 326.811
+"start": 326.963,
+"end": 327.123
 },
 {
 "word": "bir",
-"start": 326.811,
-"end": 326.992
+"start": 327.164,
+"end": 327.284
 },
 {
 "word": "düşmanı",
-"start": 326.992,
-"end": 327.432
+"start": 327.304,
+"end": 327.645
 },
 {
 "word": "tanıyacak",
-"start": 327.432,
-"end": 328.0
+"start": 327.665,
+"end": 328.046
 },
 {
 "word": "şekilde",
-"start": 328.0,
-"end": 328.439
+"start": 328.086,
+"end": 328.386
 },
 {
 "word": "ayarlanmış.",
-"start": 328.439,
-"end": 329.008
+"start": 328.406,
+"end": 328.888
 },
 {
 "word": "Gribi",
 "start": 329.268,
-"end": 329.619
+"end": 329.529
 },
 {
 "word": "tanıyan",
-"start": 329.619,
-"end": 330.116
+"start": 329.569,
+"end": 329.931
 },
 {
 "word": "birkaç",
-"start": 330.116,
-"end": 330.467
+"start": 330.011,
+"end": 330.332
 },
 {
 "word": "hücre",
-"start": 330.467,
-"end": 330.818
+"start": 330.352,
+"end": 330.633
 },
 {
 "word": "bulunuyor",
-"start": 330.818,
-"end": 331.462
+"start": 330.653,
+"end": 331.135
 },
 {
 "word": "ve",
-"start": 331.462,
-"end": 331.666
+"start": 331.416,
+"end": 331.517
 },
 {
 "word": "hızla",
-"start": 331.666,
-"end": 332.017
+"start": 331.577,
+"end": 331.978
 },
 {
 "word": "binlerce",
-"start": 332.017,
-"end": 332.515
+"start": 332.059,
+"end": 332.741
 },
 {
 "word": "kopya",
-"start": 332.515,
-"end": 332.866
+"start": 332.781,
+"end": 333.102
 },
 {
 "word": "halinde",
-"start": 332.866,
-"end": 333.363
+"start": 333.122,
+"end": 333.464
 },
 {
 "word": "çoğalıyor.",
-"start": 333.363,
-"end": 334.006
+"start": 333.484,
+"end": 333.945
 },
 {
 "word": "Düğümlerin",
-"start": 334.266,
-"end": 334.832
+"start": 334.548,
+"end": 334.91
 },
 {
 "word": "şişmesinin",
-"start": 334.832,
-"end": 335.398
+"start": 334.951,
+"end": 335.474
 },
 {
 "word": "nedeni",
-"start": 335.398,
-"end": 335.835
+"start": 335.514,
+"end": 335.816
 },
 {
 "word": "bu",
-"start": 335.835,
-"end": 336.015
+"start": 335.896,
+"end": 335.997
 },
 {
 "word": "kalabalık.",
-"start": 336.015,
-"end": 336.581
+"start": 336.037,
+"end": 336.52
 },
 {
 "word": "Birkaç",
-"start": 336.841,
-"end": 337.136
+"start": 336.861,
+"end": 337.143
 },
 {
 "word": "gün",
-"start": 337.136,
-"end": 337.307
+"start": 337.183,
+"end": 337.304
 },
 {
 "word": "sonra",
-"start": 337.307,
-"end": 337.602
+"start": 337.344,
+"end": 337.686
 },
 {
 "word": "bu",
-"start": 337.602,
-"end": 337.773
+"start": 337.947,
+"end": 338.027
 },
 {
 "word": "askerler",
-"start": 337.773,
-"end": 338.19
+"start": 338.088,
+"end": 338.63
 },
 {
 "word": "hava",
-"start": 338.19,
-"end": 338.484
+"start": 338.711,
+"end": 338.912
 },
 {
 "word": "yollarına",
-"start": 338.484,
-"end": 339.024
+"start": 338.932,
+"end": 339.374
 },
 {
 "word": "ve",
-"start": 339.024,
-"end": 339.196
+"start": 339.394,
+"end": 339.474
 },
 {
 "word": "akciğerlerine",
-"start": 339.196,
-"end": 339.98
+"start": 339.535,
+"end": 340.077
 },
 {
 "word": "ulaşıyor.",
-"start": 339.98,
-"end": 340.52
+"start": 340.118,
+"end": 340.479
 },
 {
 "word": "Görevleri",
-"start": 340.78,
-"end": 341.35
+"start": 340.801,
+"end": 341.243
 },
 {
 "word": "acımasız:",
-"start": 341.35,
-"end": 341.92
+"start": 341.424,
+"end": 341.926
 },
 {
 "word": "virüs",
-"start": 342.25,
-"end": 342.562
+"start": 342.288,
+"end": 342.61
 },
 {
 "word": "üreten",
-"start": 342.562,
-"end": 343.003
+"start": 342.63,
+"end": 342.972
 },
 {
 "word": "kendi",
-"start": 343.003,
-"end": 343.315
+"start": 343.012,
+"end": 343.374
 },
 {
 "word": "hücrelerini",
-"start": 343.315,
-"end": 344.017
+"start": 343.394,
+"end": 343.997
 },
 {
 "word": "bulup",
-"start": 344.017,
-"end": 344.328
+"start": 344.037,
+"end": 344.259
 },
 {
 "word": "yok",
-"start": 344.328,
-"end": 344.51
+"start": 344.319,
+"end": 344.46
 },
 {
 "word": "etmek.",
-"start": 344.51,
-"end": 344.822
+"start": 344.52,
+"end": 344.801
 },
 {
 "word": "Bu",
-"start": 345.082,
-"end": 345.257
+"start": 345.483,
+"end": 345.563
 },
 {
 "word": "sırada",
-"start": 345.257,
-"end": 345.682
+"start": 345.583,
+"end": 345.963
 },
 {
 "word": "hava",
-"start": 345.682,
-"end": 345.982
+"start": 346.103,
+"end": 346.304
 },
 {
 "word": "yollarının",
-"start": 345.982,
-"end": 346.532
+"start": 346.324,
+"end": 346.744
 },
 {
 "word": "yüzeyi",
-"start": 346.532,
-"end": 346.957
+"start": 346.784,
+"end": 347.065
 },
 {
 "word": "zarar",
-"start": 346.957,
-"end": 347.257
+"start": 347.085,
+"end": 347.385
 },
 {
 "word": "görüyor",
-"start": 347.257,
-"end": 347.682
+"start": 347.425,
+"end": 347.726
 },
 {
 "word": "ve",
-"start": 347.682,
-"end": 347.857
+"start": 347.766,
+"end": 347.846
 },
 {
 "word": "öksürük",
-"start": 347.857,
-"end": 348.282
+"start": 347.906,
+"end": 348.206
 },
 {
 "word": "başlıyor.",
-"start": 348.282,
-"end": 348.707
+"start": 348.246,
+"end": 348.627
 },
 {
 "word": "Sağlıklı",
-"start": 348.967,
-"end": 349.424
+"start": 349.228,
+"end": 349.608
 },
 {
 "word": "bir",
-"start": 349.424,
-"end": 349.612
+"start": 349.648,
+"end": 349.728
 },
 {
 "word": "insanda",
-"start": 349.612,
-"end": 350.069
+"start": 349.768,
+"end": 350.129
 },
 {
 "word": "bu",
-"start": 350.069,
-"end": 350.257
+"start": 350.149,
+"end": 350.249
 },
 {
 "word": "hasar",
-"start": 350.257,
-"end": 350.58
+"start": 350.269,
+"end": 350.59
 },
 {
 "word": "geçici,",
-"start": 350.58,
-"end": 351.037
+"start": 350.63,
+"end": 351.05
 },
 {
 "word": "hücreler",
-"start": 351.347,
-"end": 351.727
+"start": 351.311,
+"end": 351.731
 },
 {
 "word": "zamanla",
-"start": 351.727,
-"end": 352.108
+"start": 351.771,
+"end": 352.132
 },
 {
 "word": "yenileniyor.",
-"start": 352.108,
-"end": 352.713
+"start": 352.152,
+"end": 352.653
 },
 {
 "word": "Aynı",
-"start": 352.973,
-"end": 353.293
+"start": 353.356,
+"end": 353.578
 },
 {
 "word": "günlerde",
-"start": 353.293,
-"end": 353.746
+"start": 353.618,
+"end": 354.061
 },
 {
 "word": "B",
-"start": 353.746,
-"end": 353.932
+"start": 354.162,
+"end": 354.383
 },
 {
 "word": "hücreleri",
-"start": 353.932,
-"end": 354.519
+"start": 354.403,
+"end": 354.866
 },
 {
 "word": "de",
-"start": 354.519,
-"end": 354.705
+"start": 354.887,
+"end": 354.947
 },
 {
 "word": "işe",
-"start": 354.705,
-"end": 355.025
+"start": 354.987,
+"end": 355.128
 },
 {
 "word": "koyuluyor.",
-"start": 355.025,
-"end": 355.612
+"start": 355.148,
+"end": 355.551
 },
 {
 "word": "Bunlar",
-"start": 355.872,
-"end": 356.255
+"start": 355.892,
+"end": 356.193
 },
 {
 "word": "antikor",
-"start": 356.255,
-"end": 356.798
+"start": 356.334,
+"end": 356.835
 },
 {
 "word": "denen,",
-"start": 356.798,
-"end": 357.182
+"start": 356.875,
+"end": 357.176
 },
 {
 "word": "Y",
-"start": 357.412,
-"end": 357.577
+"start": 357.417,
+"end": 357.597
 },
 {
 "word": "harfi",
-"start": 357.577,
-"end": 357.86
+"start": 357.637,
+"end": 357.898
 },
 {
 "word": "şeklinde",
-"start": 357.86,
-"end": 358.261
+"start": 357.918,
+"end": 358.359
 },
 {
 "word": "minik",
-"start": 358.261,
-"end": 358.544
+"start": 358.399,
+"end": 358.6
 },
 {
 "word": "proteinler",
-"start": 358.544,
-"end": 359.064
+"start": 358.64,
+"end": 359.142
 },
 {
 "word": "üretiyor.",
-"start": 359.064,
-"end": 359.583
+"start": 359.162,
+"end": 359.523
 },
 {
 "word": "Antikorlar",
-"start": 359.843,
-"end": 360.445
+"start": 360.104,
+"end": 360.707
 },
 {
 "word": "virüsün",
-"start": 360.445,
-"end": 360.911
+"start": 360.868,
+"end": 361.309
 },
 {
 "word": "o",
-"start": 360.911,
-"end": 361.103
+"start": 361.33,
+"end": 361.39
 },
 {
 "word": "anahtar",
-"start": 361.103,
-"end": 361.569
+"start": 361.591,
+"end": 362.093
 },
 {
 "word": "gibi",
-"start": 361.569,
-"end": 361.897
+"start": 362.133,
+"end": 362.314
 },
 {
 "word": "proteinine",
-"start": 361.897,
-"end": 362.637
+"start": 362.354,
+"end": 362.896
 },
 {
 "word": "yapışıp",
-"start": 362.637,
-"end": 363.103
+"start": 362.936,
+"end": 363.258
 },
 {
 "word": "onu",
-"start": 363.103,
-"end": 363.431
+"start": 363.378,
+"end": 363.499
 },
 {
 "word": "kullanılmaz",
-"start": 363.431,
-"end": 364.034
+"start": 363.559,
+"end": 364.181
 },
 {
 "word": "hale",
-"start": 364.034,
-"end": 364.363
+"start": 364.222,
+"end": 364.382
 },
 {
 "word": "getiriyor.",
-"start": 364.363,
-"end": 364.965
+"start": 364.402,
+"end": 364.784
 },
 {
 "word": "Artık",
-"start": 365.225,
-"end": 365.551
+"start": 365.286,
+"end": 365.569
 },
 {
 "word": "virüs",
-"start": 365.551,
-"end": 365.878
+"start": 365.609,
+"end": 365.892
 },
 {
 "word": "hücrelerine",
-"start": 365.878,
-"end": 366.611
+"start": 365.932,
+"end": 366.517
 },
 {
 "word": "tutunamıyor.",
-"start": 366.611,
-"end": 367.345
+"start": 366.557,
+"end": 367.163
 },
 {
 "word": "Antikorlarla",
-"start": 367.605,
-"end": 368.355
+"start": 367.646,
+"end": 368.31
 },
 {
 "word": "kaplanan",
-"start": 368.355,
-"end": 368.827
+"start": 368.33,
+"end": 368.773
 },
 {
 "word": "virüsler",
-"start": 368.827,
-"end": 369.299
+"start": 368.793,
+"end": 369.277
 },
 {
 "word": "yapışkan",
-"start": 369.299,
-"end": 369.772
+"start": 369.397,
+"end": 369.901
 },
 {
 "word": "minik",
-"start": 369.772,
-"end": 370.105
+"start": 369.961,
+"end": 370.243
 },
 {
 "word": "toplara",
-"start": 370.105,
-"end": 370.577
+"start": 370.283,
+"end": 370.666
 },
 {
 "word": "dönüyor.",
-"start": 370.577,
-"end": 371.049
+"start": 370.706,
+"end": 371.008
 },
 {
 "word": "Hızlı",
 "start": 371.309,
-"end": 371.617
+"end": 371.551
 },
 {
 "word": "tepki",
-"start": 371.617,
-"end": 371.925
+"start": 371.571,
+"end": 371.832
 },
 {
 "word": "ekibi",
-"start": 371.925,
-"end": 372.361
+"start": 371.873,
+"end": 372.134
 },
 {
 "word": "de",
-"start": 372.361,
-"end": 372.54
+"start": 372.154,
+"end": 372.275
 },
 {
 "word": "bu",
-"start": 372.54,
-"end": 372.72
+"start": 372.355,
+"end": 372.456
 },
 {
 "word": "topları",
-"start": 372.72,
-"end": 373.156
+"start": 372.476,
+"end": 372.939
 },
 {
 "word": "tek",
-"start": 373.156,
-"end": 373.335
+"start": 373.039,
+"end": 373.321
 },
 {
 "word": "tek",
-"start": 373.335,
-"end": 373.515
+"start": 373.381,
+"end": 373.602
 },
 {
 "word": "yutup",
-"start": 373.515,
-"end": 373.822
+"start": 373.622,
+"end": 373.864
 },
 {
 "word": "temizliyor.",
-"start": 373.822,
-"end": 374.387
+"start": 373.884,
+"end": 374.326
 },
 {
 "word": "Diyelim",
-"start": 374.647,
-"end": 375.01
+"start": 374.689,
+"end": 374.933
 },
 {
 "word": "ki",
-"start": 375.01,
-"end": 375.16
+"start": 374.973,
+"end": 375.054
 },
 {
 "word": "beşinci",
-"start": 375.16,
-"end": 375.523
+"start": 375.075,
+"end": 375.4
 },
 {
 "word": "gün",
-"start": 375.523,
-"end": 375.673
+"start": 375.44,
+"end": 375.562
 },
 {
 "word": "geldi.",
-"start": 375.673,
-"end": 375.929
+"start": 375.603,
+"end": 375.847
 },
 {
 "word": "Ateşin",
-"start": 376.189,
-"end": 376.599
+"start": 376.209,
+"end": 376.51
 },
 {
 "word": "düşüyor",
-"start": 376.599,
-"end": 377.009
+"start": 376.57,
+"end": 376.971
 },
 {
 "word": "ve",
-"start": 377.009,
-"end": 377.178
+"start": 377.011,
+"end": 377.131
 },
 {
 "word": "ilk",
-"start": 377.178,
-"end": 377.346
+"start": 377.431,
+"end": 377.532
 },
 {
 "word": "kez",
-"start": 377.346,
-"end": 377.515
+"start": 377.572,
+"end": 377.752
 },
 {
 "word": "gerçekten",
-"start": 377.515,
-"end": 377.925
+"start": 377.772,
+"end": 378.233
 },
 {
 "word": "acıktığını",
-"start": 377.925,
-"end": 378.576
+"start": 378.253,
+"end": 378.614
 },
 {
 "word": "fark",
-"start": 378.576,
-"end": 378.744
+"start": 378.634,
+"end": 378.854
 },
 {
 "word": "ediyorsun.",
-"start": 378.744,
-"end": 379.275
+"start": 378.874,
+"end": 379.195
 },
 {
 "word": "Dünya",
-"start": 379.535,
-"end": 379.81
+"start": 379.555,
+"end": 379.796
 },
 {
 "word": "Sağlık",
-"start": 379.81,
-"end": 380.085
+"start": 379.816,
+"end": 380.098
 },
 {
 "word": "Örgütü'ne",
-"start": 380.085,
-"end": 380.59
+"start": 380.158,
+"end": 380.499
 },
 {
 "word": "göre",
-"start": 380.59,
-"end": 380.865
+"start": 380.539,
+"end": 380.76
 },
 {
 "word": "çoğu",
-"start": 380.865,
-"end": 381.141
+"start": 380.861,
+"end": 381.101
 },
 {
 "word": "insan",
-"start": 381.141,
-"end": 381.416
+"start": 381.142,
+"end": 381.443
 },
 {
 "word": "ateş",
-"start": 381.416,
-"end": 381.691
+"start": 381.523,
+"end": 381.784
 },
 {
 "word": "ve",
-"start": 381.691,
-"end": 381.852
+"start": 381.824,
+"end": 381.905
 },
 {
 "word": "diğer",
-"start": 381.852,
-"end": 382.127
+"start": 381.945,
+"end": 382.166
 },
 {
 "word": "belirtilerden",
-"start": 382.127,
-"end": 382.746
+"start": 382.206,
+"end": 382.889
 },
 {
 "word": "bir",
-"start": 382.746,
-"end": 382.907
+"start": 382.989,
+"end": 383.069
 },
 {
 "word": "hafta",
-"start": 382.907,
-"end": 383.182
+"start": 383.109,
+"end": 383.37
 },
 {
 "word": "içinde",
-"start": 383.182,
-"end": 383.572
+"start": 383.391,
+"end": 383.672
 },
 {
 "word": "kendiliğinden",
-"start": 383.572,
-"end": 384.192
+"start": 383.692,
+"end": 384.214
 },
 {
 "word": "kurtuluyor.",
-"start": 384.192,
-"end": 384.696
+"start": 384.234,
+"end": 384.635
 },
 {
 "word": "Öksürük",
-"start": 384.956,
-"end": 385.334
+"start": 384.996,
+"end": 385.297
 },
 {
 "word": "ise",
-"start": 385.334,
-"end": 385.601
+"start": 385.317,
+"end": 385.458
 },
 {
 "word": "bazen",
-"start": 385.601,
-"end": 385.868
+"start": 385.498,
+"end": 385.839
 },
 {
 "word": "iki",
-"start": 385.868,
-"end": 386.135
+"start": 385.919,
+"end": 386.1
 },
 {
 "word": "hafta",
-"start": 386.135,
-"end": 386.401
+"start": 386.14,
+"end": 386.521
 },
 {
 "word": "ya",
-"start": 386.401,
-"end": 386.557
+"start": 386.562,
+"end": 386.662
 },
 {
 "word": "da",
-"start": 386.557,
-"end": 386.713
+"start": 386.702,
+"end": 386.842
 },
 {
 "word": "daha",
-"start": 386.713,
-"end": 386.979
+"start": 386.903,
+"end": 387.103
 },
 {
 "word": "uzun",
-"start": 386.979,
-"end": 387.246
+"start": 387.143,
+"end": 387.304
 },
 {
 "word": "sürebiliyor.",
-"start": 387.246,
-"end": 387.846
+"start": 387.344,
+"end": 387.786
 },
 {
 "word": "Savaş",
-"start": 388.106,
-"end": 388.422
+"start": 388.148,
+"end": 388.452
 },
 {
 "word": "kazanıldı.",
-"start": 388.422,
-"end": 389.002
+"start": 388.493,
+"end": 388.92
 },
 {
 "word": "Ama",
-"start": 390.862,
-"end": 391.151
+"start": 391.064,
+"end": 391.185
 },
 {
 "word": "hikâyenin",
-"start": 391.151,
-"end": 391.682
+"start": 391.206,
+"end": 391.649
 },
 {
 "word": "son",
-"start": 391.682,
-"end": 391.85
+"start": 391.73,
+"end": 391.932
 },
 {
 "word": "bir",
-"start": 391.85,
-"end": 392.019
+"start": 391.952,
+"end": 392.053
 },
 {
 "word": "sürprizi",
-"start": 392.019,
-"end": 392.429
+"start": 392.073,
+"end": 392.396
 },
 {
 "word": "var.",
-"start": 392.429,
-"end": 392.598
+"start": 392.416,
+"end": 392.537
 },
 {
 "word": "Savaş",
-"start": 392.858,
-"end": 393.17
+"start": 393.019,
+"end": 393.361
 },
 {
 "word": "bittiğinde",
-"start": 393.17,
-"end": 393.742
+"start": 393.401,
+"end": 393.803
 },
 {
 "word": "askerlerin",
-"start": 393.742,
-"end": 394.314
+"start": 393.843,
+"end": 394.346
 },
 {
 "word": "çoğu",
-"start": 394.314,
-"end": 394.626
+"start": 394.366,
+"end": 394.627
 },
 {
 "word": "ölüyor,",
-"start": 394.626,
-"end": 395.068
+"start": 394.708,
+"end": 395.07
 },
 {
 "word": "ama",
-"start": 395.298,
-"end": 395.556
+"start": 395.311,
+"end": 395.452
 },
 {
 "word": "bir",
-"start": 395.556,
-"end": 395.706
+"start": 395.492,
+"end": 395.612
 },
 {
 "word": "kısmı",
-"start": 395.706,
-"end": 395.963
+"start": 395.653,
+"end": 395.974
 },
 {
 "word": "hafıza",
-"start": 395.963,
-"end": 396.328
+"start": 396.014,
+"end": 396.416
 },
 {
 "word": "hücresi",
-"start": 396.328,
-"end": 396.693
+"start": 396.437,
+"end": 396.798
 },
 {
 "word": "olarak",
-"start": 396.693,
-"end": 397.058
+"start": 396.839,
+"end": 397.06
 },
 {
 "word": "kalıyor.",
-"start": 397.058,
-"end": 397.422
+"start": 397.1,
+"end": 397.381
 },
 {
 "word": "Bu",
 "start": 397.682,
-"end": 397.853
+"end": 397.763
 },
 {
 "word": "hücreler",
-"start": 397.853,
-"end": 398.267
+"start": 397.783,
+"end": 398.264
 },
 {
 "word": "yıllarca",
-"start": 398.267,
-"end": 398.681
+"start": 398.324,
+"end": 398.846
 },
 {
 "word": "bedeninde",
-"start": 398.681,
-"end": 399.217
+"start": 398.886,
+"end": 399.308
 },
 {
 "word": "dolaşıyor,",
-"start": 399.217,
-"end": 399.752
+"start": 399.328,
+"end": 399.749
 },
 {
 "word": "cebinde",
-"start": 400.062,
-"end": 400.466
+"start": 400.03,
+"end": 400.432
 },
 {
 "word": "o",
-"start": 400.466,
-"end": 400.632
+"start": 400.552,
+"end": 400.612
 },
 {
 "word": "virüsün",
-"start": 400.632,
-"end": 401.035
+"start": 400.652,
+"end": 400.993
 },
 {
 "word": "fotoğrafıyla.",
-"start": 401.035,
-"end": 401.676
+"start": 401.034,
+"end": 401.636
 },
 {
 "word": "Aynı",
-"start": 401.936,
-"end": 402.222
+"start": 401.997,
+"end": 402.198
 },
 {
 "word": "virüs",
-"start": 402.222,
-"end": 402.508
+"start": 402.218,
+"end": 402.48
 },
 {
 "word": "yeniden",
-"start": 402.508,
-"end": 402.913
+"start": 402.5,
+"end": 402.822
 },
 {
 "word": "gelirse",
-"start": 402.913,
-"end": 403.319
+"start": 402.862,
+"end": 403.304
 },
 {
 "word": "bu",
-"start": 403.319,
-"end": 403.485
+"start": 403.526,
+"end": 403.586
 },
 {
 "word": "sefer",
-"start": 403.485,
-"end": 403.771
+"start": 403.606,
+"end": 403.868
 },
 {
 "word": "çok",
-"start": 403.771,
-"end": 403.938
+"start": 403.908,
+"end": 404.109
 },
 {
 "word": "daha",
-"start": 403.938,
-"end": 404.224
+"start": 404.149,
+"end": 404.33
 },
 {
 "word": "hızlı",
-"start": 404.224,
-"end": 404.51
+"start": 404.351,
+"end": 404.592
 },
 {
 "word": "tanınıyor.",
-"start": 404.51,
-"end": 405.035
+"start": 404.612,
+"end": 404.974
 },
 {
 "word": "Aşıların",
-"start": 405.295,
-"end": 405.675
+"start": 405.335,
+"end": 405.636
 },
 {
 "word": "çalışma",
-"start": 405.675,
-"end": 405.969
+"start": 405.656,
+"end": 405.956
 },
 {
 "word": "mantığı",
-"start": 405.969,
-"end": 406.263
+"start": 405.997,
+"end": 406.297
 },
 {
 "word": "da",
-"start": 406.263,
-"end": 406.384
+"start": 406.317,
+"end": 406.397
 },
 {
 "word": "bu:",
-"start": 406.384,
-"end": 406.505
+"start": 406.417,
+"end": 406.518
 },
 {
 "word": "bedenine",
-"start": 406.905,
-"end": 407.442
+"start": 406.898,
+"end": 407.299
 },
 {
 "word": "savaşmadan",
-"start": 407.442,
-"end": 407.98
+"start": 407.339,
+"end": 408.001
 },
 {
 "word": "o",
-"start": 407.98,
-"end": 408.151
+"start": 408.061,
+"end": 408.101
 },
 {
 "word": "fotoğrafı",
-"start": 408.151,
-"end": 408.688
+"start": 408.121,
+"end": 408.522
 },
 {
 "word": "göstermek.",
-"start": 408.688,
-"end": 409.103
+"start": 408.542,
+"end": 409.063
 },
 {
 "word": "O",
-"start": 409.363,
-"end": 409.539
+"start": 409.424,
+"end": 409.464
 },
 {
 "word": "zaman",
-"start": 409.539,
-"end": 409.841
+"start": 409.484,
+"end": 409.685
 },
 {
 "word": "neden",
-"start": 409.841,
-"end": 410.143
+"start": 409.725,
+"end": 409.966
 },
 {
 "word": "her",
-"start": 410.143,
-"end": 410.319
+"start": 410.006,
+"end": 410.147
 },
 {
 "word": "kış",
-"start": 410.319,
-"end": 410.495
+"start": 410.207,
+"end": 410.408
 },
 {
 "word": "yeniden",
-"start": 410.495,
-"end": 410.923
+"start": 410.428,
+"end": 410.769
 },
 {
 "word": "grip",
-"start": 410.923,
-"end": 411.099
+"start": 410.829,
+"end": 411.01
 },
 {
 "word": "oluyorsun?",
-"start": 411.099,
-"end": 411.653
+"start": 411.05,
+"end": 411.412
 },
 {
 "word": "Çünkü",
-"start": 411.913,
-"end": 412.199
+"start": 412.054,
+"end": 412.275
 },
 {
 "word": "grip",
-"start": 412.199,
-"end": 412.366
+"start": 412.316,
+"end": 412.537
 },
 {
 "word": "virüsü",
-"start": 412.366,
-"end": 412.771
+"start": 412.577,
+"end": 412.879
 },
 {
 "word": "sürekli",
-"start": 412.771,
-"end": 413.176
+"start": 412.919,
+"end": 413.261
 },
 {
 "word": "kılık",
-"start": 413.176,
-"end": 413.462
+"start": 413.301,
+"end": 413.522
 },
 {
 "word": "değiştiriyor.",
-"start": 413.462,
-"end": 414.106
+"start": 413.563,
+"end": 414.045
 },
 {
 "word": "Çoğalırken",
-"start": 414.366,
-"end": 414.907
+"start": 414.527,
+"end": 415.009
 },
 {
 "word": "yaptığı",
-"start": 414.907,
-"end": 415.326
+"start": 415.049,
+"end": 415.35
 },
 {
 "word": "küçük",
-"start": 415.326,
-"end": 415.622
+"start": 415.39,
+"end": 415.651
 },
 {
 "word": "kopyalama",
-"start": 415.622,
-"end": 416.164
+"start": 415.711,
+"end": 416.173
 },
 {
 "word": "hataları,",
-"start": 416.164,
-"end": 416.706
+"start": 416.193,
+"end": 416.695
 },
 {
 "word": "o",
-"start": 416.966,
-"end": 417.131
+"start": 416.976,
+"end": 417.036
 },
 {
 "word": "anahtar",
-"start": 417.131,
-"end": 417.534
+"start": 417.136,
+"end": 417.538
 },
 {
 "word": "proteinin",
-"start": 417.534,
-"end": 418.055
+"start": 417.578,
+"end": 418.04
 },
 {
 "word": "şeklini",
-"start": 418.055,
-"end": 418.458
+"start": 418.08,
+"end": 418.421
 },
 {
 "word": "yavaş",
-"start": 418.458,
-"end": 418.742
+"start": 418.461,
+"end": 418.782
 },
 {
 "word": "yavaş",
-"start": 418.742,
-"end": 419.026
+"start": 418.823,
+"end": 419.084
 },
 {
 "word": "değiştiriyor.",
-"start": 419.026,
-"end": 419.666
+"start": 419.104,
+"end": 419.605
 },
 {
 "word": "Buna",
-"start": 419.926,
-"end": 420.238
+"start": 420.107,
+"end": 420.347
 },
 {
 "word": "antijenik",
-"start": 420.238,
-"end": 420.81
+"start": 420.488,
+"end": 420.969
 },
 {
 "word": "kayma",
-"start": 420.81,
-"end": 421.122
+"start": 421.009,
+"end": 421.27
 },
 {
 "word": "deniyor",
-"start": 421.122,
-"end": 421.564
+"start": 421.29,
+"end": 421.591
 },
 {
 "word": "ve",
-"start": 421.564,
-"end": 421.746
+"start": 421.872,
+"end": 421.972
 },
 {
 "word": "hafıza",
-"start": 421.746,
-"end": 422.188
+"start": 421.992,
+"end": 422.313
 },
 {
 "word": "hücrelerindeki",
-"start": 422.188,
-"end": 423.021
+"start": 422.333,
+"end": 422.915
 },
 {
 "word": "fotoğraf",
-"start": 423.021,
-"end": 423.463
+"start": 422.955,
+"end": 423.296
 },
 {
 "word": "artık",
-"start": 423.463,
-"end": 423.775
+"start": 423.376,
+"end": 423.617
 },
 {
 "word": "tam",
-"start": 423.775,
-"end": 423.957
+"start": 423.697,
+"end": 423.897
 },
 {
 "word": "tutmuyor.",
-"start": 423.957,
-"end": 424.399
+"start": 423.958,
+"end": 424.339
 },
 {
 "word": "Grip",
-"start": 424.659,
-"end": 424.824
+"start": 424.82,
+"end": 425.001
 },
 {
 "word": "aşılarının",
-"start": 424.824,
-"end": 425.459
+"start": 425.041,
+"end": 425.463
 },
 {
 "word": "her",
-"start": 425.459,
-"end": 425.624
+"start": 425.523,
+"end": 425.703
 },
 {
 "word": "yıl",
-"start": 425.624,
-"end": 425.788
+"start": 425.744,
+"end": 425.864
 },
 {
 "word": "güncellenmesinin",
-"start": 425.788,
-"end": 426.541
+"start": 425.884,
+"end": 426.647
 },
 {
 "word": "nedeni",
-"start": 426.541,
-"end": 426.941
+"start": 426.687,
+"end": 426.989
 },
 {
 "word": "de",
-"start": 426.941,
-"end": 427.105
+"start": 427.009,
+"end": 427.089
 },
 {
 "word": "bu.",
-"start": 427.105,
-"end": 427.27
+"start": 427.109,
+"end": 427.209
 },
 {
 "word": "Kısacası",
-"start": 427.53,
-"end": 428.141
+"start": 427.611,
+"end": 428.053
 },
 {
 "word": "her",
-"start": 428.141,
-"end": 428.335
+"start": 428.093,
+"end": 428.273
 },
 {
 "word": "grip,",
-"start": 428.335,
-"end": 428.53
+"start": 428.334,
+"end": 428.615
 },
 {
 "word": "bedeninle",
-"start": 428.89,
-"end": 429.405
+"start": 428.876,
+"end": 429.418
 },
 {
 "word": "hiç",
-"start": 429.405,
-"end": 429.568
+"start": 429.438,
+"end": 429.619
 },
 {
 "word": "bitmeyen",
-"start": 429.568,
-"end": 429.966
+"start": 429.659,
+"end": 430.021
 },
 {
 "word": "bir",
-"start": 429.966,
-"end": 430.13
+"start": 430.041,
+"end": 430.121
 },
 {
 "word": "saklambaç",
-"start": 430.13,
-"end": 430.527
+"start": 430.141,
+"end": 430.623
 },
 {
 "word": "oyunu.",
-"start": 430.527,
-"end": 430.925
+"start": 430.664,
+"end": 430.884
 },
 {
 "word": "Şimdi",
-"start": 431.185,
-"end": 431.43
+"start": 431.206,
+"end": 431.427
 },
 {
 "word": "düşün,",
-"start": 431.43,
-"end": 431.675
+"start": 431.447,
+"end": 432.01
 },
 {
 "word": "bu",
-"start": 432.045,
-"end": 432.199
+"start": 432.031,
+"end": 432.071
 },
 {
 "word": "hafta",
-"start": 432.199,
-"end": 432.463
+"start": 432.111,
+"end": 432.332
 },
 {
 "word": "yanında",
-"start": 432.463,
-"end": 432.837
+"start": 432.352,
+"end": 432.634
 },
 {
 "word": "biri",
-"start": 432.837,
-"end": 433.101
+"start": 432.674,
+"end": 432.855
 },
 {
 "word": "hapşırırsa",
-"start": 433.101,
-"end": 433.585
+"start": 432.876,
+"end": 433.459
 },
 {
 "word": "içinde",
-"start": 433.585,
-"end": 433.959
+"start": 433.499,
+"end": 433.781
 },
 {
 "word": "neler",
-"start": 433.959,
-"end": 434.223
+"start": 433.801,
+"end": 434.063
 },
 {
 "word": "başlayacak?",
-"start": 434.223,
-"end": 434.707
+"start": 434.103,
+"end": 434.546
 },
 {
 "word": "Artık",
-"start": 434.967,
-"end": 435.197
+"start": 435.027,
+"end": 435.208
 },
 {
 "word": "biliyorsun:",
-"start": 435.197,
-"end": 435.617
+"start": 435.248,
+"end": 435.628
 },
 {
 "word": "bir",
-"start": 436.127,
-"end": 436.553
+"start": 436.109,
+"end": 436.209
 },
 {
 "word": "fabrika,",
-"start": 436.553,
-"end": 437.587
+"start": 436.229,
+"end": 436.75
 },
 {
 "word": "bir",
-"start": 437.937,
-"end": 438.35
+"start": 437.011,
+"end": 437.111
 },
 {
 "word": "alarm,",
-"start": 438.35,
-"end": 439.057
+"start": 437.231,
+"end": 437.572
 },
 {
 "word": "bilerek",
-"start": 439.327,
-"end": 439.53
+"start": 437.912,
+"end": 438.273
 },
 {
 "word": "yakılan",
-"start": 439.53,
-"end": 439.733
+"start": 438.293,
+"end": 438.613
 },
 {
 "word": "bir",
-"start": 439.733,
-"end": 439.817
+"start": 438.633,
+"end": 438.734
 },
 {
 "word": "ateş",
-"start": 439.817,
-"end": 439.96
+"start": 438.774,
+"end": 439.054
 },
 {
 "word": "ve",
-"start": 439.96,
-"end": 440.044
+"start": 439.295,
+"end": 439.395
 },
 {
 "word": "seni",
-"start": 440.044,
-"end": 440.187
+"start": 439.435,
+"end": 439.675
 },
 {
 "word": "hatırlayan",
-"start": 440.187,
-"end": 440.45
+"start": 439.695,
+"end": 440.156
 },
 {
 "word": "bir",
-"start": 440.45,
-"end": 440.533
+"start": 440.196,
+"end": 440.316
 },
 {
 "word": "ordu.",
-"start": 440.533,
-"end": 440.677
+"start": 440.376,
+"end": 440.597
 },
 {
 "word": "Sen",
-"start": 440.937,
-"end": 441.069
+"start": 440.957,
+"end": 441.098
 },
 {
 "word": "olsan",
-"start": 441.069,
-"end": 441.296
+"start": 441.118,
+"end": 441.379
 },
 {
 "word": "ateşin",
-"start": 441.296,
-"end": 441.617
+"start": 441.42,
+"end": 441.681
 },
 {
 "word": "çıktığında",
-"start": 441.617,
-"end": 442.032
+"start": 441.701,
+"end": 442.022
 },
 {
 "word": "ona",
-"start": 442.032,
-"end": 442.259
+"start": 442.062,
+"end": 442.183
 },
 {
 "word": "nasıl",
-"start": 442.259,
-"end": 442.486
+"start": 442.203,
+"end": 442.384
 },
 {
 "word": "bakardın,",
-"start": 442.486,
-"end": 442.807
+"start": 442.424,
+"end": 442.826
 },
 {
 "word": "düşman",
-"start": 443.267,
-"end": 443.62
+"start": 443.248,
+"end": 443.629
 },
 {
 "word": "mı,",
-"start": 443.62,
-"end": 443.827
+"start": 443.69,
+"end": 443.81
 },
 {
 "word": "dost",
-"start": 443.927,
-"end": 444.13
+"start": 443.911,
+"end": 444.192
 },
 {
 "word": "mu?",
-"start": 444.13,
-"end": 444.333
+"start": 444.212,
+"end": 444.292
 },
 {
 "word": "Yorumlara",
-"start": 444.593,
-"end": 445.079
+"start": 444.616,
+"end": 444.985
 },
 {
 "word": "yaz.",
-"start": 445.079,
-"end": 445.234
+"start": 445.006,
+"end": 445.191
 },
 {
 "word": "Bir",
-"start": 445.494,
-"end": 445.626
+"start": 445.495,
+"end": 445.575
 },
 {
 "word": "sonraki",
-"start": 445.626,
-"end": 445.948
+"start": 445.616,
+"end": 445.878
 },
 {
 "word": "videoda",
-"start": 445.948,
-"end": 446.365
+"start": 445.918,
+"end": 446.221
 },
 {
 "word": "görüşmek",
-"start": 446.365,
-"end": 446.687
+"start": 446.241,
+"end": 446.584
 },
 {
 "word": "üzere!",
-"start": 446.687,
-"end": 447.008
+"start": 446.604,
+"end": 446.826
 }
 ],
 "lines": [
@@ -5968,5 +5968,6 @@
 "end": 447.008
 }
 ],
-"duration": 447.269
+"duration": 447.269,
+"hizalama": "whisperx-tr"
 }
