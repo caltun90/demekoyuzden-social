@@ -1,0 +1,572 @@
+{
+"words": [
+{
+"word": "Trafik",
+"start": 0.039,
+"end": 0.238
+},
+{
+"word": "ışığı",
+"start": 0.238,
+"end": 0.52
+},
+{
+"word": "arabanı",
+"start": 0.52,
+"end": 0.884
+},
+{
+"word": "görmüyor,",
+"start": 0.884,
+"end": 1.165
+},
+{
+"word": "hissediyor.",
+"start": 1.323,
+"end": 1.693
+},
+{
+"word": "Kırmızıda",
+"start": 1.898,
+"end": 2.362
+},
+{
+"word": "bekliyorsun,",
+"start": 2.362,
+"end": 2.827
+},
+{
+"word": "yol",
+"start": 3.079,
+"end": 3.258
+},
+{
+"word": "bomboş",
+"start": 3.258,
+"end": 3.565
+},
+{
+"word": "ama",
+"start": 3.565,
+"end": 3.871
+},
+{
+"word": "ışık",
+"start": 3.871,
+"end": 4.178
+},
+{
+"word": "sen",
+"start": 4.178,
+"end": 4.357
+},
+{
+"word": "gelince",
+"start": 4.357,
+"end": 4.792
+},
+{
+"word": "yeşile",
+"start": 4.792,
+"end": 5.226
+},
+{
+"word": "dönüyor.",
+"start": 5.226,
+"end": 5.661
+},
+{
+"word": "Durduğun",
+"start": 5.866,
+"end": 5.9
+},
+{
+"word": "yerde",
+"start": 5.9,
+"end": 5.925
+},
+{
+"word": "asfaltta",
+"start": 5.925,
+"end": 5.96
+},
+{
+"word": "ince,",
+"start": 5.96,
+"end": 5.984
+},
+{
+"word": "kesik",
+"start": 6.134,
+"end": 7.022
+},
+{
+"word": "çizgiler",
+"start": 7.022,
+"end": 8.281
+},
+{
+"word": "var.",
+"start": 8.281,
+"end": 8.799
+},
+{
+"word": "Altlarında",
+"start": 9.004,
+"end": 9.522
+},
+{
+"word": "birkaç",
+"start": 9.522,
+"end": 9.805
+},
+{
+"word": "tur",
+"start": 9.805,
+"end": 9.97
+},
+{
+"word": "döşenmiş",
+"start": 9.97,
+"end": 10.37
+},
+{
+"word": "bir",
+"start": 10.37,
+"end": 10.535
+},
+{
+"word": "tel",
+"start": 10.535,
+"end": 10.7
+},
+{
+"word": "halka",
+"start": 10.7,
+"end": 10.983
+},
+{
+"word": "yatıyor.",
+"start": 10.983,
+"end": 11.383
+},
+{
+"word": "Telden",
+"start": 11.588,
+"end": 11.87
+},
+{
+"word": "sürekli",
+"start": 11.87,
+"end": 12.27
+},
+{
+"word": "yön",
+"start": 12.27,
+"end": 12.434
+},
+{
+"word": "değiştiren",
+"start": 12.434,
+"end": 12.951
+},
+{
+"word": "akım",
+"start": 12.951,
+"end": 13.233
+},
+{
+"word": "geçiyor",
+"start": 13.233,
+"end": 13.633
+},
+{
+"word": "ve",
+"start": 13.633,
+"end": 13.798
+},
+{
+"word": "üstünde",
+"start": 13.798,
+"end": 14.197
+},
+{
+"word": "görünmez",
+"start": 14.197,
+"end": 14.597
+},
+{
+"word": "bir",
+"start": 14.597,
+"end": 14.761
+},
+{
+"word": "manyetik",
+"start": 14.761,
+"end": 15.161
+},
+{
+"word": "alan",
+"start": 15.161,
+"end": 15.443
+},
+{
+"word": "oluşuyor.",
+"start": 15.443,
+"end": 15.96
+},
+{
+"word": "Araba",
+"start": 16.165,
+"end": 16.541
+},
+{
+"word": "bu",
+"start": 16.541,
+"end": 16.696
+},
+{
+"word": "alana",
+"start": 16.696,
+"end": 17.072
+},
+{
+"word": "girince,",
+"start": 17.072,
+"end": 17.448
+},
+{
+"word": "altındaki",
+"start": 17.653,
+"end": 18.112
+},
+{
+"word": "metalde",
+"start": 18.112,
+"end": 18.466
+},
+{
+"word": "küçük",
+"start": 18.466,
+"end": 18.717
+},
+{
+"word": "girdap",
+"start": 18.717,
+"end": 18.967
+},
+{
+"word": "akımları",
+"start": 18.967,
+"end": 19.426
+},
+{
+"word": "doğuyor.",
+"start": 19.426,
+"end": 19.78
+},
+{
+"word": "Bu",
+"start": 19.985,
+"end": 20.14
+},
+{
+"word": "akımlar",
+"start": 20.14,
+"end": 20.517
+},
+{
+"word": "halkanın",
+"start": 20.517,
+"end": 20.894
+},
+{
+"word": "elektrik",
+"start": 20.894,
+"end": 21.27
+},
+{
+"word": "ayarını",
+"start": 21.27,
+"end": 21.758
+},
+{
+"word": "bozuyor.",
+"start": 21.758,
+"end": 22.135
+},
+{
+"word": "Kavşaktaki",
+"start": 22.34,
+"end": 22.844
+},
+{
+"word": "dolap",
+"start": 22.844,
+"end": 23.119
+},
+{
+"word": "bu",
+"start": 23.119,
+"end": 23.279
+},
+{
+"word": "değişimi",
+"start": 23.279,
+"end": 23.784
+},
+{
+"word": "yakalıyor",
+"start": 23.784,
+"end": 24.288
+},
+{
+"word": "ve",
+"start": 24.288,
+"end": 24.448
+},
+{
+"word": "ışığa",
+"start": 24.448,
+"end": 24.838
+},
+{
+"word": "biri",
+"start": 24.838,
+"end": 25.113
+},
+{
+"word": "bekliyor",
+"start": 25.113,
+"end": 25.503
+},
+{
+"word": "diyor.",
+"start": 25.503,
+"end": 25.778
+},
+{
+"word": "Peki",
+"start": 25.983,
+"end": 26.305
+},
+{
+"word": "bisiklet",
+"start": 26.305,
+"end": 26.761
+},
+{
+"word": "neden",
+"start": 26.761,
+"end": 27.083
+},
+{
+"word": "bazen",
+"start": 27.083,
+"end": 27.405
+},
+{
+"word": "fark",
+"start": 27.405,
+"end": 27.593
+},
+{
+"word": "edilmiyor?",
+"start": 27.593,
+"end": 28.183
+},
+{
+"word": "Çünkü",
+"start": 28.388,
+"end": 28.688
+},
+{
+"word": "üstünde",
+"start": 28.688,
+"end": 29.114
+},
+{
+"word": "çok",
+"start": 29.114,
+"end": 29.289
+},
+{
+"word": "az",
+"start": 29.289,
+"end": 29.464
+},
+{
+"word": "metal",
+"start": 29.464,
+"end": 29.764
+},
+{
+"word": "var,",
+"start": 29.764,
+"end": 29.939
+},
+{
+"word": "değişim",
+"start": 30.199,
+"end": 30.498
+},
+{
+"word": "eşiği",
+"start": 30.498,
+"end": 30.797
+},
+{
+"word": "geçemeyebiliyor.",
+"start": 30.797,
+"end": 31.448
+},
+{
+"word": "Tıpkı",
+"start": 31.652,
+"end": 31.921
+},
+{
+"word": "kumsalda",
+"start": 31.921,
+"end": 32.303
+},
+{
+"word": "bozuk",
+"start": 32.303,
+"end": 32.572
+},
+{
+"word": "para",
+"start": 32.572,
+"end": 32.841
+},
+{
+"word": "arayan",
+"start": 32.841,
+"end": 33.222
+},
+{
+"word": "metal",
+"start": 33.222,
+"end": 33.491
+},
+{
+"word": "dedektörü",
+"start": 33.491,
+"end": 33.985
+},
+{
+"word": "gibi.",
+"start": 33.985,
+"end": 34.254
+},
+{
+"word": "Yani",
+"start": 34.458,
+"end": 34.786
+},
+{
+"word": "beklediğin",
+"start": 34.786,
+"end": 35.386
+},
+{
+"word": "o",
+"start": 35.386,
+"end": 35.577
+},
+{
+"word": "çizgiler,",
+"start": 35.577,
+"end": 36.041
+},
+{
+"word": "ışığa",
+"start": 36.238,
+"end": 36.556
+},
+{
+"word": "geldiğini",
+"start": 36.556,
+"end": 36.968
+},
+{
+"word": "söyleyen",
+"start": 36.968,
+"end": 37.286
+},
+{
+"word": "bir",
+"start": 37.286,
+"end": 37.417
+},
+{
+"word": "tel.",
+"start": 37.417,
+"end": 37.548
+}
+],
+"lines": [
+{
+"text": "Trafik ışığı arabanı görmüyor, hissediyor.",
+"start": 0.039,
+"end": 1.693
+},
+{
+"text": "Kırmızıda bekliyorsun, yol bomboş ama ışık sen gelince yeşile dönüyor.",
+"start": 1.898,
+"end": 5.661
+},
+{
+"text": "Durduğun yerde asfaltta ince, kesik çizgiler var.",
+"start": 5.866,
+"end": 8.799
+},
+{
+"text": "Altlarında birkaç tur döşenmiş bir tel halka yatıyor.",
+"start": 9.004,
+"end": 11.383
+},
+{
+"text": "Telden sürekli yön değiştiren akım geçiyor ve üstünde görünmez bir manyetik alan oluşuyor.",
+"start": 11.588,
+"end": 15.96
+},
+{
+"text": "Araba bu alana girince, altındaki metalde küçük girdap akımları doğuyor.",
+"start": 16.165,
+"end": 19.78
+},
+{
+"text": "Bu akımlar halkanın elektrik ayarını bozuyor.",
+"start": 19.985,
+"end": 22.135
+},
+{
+"text": "Kavşaktaki dolap bu değişimi yakalıyor ve ışığa biri bekliyor diyor.",
+"start": 22.34,
+"end": 25.778
+},
+{
+"text": "Peki bisiklet neden bazen fark edilmiyor?",
+"start": 25.983,
+"end": 28.183
+},
+{
+"text": "Çünkü üstünde çok az metal var, değişim eşiği geçemeyebiliyor.",
+"start": 28.388,
+"end": 31.448
+},
+{
+"text": "Tıpkı kumsalda bozuk para arayan metal dedektörü gibi.",
+"start": 31.652,
+"end": 34.254
+},
+{
+"text": "Yani beklediğin o çizgiler, ışığa geldiğini söyleyen bir tel.",
+"start": 34.458,
+"end": 37.548
+}
+],
+"duration": 37.752
+}

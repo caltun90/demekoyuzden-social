@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 101 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.20 sn, en büyük 1.80 sn
+00 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.10 sn | Trafik ışığı arabanı görmüyor, hissediyor.
+01 tamam  skor 0.92  ort. fark 0.22 sn  en büyük 0.45 sn | Kırmızıda bekliyorsun, yol bomboş ama ışık sen gelince yeşile dönüyor.
+02 tamam  skor 0.87  ort. fark 0.96 sn  en büyük 1.80 sn | Durduğun yerde asfaltta ince, kesik çizgiler var.
+03 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.20 sn | Altlarında birkaç tur döşenmiş bir tel halka yatıyor.
+04 tamam  skor 0.91  ort. fark 0.17 sn  en büyük 0.30 sn | Telden sürekli yön değiştiren akım geçiyor ve üstünde görünmez bir manyetik alan oluşuyor.
+05 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.28 sn | Araba bu alana girince, altındaki metalde küçük girdap akımları doğuyor.
+06 tamam  skor 0.89  ort. fark 0.24 sn  en büyük 0.34 sn | Bu akımlar halkanın elektrik ayarını bozuyor.
+07 tamam  skor 0.88  ort. fark 0.11 sn  en büyük 0.24 sn | Kavşaktaki dolap bu değişimi yakalıyor ve ışığa biri bekliyor diyor.
+08 tamam  skor 0.91  ort. fark 0.12 sn  en büyük 0.19 sn | Peki bisiklet neden bazen fark edilmiyor?
+09 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.18 sn | Çünkü üstünde çok az metal var, değişim eşiği geçemeyebiliyor.
+10 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.31 sn | Tıpkı kumsalda bozuk para arayan metal dedektörü gibi.
+11 tamam  skor 0.84  ort. fark 0.07 sn  en büyük 0.22 sn | Yani beklediğin o çizgiler, ışığa geldiğini söyleyen bir tel.
