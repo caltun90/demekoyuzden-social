@@ -120,6 +120,32 @@
    "durum": "bekliyor",
    "youtube": "4s9aQioUB9Y (yt_upload.py ile 19:00 planlı)",
    "not": "Aynı sebep (bkz. marmaray-tup kaydı)."
+  },
+  {
+   "video": "2026-12-18-trafik-isigi-dikey.mp4",
+   "dueAt": "2026-12-18T12:00:00+03:00",
+   "baslik": "Trafik ışığı geldiğini nasıl anlıyor? Seni görmüyor, asfalttan hissediyor",
+   "aciklama": "Kırmızıda beklerken ışığın seni nasıl fark ettiğini hiç düşündün mü? Birçok kavşakta asfaltın altında birkaç tur döşenmiş bir tel halka var. Araba üstüne gelince gövdesindeki metalde girdap akımları doğuyor, halkanın elektrik ayarı değişiyor ve kavşaktaki dolap bunu yakalıyor. Bisikletin bazen fark edilmemesinin sebebi de bu.\n\nBisikletle ya da motorla yeşilin yanmasını hiç boşuna bekledin mi? Yorumlara yaz.\nGökdelenin tepesindeki dev topun ne işe yaradığını merak ettiysen o video da kanalda.\n\nMüzik: ambient punk 2 (notxam, CC0)\n\n#demekoyuzden #trafikışığı #mühendislik #nasılçalışır #bilim",
+   "kanallar": [
+    "tiktok",
+    "instagram"
+   ],
+   "durum": "bekliyor",
+   "youtube": "ElCx8cg1tmU (yt_upload.py ile 12:00 planlı)",
+   "not": "18 Aralık: uploads.buffer.com bu ortamda hâlâ engelli (403, ağ ayarı); Buffer API videoyu yalnızca yüklenmiş varlık kimliğiyle alıyor (VideoAssetInput yalnızca id)."
+  },
+  {
+   "video": "2026-12-18-fosfen-dikey.mp4",
+   "dueAt": "2026-12-18T19:00:00+03:00",
+   "baslik": "Gözünü ovunca gördüğün renkler ne? Işık değil, baskı",
+   "aciklama": "Gözünü ovunca karanlıkta yanıp sönen o renkli desenlerin adı fosfen. Odada ışık yok; göz küresine gelen baskı retinayı geriyor, retina hücreleri ışık gelmiş gibi beyne sinyal yolluyor. Beyin sinyalin nereden geldiğini bilmediği için hepsini ışık sanıyor.\n\nSen gözünü ovunca hangi renkleri görüyorsun? Yorumlara yaz.\nBir renge bakıp beyaza bakınca neden ters rengi gördüğünü merak ettiysen o video da kanalda.\n\nMüzik: Crystallized madness (Euphrosyyn, CC0)\n\n#demekoyuzden #göz #fosfen #beden #bilim",
+   "kanallar": [
+    "tiktok",
+    "instagram"
+   ],
+   "durum": "bekliyor",
+   "youtube": "(yt_upload.py ile 19:00 planlı)",
+   "not": "Aynı sebep (bkz. trafik-isigi kaydı)."
   }
  ]
 }

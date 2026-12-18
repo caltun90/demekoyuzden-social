@@ -1617,5 +1617,24 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "ambient punk 2 (notxam, CC0)"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "fosfen",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Gözünü ovunca gördüğün renkler neden? (fosfen: ışık gelmeden görülen ışık; göz küresine baskı retinayı gerer, retina hücreleri ışık gelmiş gibi beyne sinyal yollar; 1989 Grüsser deneyinde karanlıkta bastırınca retina hücreleri ateşlendi; beyin sinyalin kaynağını bilmez; kapı zili benzetmesi). Çizgi stili, kalıp A; tavsiye yok.",
+  "baslik": "Gözünü ovunca gördüğün renkler ne? Işık değil, baskı",
+  "kaynaklar": [
+   "Grüsser ve ark. 1989, Vision Research 29(2):181-194",
+   "Duke Eye Center: What's really happening when we see stars after rubbing our eyes",
+   "Ohio State Wexner Medical Center: Why do you see colors when you rub your eyes?",
+   "Cleveland Clinic: Phosphenes",
+   "Wikipedia: Phosphene"
+  ],
+  "sure_sn": 37.4,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Crystallized madness (Euphrosyyn, CC0)"
  }
 ]
