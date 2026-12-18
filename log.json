@@ -1598,5 +1598,24 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "youtube": "4s9aQioUB9Y"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "trafik-isigi",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Trafik ışığı arabanın geldiğini nasıl anlıyor? (asfalta kesilmiş yuvadaki birkaç tur tel halka, değişken akım ve manyetik alan; araba gelince gövdedeki metalde girdap akımları, halkanın endüktansı düşer, kavşaktaki elektronik birim yakalar; bisiklet az metal yüzünden bazen algılanmaz; metal dedektörü benzetmesi). Çizgi stili, kalıp B; görseller kodla çizildi.",
+  "baslik": "Trafik ışığı geldiğini nasıl anlıyor? Seni görmüyor, asfalttan hissediyor",
+  "kaynaklar": [
+   "FHWA Traffic Detector Handbook, 3. baskı (2006)",
+   "Wikipedia: Induction loop",
+   "ABD patentleri 4472706, 3989932, 4568937",
+   "Texas Üniversitesi: Bicycle detection through the use of inductance loop detectors",
+   "Wikipedia: Metal detector"
+  ],
+  "sure_sn": 38.2,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "ambient punk 2 (notxam, CC0)"
  }
 ]
