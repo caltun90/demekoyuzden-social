@@ -258,7 +258,7 @@ vidIQ ile son 3 ayda Türkçe Reels/TikTok'ta ve dünyada YouTube Shorts'ta en �
   `yt_upload.py` komutuyla aynı saate `--publish-at` ile doğrudan YouTube'a yükle (dikey ve 60 sn altı olduğu için Short olur),
   sonra yapay zeka etiketini ekle. TikTok ve Instagram yine Buffer'dan gider. 30 Kasım 12:00 Venedik Short'u böyle yüklendi.
 - Claude'a bağlı Buffer bağlayıcısı engrowapp hesabına aittir (Engrow, Pofu Kids); bu kanal için kullanılmaz.
-- Buffer dosya yüklemesi kabul etmez; video açık bir https adresinde durmalı (bu deponun raw adresi).
+- BUFFER VİDEOYU ARTIK BAĞLANTIYLA ALMIYOR (19 Aralık 2026): önce videoyu Buffer'a yükle, sonra varlık kimliğiyle planla (aşağıdaki "Buffer API" bölümündeki 0. adım).
 - Kapak: Instagram ve TikTok gönderisinde video varlığına `metadata: { thumbnailOffset: 200 }` ver (ilk kare = kapak).
   YouTube Short kapağı Buffer/API ile seçilemez; YouTube kendi seçer, Cem isterse YouTube uygulamasından ilk kareyi seçer.
 
@@ -270,6 +270,11 @@ Yalnızca API anahtarıyla; Claude'a bağlı Buffer bağlayıcısı (mcp araçla
   Kimlikleri her çalışmada buradan oku. Üçünden biri yoksa o kanalı atla ve Cem'e bildir. Başka kanala gönderi atma.
 - Bugünün gönderileri (dolu saat dilimlerini görmek için):
   `{ posts(first:50, input:{organizationId:"<org>", filter:{dueAt:{start:"<gün>T00:00:00+03:00", end:"<gün>T23:59:59+03:00"}}}) { edges { node { id status dueAt channelService } } } }`
+- 0. Video yükleme (19 Aralık 2026'da doğrulandı; uploads.buffer.com ortamda açık, anahtarda assets:write/read var):
+  `curl -s -X POST https://uploads.buffer.com/uploads/url -H "Authorization: Bearer $BUFFER_API_KEY" -H "Content-Type: application/json" -H "Prefer: wait=55" -d '{"url":"<dikey videonun raw adresi>","metadata":{"name":"<dosya>.mp4","organizationId":"<org>"}}'`
+  Yanıttaki `id` varlık kimliğidir (`status` "processing" ise `assets(input:{organizationId,ids})` ile "ready" olana kadar bekle). Aynı kimlik üç kanalda da kullanılır.
+  Aşağıdaki şablonda `video:{ url:"..." }` YERİNE `video:{ id:"<varlık kimliği>" <VİDEO_META> }` yaz.
+- Buffer'ın YouTube sınırı şu an GÜNDE 1 (19 Aralık 2026'da LimitReachedError ile görüldü).
 - Planlama, her kanal için bir kez:
   ```
   mutation { createPost(input:{ text:"<açıklama>", channelId:"<kanal>", schedulingType: automatic, mode: customScheduled,
