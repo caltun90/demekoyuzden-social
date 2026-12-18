@@ -1,0 +1,502 @@
+{
+"words": [
+{
+"word": "Gözünü",
+"start": 0.042,
+"end": 0.386
+},
+{
+"word": "ovunca",
+"start": 0.386,
+"end": 0.731
+},
+{
+"word": "gördüğün",
+"start": 0.731,
+"end": 1.076
+},
+{
+"word": "renkler",
+"start": 1.076,
+"end": 1.319
+},
+{
+"word": "ışık",
+"start": 1.319,
+"end": 1.563
+},
+{
+"word": "değil.",
+"start": 1.563,
+"end": 1.806
+},
+{
+"word": "Gözlerin",
+"start": 2.022,
+"end": 2.456
+},
+{
+"word": "kapalı,",
+"start": 2.456,
+"end": 2.889
+},
+{
+"word": "odada",
+"start": 3.006,
+"end": 3.356
+},
+{
+"word": "ışık",
+"start": 3.356,
+"end": 3.603
+},
+{
+"word": "yok,",
+"start": 3.603,
+"end": 3.747
+},
+{
+"word": "ama",
+"start": 4.047,
+"end": 4.329
+},
+{
+"word": "renkli",
+"start": 4.329,
+"end": 4.61
+},
+{
+"word": "desenler",
+"start": 4.61,
+"end": 5.008
+},
+{
+"word": "yanıp",
+"start": 5.008,
+"end": 5.289
+},
+{
+"word": "sönüyor.",
+"start": 5.289,
+"end": 5.688
+},
+{
+"word": "Bunun",
+"start": 5.904,
+"end": 6.243
+},
+{
+"word": "adı",
+"start": 6.243,
+"end": 6.582
+},
+{
+"word": "fosfen:",
+"start": 6.582,
+"end": 6.921
+},
+{
+"word": "ışık",
+"start": 7.413,
+"end": 7.693
+},
+{
+"word": "gelmeden",
+"start": 7.693,
+"end": 8.091
+},
+{
+"word": "görülen",
+"start": 8.091,
+"end": 8.488
+},
+{
+"word": "ışık.",
+"start": 8.488,
+"end": 8.769
+},
+{
+"word": "Gözünün",
+"start": 8.986,
+"end": 9.431
+},
+{
+"word": "arkasında",
+"start": 9.431,
+"end": 10.007
+},
+{
+"word": "retina",
+"start": 10.007,
+"end": 10.452
+},
+{
+"word": "var,",
+"start": 10.452,
+"end": 10.636
+},
+{
+"word": "ışığı",
+"start": 11.027,
+"end": 11.39
+},
+{
+"word": "elektrik",
+"start": 11.39,
+"end": 11.752
+},
+{
+"word": "sinyaline",
+"start": 11.752,
+"end": 12.221
+},
+{
+"word": "çeviren",
+"start": 12.221,
+"end": 12.583
+},
+{
+"word": "ince",
+"start": 12.583,
+"end": 12.839
+},
+{
+"word": "bir",
+"start": 12.839,
+"end": 12.988
+},
+{
+"word": "tabaka.",
+"start": 12.988,
+"end": 13.35
+},
+{
+"word": "Göz",
+"start": 13.567,
+"end": 13.757
+},
+{
+"word": "küresine",
+"start": 13.757,
+"end": 14.353
+},
+{
+"word": "baskı",
+"start": 14.353,
+"end": 14.678
+},
+{
+"word": "gelince",
+"start": 14.678,
+"end": 15.139
+},
+{
+"word": "retina",
+"start": 15.139,
+"end": 15.599
+},
+{
+"word": "hafifçe",
+"start": 15.599,
+"end": 16.06
+},
+{
+"word": "gerilir.",
+"start": 16.06,
+"end": 16.521
+},
+{
+"word": "Gerilen",
+"start": 16.737,
+"end": 17.187
+},
+{
+"word": "hücreler,",
+"start": 17.187,
+"end": 17.637
+},
+{
+"word": "ışık",
+"start": 17.746,
+"end": 18.035
+},
+{
+"word": "gelmiş",
+"start": 18.035,
+"end": 18.325
+},
+{
+"word": "gibi",
+"start": 18.325,
+"end": 18.615
+},
+{
+"word": "beyne",
+"start": 18.615,
+"end": 18.904
+},
+{
+"word": "sinyal",
+"start": 18.904,
+"end": 19.194
+},
+{
+"word": "yollar.",
+"start": 19.194,
+"end": 19.484
+},
+{
+"word": "1989'da",
+"start": 19.7,
+"end": 20.01
+},
+{
+"word": "yapılan",
+"start": 20.01,
+"end": 20.763
+},
+{
+"word": "bir",
+"start": 20.763,
+"end": 21.073
+},
+{
+"word": "deneyde,",
+"start": 21.073,
+"end": 21.825
+},
+{
+"word": "göz",
+"start": 22.117,
+"end": 22.295
+},
+{
+"word": "küresi",
+"start": 22.295,
+"end": 22.728
+},
+{
+"word": "bastırılınca",
+"start": 22.728,
+"end": 23.416
+},
+{
+"word": "retina",
+"start": 23.416,
+"end": 23.849
+},
+{
+"word": "hücrelerinin",
+"start": 23.849,
+"end": 24.537
+},
+{
+"word": "karanlıkta",
+"start": 24.537,
+"end": 25.097
+},
+{
+"word": "ateşlendiği",
+"start": 25.097,
+"end": 25.785
+},
+{
+"word": "ölçüldü.",
+"start": 25.785,
+"end": 26.218
+},
+{
+"word": "Beyin",
+"start": 26.435,
+"end": 26.708
+},
+{
+"word": "sinyalin",
+"start": 26.708,
+"end": 27.096
+},
+{
+"word": "nereden",
+"start": 27.096,
+"end": 27.484
+},
+{
+"word": "geldiğini",
+"start": 27.484,
+"end": 27.986
+},
+{
+"word": "bilmez,",
+"start": 27.986,
+"end": 28.26
+},
+{
+"word": "ona",
+"start": 28.593,
+"end": 28.851
+},
+{
+"word": "göre",
+"start": 28.851,
+"end": 29.109
+},
+{
+"word": "hepsi",
+"start": 29.109,
+"end": 29.368
+},
+{
+"word": "ışıktır.",
+"start": 29.368,
+"end": 29.733
+},
+{
+"word": "Tıpkı",
+"start": 29.95,
+"end": 30.237
+},
+{
+"word": "kapı",
+"start": 30.237,
+"end": 30.524
+},
+{
+"word": "ziline",
+"start": 30.524,
+"end": 30.93
+},
+{
+"word": "dirseğinle",
+"start": 30.93,
+"end": 31.456
+},
+{
+"word": "bassan",
+"start": 31.456,
+"end": 31.743
+},
+{
+"word": "da",
+"start": 31.743,
+"end": 31.91
+},
+{
+"word": "zilin",
+"start": 31.91,
+"end": 32.197
+},
+{
+"word": "aynı",
+"start": 32.197,
+"end": 32.484
+},
+{
+"word": "çalması",
+"start": 32.484,
+"end": 32.89
+},
+{
+"word": "gibi.",
+"start": 32.89,
+"end": 33.177
+},
+{
+"word": "Yani",
+"start": 33.394,
+"end": 33.704
+},
+{
+"word": "gözünü",
+"start": 33.704,
+"end": 34.142
+},
+{
+"word": "ovunca",
+"start": 34.142,
+"end": 34.581
+},
+{
+"word": "gördüğün",
+"start": 34.581,
+"end": 35.02
+},
+{
+"word": "o",
+"start": 35.02,
+"end": 35.201
+},
+{
+"word": "renkler,",
+"start": 35.201,
+"end": 35.51
+},
+{
+"word": "ışık",
+"start": 35.71,
+"end": 35.944
+},
+{
+"word": "değil,",
+"start": 35.944,
+"end": 36.177
+},
+{
+"word": "baskı.",
+"start": 36.51,
+"end": 36.749
+}
+],
+"lines": [
+{
+"text": "Gözünü ovunca gördüğün renkler ışık değil.",
+"start": 0.042,
+"end": 1.806
+},
+{
+"text": "Gözlerin kapalı, odada ışık yok, ama renkli desenler yanıp sönüyor.",
+"start": 2.022,
+"end": 5.688
+},
+{
+"text": "Bunun adı fosfen: ışık gelmeden görülen ışık.",
+"start": 5.904,
+"end": 8.769
+},
+{
+"text": "Gözünün arkasında retina var, ışığı elektrik sinyaline çeviren ince bir tabaka.",
+"start": 8.986,
+"end": 13.35
+},
+{
+"text": "Göz küresine baskı gelince retina hafifçe gerilir.",
+"start": 13.567,
+"end": 16.521
+},
+{
+"text": "Gerilen hücreler, ışık gelmiş gibi beyne sinyal yollar.",
+"start": 16.737,
+"end": 19.484
+},
+{
+"text": "1989'da yapılan bir deneyde, göz küresi bastırılınca retina hücrelerinin karanlıkta ateşlendiği ölçüldü.",
+"start": 19.7,
+"end": 26.218
+},
+{
+"text": "Beyin sinyalin nereden geldiğini bilmez, ona göre hepsi ışıktır.",
+"start": 26.435,
+"end": 29.733
+},
+{
+"text": "Tıpkı kapı ziline dirseğinle bassan da zilin aynı çalması gibi.",
+"start": 29.95,
+"end": 33.177
+},
+{
+"text": "Yani gözünü ovunca gördüğün o renkler, ışık değil, baskı.",
+"start": 33.394,
+"end": 36.749
+}
+],
+"duration": 36.966
+}
