@@ -1,0 +1,130 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1023 kelime, 129/129 satır ölçüldü, tahminle ortalama fark 0.29 sn, en büyük 5.03 sn
+00 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.23 sn | Dışarısı eksi yirmi ve araban bozuldu.
+01 tamam  skor 0.88  ort. fark 0.15 sn  en büyük 0.22 sn | Bu hafta Sibirya soğukları Türkiye'nin üstüne çöktü.
+02 tamam  skor 0.89  ort. fark 1.11 sn  en büyük 1.79 sn | Meteoroloji il il uyarı yaptı, birçok şehir beyaza büründü.
+03 tamam  skor 0.85  ort. fark 1.06 sn  en büyük 2.12 sn | Ve diyelim ki sen tam bu gecelerden birinde, karlı bir dağ yolundasın.
+04 tamam  skor 0.76  ort. fark 0.16 sn  en büyük 0.39 sn | Motor öksürdü, sustu ve bir daha çalışmadı.
+05 tamam  skor 0.84  ort. fark 0.08 sn  en büyük 0.30 sn | Telefonun tek çubuk çekiyor, yol yardımı mesaj atıyor: "Bir saat içinde oradayız."
+06 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.34 sn | Araba buz gibi, dışarısı daha da beter.
+07 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.38 sn | Önündeki bir saat boyunca vücudun seni korumak için sırayla bir sürü şey yapacak.
+08 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.18 sn | Bunların bir kısmını hiç duymadın.
+09 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.10 sn | Ve bir noktada, seni korumak için çok zor bir karar verecek: ellerini gözden çıkaracak.
+10 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.10 sn | Ama önce, ilk saniyeye dönelim.
+11 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.10 sn | Kapıyı açıp dışarı adım attığın an, rüzgâr yüzüne çarpıyor.
+12 tamam  skor 0.81  ort. fark 0.10 sn  en büyük 0.21 sn | Termometre eksi yirmi diyor ama sana çok daha soğuk geliyor.
+13 tamam  skor 0.85  ort. fark 0.41 sn  en büyük 0.89 sn | Çünkü derinin üstünde, kendi ısınla ısıttığın ince bir hava katmanı var.
+14 tamam  skor 0.90  ort. fark 0.18 sn  en büyük 0.32 sn | Rüzgâr bu katmanı her saniye alıp götürüyor ve yerine buz gibi yenisini getiriyor.
+15 tamam  skor 0.92  ort. fark 0.15 sn  en büyük 0.27 sn | Hava durumundaki hissedilen sıcaklık tam olarak bunu anlatıyor.
+16 tamam  skor 0.91  ort. fark 0.29 sn  en büyük 0.50 sn | Derinin hemen altında binlerce küçük soğuk algılayıcısı var.
+17 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.23 sn | Nane yediğinde serinlik hissettiren algılayıcı da bunlardan biri.
+18 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.29 sn | Hepsi aynı anda alarm veriyor ve sinyal sinirlerden beynine koşuyor.
+19 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.05 sn | Sinyalin gittiği yer, beyninin derinindeki küçük bir bölge: hipotalamus.
+20 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.16 sn | Burası vücudunun termostatı.
+21 tamam  skor 0.87  ort. fark 0.11 sn  en büyük 0.27 sn | Ayarı otuz yedi derece civarında ve şu an alarm çalıyor.
+22 tamam  skor 0.79  ort. fark 0.15 sn  en büyük 0.26 sn | Termostatın ilk emri çok eski bir emir.
+23 tamam  skor 0.85  ort. fark 0.02 sn  en büyük 0.04 sn | Tüylerin diken diken oluyor.
+24 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.23 sn | Her tüyün dibindeki minicik kas kasılıp tüyü dikiyor.
+25 tamam  skor 0.88  ort. fark 0.14 sn  en büyük 0.43 sn | Kürklü bir hayvan olsaydın bu, kürkün arasında sıcak bir hava katmanı hapsederdi.
+26 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.13 sn | Ama senin kürkün yok.
+27 tamam  skor 0.91  ort. fark 1.24 sn  en büyük 2.07 sn | Yani bu emir, atalarından kalma, artık pek işe yaramayan bir alışkanlık.
+28 tamam  skor 0.86  ort. fark 0.12 sn  en büyük 0.20 sn | Termostatın ikinci emri ise gerçekten işe yarıyor ve biraz acımasız.
+29 tamam  skor 0.92  ort. fark 0.37 sn  en büyük 0.62 sn | Derinin altındaki küçük kan damarları daralıyor.
+30 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.09 sn | Ellerine, ayaklarına, kulaklarına ve burnuna giden kan azalıyor.
+31 tamam  skor 0.90  ort. fark 0.43 sn  en büyük 0.94 sn | Sıcak kan içeride, kalbinin, beyninin ve organlarının etrafında tutuluyor.
+32 tamam  skor 0.89  ort. fark 0.28 sn  en büyük 0.52 sn | Bunu bir şehrin kışın ısıyı merkeze toplaması gibi düşün.
+33 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.25 sn | Kenar mahalleler üşüyor ama merkez ayakta kalıyor.
+34 tamam  skor 0.91  ort. fark 0.22 sn  en büyük 0.36 sn | İşte bu yüzden parmakların birkaç dakikada buz kesiyor.
+35 tamam  skor 0.77  ort. fark 0.11 sn  en büyük 0.24 sn | Vücudun ellerini gözden çıkardı.
+36 tamam  skor 0.92  ort. fark 0.17 sn  en büyük 0.52 sn | Çünkü onun için öncelik belli: ellerin olmadan yaşayabilirsin, beynin olmadan yaşayamazsın.
+37 tamam  skor 0.86  ort. fark 0.75 sn  en büyük 1.57 sn | Arabaya geri dönüyorsun ve garip bir şey fark ediyorsun.
+38 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.06 sn | Tuvaletin geldi.
+39 tamam  skor 0.94  ort. fark 0.15 sn  en büyük 0.46 sn | Az önce hiç yoktu, şimdi birden geldi.
+40 tamam  skor 0.85  ort. fark 0.15 sn  en büyük 0.25 sn | Bu da bir tesadüf değil.
+41 tamam  skor 0.89  ort. fark 0.66 sn  en büyük 1.27 sn | Damarların daraldığında, aynı miktar kan daha küçük bir alana sıkışıyor.
+42 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.09 sn | Kan basıncın biraz yükseliyor.
+43 tamam  skor 0.91  ort. fark 0.25 sn  en büyük 0.38 sn | Böbreklerin bunu fark ediyor ve fazla sıvıyı süzüp dışarı atmaya başlıyor.
+44 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.09 sn | Buna soğuk diürezi deniyor.
+45 tamam  skor 0.87  ort. fark 0.20 sn  en büyük 0.31 sn | Yani soğukta tuvaletinin gelmesi, damarlarının daralmasının bir yan etkisi.
+46 tamam  skor 0.83  ort. fark 0.30 sn  en büyük 0.51 sn | Torpidoda eski bir bere buluyorsun ve annenin sesi kulağında çınlıyor.
+47 tamam  skor 0.84  ort. fark 0.04 sn  en büyük 0.12 sn | "Şapkanı tak, ısının yarısı kafandan gider!"
+48 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.09 sn | Peki bu doğru mu?
+49 tamam  skor 0.93  ort. fark 0.21 sn  en büyük 0.36 sn | Bu söz, yıllar önce yapılan askeri deneylerden kalma.
+50 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.15 sn | O deneylerde insanlar kalın kıyafetlere sarılmış ama başları açık bırakılmıştı.
+51 tamam  skor 0.88  ort. fark 0.71 sn  en büyük 1.44 sn | Tabii ki ısı en çok açıkta kalan yerden, yani kafadan kaçtı.
+52 tamam  skor 0.87  ort. fark 0.17 sn  en büyük 0.44 sn | British Medical Journal bu inanışı 2008'de mit diye ele aldı.
+53 tamam  skor 0.91  ort. fark 0.56 sn  en büyük 1.23 sn | Başın, vücut yüzeyinin yaklaşık yüzde yedi ile onu kadar.
+54 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.08 sn | Kaybettiğin ısı da kabaca bu oranda.
+55 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.17 sn | Yani kafa özel bir baca değil, sadece açıkta kalan bir yüzey.
+56 tamam  skor 0.86  ort. fark 3.04 sn  en büyük 5.03 sn | Ama tam şu an, vücudunun en açıkta kalan yeri o olduğu için bereyi takmakta haklısın.
+57 tamam  skor 0.44  ort. fark 0.12 sn  en büyük 0.15 sn | Yirminci dakika.
+58 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.14 sn | Araba içi de artık dışarı kadar soğuk.
+59 tamam  skor 0.82  ort. fark 0.11 sn  en büyük 0.19 sn | Ve vücudun daha büyük silahını çıkarıyor.
+60 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.06 sn | Titremeye başlıyorsun.
+61 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.15 sn | Kontrol edemiyorsun, dişlerin birbirine çarpıyor.
+62 tamam  skor 0.85  ort. fark 0.37 sn  en büyük 0.81 sn | Bu, vücudunun artık ciddi bir karar verdiği anlamına geliyor.
+63 tamam  skor 0.97  ort. fark 0.02 sn  en büyük 0.04 sn | Bu titreme rastgele değil.
+64 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.32 sn | Kasların hiçbir işe yaramayan minik hareketlerle saniyede defalarca kasılıp gevşiyor.
+65 tamam  skor 0.83  ort. fark 0.03 sn  en büyük 0.07 sn | Amacı hareket etmek değil, ısı üretmek.
+66 tamam  skor 0.87  ort. fark 0.54 sn  en büyük 1.17 sn | Kas çalıştığında, harcadığı enerjinin büyük kısmı ısıya dönüşür.
+67 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.19 sn | Ölçümlere göre en güçlü titreme, dinlenirken ürettiğin ısının yaklaşık beş katını üretebiliyor.
+68 tamam  skor 0.83  ort. fark 0.03 sn  en büyük 0.06 sn | Ama bunun bir bedeli var.
+69 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.17 sn | Titreme yakıt yakıyor: kaslarındaki şekeri ve yağı.
+70 tamam  skor 0.90  ort. fark 0.23 sn  en büyük 0.40 sn | Yani bu, bir saat boyunca tam gaz gidebilecek bir motor değil.
+71 tamam  skor 0.85  ort. fark 0.08 sn  en büyük 0.18 sn | Neyse ki vücudunun sessiz bir ısıtıcısı daha var.
+72 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.11 sn | Boynunun yanlarında ve köprücük kemiklerinin çevresinde özel bir yağ var: kahverengi yağ.
+73 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.22 sn | Normal yağ enerji depolar.
+74 tamam  skor 0.84  ort. fark 0.09 sn  en büyük 0.16 sn | Kahverengi yağ ise enerjiyi doğrudan ısı olarak yakar.
+75 tamam  skor 0.84  ort. fark 0.36 sn  en büyük 0.62 sn | Rengini, içindeki çok sayıdaki mitokondriden alıyor.
+76 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.15 sn | Mitokondriler hücrenin enerji santralleri, ama burada elektrik yerine ısı üretiyorlar.
+77 tamam  skor 0.86  ort. fark 0.13 sn  en büyük 0.26 sn | Uzun süre bunun sadece bebeklerde olduğu sanılıyordu.
+78 tamam  skor 0.87  ort. fark 0.31 sn  en büyük 0.62 sn | 2009'da yetişkinlerde de çalıştığı gösterildi.
+79 tamam  skor 0.90  ort. fark 2.03 sn  en büyük 3.64 sn | Hollanda'daki bir çalışmada, on altı derecelik bir odada oturan yirmi dört adamın yirmi üçünde kahverengi yağın çalıştığı görüldü.
+80 tamam  skor 0.83  ort. fark 0.09 sn  en büyük 0.17 sn | Şimdi seninki de çalışıyor, sessizce.
+81 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.10 sn | Otuzuncu dakika.
+82 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.10 sn | Ellerine bakıyorsun; parmakların bembeyaz, neredeyse hissetmiyorsun.
+83 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.07 sn | Ve tam o sırada, hiç beklemediğin bir şey oluyor.
+84 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.10 sn | Parmakların birden ısınıyor.
+85 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.06 sn | Kızarıyorlar, karıncalanıyorlar, sanki biri sıcak su dökmüş gibi.
+86 tamam  skor 0.79  ort. fark 0.21 sn  en büyük 0.59 sn | Bir an "kurtuldum mu?" diye düşünüyorsun.
+87 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.05 sn | Hayır, bu vücudunun bir taktiği.
+88 tamam  skor 0.88  ort. fark 0.16 sn  en büyük 0.28 sn | Vücudun ellerini gözden çıkarmıştı, evet.
+89 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.13 sn | Ama tamamen terk etmedi.
+90 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.16 sn | Parmak uçlarında, kanı doğrudan geçiren özel kısa yollar var.
+91 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.34 sn | Soğukta birkaç dakika kaldıktan sonra bu yollar aniden açılıyor ve ellere bir dalga sıcak kan gönderiyor.
+92 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.06 sn | Sonra yeniden kapanıyor, sonra yeniden açılıyor.
+93 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.05 sn | Bilim insanları buna avcı tepkisi diyor.
+94 tamam  skor 0.78  ort. fark 0.27 sn  en büyük 0.45 sn | İlk kez 1930'da Thomas Lewis tarif etti.
+95 tamam  skor 0.81  ort. fark 0.49 sn  en büyük 0.63 sn | Genellikle soğuğa girdikten beş ile on dakika sonra başlıyor.
+96 tamam  skor 0.90  ort. fark 0.51 sn  en büyük 0.70 sn | Amacının parmakları soğuk hasarından korumak olduğu düşünülüyor.
+97 tamam  skor 0.75  ort. fark 0.07 sn  en büyük 0.21 sn | Yani vücudun seninle pazarlık yapıyor.
+98 tamam  skor 0.86  ort. fark 0.54 sn  en büyük 0.87 sn | Merkezi korurken ellere arada bir nöbetçi kan gönderiyor.
+99 tamam  skor 0.95  ort. fark 0.23 sn  en büyük 0.42 sn | Ama bu pazarlığın bir sınırı var.
+100 tamam  skor 0.91  ort. fark 1.06 sn  en büyük 1.93 sn | Vücudunun iç sıcaklığı otuz beş derecenin altına inerse, buna hipotermi deniyor.
+101 tamam  skor 0.90  ort. fark 0.22 sn  en büyük 0.36 sn | Hafif hipotermide hâlâ uyanıksın ve titriyorsun.
+102 tamam  skor 0.80  ort. fark 0.05 sn  en büyük 0.14 sn | Daha da soğursa, vücut önce titremeyi, sonra o nöbetçi kanı keser.
+103 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.17 sn | O noktada artık tek kural kalır: önce hayatta kalmak.
+104 tamam  skor 0.80  ort. fark 0.09 sn  en büyük 0.16 sn | Rüzgâr ve ıslak kıyafet, ısıyı çok daha hızlı çaldığı için bu sınırı yaklaştırır.
+105 tamam  skor 0.84  ort. fark 0.07 sn  en büyük 0.10 sn | Ama senin hikâyende iyi bir haber var.
+106 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.24 sn | Diyelim ki elli beşinci dakika.
+107 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.24 sn | Uzaktan sarı ışıklar yanıp sönüyor.
+108 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.20 sn | Yol yardımı geldi.
+109 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.29 sn | Birkaç dakika sonra sıcak bir yol kenarı kahvesindesin, elinde bir bardak çay.
+110 tamam  skor 0.84  ort. fark 0.14 sn  en büyük 0.31 sn | Ellerin yavaş yavaş ısınıyor ve iğne iğne karıncalanıyor.
+111 tamam  skor 0.94  ort. fark 1.06 sn  en büyük 2.24 sn | Bu, daralan damarların yeniden açılması ve kanın geri dönmesi.
+112 tamam  skor 0.80  ort. fark 0.07 sn  en büyük 0.18 sn | Ama hikâyenin son bir sürprizi var.
+113 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.28 sn | Ertesi gün burnun akmaya başlarsa, herkes aynı şeyi söyleyecek: "Soğuk aldın!"
+114 tamam  skor 0.91  ort. fark 0.17 sn  en büyük 0.35 sn | Oysa soğuk algınlığını soğuk değil, virüsler yapar.
+115 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.12 sn | Ama soğuk, işin içinde hiç yok da değil.
+116 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.37 sn | Yale Üniversitesi'nin 2015 çalışması, soğuk algınlığı virüsünün biraz daha serin bir burunda daha iyi çoğalabildiğini gösterdi.
+117 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.24 sn | Çünkü burnun savunması serinde biraz yavaşlıyor.
+118 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.16 sn | Yani soğuk seni tek başına hasta etmez, ama burnundaki kapıyı biraz aralık bırakabilir.
+119 tamam  skor 0.81  ort. fark 0.05 sn  en büyük 0.08 sn | Peki baştaki soru neydi?
+120 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.22 sn | Bir saat boyunca vücudun seni korumak için neler yaptı?
+121 tamam  skor 0.91  ort. fark 0.32 sn  en büyük 0.65 sn | Önce alarm verdi, tüylerini dikti.
+122 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.15 sn | Sonra ellerini gözden çıkarıp sıcağı merkezde topladı.
+123 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.08 sn | Seni tuvalete yolladı, titretti, gizli yağını yaktı.
+124 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.16 sn | Ve ellerini tamamen terk etmedi, arada bir sıcak kan gönderdi.
+125 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.28 sn | Bu hikâyedeki araba, dağ yolu ve saatler varsayımdı, ama vücudunun yaptığı her şey gerçek.
+126 tamam  skor 0.85  ort. fark 0.16 sn  en büyük 0.52 sn | Sen olsan o bir saatte ne yapardın: arabada mı beklerdin, yoksa dışarıda hareket mi ederdin?
+127 tamam  skor 0.81  ort. fark 0.12 sn  en büyük 0.21 sn | Yorumlara yaz.
+128 tamam  skor 0.88  ort. fark 0.11 sn  en büyük 0.20 sn | Bir sonraki videoda görüşmek üzere!
