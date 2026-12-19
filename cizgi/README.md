@@ -145,3 +145,4 @@ olmalı. Ağız zamanlaması ilk çalışmada `voice/agiz.json` olarak kaydedili
 - gpt-image-2 şeffaf arka plan kabul etmez; karakter pozları gpt-image-2.6-sunburst ile üretilir (gorsel-uret bunu kendisi seçer).
 - gpt-image şeffaf arka planda karakterin çevresine görünmeyen koyu bir hale bırakır (alfa 0); sorun değil.
 - Gözlüklü karakterde göz kırpma dolgusu gözün beyazından biraz büyük olmalı (motor yarıçapı 1,06 x 1,22 alır).
+- Dikey (1024x1536) arka planlarda dünya 1280x1920 olur (yükseklik hep 1920): kamera ve etiketlerde x merkezi 640, yatay görsellerdeki gibi 1440 değil.
