@@ -1646,5 +1646,23 @@
   "baslik": "Eksi 20'de Araban Bozuldu: Vücudun Bir Saat Boyunca Ne Yapar?",
   "yatay_youtube": "Nq_yIe7qezI",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "baraj-duvari",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Baraj duvarı neden altta kalın, üstte ince? (su basıncı derinlikle doğrusal artar, her 10 m'de yaklaşık 1 atm; basınç gölün genişliğine değil derinliğe bağlı; Hoover tepede 14 m, dipte 200 m; delikli şişe deneyi; havuz dibinde kulak benzetmesi). Çizgi stili, kalıp B; baraj kesiti kodla çizildi.",
+  "baslik": "Baraj duvarı neden dipte bu kadar kalın? Gölün büyüklüğü değil, derinliği itiyor",
+  "kaynaklar": [
+   "USBR: Hoover Dam proje sayfası ve SSS (taban 660 ft, tepe 45 ft)",
+   "ASCE Historic Civil Engineering Landmark: Hoover Dam",
+   "OpenStax College Physics 2e, 11.4 Variation of Pressure with Depth in a Fluid",
+   "Lumen Learning / UCF Pressbooks: Fluid Statics"
+  ],
+  "sure_sn": 38.6,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Heroic Charge (code_box, CC0)"
  }
 ]
