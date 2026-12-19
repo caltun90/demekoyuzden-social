@@ -1,7 +1,7 @@
 # Duşta şarkı söyleyince sesin neden daha güzel çıkar? (19 Aralık 2026, 19:00) : çizgi stili, kalıp A (dene).
 # OpenAI görsel kredisi yok; kadrodan banyo ve salon-aksam, stüdyo kodla (arkaplan_ciz.py -> arkaplan/studyo.png).
 # Ses dalgaları, yutulan ve seken dalgalar, yankı grafiği, duran dalga, uğultu halkaları, notalar ve yankı sürgüsü bu dosyada
-# kodla çizilir. Kadro: emre (havlu, dur, saskin). havlu pozunun ağız/göz noktaları bu videoda işaretlendi.
+# kodla çizilir. Kadro: emre (havlu, dur). havlu pozunun ağız/göz noktaları bu videoda işaretlendi.
 import math
 import numpy as np, cv2
 from motor import Karakter as K, Plan, ef_vurgu, _fade, ease, keyed, nokta
@@ -226,8 +226,8 @@ def kur(s):
                   lambda o, t, cam: ef_etiket(o, t, W('konserdesin') - .3, c[3] + .1, (760, 420), 'konser!', cam, (200, 60, 120), 64)]))
     # 3) Fark nerede? Emre şaşkın, yakın plan.
     P.append(Plan(c[3], c[4], BANYO, [(c[3], 470, 1000, 2.0), (c[4], 460, 980, 2.15)],
-        karakterler=[K('emre', 'saskin', *EB, hareket='nefes')],
-        efektler=[lambda o, t, cam: ef_etiket(o, t, c[3] + .1, c[4] + .1, (700, 700), 'fark nerede?', cam, KOYU, 50)]))
+        karakterler=[K('emre', 'havlu', *EB, hareket='nefes')],
+        efektler=[lambda o, t, cam: ef_etiket(o, t, c[3] + .1, c[4] + .1, (470, 600), 'fark nerede?', cam, KOYU, 50)]))
     # 4) Salonda koltuk, halı, perde sesi yutuyor.
     hed = [(1900, 900), (1500, 1330), (1650, 500)]
     P.append(Plan(c[4], c[5], SALON, [(c[4], 1450, 1100, 1.05), (c[5], 1470, 1080, 1.1)],
@@ -250,9 +250,9 @@ def kur(s):
     # 7) Yankı notaları bağlar, falsoyu yumuşatır: grafik panel.
     P.append(Plan(c[7], c[8], BANYO, [(c[7], 640, 800, 1.15), (c[8], 640, 800, 1.2)],
         efektler=[lambda o, t, cam: grafik(o, t, c[7], c[8] + .2, cam, W('falsoları') - .2),
-                  lambda o, t, cam: ef_etiket(o, t, c[7] + .2, c[8] + .1, (640, 470), 'yankısız', cam, KIRMIZI, 44),
-                  lambda o, t, cam: ef_etiket(o, t, W('yankı') - .1, c[8] + .1, (640, 860), 'yankılı', cam, (30, 140, 150), 44),
-                  lambda o, t, cam: ef_etiket(o, t, W('falsoları') - .1, c[8] + .1, (920, 690), 'falso', cam, KIRMIZI, 38)]))
+                  lambda o, t, cam: ef_etiket(o, t, c[7] + .2, c[8] + .1, (360, 470), 'yankısız', cam, KIRMIZI, 44),
+                  lambda o, t, cam: ef_etiket(o, t, W('yankı') - .1, c[8] + .1, (360, 870), 'yankılı', cam, (30, 140, 150), 44),
+                  lambda o, t, cam: ef_etiket(o, t, W('falsoları') - .1, c[8] + .1, (630, 370), 'falso', cam, KIRMIZI, 38)]))
     # 8) Dar oda kalın notaları güçlendiriyor: duran dalga.
     P.append(Plan(c[8], c[9], BANYO, [(c[8], 640, 1000, 1.12), (c[9], 640, 980, 1.18)], karakterler=emre_b(c[8], c[8] + 1.0),
         efektler=[lambda o, t, cam: duran(o, t, W('kalın') - .2, c[9] + .2, cam, 760),
@@ -272,7 +272,7 @@ def kur(s):
                   lambda o, t, cam: ef_etiket(o, t, W('yankı', 2) - .2, c[11] + .1, (640, 960), 'yankı efekti', cam, (30, 140, 150), 52)]))
     # 11) Döngü: fayanslar alkışlıyor, kamera kanca kadrajına döner.
     P.append(Plan(c[11], son, BANYO, [(c[11], 640, 1000, 1.1), (son - .8, 560, 1120, 1.35), (son, 560, 1120, 1.35)],
-        karakterler=[K('emre', [(c[11], 'havlu'), (W('fayanslar') - .1, 'saskin')], *EB, hareket='nefes')],
+        karakterler=[K('emre', 'havlu', *EB, hareket='nefes')],
         efektler=[lambda o, t, cam: dus(o, t, cam),
                   lambda o, t, cam: alkis(o, t, W('alkışı') - .1, cam),
                   lambda o, t, cam: ef_etiket(o, t, W('fayanslar') - .2, son, (700, 820), 'bravo fayanslar', cam, MAVI, 50)]))
