@@ -1,0 +1,547 @@
+{
+"words": [
+{
+"word": "Barajı",
+"start": 0.04,
+"end": 0.368
+},
+{
+"word": "zorlayan",
+"start": 0.368,
+"end": 0.696
+},
+{
+"word": "göl",
+"start": 0.696,
+"end": 0.831
+},
+{
+"word": "değil,",
+"start": 0.831,
+"end": 1.062
+},
+{
+"word": "derinlik.",
+"start": 1.062,
+"end": 1.39
+},
+{
+"word": "Barajın",
+"start": 1.598,
+"end": 1.78
+},
+{
+"word": "tepesindesin,",
+"start": 1.78,
+"end": 2.07
+},
+{
+"word": "duvar",
+"start": 2.614,
+"end": 3.02
+},
+{
+"word": "burada",
+"start": 3.02,
+"end": 3.596
+},
+{
+"word": "birkaç",
+"start": 3.596,
+"end": 4.003
+},
+{
+"word": "adım",
+"start": 4.003,
+"end": 4.41
+},
+{
+"word": "genişliğinde.",
+"start": 4.41,
+"end": 5.324
+},
+{
+"word": "Ama",
+"start": 5.532,
+"end": 5.793
+},
+{
+"word": "aşağı",
+"start": 5.793,
+"end": 6.162
+},
+{
+"word": "indikçe",
+"start": 6.162,
+"end": 6.531
+},
+{
+"word": "kalınlaşıyor:",
+"start": 6.531,
+"end": 7.116
+},
+{
+"word": "Hoover",
+"start": 7.588,
+"end": 7.982
+},
+{
+"word": "Barajı",
+"start": 7.982,
+"end": 8.376
+},
+{
+"word": "tepede",
+"start": 8.376,
+"end": 8.77
+},
+{
+"word": "14,",
+"start": 8.77,
+"end": 8.932
+},
+{
+"word": "dipte",
+"start": 9.212,
+"end": 9.64
+},
+{
+"word": "200",
+"start": 9.64,
+"end": 9.89
+},
+{
+"word": "metre.",
+"start": 9.89,
+"end": 10.317
+},
+{
+"word": "Bir",
+"start": 10.525,
+"end": 10.72
+},
+{
+"word": "pet",
+"start": 10.72,
+"end": 10.914
+},
+{
+"word": "şişeyi",
+"start": 10.914,
+"end": 11.386
+},
+{
+"word": "üç",
+"start": 11.386,
+"end": 11.58
+},
+{
+"word": "yükseklikten",
+"start": 11.58,
+"end": 12.19
+},
+{
+"word": "delip",
+"start": 12.19,
+"end": 12.523
+},
+{
+"word": "doldur.",
+"start": 12.523,
+"end": 12.856
+},
+{
+"word": "En",
+"start": 13.064,
+"end": 13.229
+},
+{
+"word": "alttaki",
+"start": 13.229,
+"end": 13.628
+},
+{
+"word": "delikten",
+"start": 13.628,
+"end": 14.027
+},
+{
+"word": "su",
+"start": 14.027,
+"end": 14.192
+},
+{
+"word": "en",
+"start": 14.192,
+"end": 14.356
+},
+{
+"word": "hızlı",
+"start": 14.356,
+"end": 14.638
+},
+{
+"word": "fışkırıyor.",
+"start": 14.638,
+"end": 15.155
+},
+{
+"word": "Çünkü",
+"start": 15.363,
+"end": 15.658
+},
+{
+"word": "suyun",
+"start": 15.658,
+"end": 15.953
+},
+{
+"word": "basıncı",
+"start": 15.953,
+"end": 16.371
+},
+{
+"word": "derinlikle",
+"start": 16.371,
+"end": 16.913
+},
+{
+"word": "artıyor,",
+"start": 16.913,
+"end": 17.331
+},
+{
+"word": "her",
+"start": 17.627,
+"end": 17.803
+},
+{
+"word": "10",
+"start": 17.803,
+"end": 17.979
+},
+{
+"word": "metrede",
+"start": 17.979,
+"end": 18.408
+},
+{
+"word": "bir",
+"start": 18.408,
+"end": 18.584
+},
+{
+"word": "atmosfer",
+"start": 18.584,
+"end": 19.012
+},
+{
+"word": "kadar.",
+"start": 19.012,
+"end": 19.314
+},
+{
+"word": "Duvarın",
+"start": 19.522,
+"end": 20.015
+},
+{
+"word": "dibi,",
+"start": 20.015,
+"end": 20.362
+},
+{
+"word": "tepesinden",
+"start": 20.562,
+"end": 21.089
+},
+{
+"word": "kat",
+"start": 21.089,
+"end": 21.257
+},
+{
+"word": "kat",
+"start": 21.257,
+"end": 21.424
+},
+{
+"word": "sert",
+"start": 21.424,
+"end": 21.592
+},
+{
+"word": "itiliyor.",
+"start": 21.592,
+"end": 22.118
+},
+{
+"word": "İşin",
+"start": 22.326,
+"end": 22.67
+},
+{
+"word": "tuhafı,",
+"start": 22.67,
+"end": 23.158
+},
+{
+"word": "gölün",
+"start": 23.286,
+"end": 23.523
+},
+{
+"word": "genişliği",
+"start": 23.523,
+"end": 23.958
+},
+{
+"word": "hiç",
+"start": 23.958,
+"end": 24.097
+},
+{
+"word": "önemli",
+"start": 24.097,
+"end": 24.433
+},
+{
+"word": "değil;",
+"start": 24.433,
+"end": 24.67
+},
+{
+"word": "ince",
+"start": 25.142,
+"end": 25.402
+},
+{
+"word": "bir",
+"start": 25.402,
+"end": 25.554
+},
+{
+"word": "su",
+"start": 25.554,
+"end": 25.706
+},
+{
+"word": "şeridi",
+"start": 25.706,
+"end": 26.074
+},
+{
+"word": "de",
+"start": 26.074,
+"end": 26.225
+},
+{
+"word": "aynı",
+"start": 26.225,
+"end": 26.485
+},
+{
+"word": "derinlikte",
+"start": 26.485,
+"end": 26.962
+},
+{
+"word": "aynı",
+"start": 26.962,
+"end": 27.222
+},
+{
+"word": "güçle",
+"start": 27.222,
+"end": 27.482
+},
+{
+"word": "iter.",
+"start": 27.482,
+"end": 27.742
+},
+{
+"word": "Mühendisler",
+"start": 27.95,
+"end": 28.398
+},
+{
+"word": "de",
+"start": 28.398,
+"end": 28.54
+},
+{
+"word": "duvarı",
+"start": 28.54,
+"end": 28.887
+},
+{
+"word": "derinliğe",
+"start": 28.887,
+"end": 29.334
+},
+{
+"word": "göre",
+"start": 29.334,
+"end": 29.579
+},
+{
+"word": "kalınlaştırıyor,",
+"start": 29.579,
+"end": 30.23
+},
+{
+"word": "kesiti",
+"start": 30.534,
+"end": 30.882
+},
+{
+"word": "üçgene",
+"start": 30.882,
+"end": 31.231
+},
+{
+"word": "dönüyor.",
+"start": 31.231,
+"end": 31.579
+},
+{
+"word": "Tıpkı",
+"start": 31.787,
+"end": 32.049
+},
+{
+"word": "havuzun",
+"start": 32.049,
+"end": 32.42
+},
+{
+"word": "dibine",
+"start": 32.42,
+"end": 32.791
+},
+{
+"word": "indikçe",
+"start": 32.791,
+"end": 33.162
+},
+{
+"word": "kulaklarının",
+"start": 33.162,
+"end": 33.751
+},
+{
+"word": "daha",
+"start": 33.751,
+"end": 34.013
+},
+{
+"word": "çok",
+"start": 34.013,
+"end": 34.165
+},
+{
+"word": "basınç",
+"start": 34.165,
+"end": 34.427
+},
+{
+"word": "hissetmesi",
+"start": 34.427,
+"end": 34.907
+},
+{
+"word": "gibi.",
+"start": 34.907,
+"end": 35.169
+},
+{
+"word": "Yani",
+"start": 35.377,
+"end": 35.735
+},
+{
+"word": "barajı",
+"start": 35.735,
+"end": 36.241
+},
+{
+"word": "zorlayan",
+"start": 36.241,
+"end": 36.747
+},
+{
+"word": "göl",
+"start": 36.747,
+"end": 36.956
+},
+{
+"word": "değil,",
+"start": 36.956,
+"end": 37.313
+},
+{
+"word": "derinlik.",
+"start": 37.609,
+"end": 37.958
+}
+],
+"lines": [
+{
+"text": "Barajı zorlayan göl değil, derinlik.",
+"start": 0.04,
+"end": 1.39
+},
+{
+"text": "Barajın tepesindesin, duvar burada birkaç adım genişliğinde.",
+"start": 1.598,
+"end": 5.324
+},
+{
+"text": "Ama aşağı indikçe kalınlaşıyor: Hoover Barajı tepede 14, dipte 200 metre.",
+"start": 5.532,
+"end": 10.317
+},
+{
+"text": "Bir pet şişeyi üç yükseklikten delip doldur.",
+"start": 10.525,
+"end": 12.856
+},
+{
+"text": "En alttaki delikten su en hızlı fışkırıyor.",
+"start": 13.064,
+"end": 15.155
+},
+{
+"text": "Çünkü suyun basıncı derinlikle artıyor, her 10 metrede bir atmosfer kadar.",
+"start": 15.363,
+"end": 19.314
+},
+{
+"text": "Duvarın dibi, tepesinden kat kat sert itiliyor.",
+"start": 19.522,
+"end": 22.118
+},
+{
+"text": "İşin tuhafı, gölün genişliği hiç önemli değil; ince bir su şeridi de aynı derinlikte aynı güçle iter.",
+"start": 22.326,
+"end": 27.742
+},
+{
+"text": "Mühendisler de duvarı derinliğe göre kalınlaştırıyor, kesiti üçgene dönüyor.",
+"start": 27.95,
+"end": 31.579
+},
+{
+"text": "Tıpkı havuzun dibine indikçe kulaklarının daha çok basınç hissetmesi gibi.",
+"start": 31.787,
+"end": 35.169
+},
+{
+"text": "Yani barajı zorlayan göl değil, derinlik.",
+"start": 35.377,
+"end": 37.958
+}
+],
+"duration": 38.166
+}

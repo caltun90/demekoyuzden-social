@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 97 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.18 sn, en büyük 1.17 sn
+00 tamam  skor 0.56  ort. fark 0.06 sn  en büyük 0.13 sn | Barajı zorlayan göl değil, derinlik.
+01 tamam  skor 0.88  ort. fark 0.87 sn  en büyük 1.17 sn | Barajın tepesindesin, duvar burada birkaç adım genişliğinde.
+02 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.18 sn | Ama aşağı indikçe kalınlaşıyor: Hoover Barajı tepede 14, dipte 200 metre.
+03 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.26 sn | Bir pet şişeyi üç yükseklikten delip doldur.
+04 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.16 sn | En alttaki delikten su en hızlı fışkırıyor.
+05 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.25 sn | Çünkü suyun basıncı derinlikle artıyor, her 10 metrede bir atmosfer kadar.
+06 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.24 sn | Duvarın dibi, tepesinden kat kat sert itiliyor.
+07 tamam  skor 0.86  ort. fark 0.10 sn  en büyük 0.39 sn | İşin tuhafı, gölün genişliği hiç önemli değil; ince bir su şeridi de aynı derinlikte aynı güçle iter.
+08 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.27 sn | Mühendisler de duvarı derinliğe göre kalınlaştırıyor, kesiti üçgene dönüyor.
+09 tamam  skor 0.90  ort. fark 0.21 sn  en büyük 0.34 sn | Tıpkı havuzun dibine indikçe kulaklarının daha çok basınç hissetmesi gibi.
+10 tamam  skor 0.84  ort. fark 0.14 sn  en büyük 0.27 sn | Yani barajı zorlayan göl değil, derinlik.
