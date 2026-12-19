@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 95 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.45 sn, en büyük 2.15 sn
+00 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.07 sn | Duşta sesini güzelleştiren sen değilsin.
+01 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.18 sn | Salonda şarkı söylüyorsun, sesin düz ve cılız çıkıyor.
+02 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.14 sn | Banyoya geçip aynı şarkıyı söylüyorsun, birden konserdesin.
+03 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.11 sn | Fark nerede?
+04 tamam  skor 0.90  ort. fark 0.35 sn  en büyük 0.54 sn | Salonda koltuk, halı ve perde sesini yutuyor.
+05 tamam  skor 0.63  ort. fark 1.06 sn  en büyük 1.78 sn | Banyoda fayans, ayna ve küvet sesi neredeyse hiç emmiyor, geri sektiriyor.
+06 tamam  skor 0.50  ort. fark 1.03 sn  en büyük 1.41 sn | Sesin duvarlar arasında çarpıp sana defalarca geri dönüyor.
+07 tamam  skor 0.91  ort. fark 1.69 sn  en büyük 2.15 sn | Bu yankı notaları birbirine bağlıyor, küçük falsoları yumuşatıyor.
+08 tamam  skor 0.88  ort. fark 0.21 sn  en büyük 0.40 sn | Dar oda bazı kalın notaları da güçlendiriyor, sesin daha dolgun geliyor.
+09 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.14 sn | Dene: duşta sesini yavaşça kalınlaştır, bir notada bütün banyo uğuldayabilir.
+10 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.12 sn | Tıpkı şarkıcıların stüdyoda sesine eklediği yankı efekti gibi.
+11 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.40 sn | Yani duşta alkışı hak eden biri varsa, o da fayanslar.
