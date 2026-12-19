@@ -1,0 +1,542 @@
+{
+"words": [
+{
+"word": "Duşta",
+"start": 0.039,
+"end": 0.273
+},
+{
+"word": "sesini",
+"start": 0.273,
+"end": 0.604
+},
+{
+"word": "güzelleştiren",
+"start": 0.604,
+"end": 1.13
+},
+{
+"word": "sen",
+"start": 1.13,
+"end": 1.266
+},
+{
+"word": "değilsin.",
+"start": 1.266,
+"end": 1.597
+},
+{
+"word": "Salonda",
+"start": 1.8,
+"end": 2.172
+},
+{
+"word": "şarkı",
+"start": 2.172,
+"end": 2.435
+},
+{
+"word": "söylüyorsun,",
+"start": 2.435,
+"end": 2.917
+},
+{
+"word": "sesin",
+"start": 3.191,
+"end": 3.483
+},
+{
+"word": "düz",
+"start": 3.483,
+"end": 3.654
+},
+{
+"word": "ve",
+"start": 3.654,
+"end": 3.825
+},
+{
+"word": "cılız",
+"start": 3.825,
+"end": 4.117
+},
+{
+"word": "çıkıyor.",
+"start": 4.117,
+"end": 4.532
+},
+{
+"word": "Banyoya",
+"start": 4.735,
+"end": 5.126
+},
+{
+"word": "geçip",
+"start": 5.126,
+"end": 5.403
+},
+{
+"word": "aynı",
+"start": 5.403,
+"end": 5.68
+},
+{
+"word": "şarkıyı",
+"start": 5.68,
+"end": 6.071
+},
+{
+"word": "söylüyorsun,",
+"start": 6.071,
+"end": 6.578
+},
+{
+"word": "birden",
+"start": 6.868,
+"end": 7.244
+},
+{
+"word": "konserdesin.",
+"start": 7.244,
+"end": 7.935
+},
+{
+"word": "Fark",
+"start": 8.138,
+"end": 8.295
+},
+{
+"word": "nerede?",
+"start": 8.295,
+"end": 8.676
+},
+{
+"word": "Salonda",
+"start": 8.879,
+"end": 9.278
+},
+{
+"word": "koltuk,",
+"start": 9.278,
+"end": 9.559
+},
+{
+"word": "halı",
+"start": 9.645,
+"end": 10.02
+},
+{
+"word": "ve",
+"start": 10.02,
+"end": 10.239
+},
+{
+"word": "perde",
+"start": 10.239,
+"end": 10.614
+},
+{
+"word": "sesini",
+"start": 10.614,
+"end": 11.146
+},
+{
+"word": "yutuyor.",
+"start": 11.146,
+"end": 11.677
+},
+{
+"word": "Banyoda",
+"start": 11.881,
+"end": 12.123
+},
+{
+"word": "fayans,",
+"start": 12.123,
+"end": 12.295
+},
+{
+"word": "ayna",
+"start": 12.412,
+"end": 12.477
+},
+{
+"word": "ve",
+"start": 12.477,
+"end": 12.515
+},
+{
+"word": "küvet",
+"start": 12.515,
+"end": 12.58
+},
+{
+"word": "sesi",
+"start": 12.58,
+"end": 12.646
+},
+{
+"word": "neredeyse",
+"start": 12.646,
+"end": 12.766
+},
+{
+"word": "hiç",
+"start": 12.766,
+"end": 12.804
+},
+{
+"word": "emmiyor,",
+"start": 12.804,
+"end": 12.896
+},
+{
+"word": "geri",
+"start": 12.998,
+"end": 13.746
+},
+{
+"word": "sektiriyor.",
+"start": 13.746,
+"end": 15.117
+},
+{
+"word": "Sesin",
+"start": 15.32,
+"end": 15.634
+},
+{
+"word": "duvarlar",
+"start": 15.634,
+"end": 16.079
+},
+{
+"word": "arasında",
+"start": 16.079,
+"end": 16.654
+},
+{
+"word": "çarpıp",
+"start": 16.654,
+"end": 16.968
+},
+{
+"word": "sana",
+"start": 16.968,
+"end": 17.282
+},
+{
+"word": "defalarca",
+"start": 17.282,
+"end": 17.858
+},
+{
+"word": "geri",
+"start": 17.858,
+"end": 18.172
+},
+{
+"word": "dönüyor.",
+"start": 18.172,
+"end": 18.617
+},
+{
+"word": "Bu",
+"start": 18.82,
+"end": 18.902
+},
+{
+"word": "yankı",
+"start": 18.902,
+"end": 19.043
+},
+{
+"word": "notaları",
+"start": 19.043,
+"end": 19.301
+},
+{
+"word": "birbirine",
+"start": 19.301,
+"end": 19.559
+},
+{
+"word": "bağlıyor,",
+"start": 19.559,
+"end": 19.758
+},
+{
+"word": "küçük",
+"start": 20.219,
+"end": 20.859
+},
+{
+"word": "falsoları",
+"start": 20.859,
+"end": 22.033
+},
+{
+"word": "yumuşatıyor.",
+"start": 22.033,
+"end": 23.473
+},
+{
+"word": "Dar",
+"start": 23.676,
+"end": 23.839
+},
+{
+"word": "oda",
+"start": 23.839,
+"end": 24.117
+},
+{
+"word": "bazı",
+"start": 24.117,
+"end": 24.396
+},
+{
+"word": "kalın",
+"start": 24.396,
+"end": 24.674
+},
+{
+"word": "notaları",
+"start": 24.674,
+"end": 25.184
+},
+{
+"word": "da",
+"start": 25.184,
+"end": 25.347
+},
+{
+"word": "güçlendiriyor,",
+"start": 25.347,
+"end": 25.973
+},
+{
+"word": "sesin",
+"start": 26.161,
+"end": 26.419
+},
+{
+"word": "daha",
+"start": 26.419,
+"end": 26.678
+},
+{
+"word": "dolgun",
+"start": 26.678,
+"end": 26.936
+},
+{
+"word": "geliyor.",
+"start": 26.936,
+"end": 27.302
+},
+{
+"word": "Dene:",
+"start": 27.505,
+"end": 27.74
+},
+{
+"word": "duşta",
+"start": 28.216,
+"end": 28.513
+},
+{
+"word": "sesini",
+"start": 28.513,
+"end": 28.933
+},
+{
+"word": "yavaşça",
+"start": 28.933,
+"end": 29.353
+},
+{
+"word": "kalınlaştır,",
+"start": 29.353,
+"end": 29.896
+},
+{
+"word": "bir",
+"start": 30.193,
+"end": 30.356
+},
+{
+"word": "notada",
+"start": 30.356,
+"end": 30.752
+},
+{
+"word": "bütün",
+"start": 30.752,
+"end": 31.031
+},
+{
+"word": "banyo",
+"start": 31.031,
+"end": 31.311
+},
+{
+"word": "uğuldayabilir.",
+"start": 31.311,
+"end": 32.056
+},
+{
+"word": "Tıpkı",
+"start": 32.259,
+"end": 32.504
+},
+{
+"word": "şarkıcıların",
+"start": 32.504,
+"end": 33.054
+},
+{
+"word": "stüdyoda",
+"start": 33.054,
+"end": 33.401
+},
+{
+"word": "sesine",
+"start": 33.401,
+"end": 33.747
+},
+{
+"word": "eklediği",
+"start": 33.747,
+"end": 34.196
+},
+{
+"word": "yankı",
+"start": 34.196,
+"end": 34.44
+},
+{
+"word": "efekti",
+"start": 34.44,
+"end": 34.787
+},
+{
+"word": "gibi.",
+"start": 34.787,
+"end": 35.031
+},
+{
+"word": "Yani",
+"start": 35.235,
+"end": 35.546
+},
+{
+"word": "duşta",
+"start": 35.546,
+"end": 35.857
+},
+{
+"word": "alkışı",
+"start": 35.857,
+"end": 36.298
+},
+{
+"word": "hak",
+"start": 36.298,
+"end": 36.48
+},
+{
+"word": "eden",
+"start": 36.48,
+"end": 36.791
+},
+{
+"word": "biri",
+"start": 36.791,
+"end": 37.103
+},
+{
+"word": "varsa,",
+"start": 37.103,
+"end": 37.414
+},
+{
+"word": "o",
+"start": 37.781,
+"end": 37.918
+},
+{
+"word": "da",
+"start": 37.918,
+"end": 38.054
+},
+{
+"word": "fayanslar.",
+"start": 38.054,
+"end": 38.384
+}
+],
+"lines": [
+{
+"text": "Duşta sesini güzelleştiren sen değilsin.",
+"start": 0.039,
+"end": 1.597
+},
+{
+"text": "Salonda şarkı söylüyorsun, sesin düz ve cılız çıkıyor.",
+"start": 1.8,
+"end": 4.532
+},
+{
+"text": "Banyoya geçip aynı şarkıyı söylüyorsun, birden konserdesin.",
+"start": 4.735,
+"end": 7.935
+},
+{
+"text": "Fark nerede?",
+"start": 8.138,
+"end": 8.676
+},
+{
+"text": "Salonda koltuk, halı ve perde sesini yutuyor.",
+"start": 8.879,
+"end": 11.677
+},
+{
+"text": "Banyoda fayans, ayna ve küvet sesi neredeyse hiç emmiyor, geri sektiriyor.",
+"start": 11.881,
+"end": 15.117
+},
+{
+"text": "Sesin duvarlar arasında çarpıp sana defalarca geri dönüyor.",
+"start": 15.32,
+"end": 18.617
+},
+{
+"text": "Bu yankı notaları birbirine bağlıyor, küçük falsoları yumuşatıyor.",
+"start": 18.82,
+"end": 23.473
+},
+{
+"text": "Dar oda bazı kalın notaları da güçlendiriyor, sesin daha dolgun geliyor.",
+"start": 23.676,
+"end": 27.302
+},
+{
+"text": "Dene: duşta sesini yavaşça kalınlaştır, bir notada bütün banyo uğuldayabilir.",
+"start": 27.505,
+"end": 32.056
+},
+{
+"text": "Tıpkı şarkıcıların stüdyoda sesine eklediği yankı efekti gibi.",
+"start": 32.259,
+"end": 35.031
+},
+{
+"text": "Yani duşta alkışı hak eden biri varsa, o da fayanslar.",
+"start": 35.235,
+"end": 38.384
+}
+],
+"duration": 38.587
+}
