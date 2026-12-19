@@ -1,0 +1,129 @@
+000 tamam 1.00 2.83 sn | Dışarısı eksi yirmi ve araban bozuldu.
+001 tamam 1.00 2.91 sn | Bu hafta Sibirya soğukları Türkiye'nin üstüne çöktü.
+002 tamam 1.00 3.57 sn | Meteoroloji il il uyarı yaptı, birçok şehir beyaza büründü.
+003 tamam 1.00 3.83 sn | Ve diyelim ki sen tam bu gecelerden birinde, karlı bir dağ yolundasın.
+004 tamam 1.00 3.03 sn | Motor öksürdü, sustu ve bir daha çalışmadı.
+005 tamam 0.92 4.64 sn | Telefonun tek çubuk çekiyor, yol yardımı mesaj atıyor: "Bir saat içinde oradayız."
+006 tamam 1.00 2.63 sn | Araba buz gibi, dışarısı daha da beter.
+007 tamam 1.00 4.53 sn | Önündeki bir saat boyunca vücudun seni korumak için sırayla bir sürü şey yapacak.
+008 tamam 1.00 1.91 sn | Bunların bir kısmını hiç duymadın.
+009 tamam 1.00 5.40 sn | Ve bir noktada, seni korumak için çok zor bir karar verecek: ellerini gözden çıkaracak.
+010 tamam 1.00 1.87 sn | Ama önce, ilk saniyeye dönelim.
+011 tamam 0.78 3.84 sn | Kapıyı açıp dışarı adım attığın an, rüzgâr yüzüne çarpıyor.
+012 tamam 1.00 3.23 sn | Termometre eksi yirmi diyor ama sana çok daha soğuk geliyor.
+013 tamam 0.91 3.74 sn | Çünkü derinin üstünde, kendi ısınla ısıttığın ince bir hava katmanı var.
+014 tamam 0.92 4.48 sn | Rüzgâr bu katmanı her saniye alıp götürüyor ve yerine buz gibi yenisini getiriyor.
+015 tamam 1.00 3.86 sn | Hava durumundaki hissedilen sıcaklık tam olarak bunu anlatıyor.
+016 tamam 1.00 3.95 sn | Derinin hemen altında binlerce küçük soğuk algılayıcısı var.
+017 tamam 1.00 3.36 sn | Nane yediğinde serinlik hissettiren algılayıcı da bunlardan biri.
+018 tamam 1.00 4.17 sn | Hepsi aynı anda alarm veriyor ve sinyal sinirlerden beynine koşuyor.
+019 tamam 0.89 4.64 sn | Sinyalin gittiği yer, beyninin derinindeki küçük bir bölge: hipotalamus.
+020 tamam 1.00 1.86 sn | Burası vücudunun termostatı.
+021 tamam 1.00 3.71 sn | Ayarı otuz yedi derece civarında ve şu an alarm çalıyor.
+022 tamam 1.00 2.67 sn | Termostatın ilk emri çok eski bir emir.
+023 tamam 1.00 1.67 sn | Tüylerin diken diken oluyor.
+024 tamam 1.00 2.87 sn | Her tüyün dibindeki minicik kas kasılıp tüyü dikiyor.
+025 tamam 1.00 4.37 sn | Kürklü bir hayvan olsaydın bu, kürkün arasında sıcak bir hava katmanı hapsederdi.
+026 tamam 1.00 1.19 sn | Ama senin kürkün yok.
+027 tamam 1.00 4.37 sn | Yani bu emir, atalarından kalma, artık pek işe yaramayan bir alışkanlık.
+028 tamam 1.00 4.62 sn | Termostatın ikinci emri ise gerçekten işe yarıyor ve biraz acımasız.
+029 tamam 1.00 3.19 sn | Derinin altındaki küçük kan damarları daralıyor.
+030 tamam 1.00 4.38 sn | Ellerine, ayaklarına, kulaklarına ve burnuna giden kan azalıyor.
+031 tamam 1.00 4.68 sn | Sıcak kan içeride, kalbinin, beyninin ve organlarının etrafında tutuluyor.
+032 tamam 1.00 3.47 sn | Bunu bir şehrin kışın ısıyı merkeze toplaması gibi düşün.
+033 tamam 1.00 3.09 sn | Kenar mahalleler üşüyor ama merkez ayakta kalıyor.
+034 tamam 1.00 3.02 sn | İşte bu yüzden parmakların birkaç dakikada buz kesiyor.
+035 tamam 1.00 1.87 sn | Vücudun ellerini gözden çıkardı.
+036 tamam 1.00 5.49 sn | Çünkü onun için öncelik belli: ellerin olmadan yaşayabilirsin, beynin olmadan yaşayamazsın.
+037 tamam 1.00 4.26 sn | Arabaya geri dönüyorsun ve garip bir şey fark ediyorsun.
+038 tamam 1.00 0.96 sn | Tuvaletin geldi.
+039 tamam 1.00 2.45 sn | Az önce hiç yoktu, şimdi birden geldi.
+040 tamam 1.00 1.69 sn | Bu da bir tesadüf değil.
+041 tamam 1.00 3.91 sn | Damarların daraldığında, aynı miktar kan daha küçük bir alana sıkışıyor.
+042 tamam 1.00 2.07 sn | Kan basıncın biraz yükseliyor.
+043 tamam 1.00 4.04 sn | Böbreklerin bunu fark ediyor ve fazla sıvıyı süzüp dışarı atmaya başlıyor.
+044 tamam 0.75 1.97 sn | Buna soğuk diürezi deniyor.
+045 tamam 1.00 4.42 sn | Yani soğukta tuvaletinin gelmesi, damarlarının daralmasının bir yan etkisi.
+046 tamam 1.00 3.94 sn | Torpidoda eski bir bere buluyorsun ve annenin sesi kulağında çınlıyor.
+047 tamam 1.00 2.80 sn | "Şapkanı tak, ısının yarısı kafandan gider!"
+048 tamam 1.00 1.53 sn | Peki bu doğru mu?
+049 tamam 1.00 3.13 sn | Bu söz, yıllar önce yapılan askeri deneylerden kalma.
+050 tamam 1.00 4.60 sn | O deneylerde insanlar kalın kıyafetlere sarılmış ama başları açık bırakılmıştı.
+051 tamam 1.00 3.59 sn | Tabii ki ısı en çok açıkta kalan yerden, yani kafadan kaçtı.
+052 ZAYIF 0.58 2.71 sn | Biritiş Medikıl Cörnıl bu inanışı iki bin sekizde mit diye ele aldı.
+053 tamam 0.89 3.56 sn | Başın, vücut yüzeyinin yaklaşık yüzde yedi ile onu kadar.
+054 tamam 1.00 2.34 sn | Kaybettiğin ısı da kabaca bu oranda.
+055 tamam 1.00 3.68 sn | Yani kafa özel bir baca değil, sadece açıkta kalan bir yüzey.
+056 tamam 1.00 6.76 sn | Ama tam şu an, vücudunun en açıkta kalan yeri o olduğu için bereyi takmakta haklısın.
+057 ZAYIF 0.50 0.87 sn | Yirminci dakika.
+058 tamam 1.00 2.33 sn | Araba içi de artık dışarı kadar soğuk.
+059 tamam 1.00 2.18 sn | Ve vücudun daha büyük silahını çıkarıyor.
+060 tamam 1.00 1.32 sn | Titremeye başlıyorsun.
+061 tamam 1.00 2.91 sn | Kontrol edemiyorsun, dişlerin birbirine çarpıyor.
+062 tamam 1.00 3.39 sn | Bu, vücudunun artık ciddi bir karar verdiği anlamına geliyor.
+063 tamam 1.00 1.71 sn | Bu titreme rastgele değil.
+064 tamam 1.00 4.96 sn | Kasların hiçbir işe yaramayan minik hareketlerle saniyede defalarca kasılıp gevşiyor.
+065 tamam 1.00 2.60 sn | Amacı hareket etmek değil, ısı üretmek.
+066 tamam 1.00 3.60 sn | Kas çalıştığında, harcadığı enerjinin büyük kısmı ısıya dönüşür.
+067 tamam 1.00 5.47 sn | Ölçümlere göre en güçlü titreme, dinlenirken ürettiğin ısının yaklaşık beş katını üretebiliyor.
+068 tamam 1.00 1.48 sn | Ama bunun bir bedeli var.
+069 tamam 1.00 3.24 sn | Titreme yakıt yakıyor: kaslarındaki şekeri ve yağı.
+070 tamam 1.00 3.50 sn | Yani bu, bir saat boyunca tam gaz gidebilecek bir motor değil.
+071 tamam 1.00 3.13 sn | Neyse ki vücudunun sessiz bir ısıtıcısı daha var.
+072 tamam 1.00 5.06 sn | Boynunun yanlarında ve köprücük kemiklerinin çevresinde özel bir yağ var: kahverengi yağ.
+073 tamam 1.00 2.08 sn | Normal yağ enerji depolar.
+074 tamam 1.00 3.28 sn | Kahverengi yağ ise enerjiyi doğrudan ısı olarak yakar.
+075 tamam 1.00 2.91 sn | Rengini, içindeki çok sayıdaki mitokondriden alıyor.
+076 tamam 1.00 5.16 sn | Mitokondriler hücrenin enerji santralleri, ama burada elektrik yerine ısı üretiyorlar.
+077 tamam 1.00 2.93 sn | Uzun süre bunun sadece bebeklerde olduğu sanılıyordu.
+078 tamam 0.86 2.81 sn | iki bin dokuzda yetişkinlerde de çalıştığı gösterildi.
+079 tamam 0.89 7.13 sn | Hollanda'daki bir çalışmada, on altı derecelik bir odada oturan yirmi dört adamın yirmi üçünde kahverengi yağın çalıştığı görüldü.
+080 tamam 1.00 2.59 sn | Şimdi seninki de çalışıyor, sessizce.
+081 ZAYIF 0.50 1.42 sn | Otuzuncu dakika.
+082 tamam 1.00 4.58 sn | Ellerine bakıyorsun; parmakların bembeyaz, neredeyse hissetmiyorsun.
+083 tamam 1.00 3.11 sn | Ve tam o sırada, hiç beklemediğin bir şey oluyor.
+084 tamam 1.00 1.92 sn | Parmakların birden ısınıyor.
+085 tamam 1.00 4.39 sn | Kızarıyorlar, karıncalanıyorlar, sanki biri sıcak su dökmüş gibi.
+086 tamam 0.83 3.23 sn | Bir an "kurtuldum mu?" diye düşünüyorsun.
+087 tamam 1.00 2.64 sn | Hayır, bu vücudunun bir taktiği.
+088 tamam 1.00 2.52 sn | Vücudun ellerini gözden çıkarmıştı, evet.
+089 tamam 1.00 1.87 sn | Ama tamamen terk etmedi.
+090 tamam 1.00 4.02 sn | Parmak uçlarında, kanı doğrudan geçiren özel kısa yollar var.
+091 tamam 1.00 6.47 sn | Soğukta birkaç dakika kaldıktan sonra bu yollar aniden açılıyor ve ellere bir dalga sıcak kan gönderiyor.
+092 tamam 1.00 3.16 sn | Sonra yeniden kapanıyor, sonra yeniden açılıyor.
+093 tamam 1.00 2.31 sn | Bilim insanları buna avcı tepkisi diyor.
+094 tamam 0.70 2.52 sn | İlk kez bin dokuz yüz otuzda Tomas Luis tarif etti.
+095 tamam 0.89 3.70 sn | Genellikle soğuğa girdikten beş ile on dakika sonra başlıyor.
+096 tamam 1.00 3.75 sn | Amacının parmakları soğuk hasarından korumak olduğu düşünülüyor.
+097 tamam 1.00 1.96 sn | Yani vücudun seninle pazarlık yapıyor.
+098 tamam 0.75 3.64 sn | Merkezi korurken ellere arada bir nöbetçi kan gönderiyor.
+099 tamam 1.00 2.39 sn | Ama bu pazarlığın bir sınırı var.
+100 tamam 1.00 5.17 sn | Vücudunun iç sıcaklığı otuz beş derecenin altına inerse, buna hipotermi deniyor.
+101 tamam 0.83 3.06 sn | Hafif hipotermide hâlâ uyanıksın ve titriyorsun.
+102 tamam 0.82 4.38 sn | Daha da soğursa, vücut önce titremeyi, sonra o nöbetçi kanı keser.
+103 tamam 1.00 3.77 sn | O noktada artık tek kural kalır: önce hayatta kalmak.
+104 tamam 0.92 4.23 sn | Rüzgâr ve ıslak kıyafet, ısıyı çok daha hızlı çaldığı için bu sınırı yaklaştırır.
+105 tamam 0.86 2.25 sn | Ama senin hikâyende iyi bir haber var.
+106 tamam 0.80 2.10 sn | Diyelim ki elli beşinci dakika.
+107 tamam 1.00 2.12 sn | Uzaktan sarı ışıklar yanıp sönüyor.
+108 tamam 1.00 1.33 sn | Yol yardımı geldi.
+109 tamam 1.00 4.57 sn | Birkaç dakika sonra sıcak bir yol kenarı kahvesindesin, elinde bir bardak çay.
+110 tamam 1.00 3.77 sn | Ellerin yavaş yavaş ısınıyor ve iğne iğne karıncalanıyor.
+111 tamam 1.00 4.04 sn | Bu, daralan damarların yeniden açılması ve kanın geri dönmesi.
+112 tamam 0.83 2.29 sn | Ama hikâyenin son bir sürprizi var.
+113 tamam 1.00 5.06 sn | Ertesi gün burnun akmaya başlarsa, herkes aynı şeyi söyleyecek: "Soğuk aldın!"
+114 tamam 1.00 3.18 sn | Oysa soğuk algınlığını soğuk değil, virüsler yapar.
+115 tamam 1.00 2.50 sn | Ama soğuk, işin içinde hiç yok da değil.
+116 tamam 0.95 7.51 sn | Yeyl Üniversitesi'nin iki bin on beş çalışması, soğuk algınlığı virüsünün biraz daha serin bir burunda daha iyi çoğalabildiğini gösterdi.
+117 tamam 1.00 3.00 sn | Çünkü burnun savunması serinde biraz yavaşlıyor.
+118 tamam 1.00 5.14 sn | Yani soğuk seni tek başına hasta etmez, ama burnundaki kapıyı biraz aralık bırakabilir.
+119 tamam 1.00 1.64 sn | Peki baştaki soru neydi?
+120 tamam 0.89 3.23 sn | Bir saat boyunca vücudun seni korumak için neler yaptı?
+121 tamam 1.00 2.17 sn | Önce alarm verdi, tüylerini dikti.
+122 tamam 1.00 3.11 sn | Sonra ellerini gözden çıkarıp sıcağı merkezde topladı.
+123 tamam 1.00 3.53 sn | Seni tuvalete yolladı, titretti, gizli yağını yaktı.
+124 tamam 1.00 3.73 sn | Ve ellerini tamamen terk etmedi, arada bir sıcak kan gönderdi.
+125 tamam 0.93 6.09 sn | Bu hikâyedeki araba, dağ yolu ve saatler varsayımdı, ama vücudunun yaptığı her şey gerçek.
+126 tamam 1.00 4.88 sn | Sen olsan o bir saatte ne yapardın: arabada mı beklerdin, yoksa dışarıda hareket mi ederdin?
+127 tamam 1.00 1.01 sn | Yorumlara yaz.
+128 tamam 1.00 1.80 sn | Bir sonraki videoda görüşmek üzere!
