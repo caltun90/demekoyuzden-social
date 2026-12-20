@@ -178,13 +178,13 @@ def kur(s):
     # 4) Derinin altında soğuk sinir uçları.
     P.append(Plan(c[4], c[5], CILT, [(c[4], 1440, 1050, 1.3), (c[5], 1460, 1070, 1.38)],
         efektler=[lambda o, t, cam: alicilar(o, t, W('sinir') - .3, c[5] + .3, cam),
-                  lambda o, t, cam: ef_etiket(o, t, W('sinir') - .1, c[5] + .1, (1440, 1400), 'soğuk sinir uçları', cam, MAVI, 56)]))
+                  lambda o, t, cam: ef_etiket(o, t, W('sinir') - .1, c[5] + .1, (1440, 720), 'soğuk sinir uçları', cam, MAVI, 60)]))
     # 5) Ten soğuyunca beyne alarm: önce derinin üstüne soğuk dalga, sonra sinir yolunda sinyal beyne koşar.
     t_sin = W('beyne') - .3
     P.append(Plan(c[5], t_sin, CILT, [(c[5], 1460, 1000, 1.3), (t_sin, 1460, 1000, 1.36)],
         efektler=[lambda o, t, cam: soguk_hava(o, t, c[5], t_sin + .3, cam, 1.5),
                   lambda o, t, cam: alicilar(o, t, c[5] - 1, t_sin + .3, cam, t_alarm=W('soğuyunca') + .1)]))
-    P.append(Plan(t_sin, c[6], SINIR, [(t_sin, 1300, 1150, 1.0), (c[6] - .5, 2250, 760, 1.05), (c[6], 2260, 740, 1.06)],
+    P.append(Plan(t_sin, c[6], SINIR, [(t_sin, 760, 960, 1.0), (c[6] - .5, 2250, 760, 1.05), (c[6], 2260, 740, 1.06)],
         efektler=[lambda o, t, cam: ef_yol_akis(o, t, t_sin, c[6] + .3, SINIR_YOL, cam, n=6, hiz=.9, renk=SARI, r=24),
                   lambda o, t, cam: ef_etiket(o, t, W('alarm') - .1, c[6] + .1, (2150, 170), 'ALARM!', cam, KIRMIZI, 72)]))
     # 6) Beyin sormadan derin nefes, sonra nefes ve kalp hızlanır.

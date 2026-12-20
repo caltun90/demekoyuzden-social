@@ -1700,6 +1700,27 @@
   "sure_sn": 38.6,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "Sad Piano Background Music (guitarman213, CC0)"
+  "muzik": "Sad Piano Background Music (guitarman213, CC0)",
+  "youtube": "Zp0o62dtP1w",
+  "not": "Buffer'ın YouTube sınırı (günde 1) doluydu; Short yt_upload.py ile 12:00'ye doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile kalıcı olmadı (videos.update hata vermiyor ama alan kaydedilmiyor); Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "soguk-su",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Soğuk suya girince nefesin neden kesilir? (soğuk şok tepkisi: deri altındaki soğuk alıcıları ani soğumada beyne sinyal yollar; istemsiz derin nefes, ardından hızlı soluma ve kalp atışı; tepki derinin soğuma hızıyla büyür; 25 derecelik suda da başlayabilir; yangın alarmı benzetmesi). Çizgi stili, kalıp A; tavsiye ve kaza anlatısı yok.",
+  "baslik": "Soğuk suda nefesin neden kesilir? O nefesi sen değil, derin aldırıyor",
+  "kaynaklar": [
+   "Tipton ve ark. 2017, Cold water immersion: kill or cure?, Experimental Physiology 102(11):1335-1355",
+   "Keatinge ve Evans 1961 (soğuk şok tepkisinin ilk tanımı)",
+   "Tipton ve ark. 1987, Respiratory drive during sudden cold water immersion (PubMed 3659607)",
+   "Shattock ve Tipton 2012 derlemesi (PMC)",
+   "coldwatersafety.org: Cold shock"
+  ],
+  "sure_sn": 38.0,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Long Player - Singing Bowls Ensemble (Headphaze, CC0)"
  }
 ]
