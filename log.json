@@ -1721,6 +1721,8 @@
   "sure_sn": 38.0,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "Long Player - Singing Bowls Ensemble (Headphaze, CC0)"
+  "muzik": "Long Player - Singing Bowls Ensemble (Headphaze, CC0)",
+  "youtube": "CVLvcf-j0SE",
+  "not": "Buffer'ın YouTube sınırı (günde 1) doluydu; Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile kalıcı olmadı; Studio'dan elle işaretlenmeli."
  }
 ]
