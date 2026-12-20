@@ -1,0 +1,10 @@
+WhisperX hizalama (tr, ses: voice.ogg): 75 kelime, 9/9 satır ölçüldü, tahminle ortalama fark 0.19 sn, en büyük 1.82 sn
+00 tamam  skor 0.86  ort. fark 0.05 sn  en büyük 0.12 sn | Bu ısıtıcının termometresi yok.
+01 tamam  skor 0.95  ort. fark 0.13 sn  en büyük 0.30 sn | Ama su kaynar kaynamaz tık diye kendini kapatıyor.
+02 tamam  skor 0.90  ort. fark 0.93 sn  en büyük 1.82 sn | Suyu ısıtan rezistans, tabandaki düz plakanın altına gizlenmiş.
+03 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.27 sn | Su kaynayınca yükselen buhar, sapın içindeki gizli bir kanala girer.
+04 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.32 sn | Kanal buharı aşağıya, iki metalden yapılmış küçük bir diske taşır.
+05 tamam  skor 0.94  ort. fark 0.10 sn  en büyük 0.19 sn | Bu kadar bol buhar ancak su kaynayınca çıkar.
+06 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.23 sn | İki metal ısınınca farklı uzar ve disk bir anda ters döner.
+07 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.20 sn | O tık sesiyle disk bir kolu iter ve elektriği keser.
+08 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.30 sn | Yani ısıtıcı suya değil, buhara bakıyor.
