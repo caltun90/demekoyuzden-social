@@ -1,0 +1,427 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.042,
+"end": 0.196
+},
+{
+"word": "ısıtıcının",
+"start": 0.196,
+"end": 0.79
+},
+{
+"word": "termometresi",
+"start": 0.79,
+"end": 1.383
+},
+{
+"word": "yok.",
+"start": 1.383,
+"end": 1.537
+},
+{
+"word": "Ama",
+"start": 1.754,
+"end": 2.089
+},
+{
+"word": "su",
+"start": 2.089,
+"end": 2.285
+},
+{
+"word": "kaynar",
+"start": 2.285,
+"end": 2.62
+},
+{
+"word": "kaynamaz",
+"start": 2.62,
+"end": 3.094
+},
+{
+"word": "tık",
+"start": 3.094,
+"end": 3.29
+},
+{
+"word": "diye",
+"start": 3.29,
+"end": 3.625
+},
+{
+"word": "kendini",
+"start": 3.625,
+"end": 4.099
+},
+{
+"word": "kapatıyor.",
+"start": 4.099,
+"end": 4.714
+},
+{
+"word": "Suyu",
+"start": 4.93,
+"end": 5.8
+},
+{
+"word": "ısıtan",
+"start": 5.8,
+"end": 7.032
+},
+{
+"word": "rezistans,",
+"start": 7.032,
+"end": 8.264
+},
+{
+"word": "tabandaki",
+"start": 8.355,
+"end": 8.41
+},
+{
+"word": "düz",
+"start": 8.41,
+"end": 8.428
+},
+{
+"word": "plakanın",
+"start": 8.428,
+"end": 8.47
+},
+{
+"word": "altına",
+"start": 8.47,
+"end": 8.513
+},
+{
+"word": "gizlenmiş.",
+"start": 8.513,
+"end": 8.555
+},
+{
+"word": "Su",
+"start": 8.772,
+"end": 8.979
+},
+{
+"word": "kaynayınca",
+"start": 8.979,
+"end": 9.63
+},
+{
+"word": "yükselen",
+"start": 9.63,
+"end": 10.133
+},
+{
+"word": "buhar,",
+"start": 10.133,
+"end": 10.489
+},
+{
+"word": "sapın",
+"start": 10.764,
+"end": 11.056
+},
+{
+"word": "içindeki",
+"start": 11.056,
+"end": 11.593
+},
+{
+"word": "gizli",
+"start": 11.593,
+"end": 11.886
+},
+{
+"word": "bir",
+"start": 11.886,
+"end": 12.056
+},
+{
+"word": "kanala",
+"start": 12.056,
+"end": 12.471
+},
+{
+"word": "girer.",
+"start": 12.471,
+"end": 12.764
+},
+{
+"word": "Kanal",
+"start": 12.981,
+"end": 13.335
+},
+{
+"word": "buharı",
+"start": 13.335,
+"end": 13.838
+},
+{
+"word": "aşağıya,",
+"start": 13.838,
+"end": 14.489
+},
+{
+"word": "iki",
+"start": 14.722,
+"end": 14.986
+},
+{
+"word": "metalden",
+"start": 14.986,
+"end": 15.361
+},
+{
+"word": "yapılmış",
+"start": 15.361,
+"end": 15.735
+},
+{
+"word": "küçük",
+"start": 15.735,
+"end": 15.999
+},
+{
+"word": "bir",
+"start": 15.999,
+"end": 16.153
+},
+{
+"word": "diske",
+"start": 16.153,
+"end": 16.417
+},
+{
+"word": "taşır.",
+"start": 16.417,
+"end": 16.681
+},
+{
+"word": "Bu",
+"start": 16.898,
+"end": 17.096
+},
+{
+"word": "kadar",
+"start": 17.096,
+"end": 17.435
+},
+{
+"word": "bol",
+"start": 17.435,
+"end": 17.633
+},
+{
+"word": "buhar",
+"start": 17.633,
+"end": 17.972
+},
+{
+"word": "ancak",
+"start": 17.972,
+"end": 18.311
+},
+{
+"word": "su",
+"start": 18.311,
+"end": 18.509
+},
+{
+"word": "kaynayınca",
+"start": 18.509,
+"end": 19.131
+},
+{
+"word": "çıkar.",
+"start": 19.131,
+"end": 19.47
+},
+{
+"word": "İki",
+"start": 19.687,
+"end": 20.025
+},
+{
+"word": "metal",
+"start": 20.025,
+"end": 20.363
+},
+{
+"word": "ısınınca",
+"start": 20.363,
+"end": 20.982
+},
+{
+"word": "farklı",
+"start": 20.982,
+"end": 21.32
+},
+{
+"word": "uzar",
+"start": 21.32,
+"end": 21.658
+},
+{
+"word": "ve",
+"start": 21.658,
+"end": 21.855
+},
+{
+"word": "disk",
+"start": 21.855,
+"end": 22.052
+},
+{
+"word": "bir",
+"start": 22.052,
+"end": 22.249
+},
+{
+"word": "anda",
+"start": 22.249,
+"end": 22.587
+},
+{
+"word": "ters",
+"start": 22.587,
+"end": 22.784
+},
+{
+"word": "döner.",
+"start": 22.784,
+"end": 23.121
+},
+{
+"word": "O",
+"start": 23.338,
+"end": 23.553
+},
+{
+"word": "tık",
+"start": 23.553,
+"end": 23.768
+},
+{
+"word": "sesiyle",
+"start": 23.768,
+"end": 24.291
+},
+{
+"word": "disk",
+"start": 24.291,
+"end": 24.506
+},
+{
+"word": "bir",
+"start": 24.506,
+"end": 24.721
+},
+{
+"word": "kolu",
+"start": 24.721,
+"end": 25.09
+},
+{
+"word": "iter",
+"start": 25.09,
+"end": 25.458
+},
+{
+"word": "ve",
+"start": 25.458,
+"end": 25.674
+},
+{
+"word": "elektriği",
+"start": 25.674,
+"end": 26.35
+},
+{
+"word": "keser.",
+"start": 26.35,
+"end": 26.718
+},
+{
+"word": "Yani",
+"start": 26.935,
+"end": 27.29
+},
+{
+"word": "ısıtıcı",
+"start": 27.29,
+"end": 27.941
+},
+{
+"word": "suya",
+"start": 27.941,
+"end": 28.297
+},
+{
+"word": "değil,",
+"start": 28.297,
+"end": 28.652
+},
+{
+"word": "buhara",
+"start": 28.885,
+"end": 29.21
+},
+{
+"word": "bakıyor.",
+"start": 29.21,
+"end": 29.535
+}
+],
+"lines": [
+{
+"text": "Bu ısıtıcının termometresi yok.",
+"start": 0.042,
+"end": 1.537
+},
+{
+"text": "Ama su kaynar kaynamaz tık diye kendini kapatıyor.",
+"start": 1.754,
+"end": 4.714
+},
+{
+"text": "Suyu ısıtan rezistans, tabandaki düz plakanın altına gizlenmiş.",
+"start": 4.93,
+"end": 8.555
+},
+{
+"text": "Su kaynayınca yükselen buhar, sapın içindeki gizli bir kanala girer.",
+"start": 8.772,
+"end": 12.764
+},
+{
+"text": "Kanal buharı aşağıya, iki metalden yapılmış küçük bir diske taşır.",
+"start": 12.981,
+"end": 16.681
+},
+{
+"text": "Bu kadar bol buhar ancak su kaynayınca çıkar.",
+"start": 16.898,
+"end": 19.47
+},
+{
+"text": "İki metal ısınınca farklı uzar ve disk bir anda ters döner.",
+"start": 19.687,
+"end": 23.121
+},
+{
+"text": "O tık sesiyle disk bir kolu iter ve elektriği keser.",
+"start": 23.338,
+"end": 26.718
+},
+{
+"text": "Yani ısıtıcı suya değil, buhara bakıyor.",
+"start": 26.935,
+"end": 29.535
+}
+],
+"duration": 29.752
+}

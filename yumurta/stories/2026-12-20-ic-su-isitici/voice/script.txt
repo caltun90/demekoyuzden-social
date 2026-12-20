@@ -1,0 +1,9 @@
+Bu ısıtıcının termometresi yok.
+Ama su kaynar kaynamaz tık diye kendini kapatıyor.
+Suyu ısıtan rezistans, tabandaki düz plakanın altına gizlenmiş.
+Su kaynayınca yükselen buhar, sapın içindeki gizli bir kanala girer.
+Kanal buharı aşağıya, iki metalden yapılmış küçük bir diske taşır.
+Bu kadar bol buhar ancak su kaynayınca çıkar.
+İki metal ısınınca farklı uzar ve disk bir anda ters döner.
+O tık sesiyle disk bir kolu iter ve elektriği keser.
+Yani ısıtıcı suya değil, buhara bakıyor.
