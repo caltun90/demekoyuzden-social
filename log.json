@@ -1683,5 +1683,23 @@
   "stil": "cizgi",
   "muzik": "Stepper - Piano Music with drums and a cow (supervanz, CC0)",
   "youtube": "SKtNk83zqS0"
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "buzdolabi",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Buzdolabı içini nasıl soğutuyor? (soğutucu akışkan içeride buharlaşırken yemeklerin ısısını çeker; kompresör sıkıştırıp ısıtır; arkadaki borular ısıyı mutfağa verir; vanadan geçince basınç ve sıcaklık düşer; buzdolabı soğuk üretmez, ısı taşır; kapağı açık bırakmak mutfağı ısıtır; kolonya benzetmesi). Çizgi stili, kalıp B; buzdolabı kesiti kodla çizildi.",
+  "baslik": "Buzdolabı içini nasıl soğutuyor? Soğuk üretmiyor, sıcağı dışarı atıyor",
+  "kaynaklar": [
+   "Penn State EGEE 102, 6.4 Refrigerators",
+   "Washington State University, Ask Dr. Universe: How does our refrigerator work? (2017)",
+   "University of Illinois Physics, Ask the Van: Open Refrigerator",
+   "University of Sydney Physics, Bar Fridge etkinlik notu"
+  ],
+  "sure_sn": 38.6,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Sad Piano Background Music (guitarman213, CC0)"
  }
 ]
