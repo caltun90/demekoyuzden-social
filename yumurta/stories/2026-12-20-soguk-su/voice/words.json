@@ -1,0 +1,577 @@
+{
+"words": [
+{
+"word": "Soğuk",
+"start": 0.042,
+"end": 0.274
+},
+{
+"word": "suda",
+"start": 0.274,
+"end": 0.505
+},
+{
+"word": "nefesini",
+"start": 0.505,
+"end": 0.93
+},
+{
+"word": "kesen",
+"start": 0.93,
+"end": 1.162
+},
+{
+"word": "sen",
+"start": 1.162,
+"end": 1.298
+},
+{
+"word": "değilsin.",
+"start": 1.298,
+"end": 1.626
+},
+{
+"word": "Plajda",
+"start": 1.843,
+"end": 2.089
+},
+{
+"word": "üstüne",
+"start": 2.089,
+"end": 2.437
+},
+{
+"word": "bir",
+"start": 2.437,
+"end": 2.581
+},
+{
+"word": "kova",
+"start": 2.581,
+"end": 2.827
+},
+{
+"word": "soğuk",
+"start": 2.827,
+"end": 3.073
+},
+{
+"word": "su",
+"start": 3.073,
+"end": 3.217
+},
+{
+"word": "dökülüyor,",
+"start": 3.217,
+"end": 3.668
+},
+{
+"word": "ağzından",
+"start": 3.843,
+"end": 4.278
+},
+{
+"word": "kocaman",
+"start": 4.278,
+"end": 4.714
+},
+{
+"word": "bir",
+"start": 4.714,
+"end": 4.893
+},
+{
+"word": "nefes",
+"start": 4.893,
+"end": 5.2
+},
+{
+"word": "kaçıyor.",
+"start": 5.2,
+"end": 5.636
+},
+{
+"word": "Denize",
+"start": 5.852,
+"end": 6.212
+},
+{
+"word": "dalıyorsun,",
+"start": 6.212,
+"end": 6.677
+},
+{
+"word": "nefesin",
+"start": 6.811,
+"end": 7.225
+},
+{
+"word": "hızlanıyor",
+"start": 7.225,
+"end": 7.761
+},
+{
+"word": "ve",
+"start": 7.761,
+"end": 7.931
+},
+{
+"word": "tutmaya",
+"start": 7.931,
+"end": 8.345
+},
+{
+"word": "çalışsan",
+"start": 8.345,
+"end": 8.76
+},
+{
+"word": "da",
+"start": 8.76,
+"end": 8.93
+},
+{
+"word": "tutamıyorsun.",
+"start": 8.93,
+"end": 9.588
+},
+{
+"word": "Peki",
+"start": 9.805,
+"end": 10.117
+},
+{
+"word": "bu",
+"start": 10.117,
+"end": 10.299
+},
+{
+"word": "nefesi",
+"start": 10.299,
+"end": 10.742
+},
+{
+"word": "kim",
+"start": 10.742,
+"end": 10.925
+},
+{
+"word": "aldırıyor?",
+"start": 10.925,
+"end": 11.498
+},
+{
+"word": "Derinin",
+"start": 11.714,
+"end": 12.169
+},
+{
+"word": "hemen",
+"start": 12.169,
+"end": 12.489
+},
+{
+"word": "altında",
+"start": 12.489,
+"end": 12.944
+},
+{
+"word": "soğuğu",
+"start": 12.944,
+"end": 13.398
+},
+{
+"word": "sezen",
+"start": 13.398,
+"end": 13.719
+},
+{
+"word": "sinir",
+"start": 13.719,
+"end": 14.039
+},
+{
+"word": "uçları",
+"start": 14.039,
+"end": 14.494
+},
+{
+"word": "var.",
+"start": 14.494,
+"end": 14.681
+},
+{
+"word": "Ten",
+"start": 14.897,
+"end": 15.08
+},
+{
+"word": "bir",
+"start": 15.08,
+"end": 15.263
+},
+{
+"word": "anda",
+"start": 15.263,
+"end": 15.576
+},
+{
+"word": "soğuyunca",
+"start": 15.576,
+"end": 16.15
+},
+{
+"word": "hepsi",
+"start": 16.15,
+"end": 16.464
+},
+{
+"word": "aynı",
+"start": 16.464,
+"end": 16.777
+},
+{
+"word": "anda",
+"start": 16.777,
+"end": 17.09
+},
+{
+"word": "beyne",
+"start": 17.09,
+"end": 17.403
+},
+{
+"word": "alarm",
+"start": 17.403,
+"end": 17.717
+},
+{
+"word": "yolluyor.",
+"start": 17.717,
+"end": 18.16
+},
+{
+"word": "Beyin",
+"start": 18.377,
+"end": 18.68
+},
+{
+"word": "sana",
+"start": 18.68,
+"end": 18.984
+},
+{
+"word": "sormadan",
+"start": 18.984,
+"end": 19.413
+},
+{
+"word": "derin",
+"start": 19.413,
+"end": 19.716
+},
+{
+"word": "bir",
+"start": 19.716,
+"end": 19.893
+},
+{
+"word": "nefes",
+"start": 19.893,
+"end": 20.196
+},
+{
+"word": "aldırıyor,",
+"start": 20.196,
+"end": 20.752
+},
+{
+"word": "sonra",
+"start": 21.002,
+"end": 21.273
+},
+{
+"word": "nefesi",
+"start": 21.273,
+"end": 21.657
+},
+{
+"word": "ve",
+"start": 21.657,
+"end": 21.815
+},
+{
+"word": "kalbi",
+"start": 21.815,
+"end": 22.086
+},
+{
+"word": "hızlandırıyor.",
+"start": 22.086,
+"end": 22.695
+},
+{
+"word": "Bunun",
+"start": 22.912,
+"end": 23.279
+},
+{
+"word": "adı",
+"start": 23.279,
+"end": 23.646
+},
+{
+"word": "soğuk",
+"start": 23.646,
+"end": 24.012
+},
+{
+"word": "şok",
+"start": 24.012,
+"end": 24.226
+},
+{
+"word": "tepkisi.",
+"start": 24.226,
+"end": 24.746
+},
+{
+"word": "Ten",
+"start": 24.963,
+"end": 25.153
+},
+{
+"word": "ne",
+"start": 25.153,
+"end": 25.342
+},
+{
+"word": "kadar",
+"start": 25.342,
+"end": 25.668
+},
+{
+"word": "hızlı",
+"start": 25.668,
+"end": 25.993
+},
+{
+"word": "soğursa,",
+"start": 25.993,
+"end": 26.454
+},
+{
+"word": "tepki",
+"start": 26.763,
+"end": 27.031
+},
+{
+"word": "o",
+"start": 27.031,
+"end": 27.187
+},
+{
+"word": "kadar",
+"start": 27.187,
+"end": 27.455
+},
+{
+"word": "büyük",
+"start": 27.455,
+"end": 27.722
+},
+{
+"word": "oluyor.",
+"start": 27.722,
+"end": 28.102
+},
+{
+"word": "Yaz",
+"start": 28.319,
+"end": 28.472
+},
+{
+"word": "denizinin",
+"start": 28.472,
+"end": 28.955
+},
+{
+"word": "yirmi",
+"start": 28.955,
+"end": 29.218
+},
+{
+"word": "beş",
+"start": 29.218,
+"end": 29.371
+},
+{
+"word": "derecelik",
+"start": 29.371,
+"end": 29.854
+},
+{
+"word": "suyunda",
+"start": 29.854,
+"end": 30.227
+},
+{
+"word": "bile",
+"start": 30.227,
+"end": 30.49
+},
+{
+"word": "başlayabiliyor.",
+"start": 30.49,
+"end": 31.191
+},
+{
+"word": "Tıpkı",
+"start": 31.408,
+"end": 31.706
+},
+{
+"word": "tek",
+"start": 31.706,
+"end": 31.879
+},
+{
+"word": "bir",
+"start": 31.879,
+"end": 32.053
+},
+{
+"word": "dumanla",
+"start": 32.053,
+"end": 32.474
+},
+{
+"word": "bütün",
+"start": 32.474,
+"end": 32.771
+},
+{
+"word": "binayı",
+"start": 32.771,
+"end": 33.193
+},
+{
+"word": "çaldıran",
+"start": 33.193,
+"end": 33.614
+},
+{
+"word": "yangın",
+"start": 33.614,
+"end": 33.912
+},
+{
+"word": "alarmı",
+"start": 33.912,
+"end": 34.333
+},
+{
+"word": "gibi.",
+"start": 34.333,
+"end": 34.63
+},
+{
+"word": "Yani",
+"start": 34.847,
+"end": 35.119
+},
+{
+"word": "o",
+"start": 35.119,
+"end": 35.278
+},
+{
+"word": "nefesi",
+"start": 35.278,
+"end": 35.664
+},
+{
+"word": "sen",
+"start": 35.664,
+"end": 35.823
+},
+{
+"word": "almıyorsun,",
+"start": 35.823,
+"end": 36.322
+},
+{
+"word": "derin",
+"start": 36.764,
+"end": 36.966
+},
+{
+"word": "aldırıyor.",
+"start": 36.966,
+"end": 37.336
+}
+],
+"lines": [
+{
+"text": "Soğuk suda nefesini kesen sen değilsin.",
+"start": 0.042,
+"end": 1.626
+},
+{
+"text": "Plajda üstüne bir kova soğuk su dökülüyor, ağzından kocaman bir nefes kaçıyor.",
+"start": 1.843,
+"end": 5.636
+},
+{
+"text": "Denize dalıyorsun, nefesin hızlanıyor ve tutmaya çalışsan da tutamıyorsun.",
+"start": 5.852,
+"end": 9.588
+},
+{
+"text": "Peki bu nefesi kim aldırıyor?",
+"start": 9.805,
+"end": 11.498
+},
+{
+"text": "Derinin hemen altında soğuğu sezen sinir uçları var.",
+"start": 11.714,
+"end": 14.681
+},
+{
+"text": "Ten bir anda soğuyunca hepsi aynı anda beyne alarm yolluyor.",
+"start": 14.897,
+"end": 18.16
+},
+{
+"text": "Beyin sana sormadan derin bir nefes aldırıyor, sonra nefesi ve kalbi hızlandırıyor.",
+"start": 18.377,
+"end": 22.695
+},
+{
+"text": "Bunun adı soğuk şok tepkisi.",
+"start": 22.912,
+"end": 24.746
+},
+{
+"text": "Ten ne kadar hızlı soğursa, tepki o kadar büyük oluyor.",
+"start": 24.963,
+"end": 28.102
+},
+{
+"text": "Yaz denizinin yirmi beş derecelik suyunda bile başlayabiliyor.",
+"start": 28.319,
+"end": 31.191
+},
+{
+"text": "Tıpkı tek bir dumanla bütün binayı çaldıran yangın alarmı gibi.",
+"start": 31.408,
+"end": 34.63
+},
+{
+"text": "Yani o nefesi sen almıyorsun, derin aldırıyor.",
+"start": 34.847,
+"end": 37.336
+}
+],
+"duration": 37.553
+}
