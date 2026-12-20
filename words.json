@@ -1,0 +1,543 @@
+{
+"words": [
+{
+"word": "Buzdolabı",
+"start": 0.061,
+"end": 0.424
+},
+{
+"word": "soğuk",
+"start": 0.444,
+"end": 0.646
+},
+{
+"word": "üretmiyor,",
+"start": 0.666,
+"end": 1.03
+},
+{
+"word": "sıcağı",
+"start": 1.09,
+"end": 1.333
+},
+{
+"word": "dışarı",
+"start": 1.353,
+"end": 1.535
+},
+{
+"word": "taşıyor.",
+"start": 1.555,
+"end": 1.797
+},
+{
+"word": "Buzdolabının",
+"start": 2.256,
+"end": 2.676
+},
+{
+"word": "arkasına",
+"start": 2.736,
+"end": 3.057
+},
+{
+"word": "elini",
+"start": 3.117,
+"end": 3.317
+},
+{
+"word": "uzat,",
+"start": 3.357,
+"end": 3.778
+},
+{
+"word": "ılık",
+"start": 3.798,
+"end": 3.979
+},
+{
+"word": "olduğunu",
+"start": 4.019,
+"end": 4.239
+},
+{
+"word": "hissedersin.",
+"start": 4.259,
+"end": 4.74
+},
+{
+"word": "O",
+"start": 4.958,
+"end": 4.998
+},
+{
+"word": "sıcaklık,",
+"start": 5.038,
+"end": 5.642
+},
+{
+"word": "içerideki",
+"start": 5.683,
+"end": 6.045
+},
+{
+"word": "yemeklerden",
+"start": 6.085,
+"end": 6.589
+},
+{
+"word": "çekilmiş",
+"start": 6.609,
+"end": 6.931
+},
+{
+"word": "ısı.",
+"start": 6.991,
+"end": 7.152
+},
+{
+"word": "Peki",
+"start": 7.632,
+"end": 7.813
+},
+{
+"word": "ısıyı",
+"start": 7.954,
+"end": 8.256
+},
+{
+"word": "nasıl",
+"start": 8.296,
+"end": 8.497
+},
+{
+"word": "taşıyor?",
+"start": 8.517,
+"end": 8.859
+},
+{
+"word": "İçerideki",
+"start": 9.359,
+"end": 9.721
+},
+{
+"word": "borularda",
+"start": 9.761,
+"end": 10.204
+},
+{
+"word": "soğutucu",
+"start": 10.244,
+"end": 10.667
+},
+{
+"word": "akışkan",
+"start": 10.707,
+"end": 11.029
+},
+{
+"word": "denen",
+"start": 11.069,
+"end": 11.27
+},
+{
+"word": "bir",
+"start": 11.29,
+"end": 11.371
+},
+{
+"word": "sıvı",
+"start": 11.411,
+"end": 11.612
+},
+{
+"word": "dolaşıyor.",
+"start": 11.652,
+"end": 12.034
+},
+{
+"word": "Bu",
+"start": 12.291,
+"end": 12.351
+},
+{
+"word": "sıvı",
+"start": 12.392,
+"end": 12.632
+},
+{
+"word": "çok",
+"start": 12.693,
+"end": 12.853
+},
+{
+"word": "düşük",
+"start": 12.893,
+"end": 13.094
+},
+{
+"word": "sıcaklıkta",
+"start": 13.114,
+"end": 13.515
+},
+{
+"word": "buharlaşıyor",
+"start": 13.555,
+"end": 14.117
+},
+{
+"word": "ve",
+"start": 14.337,
+"end": 14.398
+},
+{
+"word": "buharlaşırken",
+"start": 14.458,
+"end": 15.1
+},
+{
+"word": "etraftaki",
+"start": 15.2,
+"end": 15.621
+},
+{
+"word": "ısıyı",
+"start": 15.702,
+"end": 15.922
+},
+{
+"word": "çekiyor.",
+"start": 15.942,
+"end": 16.243
+},
+{
+"word": "Tıpkı",
+"start": 16.862,
+"end": 17.063
+},
+{
+"word": "eline",
+"start": 17.163,
+"end": 17.344
+},
+{
+"word": "dökülen",
+"start": 17.384,
+"end": 17.645
+},
+{
+"word": "kolonyanın",
+"start": 17.685,
+"end": 18.087
+},
+{
+"word": "uçarken",
+"start": 18.147,
+"end": 18.528
+},
+{
+"word": "elini",
+"start": 18.649,
+"end": 18.829
+},
+{
+"word": "serinletmesi",
+"start": 18.869,
+"end": 19.351
+},
+{
+"word": "gibi.",
+"start": 19.371,
+"end": 19.512
+},
+{
+"word": "Isıyla",
+"start": 20.092,
+"end": 20.413
+},
+{
+"word": "dolan",
+"start": 20.434,
+"end": 20.675
+},
+{
+"word": "buharı",
+"start": 20.715,
+"end": 21.037
+},
+{
+"word": "alttaki",
+"start": 21.218,
+"end": 21.52
+},
+{
+"word": "kompresör",
+"start": 21.54,
+"end": 22.003
+},
+{
+"word": "sıkıştırıyor",
+"start": 22.043,
+"end": 22.626
+},
+{
+"word": "ve",
+"start": 22.727,
+"end": 22.787
+},
+{
+"word": "iyice",
+"start": 22.968,
+"end": 23.209
+},
+{
+"word": "ısıtıyor.",
+"start": 23.25,
+"end": 23.592
+},
+{
+"word": "Sıcak",
+"start": 24.05,
+"end": 24.312
+},
+{
+"word": "buhar",
+"start": 24.332,
+"end": 24.573
+},
+{
+"word": "arkadaki",
+"start": 24.713,
+"end": 25.055
+},
+{
+"word": "borularda",
+"start": 25.075,
+"end": 25.456
+},
+{
+"word": "ısısını",
+"start": 25.557,
+"end": 25.858
+},
+{
+"word": "mutfağa",
+"start": 25.878,
+"end": 26.179
+},
+{
+"word": "verip",
+"start": 26.199,
+"end": 26.42
+},
+{
+"word": "yeniden",
+"start": 26.641,
+"end": 26.982
+},
+{
+"word": "sıvıya",
+"start": 27.022,
+"end": 27.284
+},
+{
+"word": "dönüyor.",
+"start": 27.304,
+"end": 27.565
+},
+{
+"word": "Dar",
+"start": 28.083,
+"end": 28.244
+},
+{
+"word": "bir",
+"start": 28.264,
+"end": 28.344
+},
+{
+"word": "vanadan",
+"start": 28.364,
+"end": 28.646
+},
+{
+"word": "geçince",
+"start": 28.666,
+"end": 28.967
+},
+{
+"word": "basıncı",
+"start": 29.027,
+"end": 29.348
+},
+{
+"word": "düşüyor,",
+"start": 29.368,
+"end": 29.729
+},
+{
+"word": "buz",
+"start": 29.97,
+"end": 30.191
+},
+{
+"word": "gibi",
+"start": 30.231,
+"end": 30.352
+},
+{
+"word": "olup",
+"start": 30.412,
+"end": 30.593
+},
+{
+"word": "içeri",
+"start": 30.653,
+"end": 30.854
+},
+{
+"word": "dönüyor.",
+"start": 30.874,
+"end": 31.155
+},
+{
+"word": "Bu",
+"start": 31.954,
+"end": 32.014
+},
+{
+"word": "yüzden",
+"start": 32.034,
+"end": 32.275
+},
+{
+"word": "kapağını",
+"start": 32.315,
+"end": 32.656
+},
+{
+"word": "açık",
+"start": 32.696,
+"end": 32.877
+},
+{
+"word": "bıraksan",
+"start": 32.897,
+"end": 33.238
+},
+{
+"word": "mutfak",
+"start": 33.298,
+"end": 33.559
+},
+{
+"word": "serinlemez,",
+"start": 33.599,
+"end": 34.161
+},
+{
+"word": "ısınır.",
+"start": 34.361,
+"end": 34.602
+},
+{
+"word": "Yani",
+"start": 35.321,
+"end": 35.521
+},
+{
+"word": "buzdolabı",
+"start": 35.721,
+"end": 36.082
+},
+{
+"word": "soğuk",
+"start": 36.122,
+"end": 36.342
+},
+{
+"word": "üretmiyor,",
+"start": 36.382,
+"end": 36.803
+},
+{
+"word": "sıcağı",
+"start": 37.043,
+"end": 37.384
+},
+{
+"word": "dışarı",
+"start": 37.424,
+"end": 37.664
+},
+{
+"word": "taşıyor.",
+"start": 37.684,
+"end": 38.005
+}
+],
+"lines": [
+{
+"text": "Buzdolabı soğuk üretmiyor, sıcağı dışarı taşıyor.",
+"start": 0.038,
+"end": 1.798
+},
+{
+"text": "Buzdolabının arkasına elini uzat, ılık olduğunu hissedersin.",
+"start": 1.995,
+"end": 4.74
+},
+{
+"text": "O sıcaklık, içerideki yemeklerden çekilmiş ısı.",
+"start": 4.937,
+"end": 7.173
+},
+{
+"text": "Peki ısıyı nasıl taşıyor?",
+"start": 7.37,
+"end": 8.88
+},
+{
+"text": "İçerideki borularda soğutucu akışkan denen bir sıvı dolaşıyor.",
+"start": 9.077,
+"end": 12.075
+},
+{
+"text": "Bu sıvı çok düşük sıcaklıkta buharlaşıyor ve buharlaşırken etraftaki ısıyı çekiyor.",
+"start": 12.271,
+"end": 16.444
+},
+{
+"text": "Tıpkı eline dökülen kolonyanın uçarken elini serinletmesi gibi.",
+"start": 16.641,
+"end": 19.532
+},
+{
+"text": "Isıyla dolan buharı alttaki kompresör sıkıştırıyor ve iyice ısıtıyor.",
+"start": 19.729,
+"end": 23.572
+},
+{
+"text": "Sıcak buhar arkadaki borularda ısısını mutfağa verip yeniden sıvıya dönüyor.",
+"start": 23.769,
+"end": 27.565
+},
+{
+"text": "Dar bir vanadan geçince basıncı düşüyor, buz gibi olup içeri dönüyor.",
+"start": 27.762,
+"end": 31.436
+},
+{
+"text": "Bu yüzden kapağını açık bıraksan mutfak serinlemez, ısınır.",
+"start": 31.633,
+"end": 34.883
+},
+{
+"text": "Yani buzdolabı soğuk üretmiyor, sıcağı dışarı taşıyor.",
+"start": 35.08,
+"end": 37.985
+}
+],
+"duration": 38.182,
+"hizalama": "whisperx-tr"
+}
