@@ -2,478 +2,478 @@
 "words": [
 {
 "word": "Buzdolabı",
-"start": 0.038,
-"end": 0.413
+"start": 0.061,
+"end": 0.424
 },
 {
 "word": "soğuk",
-"start": 0.413,
-"end": 0.617
+"start": 0.444,
+"end": 0.646
 },
 {
 "word": "üretmiyor,",
-"start": 0.617,
-"end": 0.992
+"start": 0.666,
+"end": 1.03
 },
 {
 "word": "sıcağı",
-"start": 1.053,
-"end": 1.301
+"start": 1.09,
+"end": 1.333
 },
 {
 "word": "dışarı",
-"start": 1.301,
-"end": 1.55
+"start": 1.353,
+"end": 1.535
 },
 {
 "word": "taşıyor.",
-"start": 1.55,
-"end": 1.798
+"start": 1.555,
+"end": 1.797
 },
 {
 "word": "Buzdolabının",
-"start": 1.995,
-"end": 2.546
+"start": 2.256,
+"end": 2.676
 },
 {
 "word": "arkasına",
-"start": 2.546,
-"end": 2.994
+"start": 2.736,
+"end": 3.057
 },
 {
 "word": "elini",
-"start": 2.994,
-"end": 3.341
+"start": 3.117,
+"end": 3.317
 },
 {
 "word": "uzat,",
-"start": 3.341,
-"end": 3.586
+"start": 3.357,
+"end": 3.778
 },
 {
 "word": "ılık",
-"start": 3.79,
-"end": 3.994
+"start": 3.798,
+"end": 3.979
 },
 {
 "word": "olduğunu",
-"start": 3.994,
-"end": 4.367
+"start": 4.019,
+"end": 4.239
 },
 {
 "word": "hissedersin.",
-"start": 4.367,
+"start": 4.259,
 "end": 4.74
 },
 {
 "word": "O",
-"start": 4.937,
-"end": 5.092
+"start": 4.958,
+"end": 4.998
 },
 {
 "word": "sıcaklık,",
-"start": 5.092,
-"end": 5.468
+"start": 5.038,
+"end": 5.642
 },
 {
 "word": "içerideki",
-"start": 5.672,
-"end": 6.192
+"start": 5.683,
+"end": 6.045
 },
 {
 "word": "yemeklerden",
-"start": 6.192,
-"end": 6.615
+"start": 6.085,
+"end": 6.589
 },
 {
 "word": "çekilmiş",
-"start": 6.615,
-"end": 6.942
+"start": 6.609,
+"end": 6.931
 },
 {
 "word": "ısı.",
-"start": 6.942,
-"end": 7.173
+"start": 6.991,
+"end": 7.152
 },
 {
 "word": "Peki",
-"start": 7.37,
-"end": 7.683
+"start": 7.632,
+"end": 7.813
 },
 {
 "word": "ısıyı",
-"start": 7.683,
-"end": 8.125
+"start": 7.954,
+"end": 8.256
 },
 {
 "word": "nasıl",
-"start": 8.125,
-"end": 8.438
+"start": 8.296,
+"end": 8.497
 },
 {
 "word": "taşıyor?",
-"start": 8.438,
-"end": 8.88
+"start": 8.517,
+"end": 8.859
 },
 {
 "word": "İçerideki",
-"start": 9.077,
-"end": 9.651
+"start": 9.359,
+"end": 9.721
 },
 {
 "word": "borularda",
-"start": 9.651,
-"end": 10.119
+"start": 9.761,
+"end": 10.204
 },
 {
 "word": "soğutucu",
-"start": 10.119,
-"end": 10.586
+"start": 10.244,
+"end": 10.667
 },
 {
 "word": "akışkan",
-"start": 10.586,
-"end": 10.948
+"start": 10.707,
+"end": 11.029
 },
 {
 "word": "denen",
-"start": 10.948,
-"end": 11.203
+"start": 11.069,
+"end": 11.27
 },
 {
 "word": "bir",
-"start": 11.203,
-"end": 11.352
+"start": 11.29,
+"end": 11.371
 },
 {
 "word": "sıvı",
-"start": 11.352,
-"end": 11.607
+"start": 11.411,
+"end": 11.612
 },
 {
 "word": "dolaşıyor.",
-"start": 11.607,
-"end": 12.075
+"start": 11.652,
+"end": 12.034
 },
 {
 "word": "Bu",
-"start": 12.271,
-"end": 12.437
+"start": 12.291,
+"end": 12.351
 },
 {
 "word": "sıvı",
-"start": 12.437,
-"end": 12.719
+"start": 12.392,
+"end": 12.632
 },
 {
 "word": "çok",
-"start": 12.719,
-"end": 12.884
+"start": 12.693,
+"end": 12.853
 },
 {
 "word": "düşük",
-"start": 12.884,
-"end": 13.167
+"start": 12.893,
+"end": 13.094
 },
 {
 "word": "sıcaklıkta",
-"start": 13.167,
-"end": 13.686
+"start": 13.114,
+"end": 13.515
 },
 {
 "word": "buharlaşıyor",
-"start": 13.686,
-"end": 14.322
+"start": 13.555,
+"end": 14.117
 },
 {
 "word": "ve",
-"start": 14.322,
-"end": 14.487
+"start": 14.337,
+"end": 14.398
 },
 {
 "word": "buharlaşırken",
-"start": 14.487,
-"end": 15.124
+"start": 14.458,
+"end": 15.1
 },
 {
 "word": "etraftaki",
-"start": 15.124,
-"end": 15.642
+"start": 15.2,
+"end": 15.621
 },
 {
 "word": "ısıyı",
-"start": 15.642,
-"end": 16.043
+"start": 15.702,
+"end": 15.922
 },
 {
 "word": "çekiyor.",
-"start": 16.043,
-"end": 16.444
+"start": 15.942,
+"end": 16.243
 },
 {
 "word": "Tıpkı",
-"start": 16.641,
-"end": 16.887
+"start": 16.862,
+"end": 17.063
 },
 {
 "word": "eline",
-"start": 16.887,
-"end": 17.235
+"start": 17.163,
+"end": 17.344
 },
 {
 "word": "dökülen",
-"start": 17.235,
-"end": 17.584
+"start": 17.384,
+"end": 17.645
 },
 {
 "word": "kolonyanın",
-"start": 17.584,
-"end": 18.035
+"start": 17.685,
+"end": 18.087
 },
 {
 "word": "uçarken",
-"start": 18.035,
-"end": 18.384
+"start": 18.147,
+"end": 18.528
 },
 {
 "word": "elini",
-"start": 18.384,
-"end": 18.732
+"start": 18.649,
+"end": 18.829
 },
 {
 "word": "serinletmesi",
-"start": 18.732,
-"end": 19.286
+"start": 18.869,
+"end": 19.351
 },
 {
 "word": "gibi.",
-"start": 19.286,
-"end": 19.532
+"start": 19.371,
+"end": 19.512
 },
 {
 "word": "Isıyla",
-"start": 19.729,
-"end": 20.156
+"start": 20.092,
+"end": 20.413
 },
 {
 "word": "dolan",
-"start": 20.156,
-"end": 20.457
+"start": 20.434,
+"end": 20.675
 },
 {
 "word": "buharı",
-"start": 20.457,
-"end": 20.884
+"start": 20.715,
+"end": 21.037
 },
 {
 "word": "alttaki",
-"start": 20.884,
-"end": 21.311
+"start": 21.218,
+"end": 21.52
 },
 {
 "word": "kompresör",
-"start": 21.311,
-"end": 21.738
+"start": 21.54,
+"end": 22.003
 },
 {
 "word": "sıkıştırıyor",
-"start": 21.738,
-"end": 22.416
+"start": 22.043,
+"end": 22.626
 },
 {
 "word": "ve",
-"start": 22.416,
-"end": 22.592
+"start": 22.727,
+"end": 22.787
 },
 {
 "word": "iyice",
-"start": 22.592,
-"end": 23.019
+"start": 22.968,
+"end": 23.209
 },
 {
 "word": "ısıtıyor.",
-"start": 23.019,
-"end": 23.572
+"start": 23.25,
+"end": 23.592
 },
 {
 "word": "Sıcak",
-"start": 23.769,
-"end": 24.037
+"start": 24.05,
+"end": 24.312
 },
 {
 "word": "buhar",
-"start": 24.037,
-"end": 24.305
+"start": 24.332,
+"end": 24.573
 },
 {
 "word": "arkadaki",
-"start": 24.305,
-"end": 24.796
+"start": 24.713,
+"end": 25.055
 },
 {
 "word": "borularda",
-"start": 24.796,
-"end": 25.287
+"start": 25.075,
+"end": 25.456
 },
 {
 "word": "ısısını",
-"start": 25.287,
-"end": 25.779
+"start": 25.557,
+"end": 25.858
 },
 {
 "word": "mutfağa",
-"start": 25.779,
-"end": 26.158
+"start": 25.878,
+"end": 26.179
 },
 {
 "word": "verip",
-"start": 26.158,
-"end": 26.426
+"start": 26.199,
+"end": 26.42
 },
 {
 "word": "yeniden",
-"start": 26.426,
-"end": 26.806
+"start": 26.641,
+"end": 26.982
 },
 {
 "word": "sıvıya",
-"start": 26.806,
-"end": 27.185
+"start": 27.022,
+"end": 27.284
 },
 {
 "word": "dönüyor.",
-"start": 27.185,
+"start": 27.304,
 "end": 27.565
 },
 {
 "word": "Dar",
-"start": 27.762,
-"end": 27.928
+"start": 28.083,
+"end": 28.244
 },
 {
 "word": "bir",
-"start": 27.928,
-"end": 28.094
+"start": 28.264,
+"end": 28.344
 },
 {
 "word": "vanadan",
-"start": 28.094,
-"end": 28.498
+"start": 28.364,
+"end": 28.646
 },
 {
 "word": "geçince",
-"start": 28.498,
-"end": 28.902
+"start": 28.666,
+"end": 28.967
 },
 {
 "word": "basıncı",
-"start": 28.902,
-"end": 29.305
+"start": 29.027,
+"end": 29.348
 },
 {
 "word": "düşüyor,",
-"start": 29.305,
-"end": 29.709
+"start": 29.368,
+"end": 29.729
 },
 {
 "word": "buz",
-"start": 29.982,
-"end": 30.138
+"start": 29.97,
+"end": 30.191
 },
 {
 "word": "gibi",
-"start": 30.138,
-"end": 30.407
+"start": 30.231,
+"end": 30.352
 },
 {
 "word": "olup",
-"start": 30.407,
-"end": 30.675
+"start": 30.412,
+"end": 30.593
 },
 {
 "word": "içeri",
-"start": 30.675,
-"end": 31.056
+"start": 30.653,
+"end": 30.854
 },
 {
 "word": "dönüyor.",
-"start": 31.056,
-"end": 31.436
+"start": 30.874,
+"end": 31.155
 },
 {
 "word": "Bu",
-"start": 31.633,
-"end": 31.802
+"start": 31.954,
+"end": 32.014
 },
 {
 "word": "yüzden",
-"start": 31.802,
-"end": 32.091
+"start": 32.034,
+"end": 32.275
 },
 {
 "word": "kapağını",
-"start": 32.091,
-"end": 32.622
+"start": 32.315,
+"end": 32.656
 },
 {
 "word": "açık",
-"start": 32.622,
-"end": 32.911
+"start": 32.696,
+"end": 32.877
 },
 {
 "word": "bıraksan",
-"start": 32.911,
-"end": 33.321
+"start": 32.897,
+"end": 33.238
 },
 {
 "word": "mutfak",
-"start": 33.321,
-"end": 33.61
+"start": 33.298,
+"end": 33.559
 },
 {
 "word": "serinlemez,",
-"start": 33.61,
-"end": 34.141
+"start": 33.599,
+"end": 34.161
 },
 {
 "word": "ısınır.",
-"start": 34.338,
-"end": 34.883
+"start": 34.361,
+"end": 34.602
 },
 {
 "word": "Yani",
-"start": 35.08,
-"end": 35.38
+"start": 35.321,
+"end": 35.521
 },
 {
 "word": "buzdolabı",
-"start": 35.38,
-"end": 35.929
+"start": 35.721,
+"end": 36.082
 },
 {
 "word": "soğuk",
-"start": 35.929,
-"end": 36.228
+"start": 36.122,
+"end": 36.342
 },
 {
 "word": "üretmiyor,",
-"start": 36.228,
-"end": 36.777
+"start": 36.382,
+"end": 36.803
 },
 {
 "word": "sıcağı",
-"start": 37.027,
-"end": 37.347
+"start": 37.043,
+"end": 37.384
 },
 {
 "word": "dışarı",
-"start": 37.347,
-"end": 37.666
+"start": 37.424,
+"end": 37.664
 },
 {
 "word": "taşıyor.",
-"start": 37.666,
-"end": 37.985
+"start": 37.684,
+"end": 38.005
 }
 ],
 "lines": [
@@ -538,5 +538,6 @@
 "end": 37.985
 }
 ],
-"duration": 38.182
+"duration": 38.182,
+"hizalama": "whisperx-tr"
 }
