@@ -1,0 +1,1 @@
+// motion/build.mjs içindeki plaka başlığı: "Anatomy · ${FILM.title}" yerine "İÇİ NASIL? · ${FILM.title}" (sed ile)
