@@ -1750,6 +1750,31 @@
   "sure_sn": 32.0,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "ambient sounds 13 (burning-mir, CC0)"
+  "muzik": "ambient sounds 13 (burning-mir, CC0)",
+  "youtube": "Buffer 2026-12-21 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b28da4ce5e3a1422b5b2a15",
+   "tiktok": "6b28da4d544619e1606d4d69",
+   "instagram": "6b28da4df2c012c1b7b3abd6"
+  },
+  "not": "Günlük görev üretti. YouTube yapay zeka etiketi API ile kalıcı olmuyor (videos.update hata vermiyor ama alan geri okunmuyor); Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "hayalet-titresim",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Telefonun titrediğini neden titremediği hâlde hissedersin? (hayalet titreşim: Baystate'te sağlık çalışanlarının %68'i, 290 üniversite öğrencisinin %89'u yaşamış; araştırmacılara göre beyin kumaş sürtünmesi, kas seğirmesi gibi küçük hisleri telefon beklentisiyle titreşim sayıyor; çoğu kişiyi rahatsız etmiyor; duşta zil sesi sanma benzetmesi). Çizgi stili, kalıp A; kot cebi kodla çizildi. Sıradaki 'ayak gıdıklanması' konusu kaynak yetersizliğinden ertelendi.",
+  "baslik": "Telefonun titremeden neden titrer gibi gelir? Titreşimi beynin uyduruyor",
+  "kaynaklar": [
+   "Rothberg ve ark. 2010, Phantom vibration syndrome among medical staff, BMJ 341:c6914 (PubMed 21159761)",
+   "Drouin, Kaiser ve Miller 2012, Phantom vibrations among undergraduates, Computers in Human Behavior",
+   "Tufts Now 2011, That Old Familiar Feeling",
+   "Wikipedia: Phantom vibration syndrome"
+  ],
+  "sure_sn": 37.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "DivKid 4 Voice Ambient Reel (makenoisemusic, CC0)"
  }
 ]
