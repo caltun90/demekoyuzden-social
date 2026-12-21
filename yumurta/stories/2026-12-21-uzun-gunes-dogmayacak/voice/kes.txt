@@ -1,0 +1,119 @@
+000 tamam 1.00 2.74 sn | Bugün güneş batıyor ve altmış beş gün doğmayacak.
+001 tamam 0.80 3.86 sn | Bugün yirmi bir Aralık, Kuzey Yarımküre'nin en uzun gecesi.
+002 tamam 1.00 3.09 sn | Türkiye'de bu geceyi en uzun yaşayan şehir Sinop.
+003 tamam 1.00 3.40 sn | Ama Sinop'ta bile güneş birkaç saat sonra yeniden doğacak.
+004 tamam 1.00 1.69 sn | Peki hiç doğmasaydı?
+005 tamam 1.00 3.88 sn | Diyelim ki Alaska'nın en kuzeyindeki küçük bir kasabada iş buldun.
+006 tamam 1.00 2.50 sn | Adı Utkiyavik, nüfusu beş bin civarı.
+007 tamam 1.00 4.14 sn | Valizini taşıdığın gün kasabanın yaşlıları sana gülümseyerek bir şey söylüyor.
+008 tamam 1.00 3.79 sn | "Son gün batımını kaçırma, bir sonrakini ocak sonunda göreceksin."
+009 tamam 1.00 5.57 sn | Kasabada her kış güneş kasım ortasında batıyor ve yaklaşık altmış beş gün boyunca hiç doğmuyor.
+010 tamam 1.00 3.80 sn | Bu iki ayda vücudunun içinde sessiz ama büyük bir kriz çıkacak.
+011 tamam 1.00 4.73 sn | Ve en tuhafı, bu krizi en iyi atlatanlar kasabada en çok dışarı çıkanlar olacak.
+012 tamam 1.00 2.50 sn | Önce şunu soralım: bu nasıl oluyor?
+013 ZAYIF 0.56 3.11 sn | Çoğu insan kışın Dünya'nın Güneş'ten uzaklaştığını sanır.
+014 tamam 1.00 1.14 sn | Oysa tam tersi.
+015 tamam 0.75 2.71 sn | Dünya, Güneş'e en çok ocak ayında yaklaşır.
+016 tamam 0.83 4.28 sn | Yani sen kışın üşürken, gezegen Güneş'e yıl boyunca olduğundan daha yakın.
+017 tamam 1.00 2.99 sn | Mevsimleri yapan uzaklık değil, eğiklik.
+018 ZAYIF 0.67 2.87 sn | Dünya'nın ekseni yaklaşık yirmi üç buçuk derece yatık.
+019 tamam 0.71 2.53 sn | Aralıkta kuzey yarısı Güneş'ten öteye bakıyor.
+020 tamam 1.00 3.19 sn | Işık sana daha yatık geliyor, gün daha kısa sürüyor.
+021 tamam 1.00 4.80 sn | Bunu bir el feneriyle düşün: masaya dik tutarsan küçük ve parlak bir daire çizer.
+022 tamam 1.00 3.51 sn | Yatık tutarsan aynı ışık büyük ve soluk bir lekeye yayılır.
+023 tamam 0.92 3.73 sn | Kış güneşi de tam böyle, aynı ışık daha geniş bir alana dağılıyor.
+024 tamam 0.78 3.85 sn | Kutup dairesinin içinde ise Güneş ufkun üstüne hiç çıkamıyor.
+025 tamam 1.00 1.49 sn | İşte senin yeni kasaban tam orada.
+026 tamam 1.00 2.21 sn | Son gün batımı geldi.
+027 tamam 1.00 4.16 sn | Güneş ufkun kıyısına değiyor, turuncu bir çizgi çiziyor ve kayboluyor.
+028 tamam 1.00 2.28 sn | Ertesi sabah alarmın çalıyor.
+029 tamam 0.80 2.84 sn | Pencereden bakıyorsun ve hâlâ gece.
+030 tamam 0.83 1.67 sn | Ama öğlene doğru bir sürpriz var.
+031 tamam 1.00 2.70 sn | Gökyüzü tamamen karanlık değil.
+032 tamam 1.00 3.96 sn | Güneyde, ufkun üstünde soluk mavi bir aydınlık beliriyor.
+033 tamam 1.00 4.73 sn | Güneş ufkun hemen altında, ışığı atmosferden saçılarak sana ulaşıyor.
+034 tamam 1.00 3.03 sn | Kuzey Norveç'te bu saate mavi saat deniyor.
+035 tamam 1.00 3.94 sn | Kar ve deniz bu ışığı yansıtınca her şey koyu maviye boyanıyor.
+036 tamam 1.00 2.04 sn | Birkaç saat sonra o da sönüyor.
+037 tamam 1.00 5.17 sn | Gecenin geri kalanında sadece sokak lambaları ve şanslıysan kuzey ışıkları var.
+038 tamam 1.00 5.26 sn | Kasabanın çocukları okula karanlıkta gidip karanlıkta dönüyor, ama sokaklar boş değil.
+039 tamam 1.00 4.90 sn | İnsanlar bu karanlıkta da işe gidiyor, alışveriş yapıyor, kar küreğini alıp yolu açıyor.
+040 tamam 1.00 1.37 sn | Birinci hafta.
+041 tamam 1.00 1.34 sn | İlk günler fena değil.
+042 tamam 1.00 3.88 sn | Ama bir şey garip: yorgunsun ama uyuyamıyorsun.
+043 tamam 1.00 2.96 sn | Ya da tam tersi, öğlen saatlerinde gözlerin kapanıyor.
+044 tamam 1.00 5.23 sn | Sebebi beyninin ortasında, iki gözünün arkasında duran minicik bir bölge.
+045 tamam 0.86 4.03 sn | Adı suprakiazmatik çekirdek ve vücudunun ana saati.
+046 tamam 1.00 4.38 sn | Bu saat her gün kendini sıfırlamak için bir sinyal bekler: sabah ışığı.
+047 tamam 1.00 2.31 sn | Ve bu sinyal ilginç bir yoldan gelir.
+048 tamam 1.00 4.34 sn | Gözünde görmeye yaramayan, sadece ışığı ölçen özel hücreler var.
+049 tamam 0.94 6.38 sn | Bu hücreler iki bin ikide ayrıntılı olarak tarif edildi ve içlerinde melanopsin adlı bir pigment taşıyorlar.
+050 tamam 1.00 3.56 sn | Görevleri sana resim göstermek değil, beynine "gündüz oldu" demek.
+051 tamam 1.00 3.84 sn | Ve en çok, güçlü ve mavimsi gün ışığına tepki veriyorlar.
+052 tamam 1.00 3.97 sn | Odadaki lamba ise bu hücrelere gün ışığına göre çok zayıf gelir.
+053 tamam 1.00 3.87 sn | Bulutlu bir kış günü bile ev ışığından kat kat parlaktır.
+054 tamam 1.00 4.46 sn | Utkiyavik'te ise o güçlü sabah sinyali artık hiç gelmiyor.
+055 tamam 1.00 4.35 sn | Bir ayrıntı daha var: senin iç saatin tam yirmi dört saat değil.
+056 tamam 0.93 5.55 sn | Harvırd'daki bir çalışma, insan saatinin ortalama yirmi dört saat on bir dakika sürdüğünü buldu.
+057 tamam 1.00 2.79 sn | Yani her gün biraz geç kalmaya meyilli.
+058 tamam 1.00 3.31 sn | Normalde sabah güneşi bu kaymayı her gün düzeltir.
+059 tamam 1.00 4.73 sn | Güneş olmayınca düzeltme zayıflıyor ve saatin ağır ağır kaymaya başlayabiliyor.
+060 tamam 1.00 3.25 sn | Bu yüzden kutup gecesinde uykunun saatleri karışabiliyor.
+061 ZAYIF 0.50 1.48 sn | Üçüncü hafta.
+062 tamam 1.00 3.31 sn | Saatin kaydıkça bir hormon da şaşırıyor: melatonin.
+063 tamam 1.00 3.56 sn | Melatonin beynindeki küçük bir bezden, epifizden salgılanıyor.
+064 tamam 1.00 3.21 sn | Gece seviyesi gündüzden en az on kat yüksek.
+065 tamam 1.00 3.89 sn | Vücuduna "gece oldu, yavaşla" diyen kimyasal haber bu.
+066 tamam 1.00 2.21 sn | Normalde ışık geldiğinde susar.
+067 tamam 1.00 4.84 sn | Ama sabah ışığı gelmeyince o haberin ne zaman başlayıp ne zaman biteceği karışıyor.
+068 tamam 1.00 2.84 sn | Sonuç: gündüz uykulu, gece uyanık bir sen.
+069 ZAYIF 0.62 4.81 sn | Pencereden dışarı bakıyorsun ve kasabanın kenarında bir ren geyiği sakin sakin ot arıyor.
+070 tamam 1.00 1.85 sn | Onun hiç dert ettiği yok gibi.
+071 tamam 1.00 1.89 sn | Ve bunun bilimsel bir sebebi var.
+072 ZAYIF 0.64 5.84 sn | iki bin onda Mençıstır ve Tromso üniversitelerinden araştırmacılar kuzey Norveç'teki ren geyiklerini inceledi.
+073 tamam 1.00 5.14 sn | Bu geyiklerin melatonini kendi iç ritmine göre değil, sadece ışığa göre inip çıkıyordu.
+074 tamam 1.00 3.41 sn | Derilerindeki hücre saatleri de günlük bir döngü göstermiyordu.
+075 tamam 0.75 2.75 sn | Yani ren geyikleri kutupta iç saatlerini adeta kapatıyor.
+076 tamam 1.00 4.19 sn | Karanlıkta da aydınlıkta da, karnı acıkınca yiyor, yorulunca uyuyor.
+077 tamam 0.71 3.50 sn | Senin saatin ise kapanmıyor, sadece pusulasını kaybediyor.
+078 tamam 0.88 2.29 sn | Ve bir kayıp daha var, bu sefer derinde.
+079 tamam 0.78 3.95 sn | Derin, güneş ışığındaki morötesi B ışınlarıyla D vitamini yapar.
+080 tamam 1.00 4.52 sn | Ama kışın kuzeyde güneş öyle yatık gelir ki bu ışınlar atmosferde tükenir.
+081 tamam 0.80 6.17 sn | Bir araştırma, ABD'nin Bostın kentinde bile kasımdan şubata kadar derinin D vitamini yapamadığını gösterdi.
+082 tamam 0.83 2.37 sn | Bostın, kabaca İstanbul ile aynı enlemde.
+083 ZAYIF 0.67 3.08 sn | Kanada'nın Edmıntın kentinde bu dönem ekimden marta uzuyor.
+084 tamam 1.00 5.91 sn | Utkiyavik'te ise güneş hiç doğmadığı için o kış boyunca güneşten D vitamini yapmak söz konusu değil.
+085 tamam 1.00 5.14 sn | Kuzeyde yaşayanların besinlerinde balık ve deniz ürünlerinin bu kadar önemli olması da bu yüzden.
+086 tamam 1.00 1.19 sn | Altıncı hafta.
+087 tamam 1.00 1.62 sn | Şimdi en zor kısım geldi.
+088 tamam 0.92 4.86 sn | Kuzeyde birçok insan kışın moral bozukluğu yaşar, bazen buna kış hüznü denir.
+089 tamam 1.00 1.14 sn | Ama bir sürpriz var.
+090 tamam 0.92 4.98 sn | Norveç'in Tromso kentinde, kutup gecesinin tam ortasında, araştırmacılar bir şey fark etti.
+091 tamam 0.93 6.44 sn | Önceki çalışmalar oradaki insanların bu kadar karanlığa rağmen beklenenden daha az kış hüznü yaşadığını göstermişti.
+092 tamam 0.86 4.47 sn | Stenfırd'dan bir doktora öğrencisi on ay orada kalıp insanların kışa nasıl baktığını ölçtü.
+093 tamam 1.00 4.61 sn | Kışı bir ceza değil, bir mevsim olarak görenlerin hayattan memnuniyeti daha yüksekti.
+094 tamam 1.00 4.57 sn | Kayak yapıyorlar, kızakla dışarı çıkıyorlar, mumlar yakıp arkadaşlarıyla buluşuyorlar.
+095 tamam 1.00 2.62 sn | Bu bir pilot çalışmaydı, yani kesin bir kanıt değil.
+096 tamam 1.00 1.54 sn | Ama ilginç bir ipucu.
+097 tamam 1.00 2.30 sn | Ve baştaki o tuhaf cümleyi açıklıyor.
+098 tamam 0.86 3.00 sn | Dışarı çıkanlar, o soluk öğle maviliğini yakalıyor.
+099 tamam 0.93 4.78 sn | Ev lambasından çok daha parlak olan o ışık, beynindeki saate hâlâ bir sinyal gönderiyor.
+100 tamam 1.00 4.90 sn | Yani karanlıkta bile hareket etmek ve dışarı çıkmak, iç saatini ayakta tutmana yardım ediyor.
+101 tamam 1.00 3.41 sn | Bu bir tavsiye değil, bilim insanlarının gözlediği bir ilişki.
+102 tamam 0.83 2.19 sn | Diyelim ki altmış beşinci gün geldi.
+103 tamam 1.00 1.40 sn | Bütün kasaba dışarıda.
+104 tamam 1.00 1.31 sn | Herkes güneye bakıyor.
+105 tamam 1.00 4.35 sn | Ufukta önce turuncu bir çizgi, sonra küçük, kırmızı bir yay beliriyor.
+106 tamam 1.00 2.94 sn | Güneş sadece birkaç dakika görünüp geri batıyor.
+107 tamam 1.00 2.56 sn | Ama bu kez her gün biraz daha uzun kalacak.
+108 tamam 1.00 7.17 sn | Yüzüne o ilk ışık değdiği an, gözündeki o özel hücreler beynine iki aydır bekledikleri haberi gönderiyor.
+109 tamam 1.00 1.25 sn | Sabah oldu.
+110 tamam 1.00 3.48 sn | Peki sen Türkiye'desin, bu seni neden ilgilendirsin?
+111 tamam 1.00 2.23 sn | Çünkü bugün senin de en uzun gecen.
+112 tamam 1.00 4.06 sn | İstanbul'da güneş yaklaşık dokuz saat görünecek, Sinop'ta ondan da biraz az.
+113 tamam 1.00 3.72 sn | Ve bu geceden sonra günler her gün biraz uzayacak.
+114 tamam 0.85 4.68 sn | Utkiyavik'teki kadar olmasa da senin iç saatin de kışın aynı sinyali arıyor.
+115 tamam 0.92 6.62 sn | Bu hikâyedeki iş, kasabadaki hayatın ve haftaların akışı varsayımdı, ama anlatılan bilgiler gerçek.
+116 tamam 1.00 3.70 sn | Sen olsan altmış beş gün güneşsiz bir kasabada yaşamayı dener miydin?
+117 tamam 1.00 1.16 sn | Yorumlara yaz.
+118 tamam 1.00 1.68 sn | Bir sonraki videoda görüşmek üzere!
