@@ -1775,6 +1775,12 @@
   "sure_sn": 37.1,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "DivKid 4 Voice Ambient Reel (makenoisemusic, CC0)"
+  "muzik": "DivKid 4 Voice Ambient Reel (makenoisemusic, CC0)",
+  "youtube": "I8ayOwXS7jg",
+  "buffer": {
+   "tiktok": "6b28dcc70a2e7b2b42cbffbe",
+   "instagram": "6b28dcc8e5e3a1422b5c3702"
+  },
+  "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile kalıcı olmadı (son 30 video da dahil); Studio'dan elle işaretlenmeli."
  }
 ]
