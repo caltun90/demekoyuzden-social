@@ -4,29 +4,34 @@ Bu dosyayı her pazartesi "YouTube haftalık analiz" görevi günceller. Günlü
 
 Sınır: Bu dosya yalnızca konu seçimi, kanca, başlık, kapak ve Short süresi (KIT.md'deki 30-60 sn aralığı içinde) için yön verir. KIT.md'deki kararları (yumurta stili, günde 2 Short, saatler, yatay kopya yok), güvenlik kurallarını, yapay zeka etiketini ve platform kurallarını değiştiremez. Çelişki olursa KIT.md ve görev talimatı geçerlidir.
 
-## Son veri (7 Aralık 2026, vidIQ herkese açık veri)
+## Son veri (21 Aralık 2026, vidIQ herkese açık veri)
 
-- Kanal: 103 abone (geçen hafta 66, +37), 292.332 izlenme, 58 video (5 Aralık verisi). Toplam izlenme 30 Kasım'da 89.754'tü.
-- 5 ve 6 Aralık'ta Short yayınlanmadı (log.json'da son Short 4 Aralık). 6 Aralık'ta çizgi stiline geçildi; ilk çizgi Short Pisa, 7 Aralık 12:00.
-- Short medyanı (son 14 gün, 2 günü geçen 22 Short): 5.232. Yeni görünüm (30 Kasım - 4 Aralık) 10 Short medyanı 9.920; yumurta 24-29 Kasım 10 Short medyanı 4.979.
-- En iyi 3: Saçın neden beyazlar 169.397 (32 sn), Sivrisinek 26.644 (37 sn, 2,5 günde), Amsterdam 18.187 (38 sn).
-- En zayıf 3: Alışveriş listesi 589, Venedik 1.104, Karın gurultusu 1.225. Yeni görünümde en zayıf 3: Venedik 1.104, Kapadokya 2.338, Yemek uykusu 2.444.
-- Konu türü (yeni görünüm, 5'er Short): 12:00 yer ve mühendislik medyanı 14.068, 19:00 herkesin derdi 5.771; en büyük vuruş (Saç) 19:00'da.
-- Süre testi (log.json sure_sn, 2 günü geçen): 30-40 sn 8 Short medyanı 11.511, 45-60 sn 9 Short medyanı 4.471. Konudan ayrılmış 1-4 Aralık testi: 30-40 sn 4 Short 22.416, 45-60 sn 4 Short 3.710; dört günün dördünde aynı dilimde kısa olan kazandı.
-- İskelet: "v1" olan 14 Short medyanı 5.374, olmayan 8 Short medyanı 4.222 (bunların yumurta stilindeki 6'sı 6.247). Belirgin fark yok; fark stil ve görünüm değişikliğinden geliyor.
-- Paketleme (ilk kare, depodaki videolardan): en iyi 3'te ilk karede tek büyük nesne ve tuhaflık görünüyor (siyah saçlar arasında tek beyaz tel kesiti, yüzdeki sivrisinek, yakından eğik ev). Yeni görünümün en zayıf 3'ünde ilk kare geniş ya da kalabalık: dar sokak ve küçük gondolcu (Venedik), çok katlı kesit ve peri bacaları (Kapadokya), sofrada iki karakter (Yemek uykusu). Başlık farkı KIT.md'deki "soru + ters köşe" dersiyle aynı.
-- Devam kuralı (medyanın 3 katı 15.695): Saç 169.397 (32 kat), Sivrisinek 26.644 (5,1 kat), Amsterdam 18.187 (3,5 kat).
-- Kalıp: 30 Kasım - 4 Aralık'taki 19:00 başlıklarının 5'i de "<konu> neden ...?" ile açılıyor; 12:00 başlıklarında "neden" yok. 1-4 Aralık'taki 8 başlığın 8'i iki parçalı (soru + ters köşe).
-- vidIQ Short listesinde görünmeyenler: Toprak kokusu, Yasak olan, Avrupa malı (2 Short), Ağlayınca burnun, İçi Nasıl? termos.
-- Outlier taraması bu hafta yapılmadı (vidIQ kredisi 35, eşik 60).
+- Bu hafta yalnızca Short listesi çekildi (vidIQ kredisi 15, eşik 30). Abone ve uzun video verisi yok; son bilinen abone 103 (5 Aralık verisi). 14 Aralık'ta bu dosya güncellenmedi.
+- Short medyanı (son 14 gün, 2 günü geçen 22 Short): 2.016. 7 Aralık ölçümünde 5.232'ydi (%61 düşüş).
+- Kırılma 7 Aralık'ta, çizgi stiline geçişle aynı gün: yumurta yeni görünüm (30 Kasım - 4 Aralık) 10 Short medyanı 9.942, çizgi 21 Short medyanı 1.993. Aynı süre grubunda (30-40 sn) 5 Short 18.368'e karşı 1.993. Konu türü de aynı günlerde değiştiği için (herkesin gördüğü tuhaflıktan küçük deneylere ve düzeneklere) sebep tek başına ayrılamıyor.
+- En iyi 3: Yürüyen merdiven 6.844, Gökdelendeki top 4.590, Tuvalet sifonu 3.633.
+- En zayıf 3: Köprü derzi 14, Dil rulo 22, Çilek (ardıl görüntü) 48. Yüzük parmağı da 68. Bu 4 Short akışa hiç girmemiş görünüyor; içerik karşılaştırmasına katılmadı. Onların dışında en zayıf 3: Dönünce baş dönmesi 1.013, Gözünü ovunca 1.194, Panama 1.221.
+- Konu türü: 12:00 mühendislik ve yer 11 Short medyanı 2.127, 19:00 beden ve algı 10 Short medyanı 1.309. 12:00 içinde her gün görülen düzenekler (merdiven, sifon, trafik ışığı, asansör, metro, gökdelen topu, köprü; 7 Short) 2.771, uzak yer ve altyapı (Pisa, Hollanda, Panama, Marmaray; 4 Short) 1.888.
+- Süre testi bitti: son 14 günde bütün Short'lar 30-40 sn, 45-60 sn grubu yok. 30-35 sn 10 Short 2.059, 36-40 sn 11 Short 1.927: fark yok.
+- İskelet: "v1" 21 Short medyanı 1.993, iskeletsiz yalnızca 1 Short (Düdüklü 2.519): sonuç için erken.
+- Paketleme (ilk kare, depodaki videolardan): en iyi 3'te ilk kare tek büyük nesne (dev sarı top, klozet kesiti, basamakları görünen merdiven). Zayıflarda sahne kalabalık ya da geniş: lunapark önünde Emre (1.013), yüzü kapatan renk lekeleri (1.194), gemi, kanal ve orman bir arada (1.221).
+- Devam kuralı (medyanın 3 katı 6.048): Yürüyen merdiven 6.844 (3,4 kat).
+- Kalıp: son 14 günde yayınlanan 27 günlük Short başlığının 27'si iki parçalı, 19'unun ikinci yarısı "X değil / X yapmıyor, Y" (13'ünde "değil" kelimesi). 18-20 Aralık'taki 8 başlığın 7'si böyle.
+- vidIQ Short listesinde görünmeyen: Kulağını oynatamıyor musun (14 Aralık 19:00).
+- Outlier taraması yapılmadı (vidIQ kredisi 15, eşik 60).
 
-## Bu haftanın kararları (7 - 13 Aralık 2026)
+## Bu haftanın kararları (21 - 27 Aralık 2026)
 
-1. Süre: süre testi bitti. Bütün günlük Short'lar 30-40 sn olur (en fazla 100 kelime, KIT.md çizgi stili bölümündeki sınır). log.json'a "sure_sn" yazılmaya devam eder. Dayanak: 30-40 sn 8 Short medyanı 11.511, 45-60 sn 9 Short medyanı 4.471; 1-4 Aralık'ta aynı dilimdeki 4 karşılaştırmanın 4'ünde kısa olan kazandı (medyan 22.416'ya 3.710).
-2. DEVAM (Saçın neden beyazlar, 169.397, medyanın 32 katı): liste sırası değişmez; bu hafta sırası gelecek "Herkesin derdi" 4. konusu (parmak çıtlatınca çıkan ses) bu merakın devamı olarak işlenir: herkesin kendi bedeninde bildiği bir şey ve yaygın açıklamayı ters çeviren cevap (ses kemikten değil eklemin içinden gelir; kaynakla doğrulanır, tıbbi iddia yok). Açıklamanın son cümlesi Saç Short'una gönderme yapar. Saç konusu ve "Aslında hiç ..." başlık kalıbı tekrar edilmez.
-3. İlk kare (kapak): ilk karede tek büyük nesne ya da yakın plan karakter ve konunun tuhaflığı görünür (saç kökü kesitinde tek beyaz tel gibi). Geniş sokak, çok katlı ya da çok parçalı kesit, iki karakterli sofra gibi kalabalık kare ilk kare olmaz; kesit kullanılırsa tek nesnenin kesiti olur. Hazır Pisa videosu değiştirilmez. Dayanak: tek odaklı ilk kareli en iyi 3 Short 169.397, 26.644, 18.187; kalabalık ilk kareli 3 Short 1.104, 2.338, 2.444.
+1. Süre (sürüyor): bütün günlük Short'lar 30-40 sn olur, en fazla 100 kelime. log.json'a "sure_sn" yazılmaya devam eder. Dayanak: 30 Kasım - 4 Aralık'ta aynı görünümde 30-40 sn 5 Short medyanı 18.368, 45-60 sn 5 Short medyanı 5.083.
+2. DEVAM (Yürüyen merdivenin basamakları, 6.844, medyanın 3,4 katı): 12:00 listesinin sırası değişmez; sırası bu hafta gelen "Kapı kilidi doğru anahtarı nasıl tanıyor?" bu merakın devamı olarak işlenir: her gün kullanılan bir şeyin hiç görülmeyen iç yarısı, kesitle gösterilir (kaynakla doğrulanır, kilit açma yöntemi anlatılmaz). Açıklamanın son cümlesi yürüyen merdiven Short'una gönderme yapar. Merdiven konusu ve "... nereye gidiyor? Kaybolmuyor, ..." başlığı tekrar edilmez.
+3. Başlık ve ilk kare: (a) Başlığın ikinci yarısında "X değil, Y" ya da "X yapmıyor, Y" kalıbı art arda iki Short'ta kullanılmaz. Ters köşe, şaşırtan gerçeğin kendisiyle yazılır ("Evler bu yüzden bilerek eğik" 18.368, "Son 240 metre bomboş" 15.953 gibi); soru + ters köşe düzeni kalır. (b) İlk karede tek büyük nesne ya da yakın plan durur; geniş manzara, kalabalık fon ve yüzü kapatan efekt ilk kare olmaz. Dayanak: 27 başlığın 19'u aynı kalıpta (YouTube şablon içerik kuralı); tek nesneli 3 Short 6.844, 4.590, 3.633, kalabalık ilk kareli 3 Short 1.221, 1.194, 1.013.
 
 ## Geçmiş kararlar
+
+### 7 - 20 Aralık 2026 (14 Aralık'ta güncelleme olmadığı için iki hafta sürdü)
+1. Bütün Short'lar 30-40 sn. Sonuç: uygulandı, etkisi belirsiz: 27 Short'un hepsi 30-40 sn, ama medyan 5.232'den 2.016'ya indi; düşüş süreyle değil, aynı gün değişen stil ve konuyla başladı. Karşılaştırma grubu yok. Sürüyor.
+2. DEVAM (Saç) olarak parmak çıtlatma. Sonuç: kısmen işe yaradı: 3.205 izlenme, medyanın 1,6 katı ve 19:00 Short'larının en iyisi (o dilimin medyanı 1.309), ama 3 kat sınırının altında.
+3. İlk karede tek büyük nesne. Sonuç: kısmen işe yaradı: tek nesneli 3 Short 6.844, 4.590, 3.633; kalabalık kalan 3 Short 1.221, 1.194, 1.013. Tek nesneli iki Short (Çilek 48, Yüzük parmağı 68) akışa girmedi. Sürüyor.
 
 ### 30 Kasım - 6 Aralık 2026
 1. Süre testi güne bağlandı (tek günler 12:00 30-40 sn, 19:00 45-60 sn; çift günler tersi). Sonuç: işe yaradı: 1-4 Aralık'ta uygulandı, 30-40 sn 4 Short medyanı 22.416, 45-60 sn 4 Short 3.710; test bitti.
