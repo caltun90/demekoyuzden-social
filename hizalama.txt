@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 85 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.09 sn, en büyük 0.26 sn
+00 tamam  skor 0.85  ort. fark 0.04 sn  en büyük 0.10 sn | Kuru temizlemede kazağın aslında sırılsıklam oluyor.
+01 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.25 sn | Yün kazağını evde suyla yıkarsan çeker, bebek kazağına döner.
+02 tamam  skor 0.93  ort. fark 0.18 sn  en büyük 0.26 sn | Çünkü su yünün tellerine girip içlerini şişiriyor.
+03 tamam  skor 0.79  ort. fark 0.05 sn  en büyük 0.20 sn | İçi şişen tel boyuna kısalıyor, kazak da küçülüyor.
+04 tamam  skor 0.92  ort. fark 0.08 sn  en büyük 0.26 sn | Kuru temizlemeci bu yüzden makineye hiç su koymuyor.
+05 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.20 sn | Kazağı su yerine özel bir sıvıyla yıkıyor.
+06 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.15 sn | Bu sıvı yağlı kiri çözüyor ama tellerin içine girmiyor.
+07 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.16 sn | Tıpkı ojenin suyla çıkmayıp asetonla çıkması gibi.
+08 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.26 sn | Sonra makine sıvıyı sıkıyor, kazağı sıcak havayla kurutuyor.
+09 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.24 sn | Kirlenen sıvı da damıtılıp süzülüyor, sıradaki kazağa gidiyor.
+10 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.19 sn | Yani kazağın yine sırılsıklam oluyor, sadece sudan değil.
