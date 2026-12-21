@@ -1,0 +1,518 @@
+{
+"words": [
+{
+"word": "Cebindeki",
+"start": 0.061,
+"end": 0.364
+},
+{
+"word": "telefon",
+"start": 0.404,
+"end": 0.687
+},
+{
+"word": "az",
+"start": 0.768,
+"end": 0.889
+},
+{
+"word": "önce",
+"start": 0.909,
+"end": 0.99
+},
+{
+"word": "titredi",
+"start": 1.03,
+"end": 1.273
+},
+{
+"word": "mi?",
+"start": 1.293,
+"end": 1.354
+},
+{
+"word": "Çıkarıp",
+"start": 1.612,
+"end": 1.914
+},
+{
+"word": "bakıyorsun,",
+"start": 1.934,
+"end": 2.416
+},
+{
+"word": "ekranda",
+"start": 2.677,
+"end": 3.019
+},
+{
+"word": "tek",
+"start": 3.1,
+"end": 3.28
+},
+{
+"word": "bir",
+"start": 3.321,
+"end": 3.401
+},
+{
+"word": "bildirim",
+"start": 3.441,
+"end": 3.763
+},
+{
+"word": "bile",
+"start": 3.803,
+"end": 3.944
+},
+{
+"word": "yok.",
+"start": 3.984,
+"end": 4.165
+},
+{
+"word": "Bir",
+"start": 4.763,
+"end": 4.864
+},
+{
+"word": "hastanede",
+"start": 4.904,
+"end": 5.405
+},
+{
+"word": "sağlık",
+"start": 5.445,
+"end": 5.766
+},
+{
+"word": "çalışanlarının",
+"start": 5.806,
+"end": 6.468
+},
+{
+"word": "yüzde",
+"start": 6.528,
+"end": 6.789
+},
+{
+"word": "altmış",
+"start": 6.889,
+"end": 7.17
+},
+{
+"word": "sekizi",
+"start": 7.21,
+"end": 7.511
+},
+{
+"word": "bunu",
+"start": 7.531,
+"end": 7.692
+},
+{
+"word": "yaşamış.",
+"start": 7.712,
+"end": 8.133
+},
+{
+"word": "Üniversite",
+"start": 8.652,
+"end": 9.055
+},
+{
+"word": "öğrencilerinde",
+"start": 9.075,
+"end": 9.659
+},
+{
+"word": "bu",
+"start": 9.699,
+"end": 9.78
+},
+{
+"word": "oran",
+"start": 9.84,
+"end": 10.062
+},
+{
+"word": "yüzde",
+"start": 10.142,
+"end": 10.424
+},
+{
+"word": "seksen",
+"start": 10.464,
+"end": 10.786
+},
+{
+"word": "dokuza",
+"start": 10.826,
+"end": 11.068
+},
+{
+"word": "çıkmış.",
+"start": 11.088,
+"end": 11.37
+},
+{
+"word": "Peki",
+"start": 11.97,
+"end": 12.171
+},
+{
+"word": "titremeyen",
+"start": 12.332,
+"end": 12.815
+},
+{
+"word": "telefonu",
+"start": 12.855,
+"end": 13.277
+},
+{
+"word": "neden",
+"start": 13.317,
+"end": 13.518
+},
+{
+"word": "hissediyorsun?",
+"start": 13.538,
+"end": 14.101
+},
+{
+"word": "Beynin",
+"start": 14.42,
+"end": 14.761
+},
+{
+"word": "cebinden",
+"start": 14.881,
+"end": 15.283
+},
+{
+"word": "gelen",
+"start": 15.303,
+"end": 15.544
+},
+{
+"word": "her",
+"start": 15.604,
+"end": 15.805
+},
+{
+"word": "küçük",
+"start": 15.865,
+"end": 16.106
+},
+{
+"word": "hissi",
+"start": 16.126,
+"end": 16.427
+},
+{
+"word": "sürekli",
+"start": 16.508,
+"end": 16.829
+},
+{
+"word": "tartıyor.",
+"start": 16.869,
+"end": 17.251
+},
+{
+"word": "Kumaşın",
+"start": 18.011,
+"end": 18.373
+},
+{
+"word": "sürtünmesi",
+"start": 18.393,
+"end": 19.017
+},
+{
+"word": "ya",
+"start": 19.077,
+"end": 19.158
+},
+{
+"word": "da",
+"start": 19.198,
+"end": 19.279
+},
+{
+"word": "küçük",
+"start": 19.339,
+"end": 19.58
+},
+{
+"word": "bir",
+"start": 19.601,
+"end": 19.681
+},
+{
+"word": "kas",
+"start": 19.721,
+"end": 19.922
+},
+{
+"word": "seğirmesi",
+"start": 19.943,
+"end": 20.345
+},
+{
+"word": "de",
+"start": 20.365,
+"end": 20.425
+},
+{
+"word": "bu",
+"start": 20.466,
+"end": 20.526
+},
+{
+"word": "hislerden.",
+"start": 20.546,
+"end": 20.989
+},
+{
+"word": "Telefonu",
+"start": 21.83,
+"end": 22.191
+},
+{
+"word": "kaçırmak",
+"start": 22.211,
+"end": 22.552
+},
+{
+"word": "istemediği",
+"start": 22.593,
+"end": 23.054
+},
+{
+"word": "için",
+"start": 23.074,
+"end": 23.255
+},
+{
+"word": "beyin",
+"start": 23.295,
+"end": 23.556
+},
+{
+"word": "şüpheli",
+"start": 23.777,
+"end": 24.098
+},
+{
+"word": "hissi",
+"start": 24.119,
+"end": 24.48
+},
+{
+"word": "titreşim",
+"start": 24.5,
+"end": 24.861
+},
+{
+"word": "sayıyor.",
+"start": 24.882,
+"end": 25.183
+},
+{
+"word": "Tıpkı",
+"start": 25.922,
+"end": 26.183
+},
+{
+"word": "duşta",
+"start": 26.264,
+"end": 26.545
+},
+{
+"word": "telefon",
+"start": 26.565,
+"end": 26.886
+},
+{
+"word": "beklerken",
+"start": 26.906,
+"end": 27.388
+},
+{
+"word": "her",
+"start": 27.489,
+"end": 27.669
+},
+{
+"word": "sesi",
+"start": 27.71,
+"end": 27.951
+},
+{
+"word": "zil",
+"start": 27.991,
+"end": 28.151
+},
+{
+"word": "sanman",
+"start": 28.191,
+"end": 28.513
+},
+{
+"word": "gibi.",
+"start": 28.533,
+"end": 28.693
+},
+{
+"word": "Araştırmacılar",
+"start": 29.574,
+"end": 30.176
+},
+{
+"word": "buna",
+"start": 30.217,
+"end": 30.417
+},
+{
+"word": "hayalet",
+"start": 30.538,
+"end": 30.919
+},
+{
+"word": "titreşim",
+"start": 30.96,
+"end": 31.321
+},
+{
+"word": "diyor,",
+"start": 31.361,
+"end": 31.823
+},
+{
+"word": "çoğu",
+"start": 31.863,
+"end": 32.024
+},
+{
+"word": "kişiyi",
+"start": 32.064,
+"end": 32.305
+},
+{
+"word": "de",
+"start": 32.345,
+"end": 32.406
+},
+{
+"word": "pek",
+"start": 32.466,
+"end": 32.627
+},
+{
+"word": "rahatsız",
+"start": 32.647,
+"end": 32.928
+},
+{
+"word": "etmiyor.",
+"start": 32.968,
+"end": 33.289
+},
+{
+"word": "Yani",
+"start": 33.808,
+"end": 34.07
+},
+{
+"word": "o",
+"start": 34.21,
+"end": 34.25
+},
+{
+"word": "titreşim",
+"start": 34.291,
+"end": 34.693
+},
+{
+"word": "cebinde",
+"start": 34.733,
+"end": 35.094
+},
+{
+"word": "değil,",
+"start": 35.114,
+"end": 35.396
+},
+{
+"word": "beklentinde",
+"start": 35.657,
+"end": 36.2
+},
+{
+"word": "oldu.",
+"start": 36.26,
+"end": 36.461
+}
+],
+"lines": [
+{
+"text": "Cebindeki telefon az önce titredi mi?",
+"start": 0.042,
+"end": 1.395
+},
+{
+"text": "Çıkarıp bakıyorsun, ekranda tek bir bildirim bile yok.",
+"start": 1.612,
+"end": 4.165
+},
+{
+"text": "Bir hastanede sağlık çalışanlarının yüzde altmış sekizi bunu yaşamış.",
+"start": 4.382,
+"end": 8.133
+},
+{
+"text": "Üniversite öğrencilerinde bu oran yüzde seksen dokuza çıkmış.",
+"start": 8.35,
+"end": 11.451
+},
+{
+"text": "Peki titremeyen telefonu neden hissediyorsun?",
+"start": 11.668,
+"end": 14.122
+},
+{
+"text": "Beynin cebinden gelen her küçük hissi sürekli tartıyor.",
+"start": 14.339,
+"end": 17.512
+},
+{
+"text": "Kumaşın sürtünmesi ya da küçük bir kas seğirmesi de bu hislerden.",
+"start": 17.729,
+"end": 21.291
+},
+{
+"text": "Telefonu kaçırmak istemediği için beyin şüpheli hissi titreşim sayıyor.",
+"start": 21.508,
+"end": 25.424
+},
+{
+"text": "Tıpkı duşta telefon beklerken her sesi zil sanman gibi.",
+"start": 25.641,
+"end": 28.995
+},
+{
+"text": "Araştırmacılar buna hayalet titreşim diyor, çoğu kişiyi de pek rahatsız etmiyor.",
+"start": 29.212,
+"end": 33.591
+},
+{
+"text": "Yani o titreşim cebinde değil, beklentinde oldu.",
+"start": 33.808,
+"end": 36.421
+}
+],
+"duration": 36.638,
+"hizalama": "whisperx-tr"
+}

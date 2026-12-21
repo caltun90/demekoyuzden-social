@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 91 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.38 sn
+00 tamam  skor 0.78  ort. fark 0.04 sn  en büyük 0.11 sn | Cebindeki telefon az önce titredi mi?
+01 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.13 sn | Çıkarıp bakıyorsun, ekranda tek bir bildirim bile yok.
+02 tamam  skor 0.93  ort. fark 0.26 sn  en büyük 0.38 sn | Bir hastanede sağlık çalışanlarının yüzde altmış sekizi bunu yaşamış.
+03 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.30 sn | Üniversite öğrencilerinde bu oran yüzde seksen dokuza çıkmış.
+04 tamam  skor 0.90  ort. fark 0.26 sn  en büyük 0.35 sn | Peki titremeyen telefonu neden hissediyorsun?
+05 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.18 sn | Beynin cebinden gelen her küçük hissi sürekli tartıyor.
+06 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.30 sn | Kumaşın sürtünmesi ya da küçük bir kas seğirmesi de bu hislerden.
+07 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.32 sn | Telefonu kaçırmak istemediği için beyin şüpheli hissi titreşim sayıyor.
+08 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.28 sn | Tıpkı duşta telefon beklerken her sesi zil sanman gibi.
+09 tamam  skor 0.89  ort. fark 0.19 sn  en büyük 0.36 sn | Araştırmacılar buna hayalet titreşim diyor, çoğu kişiyi de pek rahatsız etmiyor.
+10 tamam  skor 0.82  ort. fark 0.06 sn  en büyük 0.12 sn | Yani o titreşim cebinde değil, beklentinde oldu.
