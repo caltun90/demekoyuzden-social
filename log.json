@@ -1732,5 +1732,24 @@
   "baslik": "Bugün Güneş Batıyor ve 65 Gün Doğmayacak: Vücuduna Ne Olur?",
   "yatay_youtube": "TkhlQQ4HCks",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "kuru-temizleme",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Kuru temizleme suyla yıkamıyorsa nasıl temizliyor? (giysi su yerine sıvı çözücüye batırılır, yani yine sırılsıklam olur; su yün telinin içine girip şişirir, tel boyuna kısalır, kazak çeker; çözücü yağlı kiri çözer ama lifi şişirmez; makine sıkar ve sıcak havayla kurutur; kirlenen çözücü süzülüp damıtılarak yeniden kullanılır; oje ve aseton benzetmesi). Çizgi stili, kalıp B; dükkân ve yün teli kodla çizildi.",
+  "baslik": "Kuru temizleme nasıl temizliyor? Kazağın aslında sırılsıklam oluyor",
+  "kaynaklar": [
+   "ABD Çevre Koruma Ajansı (EPA), Dry Cleaning arşiv rehberi (çözücü damıtılıp yeniden kullanılır)",
+   "NIOSH (CDC) 97-150, Control of Health and Safety Hazards in Commercial Drycleaners",
+   "PBS, Why do clothes shrink in the wash?",
+   "Wikipedia: Dry cleaning",
+   "Oklahoma DEQ, Waste Emission Reduction for Dry Cleaners"
+  ],
+  "sure_sn": 32.0,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "ambient sounds 13 (burning-mir, CC0)"
  }
 ]
