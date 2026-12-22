@@ -1,0 +1,522 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.042,
+"end": 0.189
+},
+{
+"word": "videoda",
+"start": 0.189,
+"end": 0.652
+},
+{
+"word": "kaç",
+"start": 0.652,
+"end": 0.8
+},
+{
+"word": "kez",
+"start": 0.8,
+"end": 0.947
+},
+{
+"word": "göz",
+"start": 0.947,
+"end": 1.094
+},
+{
+"word": "kırpacaksın?",
+"start": 1.094,
+"end": 1.557
+},
+{
+"word": "Gece",
+"start": 1.774,
+"end": 2.004
+},
+{
+"word": "telefona",
+"start": 2.004,
+"end": 2.427
+},
+{
+"word": "bakıyorsun,",
+"start": 2.427,
+"end": 2.849
+},
+{
+"word": "gözlerin",
+"start": 3.116,
+"end": 3.504
+},
+{
+"word": "kuruyup",
+"start": 3.504,
+"end": 3.891
+},
+{
+"word": "yanmaya",
+"start": 3.891,
+"end": 4.279
+},
+{
+"word": "başlıyor.",
+"start": 4.279,
+"end": 4.667
+},
+{
+"word": "Normalde",
+"start": 4.884,
+"end": 5.231
+},
+{
+"word": "dakikada",
+"start": 5.231,
+"end": 5.681
+},
+{
+"word": "on",
+"start": 5.681,
+"end": 5.824
+},
+{
+"word": "beş,",
+"start": 5.824,
+"end": 5.967
+},
+{
+"word": "yirmi",
+"start": 6.101,
+"end": 6.508
+},
+{
+"word": "kez",
+"start": 6.508,
+"end": 6.746
+},
+{
+"word": "göz",
+"start": 6.746,
+"end": 6.984
+},
+{
+"word": "kırparsın.",
+"start": 6.984,
+"end": 7.562
+},
+{
+"word": "Ekrana",
+"start": 7.779,
+"end": 8.176
+},
+{
+"word": "dalınca",
+"start": 8.176,
+"end": 8.573
+},
+{
+"word": "bu",
+"start": 8.573,
+"end": 8.736
+},
+{
+"word": "sayı",
+"start": 8.736,
+"end": 9.017
+},
+{
+"word": "beşte",
+"start": 9.017,
+"end": 9.297
+},
+{
+"word": "birine",
+"start": 9.297,
+"end": 9.694
+},
+{
+"word": "kadar",
+"start": 9.694,
+"end": 9.974
+},
+{
+"word": "düşebiliyor.",
+"start": 9.974,
+"end": 10.605
+},
+{
+"word": "Her",
+"start": 10.822,
+"end": 11.144
+},
+{
+"word": "kırpma,",
+"start": 11.144,
+"end": 11.697
+},
+{
+"word": "gözünün",
+"start": 11.888,
+"end": 12.218
+},
+{
+"word": "üstüne",
+"start": 12.218,
+"end": 12.548
+},
+{
+"word": "ince",
+"start": 12.548,
+"end": 12.782
+},
+{
+"word": "bir",
+"start": 12.782,
+"end": 12.917
+},
+{
+"word": "gözyaşı",
+"start": 12.917,
+"end": 13.248
+},
+{
+"word": "tabakası",
+"start": 13.248,
+"end": 13.675
+},
+{
+"word": "sürüyor.",
+"start": 13.675,
+"end": 14.005
+},
+{
+"word": "Kırpmayınca",
+"start": 14.221,
+"end": 14.769
+},
+{
+"word": "o",
+"start": 14.769,
+"end": 14.943
+},
+{
+"word": "tabaka",
+"start": 14.943,
+"end": 15.366
+},
+{
+"word": "buharlaşıyor,",
+"start": 15.366,
+"end": 16.038
+},
+{
+"word": "gözün",
+"start": 16.33,
+"end": 16.564
+},
+{
+"word": "açıkta",
+"start": 16.564,
+"end": 16.896
+},
+{
+"word": "kalıyor.",
+"start": 16.896,
+"end": 17.229
+},
+{
+"word": "Peki",
+"start": 17.445,
+"end": 17.89
+},
+{
+"word": "suçlu",
+"start": 17.89,
+"end": 18.335
+},
+{
+"word": "ekran",
+"start": 18.335,
+"end": 18.78
+},
+{
+"word": "mı?",
+"start": 18.78,
+"end": 19.04
+},
+{
+"word": "Bir",
+"start": 19.256,
+"end": 19.442
+},
+{
+"word": "deneyde",
+"start": 19.442,
+"end": 19.892
+},
+{
+"word": "aynı",
+"start": 19.892,
+"end": 20.21
+},
+{
+"word": "yazıyı",
+"start": 20.21,
+"end": 20.661
+},
+{
+"word": "kâğıttan",
+"start": 20.661,
+"end": 21.111
+},
+{
+"word": "okuyanlar",
+"start": 21.111,
+"end": 21.694
+},
+{
+"word": "da",
+"start": 21.694,
+"end": 21.879
+},
+{
+"word": "o",
+"start": 21.879,
+"end": 22.065
+},
+{
+"word": "kadar",
+"start": 22.065,
+"end": 22.382
+},
+{
+"word": "az",
+"start": 22.382,
+"end": 22.568
+},
+{
+"word": "kırptı.",
+"start": 22.568,
+"end": 22.886
+},
+{
+"word": "Araştırmacılara",
+"start": 23.103,
+"end": 23.999
+},
+{
+"word": "göre",
+"start": 23.999,
+"end": 24.289
+},
+{
+"word": "kırpmayı",
+"start": 24.289,
+"end": 24.701
+},
+{
+"word": "azaltan",
+"start": 24.701,
+"end": 25.113
+},
+{
+"word": "ekran",
+"start": 25.113,
+"end": 25.404
+},
+{
+"word": "değil,",
+"start": 25.404,
+"end": 25.694
+},
+{
+"word": "dikkatin.",
+"start": 26.103,
+"end": 26.589
+},
+{
+"word": "Tıpkı",
+"start": 26.806,
+"end": 27.098
+},
+{
+"word": "heyecanlı",
+"start": 27.098,
+"end": 27.634
+},
+{
+"word": "bir",
+"start": 27.634,
+"end": 27.805
+},
+{
+"word": "sahnede",
+"start": 27.805,
+"end": 28.219
+},
+{
+"word": "nefesini",
+"start": 28.219,
+"end": 28.754
+},
+{
+"word": "tutman",
+"start": 28.754,
+"end": 29.047
+},
+{
+"word": "gibi.",
+"start": 29.047,
+"end": 29.339
+},
+{
+"word": "Ekranda",
+"start": 29.556,
+"end": 29.921
+},
+{
+"word": "bir",
+"start": 29.921,
+"end": 30.072
+},
+{
+"word": "fark",
+"start": 30.072,
+"end": 30.222
+},
+{
+"word": "daha",
+"start": 30.222,
+"end": 30.48
+},
+{
+"word": "var:",
+"start": 30.48,
+"end": 30.631
+},
+{
+"word": "kırpmalar",
+"start": 31.064,
+"end": 31.476
+},
+{
+"word": "daha",
+"start": 31.476,
+"end": 31.767
+},
+{
+"word": "sık",
+"start": 31.767,
+"end": 31.937
+},
+{
+"word": "yarım",
+"start": 31.937,
+"end": 32.228
+},
+{
+"word": "kalıyor.",
+"start": 32.228,
+"end": 32.64
+},
+{
+"word": "Şimdi",
+"start": 32.857,
+"end": 33.077
+},
+{
+"word": "söyle,",
+"start": 33.077,
+"end": 33.298
+},
+{
+"word": "bu",
+"start": 33.707,
+"end": 33.857
+},
+{
+"word": "videoda",
+"start": 33.857,
+"end": 34.332
+},
+{
+"word": "kaç",
+"start": 34.332,
+"end": 34.483
+},
+{
+"word": "kez",
+"start": 34.483,
+"end": 34.634
+},
+{
+"word": "kırptın?",
+"start": 34.634,
+"end": 34.892
+}
+],
+"lines": [
+{
+"text": "Bu videoda kaç kez göz kırpacaksın?",
+"start": 0.042,
+"end": 1.557
+},
+{
+"text": "Gece telefona bakıyorsun, gözlerin kuruyup yanmaya başlıyor.",
+"start": 1.774,
+"end": 4.667
+},
+{
+"text": "Normalde dakikada on beş, yirmi kez göz kırparsın.",
+"start": 4.884,
+"end": 7.562
+},
+{
+"text": "Ekrana dalınca bu sayı beşte birine kadar düşebiliyor.",
+"start": 7.779,
+"end": 10.605
+},
+{
+"text": "Her kırpma, gözünün üstüne ince bir gözyaşı tabakası sürüyor.",
+"start": 10.822,
+"end": 14.005
+},
+{
+"text": "Kırpmayınca o tabaka buharlaşıyor, gözün açıkta kalıyor.",
+"start": 14.221,
+"end": 17.229
+},
+{
+"text": "Peki suçlu ekran mı?",
+"start": 17.445,
+"end": 19.04
+},
+{
+"text": "Bir deneyde aynı yazıyı kâğıttan okuyanlar da o kadar az kırptı.",
+"start": 19.256,
+"end": 22.886
+},
+{
+"text": "Araştırmacılara göre kırpmayı azaltan ekran değil, dikkatin.",
+"start": 23.103,
+"end": 26.589
+},
+{
+"text": "Tıpkı heyecanlı bir sahnede nefesini tutman gibi.",
+"start": 26.806,
+"end": 29.339
+},
+{
+"text": "Ekranda bir fark daha var: kırpmalar daha sık yarım kalıyor.",
+"start": 29.556,
+"end": 32.64
+},
+{
+"text": "Şimdi söyle, bu videoda kaç kez kırptın?",
+"start": 32.857,
+"end": 34.892
+}
+],
+"duration": 35.109
+}

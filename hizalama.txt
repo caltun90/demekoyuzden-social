@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 91 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.49 sn
+00 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.08 sn | Bu videoda kaç kez göz kırpacaksın?
+01 tamam  skor 0.89  ort. fark 0.02 sn  en büyük 0.05 sn | Gece telefona bakıyorsun, gözlerin kuruyup yanmaya başlıyor.
+02 tamam  skor 0.95  ort. fark 0.33 sn  en büyük 0.49 sn | Normalde dakikada on beş, yirmi kez göz kırparsın.
+03 tamam  skor 0.85  ort. fark 0.17 sn  en büyük 0.31 sn | Ekrana dalınca bu sayı beşte birine kadar düşebiliyor.
+04 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.28 sn | Her kırpma, gözünün üstüne ince bir gözyaşı tabakası sürüyor.
+05 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.23 sn | Kırpmayınca o tabaka buharlaşıyor, gözün açıkta kalıyor.
+06 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.14 sn | Peki suçlu ekran mı?
+07 tamam  skor 0.88  ort. fark 0.10 sn  en büyük 0.33 sn | Bir deneyde aynı yazıyı kâğıttan okuyanlar da o kadar az kırptı.
+08 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.17 sn | Araştırmacılara göre kırpmayı azaltan ekran değil, dikkatin.
+09 tamam  skor 0.93  ort. fark 0.16 sn  en büyük 0.29 sn | Tıpkı heyecanlı bir sahnede nefesini tutman gibi.
+10 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.18 sn | Ekranda bir fark daha var: kırpmalar daha sık yarım kalıyor.
+11 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.09 sn | Şimdi söyle, bu videoda kaç kez kırptın?
