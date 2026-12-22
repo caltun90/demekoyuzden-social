@@ -1782,5 +1782,24 @@
    "instagram": "6b28dcc8e5e3a1422b5c3702"
   },
   "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile kalıcı olmadı (son 30 video da dahil); Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "fermuar",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Fermuar dişleri nasıl kilitleniyor? (her dişte bir tümsek ve bir çukur; iki sıra yarım diş kaydırılmış, diş karşıdakilerin arasına denk gelir; dişler kendi hâlinde oturmaz, sürgüdeki Y biçimli kanal iki sırayı eğik açıyla sıkıştırır; açarken kama ayırır; tek kırık diş fermuarı oradan açar; trafikte sırayla şerit birleşmesi benzetmesi). Çizgi stili, kalıp B; mont kumaşı, dişler ve sürgü kesiti kodla çizildi.",
+  "baslik": "Fermuar dişleri nasıl kilitleniyor? Bütün işi sürgüdeki minik Y yapıyor",
+  "kaynaklar": [
+   "Indiana Public Media, A Moment of Science: Ode to the Zipper",
+   "HowStuffWorks: How Zippers Work",
+   "Wikipedia: Zipper",
+   "ACM Ubiquity: The zipper, extraordinary ordinary things",
+   "ABD patenti US5678285 (diş sıraları boyuna kaydırılmış)"
+  ],
+  "sure_sn": 36.9,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Bell Beats.wav (BuytheField, CC0)"
  }
 ]
