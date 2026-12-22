@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 96 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.69 sn
+00 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.23 sn | Bu minicik parça yüzlerce dişi kilitliyor.
+01 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.22 sn | Montunun fermuarını çekiyorsun, dişler tık tık birbirine geçiyor.
+02 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.24 sn | Her dişin üstünde bir tümsek, altında bir çukur var.
+03 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.20 sn | Sağdaki dişler, soldakilerin tam arasına denk geliyor.
+04 tamam  skor 0.91  ort. fark 0.42 sn  en büyük 0.69 sn | Kapanınca her tümsek, karşıdaki dişin çukuruna oturuyor.
+05 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.12 sn | Ama dişleri kendi hâline bırakırsan hiçbiri yerine oturmaz.
+06 tamam  skor 0.93  ort. fark 0.10 sn  en büyük 0.38 sn | İşi yapan sürgü: içinde Y harfi gibi bir kanal var.
+07 tamam  skor 0.92  ort. fark 0.17 sn  en büyük 0.29 sn | Yukarı çekince kanal iki sırayı eğik açıyla birbirine sıkıştırıyor.
+08 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.20 sn | Tıpkı trafikte iki şeridin sırayla tek şeride girmesi gibi.
+09 tamam  skor 0.94  ort. fark 0.12 sn  en büyük 0.23 sn | Aşağı çekince ortadaki kama dişleri tek tek ayırıyor.
+10 tamam  skor 0.86  ort. fark 0.11 sn  en büyük 0.33 sn | Tek bir diş kırılırsa, mont tam oradan açılıveriyor.
+11 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.15 sn | Yani yüzlerce dişi kilitleyen, bu minicik parça.
