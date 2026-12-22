@@ -1,0 +1,12 @@
+Bu minicik parça yüzlerce dişi kilitliyor.
+Montunun fermuarını çekiyorsun, dişler tık tık birbirine geçiyor.
+Her dişin üstünde bir tümsek, altında bir çukur var.
+Sağdaki dişler, soldakilerin tam arasına denk geliyor.
+Kapanınca her tümsek, karşıdaki dişin çukuruna oturuyor.
+Ama dişleri kendi hâline bırakırsan hiçbiri yerine oturmaz.
+İşi yapan sürgü: içinde Y harfi gibi bir kanal var.
+Yukarı çekince kanal iki sırayı eğik açıyla birbirine sıkıştırıyor.
+Tıpkı trafikte iki şeridin sırayla tek şeride girmesi gibi.
+Aşağı çekince ortadaki kama dişleri tek tek ayırıyor.
+Tek bir diş kırılırsa, mont tam oradan açılıveriyor.
+Yani yüzlerce dişi kilitleyen, bu minicik parça.
