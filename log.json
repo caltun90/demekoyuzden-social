@@ -1808,5 +1808,23 @@
    "instagram": "6b2a2cae57f52dcb110cf196"
   },
   "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00."
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "ekran-goz",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Uzun süre ekrana bakınca gözün neden kurur? (normalde dakikada 15-20 kırpma; ekrana dalınca beşte birine kadar düşebilir; her kırpma gözyaşı tabakasını yayar, kırpmayınca tabaka buharlaşır; Chu ve ark. 2014: aynı yazıyı kâğıttan okurken de kırpma aynı kadar azaldı, sebep dikkat; ekranda yarım kırpmalar daha sık; nefes tutma benzetmesi). Çizgi stili, kalıp A (izleyici kaç kez kırptığını sayar); göz, kesit, telefon ve kitap kodla çizildi. Tavsiye yok.",
+  "baslik": "Ekrana bakınca gözün neden kurur? Kâğıttan okurken de aynısı oluyor",
+  "kaynaklar": [
+   "Patel ve ark. 1991, Effect of visual display unit use on blink rate and tear stability, Optom Vis Sci 68(11):888-92 (PubMed 1766652)",
+   "Chu, Rosenfield ve Portello 2014, Blink patterns: reading from a computer screen versus hard copy, Optom Vis Sci (PubMed 24413278)",
+   "Bentivoglio ve ark. 1997, Analysis of blink rate patterns in normal subjects, Mov Disord (PubMed 9399231)",
+   "Clinical Ophthalmology 2021, The Relationship Between Dry Eye Disease and Digital Screen Use (PubMed 34531649)"
+  ],
+  "sure_sn": 35.5,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Night sea (szegvari, CC0)"
  }
 ]

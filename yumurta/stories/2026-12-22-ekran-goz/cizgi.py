@@ -95,10 +95,11 @@ def ekran_isigi(o, cam, guc, cx=GX, cy=GY + 700):
     """Aşağıdan gelen mavi telefon ışığı."""
     if guc <= 0: return
     H, W = o.shape[:2]
-    lay = np.zeros_like(o)
-    q = _q(cam, [(cx, cy)])[0]
-    cv2.ellipse(lay, (int(q[0]), int(q[1])), (int(W * .8), int(H * .45)), 0, 0, 360, (120, 180, 255, int(90 * guc)), -1, cv2.LINE_AA)
-    lay = cv2.GaussianBlur(lay, (0, 0), 60)
+    f = 8
+    lay = np.zeros((H // f + 1, W // f + 1, 4), np.uint8)
+    q = _q(cam, [(cx, cy)])[0] / f
+    cv2.ellipse(lay, (int(q[0]), int(q[1])), (int(W * .8 / f), int(H * .45 / f)), 0, 0, 360, (120, 180, 255, int(90 * guc)), -1, cv2.LINE_AA)
+    lay = cv2.resize(cv2.GaussianBlur(lay, (0, 0), 60 / f), (W, H), interpolation=cv2.INTER_LINEAR)
     m = lay[:, :, 3] > 0
     al = lay[:, :, 3:4].astype(np.float32) / 255
     o[m, :3] = (lay[m, :3] * al[m] + o[m, :3] * (1 - al[m])).astype(np.uint8)
@@ -280,8 +281,8 @@ def kur(s):
         'sure': son,
         'kapak': {'ust': 'bu videoda kaç kez', 'dev': 'göz', 'alt': 'kırpacaksın?', 'until': 1.45, 'y': .15},
         'sarsinti': [],
-        'kartlar': [(c[7] + .3, W('az') - .25, 'Kaynak: Optometry and Vision Science, 2014', 'Ekranda ve kâğıtta kırpma sayısı aynı', .5),
-                    (c[3] + .2, W('beşte') - .25, 'Kaynak: Patel ve ark., 1991', 'Ekran başında kırpma 5 kat azaldı', .5)],
+        'kartlar': [(c[7] + .3, W('az') - .25, 'Kaynak: Chu ve ark., 2014', 'Ekranda ve kâğıtta kırpma aynı', .5),
+                    (c[3] + .2, W('beşte') - .25, 'Kaynak: Patel ve ark., 1991', 'Ekranda kırpma 5 kat azaldı', .5)],
         'altyazi_y': .71,
         'cues': cues,
     }
