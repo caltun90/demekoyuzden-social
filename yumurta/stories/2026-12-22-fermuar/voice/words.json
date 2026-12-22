@@ -2,483 +2,483 @@
 "words": [
 {
 "word": "Bu",
-"start": 0.041,
-"end": 0.183
+"start": 0.02,
+"end": 0.1
 },
 {
 "word": "minicik",
-"start": 0.183,
-"end": 0.528
+"start": 0.181,
+"end": 0.461
 },
 {
 "word": "parça",
-"start": 0.528,
-"end": 0.771
+"start": 0.482,
+"end": 0.762
 },
 {
 "word": "yüzlerce",
-"start": 0.771,
-"end": 1.116
+"start": 0.943,
+"end": 1.324
 },
 {
 "word": "dişi",
-"start": 1.116,
-"end": 1.359
+"start": 1.344,
+"end": 1.485
 },
 {
 "word": "kilitliyor.",
-"start": 1.359,
+"start": 1.505,
 "end": 1.806
 },
 {
 "word": "Montunun",
-"start": 2.019,
-"end": 2.386
+"start": 2.06,
+"end": 2.422
 },
 {
 "word": "fermuarını",
-"start": 2.386,
-"end": 2.97
+"start": 2.462,
+"end": 2.944
 },
 {
 "word": "çekiyorsun,",
-"start": 2.97,
-"end": 3.445
+"start": 2.964,
+"end": 3.447
 },
 {
 "word": "dişler",
-"start": 3.691,
-"end": 3.987
+"start": 3.728,
+"end": 4.07
 },
 {
 "word": "tık",
-"start": 3.987,
-"end": 4.16
+"start": 4.171,
+"end": 4.311
 },
 {
 "word": "tık",
-"start": 4.16,
-"end": 4.333
+"start": 4.372,
+"end": 4.512
 },
 {
 "word": "birbirine",
-"start": 4.333,
-"end": 4.877
+"start": 4.553,
+"end": 4.955
 },
 {
 "word": "geçiyor.",
-"start": 4.877,
-"end": 5.297
+"start": 4.975,
+"end": 5.276
 },
 {
 "word": "Her",
-"start": 5.51,
-"end": 5.7
+"start": 5.752,
+"end": 5.912
 },
 {
 "word": "dişin",
-"start": 5.7,
-"end": 6.025
+"start": 5.933,
+"end": 6.174
 },
 {
 "word": "üstünde",
-"start": 6.025,
-"end": 6.486
+"start": 6.194,
+"end": 6.516
 },
 {
 "word": "bir",
-"start": 6.486,
-"end": 6.676
+"start": 6.536,
+"end": 6.636
 },
 {
 "word": "tümsek,",
 "start": 6.676,
-"end": 7.002
+"end": 7.119
 },
 {
 "word": "altında",
-"start": 7.305,
-"end": 7.701
+"start": 7.36,
+"end": 7.702
 },
 {
 "word": "bir",
-"start": 7.701,
-"end": 7.863
+"start": 7.722,
+"end": 7.802
 },
 {
 "word": "çukur",
-"start": 7.863,
-"end": 8.142
+"start": 7.822,
+"end": 8.083
 },
 {
 "word": "var.",
-"start": 8.142,
-"end": 8.305
+"start": 8.124,
+"end": 8.244
 },
 {
 "word": "Sağdaki",
-"start": 8.518,
-"end": 8.975
+"start": 8.559,
+"end": 8.94
 },
 {
 "word": "dişler,",
-"start": 8.975,
-"end": 9.297
+"start": 8.961,
+"end": 9.302
 },
 {
 "word": "soldakilerin",
-"start": 9.494,
-"end": 10.08
+"start": 9.523,
+"end": 10.086
 },
 {
 "word": "tam",
-"start": 10.08,
-"end": 10.232
+"start": 10.166,
+"end": 10.367
 },
 {
 "word": "arasına",
-"start": 10.232,
-"end": 10.71
+"start": 10.428,
+"end": 10.729
 },
 {
 "word": "denk",
-"start": 10.71,
-"end": 10.862
+"start": 10.749,
+"end": 10.93
 },
 {
 "word": "geliyor.",
-"start": 10.862,
-"end": 11.232
+"start": 10.95,
+"end": 11.212
 },
 {
 "word": "Kapanınca",
 "start": 11.445,
-"end": 11.709
+"end": 11.946
 },
 {
 "word": "her",
-"start": 11.709,
-"end": 11.792
+"start": 12.167,
+"end": 12.327
 },
 {
 "word": "tümsek,",
-"start": 11.792,
-"end": 11.936
+"start": 12.367,
+"end": 12.748
 },
 {
 "word": "karşıdaki",
-"start": 12.158,
-"end": 12.754
+"start": 12.848,
+"end": 13.269
 },
 {
 "word": "dişin",
-"start": 12.754,
-"end": 13.079
+"start": 13.289,
+"end": 13.489
 },
 {
 "word": "çukuruna",
-"start": 13.079,
-"end": 13.675
+"start": 13.529,
+"end": 13.89
 },
 {
 "word": "oturuyor.",
-"start": 13.675,
-"end": 14.271
+"start": 13.93,
+"end": 14.231
 },
 {
 "word": "Ama",
-"start": 14.484,
-"end": 14.755
+"start": 14.504,
+"end": 14.625
 },
 {
 "word": "dişleri",
-"start": 14.755,
-"end": 15.138
+"start": 14.665,
+"end": 15.007
 },
 {
 "word": "kendi",
-"start": 15.138,
-"end": 15.408
+"start": 15.027,
+"end": 15.328
 },
 {
 "word": "hâline",
-"start": 15.408,
-"end": 15.792
+"start": 15.348,
+"end": 15.63
 },
 {
 "word": "bırakırsan",
-"start": 15.792,
-"end": 16.288
+"start": 15.67,
+"end": 16.152
 },
 {
 "word": "hiçbiri",
-"start": 16.288,
-"end": 16.671
+"start": 16.373,
+"end": 16.714
 },
 {
 "word": "yerine",
-"start": 16.671,
-"end": 17.054
+"start": 16.755,
+"end": 16.996
 },
 {
 "word": "oturmaz.",
-"start": 17.054,
-"end": 17.438
+"start": 17.036,
+"end": 17.518
 },
 {
 "word": "İşi",
-"start": 17.651,
-"end": 17.97
+"start": 17.671,
+"end": 17.812
 },
 {
 "word": "yapan",
-"start": 17.97,
-"end": 18.29
+"start": 17.852,
+"end": 18.133
 },
 {
 "word": "sürgü:",
-"start": 18.29,
-"end": 18.61
+"start": 18.173,
+"end": 18.615
 },
 {
 "word": "içinde",
-"start": 19.02,
-"end": 19.406
+"start": 18.635,
+"end": 19.277
 },
 {
 "word": "Y",
-"start": 19.406,
-"end": 19.566
+"start": 19.338,
+"end": 19.398
 },
 {
 "word": "harfi",
-"start": 19.566,
-"end": 19.839
+"start": 19.599,
+"end": 19.88
 },
 {
 "word": "gibi",
-"start": 19.839,
-"end": 20.112
+"start": 19.92,
+"end": 20.04
 },
 {
 "word": "bir",
-"start": 20.112,
-"end": 20.271
+"start": 20.06,
+"end": 20.141
 },
 {
 "word": "kanal",
-"start": 20.271,
-"end": 20.544
+"start": 20.181,
+"end": 20.462
 },
 {
 "word": "var.",
-"start": 20.544,
-"end": 20.703
+"start": 20.502,
+"end": 20.622
 },
 {
 "word": "Yukarı",
-"start": 20.916,
-"end": 21.29
+"start": 20.937,
+"end": 21.198
 },
 {
 "word": "çekince",
-"start": 21.29,
-"end": 21.664
+"start": 21.219,
+"end": 21.601
 },
 {
 "word": "kanal",
-"start": 21.664,
-"end": 21.928
+"start": 21.843,
+"end": 22.105
 },
 {
 "word": "iki",
-"start": 21.928,
-"end": 22.191
+"start": 22.185,
+"end": 22.346
 },
 {
 "word": "sırayı",
-"start": 22.191,
-"end": 22.565
+"start": 22.387,
+"end": 22.709
 },
 {
 "word": "eğik",
-"start": 22.565,
-"end": 22.829
+"start": 22.85,
+"end": 23.051
 },
 {
 "word": "açıyla",
-"start": 22.829,
-"end": 23.203
+"start": 23.071,
+"end": 23.353
 },
 {
 "word": "birbirine",
-"start": 23.203,
-"end": 23.686
+"start": 23.393,
+"end": 23.756
 },
 {
 "word": "sıkıştırıyor.",
-"start": 23.686,
-"end": 24.28
+"start": 23.796,
+"end": 24.279
 },
 {
 "word": "Tıpkı",
-"start": 24.493,
-"end": 24.756
+"start": 24.494,
+"end": 24.715
 },
 {
 "word": "trafikte",
-"start": 24.756,
-"end": 25.128
+"start": 24.755,
+"end": 25.178
 },
 {
 "word": "iki",
-"start": 25.128,
-"end": 25.39
+"start": 25.279,
+"end": 25.4
 },
 {
 "word": "şeridin",
-"start": 25.39,
-"end": 25.762
+"start": 25.44,
+"end": 25.782
 },
 {
 "word": "sırayla",
-"start": 25.762,
-"end": 26.134
+"start": 25.843,
+"end": 26.266
 },
 {
 "word": "tek",
-"start": 26.134,
-"end": 26.287
+"start": 26.306,
+"end": 26.467
 },
 {
 "word": "şeride",
-"start": 26.287,
-"end": 26.659
+"start": 26.487,
+"end": 26.729
 },
 {
 "word": "girmesi",
-"start": 26.659,
-"end": 27.031
+"start": 26.769,
+"end": 27.071
 },
 {
 "word": "gibi.",
-"start": 27.031,
-"end": 27.293
+"start": 27.111,
+"end": 27.252
 },
 {
 "word": "Aşağı",
-"start": 27.506,
-"end": 27.93
+"start": 27.527,
+"end": 27.788
 },
 {
 "word": "çekince",
-"start": 27.93,
-"end": 28.354
+"start": 27.808,
+"end": 28.19
 },
 {
 "word": "ortadaki",
-"start": 28.354,
-"end": 28.902
+"start": 28.451,
+"end": 28.813
 },
 {
 "word": "kama",
-"start": 28.902,
-"end": 29.201
+"start": 28.873,
+"end": 29.115
 },
 {
 "word": "dişleri",
-"start": 29.201,
-"end": 29.625
+"start": 29.316,
+"end": 29.657
 },
 {
 "word": "tek",
-"start": 29.625,
-"end": 29.799
+"start": 29.758,
+"end": 29.919
 },
 {
 "word": "tek",
-"start": 29.799,
-"end": 29.974
+"start": 29.979,
+"end": 30.14
 },
 {
 "word": "ayırıyor.",
-"start": 29.974,
-"end": 30.522
+"start": 30.2,
+"end": 30.501
 },
 {
 "word": "Tek",
 "start": 30.735,
-"end": 30.886
+"end": 30.896
 },
 {
 "word": "bir",
-"start": 30.886,
-"end": 31.037
+"start": 30.936,
+"end": 31.036
 },
 {
 "word": "diş",
-"start": 31.037,
-"end": 31.187
+"start": 31.056,
+"end": 31.176
 },
 {
 "word": "kırılırsa,",
-"start": 31.187,
-"end": 31.661
+"start": 31.237,
+"end": 31.678
 },
 {
 "word": "mont",
-"start": 31.891,
-"end": 32.043
+"start": 31.918,
+"end": 32.199
 },
 {
 "word": "tam",
-"start": 32.043,
-"end": 32.195
+"start": 32.239,
+"end": 32.44
 },
 {
 "word": "oradan",
-"start": 32.195,
-"end": 32.565
+"start": 32.52,
+"end": 32.72
 },
 {
 "word": "açılıveriyor.",
-"start": 32.565,
-"end": 33.262
+"start": 32.76,
+"end": 33.222
 },
 {
 "word": "Yani",
-"start": 33.475,
-"end": 33.773
+"start": 33.496,
+"end": 33.778
 },
 {
 "word": "yüzlerce",
-"start": 33.773,
-"end": 34.196
+"start": 33.838,
+"end": 34.301
 },
 {
 "word": "dişi",
-"start": 34.196,
-"end": 34.494
+"start": 34.342,
+"end": 34.503
 },
 {
 "word": "kilitleyen,",
-"start": 34.494,
-"end": 35.041
+"start": 34.563,
+"end": 35.047
 },
 {
 "word": "bu",
-"start": 35.311,
-"end": 35.495
+"start": 35.309,
+"end": 35.389
 },
 {
 "word": "minicik",
-"start": 35.495,
-"end": 35.941
+"start": 35.55,
+"end": 35.933
 },
 {
 "word": "parça.",
-"start": 35.941,
-"end": 36.256
+"start": 35.973,
+"end": 36.276
 }
 ],
 "lines": [
@@ -543,5 +543,6 @@
 "end": 36.256
 }
 ],
-"duration": 36.469
+"duration": 36.469,
+"hizalama": "whisperx-tr"
 }
