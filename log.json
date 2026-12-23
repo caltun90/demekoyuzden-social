@@ -1873,6 +1873,12 @@
   "sure_sn": 35.3,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "Lost memories - ambiant soundscape (xkeril, CC0)"
+  "muzik": "Lost memories - ambiant soundscape (xkeril, CC0)",
+  "youtube": "1bpFC-g498k",
+  "buffer": {
+   "tiktok": "6b2b7fc97be6ccc734a3b034",
+   "instagram": "6b2b7fcbb381c8984ad509cc"
+  },
+  "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 kapı kilidi Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile yine kalıcı olmadı (12 eski video ve bu video denendi, geri okunmuyor); Studio'dan elle işaretlenmeli."
  }
 ]
