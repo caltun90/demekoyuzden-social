@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 97 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.36 sn
+00 tamam  skor 0.85  ort. fark 0.04 sn  en büyük 0.06 sn | Bu kilidin içinde beş minik bekçi var.
+01 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.17 sn | Anahtarı sokuyorsun, çeviriyorsun ve kapı açılıyor.
+02 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.29 sn | İçeride beş pim var, her biri iki parça, üstünde de yay.
+03 tamam  skor 0.88  ort. fark 0.20 sn  en büyük 0.36 sn | Anahtar yokken yaylar pimleri aşağı iter, göbek dönemez.
+04 tamam  skor 0.84  ort. fark 0.08 sn  en büyük 0.28 sn | Komşunun anahtarını denersen bir pim fazla kalkar, biri eksik kalır.
+05 tamam  skor 0.83  ort. fark 0.08 sn  en büyük 0.09 sn | Göbek kıpırdamaz bile.
+06 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.32 sn | Doğru anahtarın her çentiği, bir pimi tam gereken yüksekliğe kaldırır.
+07 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.08 sn | O an beş pimin ek yeri, göbeğin kenarındaki tek çizgiye dizilir.
+08 tamam  skor 0.87  ort. fark 0.14 sn  en büyük 0.27 sn | Her pim aslında minik bir sürgü: biri bile çizgiyi geçse göbek kilitli kalır.
+09 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.35 sn | Yani kilit anahtarını tanımıyor, sadece beş yüksekliği ölçüyor.
+10 tamam  skor 0.93  ort. fark 0.13 sn  en büyük 0.22 sn | Ve o beş minik bekçi, her seferinde aynı çizgide buluşuyor.
