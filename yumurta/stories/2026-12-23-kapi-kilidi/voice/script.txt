@@ -1,0 +1,11 @@
+Bu kilidin içinde beş minik bekçi var.
+Anahtarı sokuyorsun, çeviriyorsun ve kapı açılıyor.
+İçeride beş pim var, her biri iki parça, üstünde de yay.
+Anahtar yokken yaylar pimleri aşağı iter, göbek dönemez.
+Komşunun anahtarını denersen bir pim fazla kalkar, biri eksik kalır.
+Göbek kıpırdamaz bile.
+Doğru anahtarın her çentiği, bir pimi tam gereken yüksekliğe kaldırır.
+O an beş pimin ek yeri, göbeğin kenarındaki tek çizgiye dizilir.
+Her pim aslında minik bir sürgü: biri bile çizgiyi geçse göbek kilitli kalır.
+Yani kilit anahtarını tanımıyor, sadece beş yüksekliği ölçüyor.
+Ve o beş minik bekçi, her seferinde aynı çizgide buluşuyor.

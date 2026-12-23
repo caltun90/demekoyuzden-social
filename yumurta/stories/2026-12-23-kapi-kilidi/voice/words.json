@@ -1,0 +1,547 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.042,
+"end": 0.196
+},
+{
+"word": "kilidin",
+"start": 0.196,
+"end": 0.57
+},
+{
+"word": "içinde",
+"start": 0.57,
+"end": 0.944
+},
+{
+"word": "beş",
+"start": 0.944,
+"end": 1.098
+},
+{
+"word": "minik",
+"start": 1.098,
+"end": 1.362
+},
+{
+"word": "bekçi",
+"start": 1.362,
+"end": 1.627
+},
+{
+"word": "var.",
+"start": 1.627,
+"end": 1.781
+},
+{
+"word": "Anahtarı",
+"start": 1.997,
+"end": 2.481
+},
+{
+"word": "sokuyorsun,",
+"start": 2.481,
+"end": 2.964
+},
+{
+"word": "çeviriyorsun",
+"start": 3.114,
+"end": 3.679
+},
+{
+"word": "ve",
+"start": 3.679,
+"end": 3.825
+},
+{
+"word": "kapı",
+"start": 3.825,
+"end": 4.077
+},
+{
+"word": "açılıyor.",
+"start": 4.077,
+"end": 4.537
+},
+{
+"word": "İçeride",
+"start": 4.754,
+"end": 5.423
+},
+{
+"word": "beş",
+"start": 5.423,
+"end": 5.636
+},
+{
+"word": "pim",
+"start": 5.636,
+"end": 5.849
+},
+{
+"word": "var,",
+"start": 5.849,
+"end": 6.062
+},
+{
+"word": "her",
+"start": 6.37,
+"end": 6.519
+},
+{
+"word": "biri",
+"start": 6.519,
+"end": 6.775
+},
+{
+"word": "iki",
+"start": 6.775,
+"end": 7.031
+},
+{
+"word": "parça,",
+"start": 7.031,
+"end": 7.287
+},
+{
+"word": "üstünde",
+"start": 7.537,
+"end": 7.929
+},
+{
+"word": "de",
+"start": 7.929,
+"end": 8.091
+},
+{
+"word": "yay.",
+"start": 8.091,
+"end": 8.253
+},
+{
+"word": "Anahtar",
+"start": 8.469,
+"end": 8.943
+},
+{
+"word": "yokken",
+"start": 8.943,
+"end": 9.278
+},
+{
+"word": "yaylar",
+"start": 9.278,
+"end": 9.612
+},
+{
+"word": "pimleri",
+"start": 9.612,
+"end": 10.086
+},
+{
+"word": "aşağı",
+"start": 10.086,
+"end": 10.56
+},
+{
+"word": "iter,",
+"start": 10.56,
+"end": 10.894
+},
+{
+"word": "göbek",
+"start": 11.194,
+"end": 11.471
+},
+{
+"word": "dönemez.",
+"start": 11.471,
+"end": 11.864
+},
+{
+"word": "Komşunun",
+"start": 12.081,
+"end": 12.556
+},
+{
+"word": "anahtarını",
+"start": 12.556,
+"end": 13.31
+},
+{
+"word": "denersen",
+"start": 13.31,
+"end": 13.786
+},
+{
+"word": "bir",
+"start": 13.786,
+"end": 13.981
+},
+{
+"word": "pim",
+"start": 13.981,
+"end": 14.177
+},
+{
+"word": "fazla",
+"start": 14.177,
+"end": 14.512
+},
+{
+"word": "kalkar,",
+"start": 14.512,
+"end": 14.848
+},
+{
+"word": "biri",
+"start": 15.089,
+"end": 15.325
+},
+{
+"word": "eksik",
+"start": 15.325,
+"end": 15.56
+},
+{
+"word": "kalır.",
+"start": 15.56,
+"end": 15.796
+},
+{
+"word": "Göbek",
+"start": 16.012,
+"end": 16.288
+},
+{
+"word": "kıpırdamaz",
+"start": 16.288,
+"end": 16.793
+},
+{
+"word": "bile.",
+"start": 16.793,
+"end": 17.068
+},
+{
+"word": "Doğru",
+"start": 17.285,
+"end": 17.659
+},
+{
+"word": "anahtarın",
+"start": 17.659,
+"end": 18.345
+},
+{
+"word": "her",
+"start": 18.345,
+"end": 18.563
+},
+{
+"word": "çentiği,",
+"start": 18.563,
+"end": 19.093
+},
+{
+"word": "bir",
+"start": 19.26,
+"end": 19.423
+},
+{
+"word": "pimi",
+"start": 19.423,
+"end": 19.703
+},
+{
+"word": "tam",
+"start": 19.703,
+"end": 19.866
+},
+{
+"word": "gereken",
+"start": 19.866,
+"end": 20.263
+},
+{
+"word": "yüksekliğe",
+"start": 20.263,
+"end": 20.776
+},
+{
+"word": "kaldırır.",
+"start": 20.776,
+"end": 21.173
+},
+{
+"word": "O",
+"start": 21.39,
+"end": 21.568
+},
+{
+"word": "an",
+"start": 21.568,
+"end": 21.747
+},
+{
+"word": "beş",
+"start": 21.747,
+"end": 21.925
+},
+{
+"word": "pimin",
+"start": 21.925,
+"end": 22.231
+},
+{
+"word": "ek",
+"start": 22.231,
+"end": 22.409
+},
+{
+"word": "yeri,",
+"start": 22.409,
+"end": 22.715
+},
+{
+"word": "göbeğin",
+"start": 22.956,
+"end": 23.335
+},
+{
+"word": "kenarındaki",
+"start": 23.335,
+"end": 23.935
+},
+{
+"word": "tek",
+"start": 23.935,
+"end": 24.091
+},
+{
+"word": "çizgiye",
+"start": 24.091,
+"end": 24.469
+},
+{
+"word": "dizilir.",
+"start": 24.469,
+"end": 24.847
+},
+{
+"word": "Her",
+"start": 25.064,
+"end": 25.26
+},
+{
+"word": "pim",
+"start": 25.26,
+"end": 25.455
+},
+{
+"word": "aslında",
+"start": 25.455,
+"end": 25.931
+},
+{
+"word": "minik",
+"start": 25.931,
+"end": 26.266
+},
+{
+"word": "bir",
+"start": 26.266,
+"end": 26.462
+},
+{
+"word": "sürgü:",
+"start": 26.462,
+"end": 26.797
+},
+{
+"word": "biri",
+"start": 27.114,
+"end": 27.396
+},
+{
+"word": "bile",
+"start": 27.396,
+"end": 27.677
+},
+{
+"word": "çizgiyi",
+"start": 27.677,
+"end": 28.076
+},
+{
+"word": "geçse",
+"start": 28.076,
+"end": 28.358
+},
+{
+"word": "göbek",
+"start": 28.358,
+"end": 28.64
+},
+{
+"word": "kilitli",
+"start": 28.64,
+"end": 29.039
+},
+{
+"word": "kalır.",
+"start": 29.039,
+"end": 29.321
+},
+{
+"word": "Yani",
+"start": 29.537,
+"end": 29.816
+},
+{
+"word": "kilit",
+"start": 29.816,
+"end": 30.094
+},
+{
+"word": "anahtarını",
+"start": 30.094,
+"end": 30.719
+},
+{
+"word": "tanımıyor,",
+"start": 30.719,
+"end": 31.229
+},
+{
+"word": "sadece",
+"start": 31.529,
+"end": 31.914
+},
+{
+"word": "beş",
+"start": 31.914,
+"end": 32.073
+},
+{
+"word": "yüksekliği",
+"start": 32.073,
+"end": 32.571
+},
+{
+"word": "ölçüyor.",
+"start": 32.571,
+"end": 32.957
+},
+{
+"word": "Ve",
+"start": 33.173,
+"end": 33.386
+},
+{
+"word": "o",
+"start": 33.386,
+"end": 33.598
+},
+{
+"word": "beş",
+"start": 33.598,
+"end": 33.811
+},
+{
+"word": "minik",
+"start": 33.811,
+"end": 34.175
+},
+{
+"word": "bekçi,",
+"start": 34.175,
+"end": 34.54
+},
+{
+"word": "her",
+"start": 34.782,
+"end": 34.924
+},
+{
+"word": "seferinde",
+"start": 34.924,
+"end": 35.373
+},
+{
+"word": "aynı",
+"start": 35.373,
+"end": 35.618
+},
+{
+"word": "çizgide",
+"start": 35.618,
+"end": 35.965
+},
+{
+"word": "buluşuyor.",
+"start": 35.965,
+"end": 36.414
+}
+],
+"lines": [
+{
+"text": "Bu kilidin içinde beş minik bekçi var.",
+"start": 0.042,
+"end": 1.781
+},
+{
+"text": "Anahtarı sokuyorsun, çeviriyorsun ve kapı açılıyor.",
+"start": 1.997,
+"end": 4.537
+},
+{
+"text": "İçeride beş pim var, her biri iki parça, üstünde de yay.",
+"start": 4.754,
+"end": 8.253
+},
+{
+"text": "Anahtar yokken yaylar pimleri aşağı iter, göbek dönemez.",
+"start": 8.469,
+"end": 11.864
+},
+{
+"text": "Komşunun anahtarını denersen bir pim fazla kalkar, biri eksik kalır.",
+"start": 12.081,
+"end": 15.796
+},
+{
+"text": "Göbek kıpırdamaz bile.",
+"start": 16.012,
+"end": 17.068
+},
+{
+"text": "Doğru anahtarın her çentiği, bir pimi tam gereken yüksekliğe kaldırır.",
+"start": 17.285,
+"end": 21.173
+},
+{
+"text": "O an beş pimin ek yeri, göbeğin kenarındaki tek çizgiye dizilir.",
+"start": 21.39,
+"end": 24.847
+},
+{
+"text": "Her pim aslında minik bir sürgü: biri bile çizgiyi geçse göbek kilitli kalır.",
+"start": 25.064,
+"end": 29.321
+},
+{
+"text": "Yani kilit anahtarını tanımıyor, sadece beş yüksekliği ölçüyor.",
+"start": 29.537,
+"end": 32.957
+},
+{
+"text": "Ve o beş minik bekçi, her seferinde aynı çizgide buluşuyor.",
+"start": 33.173,
+"end": 36.414
+}
+],
+"duration": 36.631
+}
