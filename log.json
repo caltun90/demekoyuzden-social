@@ -1832,5 +1832,22 @@
    "instagram": "6b2a338c080fe2ef03ac6fde"
   },
   "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 fermuar Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile yine kalıcı olmadı (12 video denendi, geri okunmuyor); Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "kapi-kilidi",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Kapı kilidi doğru anahtarı nasıl tanıyor? (pimli silindir: her yuvada alt pim, üst pim ve yay; anahtar yokken yay üst pimleri göbek ile gövde arasındaki çizgiye iter, göbek dönmez; doğru anahtarın çentikleri her pim çiftinin ek yerini tek çizgiye, kesme hattına kaldırır; yanlış anahtarda bir pim fazla ya da eksik kalır; her pim minik bir sürgü benzetmesi). Çizgi stili, kalıp B; ahşap kapı, kilit kesiti ve anahtarlar kodla çizildi. Yürüyen merdiven Short'unun devamı (ANALIZ 21-27 Aralık karar 2); kilit açma yöntemi anlatılmadı.",
+  "baslik": "Kilit doğru anahtarı nasıl tanıyor? İçinde 5 minik bekçi var",
+  "kaynaklar": [
+   "Wikipedia: Pin tumbler lock",
+   "Explain That Stuff: How locks work (Yale kilitleri)",
+   "MIT Guide to Lock Picking, Bölüm 2: How a Key Opens a Lock"
+  ],
+  "sure_sn": 37.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "8-bit Music for GameDev - 02. Perilous Dungeon (HydroGene, CC0)"
  }
 ]

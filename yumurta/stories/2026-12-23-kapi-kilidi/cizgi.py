@@ -166,12 +166,12 @@ def kur(s):
     PL.append(Plan(c[2], c[3], ZEMIN, [(c[2], 640, 970, 1.0), (c[3], 640, 975, 1.06)],
         efektler=[lambda o, t, cam: sahne(o, cam, None, 0),
                   lambda o, t, cam: ef_etiket(o, t, W('beş') - .05, c[3] + .1, (640, 420), '5 pim', cam, KOYU, 60),
-                  lambda o, t, cam: ef_ok(o, t, W('parça') - .3, c[3] + .1, (1180, 1240), (920, 1110), cam=cam, renk=SARI),
-                  lambda o, t, cam: ef_etiket(o, t, W('parça') - .3, c[3] + .1, (1110, 1300), 'alt pim', cam, PIRINC2, 50),
-                  lambda o, t, cam: ef_ok(o, t, W('parça') - .1, c[3] + .1, (1180, 760), (920, 870), cam=cam, renk=GUMUS),
-                  lambda o, t, cam: ef_etiket(o, t, W('parça') - .1, c[3] + .1, (1110, 700), 'üst pim', cam, KOYU, 50),
-                  lambda o, t, cam: ef_ok(o, t, W('yay') - .2, c[3] + .1, (180, 420), (340, 600), cam=cam, renk=MAVI),
-                  lambda o, t, cam: ef_etiket(o, t, W('yay') - .2, c[3] + .1, (200, 380), 'yay', cam, MAVI, 54)]))
+                  lambda o, t, cam: ef_ok(o, t, W('parça') - .3, c[3] + .1, (250, 1030), (335, 1110), cam=cam, renk=SARI),
+                  lambda o, t, cam: ef_etiket(o, t, W('parça') - .3, c[3] + .1, (250, 990), 'alt pim', cam, PIRINC2, 44),
+                  lambda o, t, cam: ef_ok(o, t, W('parça') - .1, c[3] + .1, (990, 450), (900, 800), cam=cam, renk=GUMUS),
+                  lambda o, t, cam: ef_etiket(o, t, W('parça') - .1, c[3] + .1, (990, 410), 'üst pim', cam, KOYU, 50),
+                  lambda o, t, cam: ef_ok(o, t, W('yay') - .2, c[3] + .1, (260, 440), (350, 620), cam=cam, renk=MAVI),
+                  lambda o, t, cam: ef_etiket(o, t, W('yay') - .2, c[3] + .1, (260, 400), 'yay', cam, MAVI, 54)]))
 
     # 3) Anahtar yokken yaylar pimleri aşağı iter, göbek dönemez: üst pimler çizgiyi kesiyor, önden görünüş titrer.
     t_it = W('iter') - .3
@@ -257,7 +257,7 @@ def kur(s):
         'sure': son,
         'kapak': {'ust': 'bu kilidin içinde', 'dev': 'kilit', 'alt': 'anahtarı nasıl tanıyor?', 'until': 1.45, 'y': .15},
         'sarsinti': [(t_k, 9)],
-        'kartlar': [(c[2] + .2, c[3] - .1, 'Kaynak: Explain That Stuff', 'Çoğu kapı kilidinde 5-6 pim', .5)],
+        'kartlar': [(c[1] + .3, c[2] - .1, 'Kaynak: Explain That Stuff', 'Çoğu kapı kilidinde 5-6 pim', .58)],
         'altyazi_y': .71,
         'cues': cues,
     }
