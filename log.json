@@ -1856,5 +1856,23 @@
    "instagram": "6b2b7d47837d64d0dbf517e7"
   },
   "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00."
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "ayna-goz",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Aynada gözünün kaydığını neden göremezsin? (sakkadik maskeleme: aynada bir gözünden öbürüne bakınca hareket görünmez, yanındaki biri görür; göz sıçrarken beyin görüntüyü yaklaşık saniyenin onda biri kadar keser; araştırmacılara göre bu sayede dünya her bakışta sarsılmıyor; telefonun ön kamerası gecikmeli gösterdiği için orada görünür; film montajındaki kesme benzetmesi). Çizgi stili, kalıp A (izleyici aynada dener); ayna yakın planı, gözler, zaman şeridi, film şeridi ve telefon kodla çizildi. Tavsiye yok.",
+  "baslik": "Aynada gözünün kaydığını neden göremezsin? Beynin o anı kesip atıyor",
+  "kaynaklar": [
+   "Indiana Public Media, A Moment of Science: Saccadic Suppression",
+   "Michael Bach, Freiburg Üniversitesi: Saccadic Suppression",
+   "Mathôt ve ark. 2015, Intrasaccadic perception triggers pupillary constriction, PeerJ 3:e1150 (PMC4558071)",
+   "Wikipedia: Saccadic masking (Erdmann ve Dodge 1898)"
+  ],
+  "sure_sn": 35.3,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Lost memories - ambiant soundscape (xkeril, CC0)"
  }
 ]
