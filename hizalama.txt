@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 87 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.42 sn
+00 tamam  skor 0.91  ort. fark 0.02 sn  en büyük 0.07 sn | Aynada gözlerinin kıpırdadığını asla göremezsin.
+01 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.08 sn | Şimdi dene: aynada sol gözüne bak, sonra sağ gözüne.
+02 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.29 sn | Bakışın atladı ama gözlerin hiç kıpırdamamış gibi.
+03 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.08 sn | Yanındaki biriyse gözlerinin oynadığını açıkça görür.
+04 tamam  skor 0.91  ort. fark 0.26 sn  en büyük 0.42 sn | Çünkü göz bir noktadan ötekine sıçrarken beyin görüntüyü bir anlığına kapatıyor.
+05 tamam  skor 0.86  ort. fark 0.16 sn  en büyük 0.23 sn | Bu kesinti saniyenin onda biri kadar sürüyor.
+06 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.18 sn | Araştırmacılara göre bu sayede dünya her bakışta sarsılmıyor.
+07 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.15 sn | Tıpkı film montajındaki kesme gibi: aradaki kayışı hiç görmüyorsun.
+08 tamam  skor 0.86  ort. fark 0.22 sn  en büyük 0.30 sn | Telefonun ön kamerasında ise gözünün kaydığını görebilirsin.
+09 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.16 sn | Çünkü kamera birazcık geç gösteriyor, hareketi bittikten sonra görüyorsun.
+10 tamam  skor 0.84  ort. fark 0.09 sn  en büyük 0.20 sn | Yani aynada gözlerin kıpırdıyor; o anı beyin kesip atıyor.

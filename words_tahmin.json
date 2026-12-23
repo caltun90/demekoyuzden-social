@@ -1,0 +1,497 @@
+{
+"words": [
+{
+"word": "Aynada",
+"start": 0.04,
+"end": 0.328
+},
+{
+"word": "gözlerinin",
+"start": 0.328,
+"end": 0.702
+},
+{
+"word": "kıpırdadığını",
+"start": 0.702,
+"end": 1.245
+},
+{
+"word": "asla",
+"start": 1.245,
+"end": 1.448
+},
+{
+"word": "göremezsin.",
+"start": 1.448,
+"end": 1.821
+},
+{
+"word": "Şimdi",
+"start": 2.029,
+"end": 2.261
+},
+{
+"word": "dene:",
+"start": 2.261,
+"end": 2.493
+},
+{
+"word": "aynada",
+"start": 2.909,
+"end": 3.315
+},
+{
+"word": "sol",
+"start": 3.315,
+"end": 3.481
+},
+{
+"word": "gözüne",
+"start": 3.481,
+"end": 3.887
+},
+{
+"word": "bak,",
+"start": 3.887,
+"end": 4.053
+},
+{
+"word": "sonra",
+"start": 4.301,
+"end": 4.573
+},
+{
+"word": "sağ",
+"start": 4.573,
+"end": 4.731
+},
+{
+"word": "gözüne.",
+"start": 4.731,
+"end": 5.115
+},
+{
+"word": "Bakışın",
+"start": 5.323,
+"end": 5.75
+},
+{
+"word": "atladı",
+"start": 5.75,
+"end": 6.176
+},
+{
+"word": "ama",
+"start": 6.176,
+"end": 6.477
+},
+{
+"word": "gözlerin",
+"start": 6.477,
+"end": 6.904
+},
+{
+"word": "hiç",
+"start": 6.904,
+"end": 7.079
+},
+{
+"word": "kıpırdamamış",
+"start": 7.079,
+"end": 7.757
+},
+{
+"word": "gibi.",
+"start": 7.757,
+"end": 8.058
+},
+{
+"word": "Yanındaki",
+"start": 8.266,
+"end": 8.739
+},
+{
+"word": "biriyse",
+"start": 8.739,
+"end": 9.104
+},
+{
+"word": "gözlerinin",
+"start": 9.104,
+"end": 9.577
+},
+{
+"word": "oynadığını",
+"start": 9.577,
+"end": 10.158
+},
+{
+"word": "açıkça",
+"start": 10.158,
+"end": 10.523
+},
+{
+"word": "görür.",
+"start": 10.523,
+"end": 10.781
+},
+{
+"word": "Çünkü",
+"start": 10.989,
+"end": 11.287
+},
+{
+"word": "göz",
+"start": 11.287,
+"end": 11.461
+},
+{
+"word": "bir",
+"start": 11.461,
+"end": 11.634
+},
+{
+"word": "noktadan",
+"start": 11.634,
+"end": 12.056
+},
+{
+"word": "ötekine",
+"start": 12.056,
+"end": 12.601
+},
+{
+"word": "sıçrarken",
+"start": 12.601,
+"end": 13.023
+},
+{
+"word": "beyin",
+"start": 13.023,
+"end": 13.32
+},
+{
+"word": "görüntüyü",
+"start": 13.32,
+"end": 13.866
+},
+{
+"word": "bir",
+"start": 13.866,
+"end": 14.039
+},
+{
+"word": "anlığına",
+"start": 14.039,
+"end": 14.585
+},
+{
+"word": "kapatıyor.",
+"start": 14.585,
+"end": 15.13
+},
+{
+"word": "Bu",
+"start": 15.338,
+"end": 15.493
+},
+{
+"word": "kesinti",
+"start": 15.493,
+"end": 15.871
+},
+{
+"word": "saniyenin",
+"start": 15.871,
+"end": 16.359
+},
+{
+"word": "onda",
+"start": 16.359,
+"end": 16.625
+},
+{
+"word": "biri",
+"start": 16.625,
+"end": 16.891
+},
+{
+"word": "kadar",
+"start": 16.891,
+"end": 17.157
+},
+{
+"word": "sürüyor.",
+"start": 17.157,
+"end": 17.535
+},
+{
+"word": "Araştırmacılara",
+"start": 17.743,
+"end": 18.568
+},
+{
+"word": "göre",
+"start": 18.568,
+"end": 18.836
+},
+{
+"word": "bu",
+"start": 18.836,
+"end": 18.992
+},
+{
+"word": "sayede",
+"start": 18.992,
+"end": 19.372
+},
+{
+"word": "dünya",
+"start": 19.372,
+"end": 19.64
+},
+{
+"word": "her",
+"start": 19.64,
+"end": 19.796
+},
+{
+"word": "bakışta",
+"start": 19.796,
+"end": 20.175
+},
+{
+"word": "sarsılmıyor.",
+"start": 20.175,
+"end": 20.666
+},
+{
+"word": "Tıpkı",
+"start": 20.874,
+"end": 21.132
+},
+{
+"word": "film",
+"start": 21.132,
+"end": 21.283
+},
+{
+"word": "montajındaki",
+"start": 21.283,
+"end": 21.863
+},
+{
+"word": "kesme",
+"start": 21.863,
+"end": 22.12
+},
+{
+"word": "gibi:",
+"start": 22.12,
+"end": 22.378
+},
+{
+"word": "aradaki",
+"start": 22.778,
+"end": 23.258
+},
+{
+"word": "kayışı",
+"start": 23.258,
+"end": 23.629
+},
+{
+"word": "hiç",
+"start": 23.629,
+"end": 23.782
+},
+{
+"word": "görmüyorsun.",
+"start": 23.782,
+"end": 24.262
+},
+{
+"word": "Telefonun",
+"start": 24.47,
+"end": 24.956
+},
+{
+"word": "ön",
+"start": 24.956,
+"end": 25.11
+},
+{
+"word": "kamerasında",
+"start": 25.11,
+"end": 25.705
+},
+{
+"word": "ise",
+"start": 25.705,
+"end": 25.97
+},
+{
+"word": "gözünün",
+"start": 25.97,
+"end": 26.345
+},
+{
+"word": "kaydığını",
+"start": 26.345,
+"end": 26.83
+},
+{
+"word": "görebilirsin.",
+"start": 26.83,
+"end": 27.426
+},
+{
+"word": "Çünkü",
+"start": 27.634,
+"end": 27.935
+},
+{
+"word": "kamera",
+"start": 27.935,
+"end": 28.361
+},
+{
+"word": "birazcık",
+"start": 28.361,
+"end": 28.787
+},
+{
+"word": "geç",
+"start": 28.787,
+"end": 28.962
+},
+{
+"word": "gösteriyor,",
+"start": 28.962,
+"end": 29.514
+},
+{
+"word": "hareketi",
+"start": 29.762,
+"end": 30.178
+},
+{
+"word": "bittikten",
+"start": 30.178,
+"end": 30.499
+},
+{
+"word": "sonra",
+"start": 30.499,
+"end": 30.726
+},
+{
+"word": "görüyorsun.",
+"start": 30.726,
+"end": 31.142
+},
+{
+"word": "Yani",
+"start": 31.35,
+"end": 31.617
+},
+{
+"word": "aynada",
+"start": 31.617,
+"end": 31.995
+},
+{
+"word": "gözlerin",
+"start": 31.995,
+"end": 32.373
+},
+{
+"word": "kıpırdıyor;",
+"start": 32.373,
+"end": 32.862
+},
+{
+"word": "o",
+"start": 33.358,
+"end": 33.507
+},
+{
+"word": "anı",
+"start": 33.507,
+"end": 33.761
+},
+{
+"word": "beyin",
+"start": 33.761,
+"end": 34.015
+},
+{
+"word": "kesip",
+"start": 34.015,
+"end": 34.27
+},
+{
+"word": "atıyor.",
+"start": 34.27,
+"end": 34.63
+}
+],
+"lines": [
+{
+"text": "Aynada gözlerinin kıpırdadığını asla göremezsin.",
+"start": 0.04,
+"end": 1.821
+},
+{
+"text": "Şimdi dene: aynada sol gözüne bak, sonra sağ gözüne.",
+"start": 2.029,
+"end": 5.115
+},
+{
+"text": "Bakışın atladı ama gözlerin hiç kıpırdamamış gibi.",
+"start": 5.323,
+"end": 8.058
+},
+{
+"text": "Yanındaki biriyse gözlerinin oynadığını açıkça görür.",
+"start": 8.266,
+"end": 10.781
+},
+{
+"text": "Çünkü göz bir noktadan ötekine sıçrarken beyin görüntüyü bir anlığına kapatıyor.",
+"start": 10.989,
+"end": 15.13
+},
+{
+"text": "Bu kesinti saniyenin onda biri kadar sürüyor.",
+"start": 15.338,
+"end": 17.535
+},
+{
+"text": "Araştırmacılara göre bu sayede dünya her bakışta sarsılmıyor.",
+"start": 17.743,
+"end": 20.666
+},
+{
+"text": "Tıpkı film montajındaki kesme gibi: aradaki kayışı hiç görmüyorsun.",
+"start": 20.874,
+"end": 24.262
+},
+{
+"text": "Telefonun ön kamerasında ise gözünün kaydığını görebilirsin.",
+"start": 24.47,
+"end": 27.426
+},
+{
+"text": "Çünkü kamera birazcık geç gösteriyor, hareketi bittikten sonra görüyorsun.",
+"start": 27.634,
+"end": 31.142
+},
+{
+"text": "Yani aynada gözlerin kıpırdıyor; o anı beyin kesip atıyor.",
+"start": 31.35,
+"end": 34.63
+}
+],
+"duration": 34.838
+}
