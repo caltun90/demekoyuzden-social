@@ -1,0 +1,49 @@
+{
+ "DUR": 35.288000000000004,
+ "cues": [
+  {
+   "t": 1.979,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.273,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.216,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.939,
+   "type": "whoosh"
+  },
+  {
+   "t": 15.288,
+   "type": "whoosh"
+  },
+  {
+   "t": 17.693,
+   "type": "whoosh"
+  },
+  {
+   "t": 20.824,
+   "type": "whoosh"
+  },
+  {
+   "t": 22.137,
+   "type": "boom"
+  },
+  {
+   "t": 24.42,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.584,
+   "type": "whoosh"
+  },
+  {
+   "t": 31.3,
+   "type": "whoosh"
+  }
+ ]
+}

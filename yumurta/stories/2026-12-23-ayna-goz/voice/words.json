@@ -2,438 +2,438 @@
 "words": [
 {
 "word": "Aynada",
-"start": 0.04,
-"end": 0.328
+"start": 0.061,
+"end": 0.283
 },
 {
 "word": "gözlerinin",
-"start": 0.328,
-"end": 0.702
+"start": 0.324,
+"end": 0.647
 },
 {
 "word": "kıpırdadığını",
-"start": 0.702,
-"end": 1.245
+"start": 0.688,
+"end": 1.072
 },
 {
 "word": "asla",
-"start": 1.245,
-"end": 1.448
+"start": 1.173,
+"end": 1.436
 },
 {
 "word": "göremezsin.",
-"start": 1.448,
-"end": 1.821
+"start": 1.456,
+"end": 1.84
 },
 {
 "word": "Şimdi",
-"start": 2.029,
-"end": 2.261
+"start": 2.049,
+"end": 2.29
 },
 {
 "word": "dene:",
-"start": 2.261,
-"end": 2.493
+"start": 2.33,
+"end": 2.53
 },
 {
 "word": "aynada",
-"start": 2.909,
-"end": 3.315
+"start": 2.951,
+"end": 3.271
 },
 {
 "word": "sol",
-"start": 3.315,
-"end": 3.481
+"start": 3.312,
+"end": 3.512
 },
 {
 "word": "gözüne",
-"start": 3.481,
-"end": 3.887
+"start": 3.532,
+"end": 3.792
 },
 {
 "word": "bak,",
-"start": 3.887,
-"end": 4.053
+"start": 3.832,
+"end": 4.093
 },
 {
 "word": "sonra",
-"start": 4.301,
-"end": 4.573
+"start": 4.313,
+"end": 4.554
 },
 {
 "word": "sağ",
-"start": 4.573,
-"end": 4.731
+"start": 4.594,
+"end": 4.774
 },
 {
 "word": "gözüne.",
-"start": 4.731,
+"start": 4.814,
 "end": 5.115
 },
 {
 "word": "Bakışın",
-"start": 5.323,
-"end": 5.75
+"start": 5.364,
+"end": 5.705
 },
 {
 "word": "atladı",
-"start": 5.75,
-"end": 6.176
+"start": 5.726,
+"end": 6.027
 },
 {
 "word": "ama",
-"start": 6.176,
-"end": 6.477
+"start": 6.469,
+"end": 6.61
 },
 {
 "word": "gözlerin",
-"start": 6.477,
-"end": 6.904
+"start": 6.63,
+"end": 7.072
 },
 {
 "word": "hiç",
-"start": 6.904,
-"end": 7.079
+"start": 7.113,
+"end": 7.274
 },
 {
 "word": "kıpırdamamış",
-"start": 7.079,
-"end": 7.757
+"start": 7.334,
+"end": 7.857
 },
 {
 "word": "gibi.",
-"start": 7.757,
-"end": 8.058
+"start": 7.877,
+"end": 8.017
 },
 {
 "word": "Yanındaki",
-"start": 8.266,
-"end": 8.739
+"start": 8.327,
+"end": 8.709
 },
 {
 "word": "biriyse",
-"start": 8.739,
-"end": 9.104
+"start": 8.729,
+"end": 9.091
 },
 {
 "word": "gözlerinin",
-"start": 9.104,
-"end": 9.577
+"start": 9.151,
+"end": 9.614
 },
 {
 "word": "oynadığını",
-"start": 9.577,
-"end": 10.158
+"start": 9.654,
+"end": 9.996
 },
 {
 "word": "açıkça",
-"start": 10.158,
-"end": 10.523
+"start": 10.117,
+"end": 10.479
 },
 {
 "word": "görür.",
-"start": 10.523,
-"end": 10.781
+"start": 10.499,
+"end": 10.72
 },
 {
 "word": "Çünkü",
-"start": 10.989,
-"end": 11.287
+"start": 11.19,
+"end": 11.391
 },
 {
 "word": "göz",
-"start": 11.287,
-"end": 11.461
+"start": 11.432,
+"end": 11.673
 },
 {
 "word": "bir",
-"start": 11.461,
-"end": 11.634
+"start": 11.793,
+"end": 11.894
 },
 {
 "word": "noktadan",
-"start": 11.634,
-"end": 12.056
+"start": 11.914,
+"end": 12.256
 },
 {
 "word": "ötekine",
-"start": 12.056,
-"end": 12.601
+"start": 12.296,
+"end": 12.597
 },
 {
 "word": "sıçrarken",
-"start": 12.601,
-"end": 13.023
+"start": 12.617,
+"end": 13.16
 },
 {
 "word": "beyin",
-"start": 13.023,
-"end": 13.32
+"start": 13.441,
+"end": 13.662
 },
 {
 "word": "görüntüyü",
-"start": 13.32,
-"end": 13.866
+"start": 13.703,
+"end": 14.145
 },
 {
 "word": "bir",
-"start": 13.866,
-"end": 14.039
+"start": 14.205,
+"end": 14.346
 },
 {
 "word": "anlığına",
-"start": 14.039,
-"end": 14.585
+"start": 14.406,
+"end": 14.708
 },
 {
 "word": "kapatıyor.",
-"start": 14.585,
+"start": 14.728,
 "end": 15.13
 },
 {
 "word": "Bu",
-"start": 15.338,
-"end": 15.493
+"start": 15.52,
+"end": 15.58
 },
 {
 "word": "kesinti",
-"start": 15.493,
-"end": 15.871
+"start": 15.621,
+"end": 15.983
 },
 {
 "word": "saniyenin",
-"start": 15.871,
-"end": 16.359
+"start": 16.003,
+"end": 16.467
 },
 {
 "word": "onda",
-"start": 16.359,
-"end": 16.625
+"start": 16.588,
+"end": 16.809
 },
 {
 "word": "biri",
-"start": 16.625,
-"end": 16.891
+"start": 16.829,
+"end": 16.97
 },
 {
 "word": "kadar",
-"start": 16.891,
-"end": 17.157
+"start": 17.011,
+"end": 17.232
 },
 {
 "word": "sürüyor.",
-"start": 17.157,
-"end": 17.535
+"start": 17.252,
+"end": 17.534
 },
 {
 "word": "Araştırmacılara",
-"start": 17.743,
-"end": 18.568
+"start": 17.764,
+"end": 18.429
 },
 {
 "word": "göre",
-"start": 18.568,
-"end": 18.836
+"start": 18.449,
+"end": 18.61
 },
 {
 "word": "bu",
-"start": 18.836,
-"end": 18.992
+"start": 18.691,
+"end": 18.791
 },
 {
 "word": "sayede",
-"start": 18.992,
-"end": 19.372
+"start": 18.812,
+"end": 19.154
 },
 {
 "word": "dünya",
-"start": 19.372,
-"end": 19.64
+"start": 19.194,
+"end": 19.497
 },
 {
 "word": "her",
-"start": 19.64,
-"end": 19.796
+"start": 19.557,
+"end": 19.738
 },
 {
 "word": "bakışta",
-"start": 19.796,
-"end": 20.175
+"start": 19.799,
+"end": 20.101
 },
 {
 "word": "sarsılmıyor.",
-"start": 20.175,
-"end": 20.666
+"start": 20.141,
+"end": 20.665
 },
 {
 "word": "Tıpkı",
 "start": 20.874,
-"end": 21.132
+"end": 21.155
 },
 {
 "word": "film",
-"start": 21.132,
-"end": 21.283
+"start": 21.175,
+"end": 21.375
 },
 {
 "word": "montajındaki",
-"start": 21.283,
-"end": 21.863
+"start": 21.395,
+"end": 21.917
 },
 {
 "word": "kesme",
-"start": 21.863,
-"end": 22.12
+"start": 21.937,
+"end": 22.217
 },
 {
 "word": "gibi:",
-"start": 22.12,
-"end": 22.378
+"start": 22.237,
+"end": 22.398
 },
 {
 "word": "aradaki",
-"start": 22.778,
-"end": 23.258
+"start": 22.799,
+"end": 23.079
 },
 {
 "word": "kayışı",
-"start": 23.258,
-"end": 23.629
+"start": 23.119,
+"end": 23.42
 },
 {
 "word": "hiç",
-"start": 23.629,
-"end": 23.782
+"start": 23.48,
+"end": 23.66
 },
 {
 "word": "görmüyorsun.",
-"start": 23.782,
-"end": 24.262
+"start": 23.701,
+"end": 24.182
 },
 {
 "word": "Telefonun",
-"start": 24.47,
-"end": 24.956
+"start": 24.732,
+"end": 25.114
 },
 {
 "word": "ön",
-"start": 24.956,
-"end": 25.11
+"start": 25.254,
+"end": 25.355
 },
 {
 "word": "kamerasında",
-"start": 25.11,
-"end": 25.705
+"start": 25.375,
+"end": 25.878
 },
 {
 "word": "ise",
-"start": 25.705,
-"end": 25.97
+"start": 25.898,
+"end": 26.079
 },
 {
 "word": "gözünün",
-"start": 25.97,
-"end": 26.345
+"start": 26.199,
+"end": 26.501
 },
 {
 "word": "kaydığını",
-"start": 26.345,
-"end": 26.83
+"start": 26.541,
+"end": 26.903
 },
 {
 "word": "görebilirsin.",
-"start": 26.83,
+"start": 26.923,
 "end": 27.426
 },
 {
 "word": "Çünkü",
-"start": 27.634,
-"end": 27.935
+"start": 27.795,
+"end": 27.995
 },
 {
 "word": "kamera",
-"start": 27.935,
-"end": 28.361
+"start": 28.035,
+"end": 28.336
 },
 {
 "word": "birazcık",
-"start": 28.361,
-"end": 28.787
+"start": 28.456,
+"end": 28.877
 },
 {
 "word": "geç",
-"start": 28.787,
-"end": 28.962
+"start": 28.917,
+"end": 29.077
 },
 {
 "word": "gösteriyor,",
-"start": 28.962,
-"end": 29.514
+"start": 29.097,
+"end": 29.538
 },
 {
 "word": "hareketi",
-"start": 29.762,
-"end": 30.178
+"start": 29.759,
+"end": 30.1
 },
 {
 "word": "bittikten",
-"start": 30.178,
-"end": 30.499
+"start": 30.12,
+"end": 30.52
 },
 {
 "word": "sonra",
-"start": 30.499,
-"end": 30.726
+"start": 30.541,
+"end": 30.741
 },
 {
 "word": "görüyorsun.",
-"start": 30.726,
+"start": 30.761,
 "end": 31.142
 },
 {
 "word": "Yani",
-"start": 31.35,
-"end": 31.617
+"start": 31.371,
+"end": 31.612
 },
 {
 "word": "aynada",
-"start": 31.617,
-"end": 31.995
+"start": 31.773,
+"end": 32.075
 },
 {
 "word": "gözlerin",
-"start": 31.995,
-"end": 32.373
+"start": 32.095,
+"end": 32.437
 },
 {
 "word": "kıpırdıyor;",
-"start": 32.373,
-"end": 32.862
+"start": 32.477,
+"end": 32.92
 },
 {
 "word": "o",
-"start": 33.358,
-"end": 33.507
+"start": 33.382,
+"end": 33.463
 },
 {
 "word": "anı",
-"start": 33.507,
-"end": 33.761
+"start": 33.543,
+"end": 33.744
 },
 {
 "word": "beyin",
-"start": 33.761,
-"end": 34.015
+"start": 33.805,
+"end": 34.086
 },
 {
 "word": "kesip",
-"start": 34.015,
-"end": 34.27
+"start": 34.147,
+"end": 34.428
 },
 {
 "word": "atıyor.",
-"start": 34.27,
-"end": 34.63
+"start": 34.469,
+"end": 34.69
 }
 ],
 "lines": [
@@ -493,5 +493,6 @@
 "end": 34.63
 }
 ],
-"duration": 34.838
+"duration": 34.838,
+"hizalama": "whisperx-tr"
 }
