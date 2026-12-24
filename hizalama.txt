@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 93 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.11 sn, en büyük 0.31 sn
+00 tamam  skor 0.82  ort. fark 0.07 sn  en büyük 0.16 sn | Bu çorbanın içinde milyarlarca minik pervane dönüyor.
+01 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.06 sn | Mikrodalgada iki dakika: çorba kaynıyor, tabak ılık.
+02 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.28 sn | Fırındaki magnetron, saniyede iki buçuk milyar kez titreşen bir dalga yollar.
+03 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.09 sn | Her su molekülünün bir ucu artı, bir ucu eksidir.
+04 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.20 sn | Dalga yön değiştirdikçe molekül de peşinden döner.
+05 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.31 sn | Milyarlarca molekül dönüp birbirine sürtünür, o sürtünme ısıdır.
+06 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.28 sn | Kuru tabakta su yok denecek kadar az; tabak ısısını çorbadan alır.
+07 tamam  skor 0.91  ort. fark 0.20 sn  en büyük 0.28 sn | Ama dalga yemeğin yalnızca iki üç santimine girer.
+08 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.18 sn | Ortası kenardan sızan ısıyla ısınır, o yüzden köftenin ortası soğuk kalabilir.
+09 tamam  skor 0.85  ort. fark 0.14 sn  en büyük 0.30 sn | Yani mikrodalga yemeği değil, içindeki suyu ısıtıyor.
+10 tamam  skor 0.84  ort. fark 0.12 sn  en büyük 0.22 sn | Kapağı açtığın anda o minik pervaneler duruyor.
