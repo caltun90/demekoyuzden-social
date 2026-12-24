@@ -1,0 +1,1356 @@
+{
+"text": "Penceresiz bir laboratuvarda uyuyan 33 gönüllü ayı hiç görmüyordu. Ama Dolunay günlerinde derin uykuları %30 azaldı. Uykuya dalmaları 5 dakika uzadı ve 20 dakika daha az uyudular. 2021'de başka bir ekip insanların Dolunay'dan önceki günlerde daha geç yatıp daha az uyuduğunu gösterdi. Ama dikkat, başka bazı çalışmalar bu etkiyi bulamadı. Yani konu hala tartışmalı. Yine de bir ihtimal var. Ay gidince uykunun bu küçük dalgalanması da kaybolabilir. Milyonlarca yıl sonra. Asıl büyük değişiklik çok yavaş gelir. Dünya kendi ekseni etrafında dönerken bir topaç gibi hafifçe yalpalar. Ayın çekimi bu yalpalamayı dengeleyen bir el gibi çalışıyor. Dünyanın ekseni bu sayede yaklaşık 22 ile 24,5 derece arasında kalıyor. Bu küçük salınım yaklaşık 41 bin yılda bir tamamlanır. 1993'te Fransız gökbilimçiler bir hesap yaptı. Ay olmasaydı dünyanın ekseninin milyonlarca yıl içinde çok daha büyük açılarla savrulabileceğini buldular. Bu da mevsimlerin çok daha sert olması demek. Ama 2012'de başka bir ekip bu savrulmanın sanıldığından daha küçük kalabileceğini hesapladı. Yani bu konuda bilim insanları da henüz tam anlaşabilmiş değil. Kesin olan bir şey var. Ay dünyanın dönüşünü de yavaşlatıyor. Gelgitlerin sürtünmesi dünyayı her yüzyılda yaklaşık 2 milisaniye frenliyor. Yani günler çok yavaş da olsa uzuyor. Ay gidince bu frende kalkar. Peki gerçek hayatta ay kaybolacak mı? Hayır ama ilginç bir şey yapıyor. Apollo astronotlarının aya bıraktığı aynalara her gece lazer gönderiliyor. Işığın gidip gelme süresinden ayın uzaklığı santimine kadar ölçülüyor.",
+"words": [
+{
+"word": "Penceresiz",
+"start": 0.031,
+"end": 0.591,
+"score": 0.842
+},
+{
+"word": "bir",
+"start": 0.631,
+"end": 0.691,
+"score": 0.752
+},
+{
+"word": "laboratuvarda",
+"start": 0.731,
+"end": 1.392,
+"score": 0.828
+},
+{
+"word": "uyuyan",
+"start": 1.432,
+"end": 1.732,
+"score": 0.8
+},
+{
+"word": "33",
+"start": 1.912,
+"end": 2.012,
+"score": 0.753
+},
+{
+"word": "gönüllü",
+"start": 2.192,
+"end": 2.672,
+"score": 0.928
+},
+{
+"word": "ayı",
+"start": 2.893,
+"end": 3.073,
+"score": 0.899
+},
+{
+"word": "hiç",
+"start": 3.093,
+"end": 3.293,
+"score": 0.923
+},
+{
+"word": "görmüyordu.",
+"start": 3.333,
+"end": 3.853,
+"score": 0.864
+},
+{
+"word": "Ama",
+"start": 4.173,
+"end": 4.313,
+"score": 1.0
+},
+{
+"word": "Dolunay",
+"start": 4.393,
+"end": 4.814,
+"score": 0.821
+},
+{
+"word": "günlerinde",
+"start": 4.834,
+"end": 5.374,
+"score": 0.97
+},
+{
+"word": "derin",
+"start": 5.434,
+"end": 5.674,
+"score": 0.972
+},
+{
+"word": "uykuları",
+"start": 5.714,
+"end": 6.214,
+"score": 0.875
+},
+{
+"word": "%30",
+"start": 6.354,
+"end": 7.055,
+"score": 0.759
+},
+{
+"word": "azaldı.",
+"start": 7.115,
+"end": 7.535,
+"score": 0.996
+},
+{
+"word": "Uykuya",
+"start": 8.175,
+"end": 8.496,
+"score": 0.873
+},
+{
+"word": "dalmaları",
+"start": 8.556,
+"end": 9.016,
+"score": 0.985
+},
+{
+"word": "5",
+"start": 9.216,
+"end": 9.256,
+"score": 1.0
+},
+{
+"word": "dakika",
+"start": 9.296,
+"end": 9.656,
+"score": 0.89
+},
+{
+"word": "uzadı",
+"start": 9.716,
+"end": 10.076,
+"score": 0.822
+},
+{
+"word": "ve",
+"start": 10.156,
+"end": 10.256,
+"score": 0.954
+},
+{
+"word": "20",
+"start": 10.397,
+"end": 10.597,
+"score": 0.659
+},
+{
+"word": "dakika",
+"start": 10.637,
+"end": 11.057,
+"score": 0.861
+},
+{
+"word": "daha",
+"start": 11.077,
+"end": 11.297,
+"score": 0.891
+},
+{
+"word": "az",
+"start": 11.317,
+"end": 11.397,
+"score": 0.608
+},
+{
+"word": "uyudular.",
+"start": 11.477,
+"end": 11.877,
+"score": 0.891
+},
+{
+"word": "2021'de",
+"start": 12.518,
+"end": 13.438,
+"score": 0.806
+},
+{
+"word": "başka",
+"start": 13.538,
+"end": 13.858,
+"score": 0.999
+},
+{
+"word": "bir",
+"start": 13.898,
+"end": 13.998,
+"score": 0.823
+},
+{
+"word": "ekip",
+"start": 14.019,
+"end": 14.299,
+"score": 0.894
+},
+{
+"word": "insanların",
+"start": 14.419,
+"end": 14.999,
+"score": 0.85
+},
+{
+"word": "Dolunay'dan",
+"start": 15.039,
+"end": 15.579,
+"score": 0.865
+},
+{
+"word": "önceki",
+"start": 15.619,
+"end": 15.9,
+"score": 0.993
+},
+{
+"word": "günlerde",
+"start": 15.94,
+"end": 16.42,
+"score": 0.99
+},
+{
+"word": "daha",
+"start": 16.48,
+"end": 16.66,
+"score": 0.97
+},
+{
+"word": "geç",
+"start": 16.7,
+"end": 16.9,
+"score": 0.918
+},
+{
+"word": "yatıp",
+"start": 16.94,
+"end": 17.2,
+"score": 0.838
+},
+{
+"word": "daha",
+"start": 17.26,
+"end": 17.52,
+"score": 0.754
+},
+{
+"word": "az",
+"start": 17.54,
+"end": 17.58,
+"score": 0.496
+},
+{
+"word": "uyuduğunu",
+"start": 17.64,
+"end": 17.961,
+"score": 0.788
+},
+{
+"word": "gösterdi.",
+"start": 17.981,
+"end": 18.541,
+"score": 0.822
+},
+{
+"word": "Ama",
+"start": 19.247,
+"end": 19.367,
+"score": 0.98
+},
+{
+"word": "dikkat,",
+"start": 19.387,
+"end": 19.787,
+"score": 0.945
+},
+{
+"word": "başka",
+"start": 20.047,
+"end": 20.347,
+"score": 0.938
+},
+{
+"word": "bazı",
+"start": 20.407,
+"end": 20.687,
+"score": 0.872
+},
+{
+"word": "çalışmalar",
+"start": 20.707,
+"end": 21.228,
+"score": 0.818
+},
+{
+"word": "bu",
+"start": 21.268,
+"end": 21.328,
+"score": 0.989
+},
+{
+"word": "etkiyi",
+"start": 21.388,
+"end": 21.628,
+"score": 0.945
+},
+{
+"word": "bulamadı.",
+"start": 21.668,
+"end": 22.108,
+"score": 0.965
+},
+{
+"word": "Yani",
+"start": 22.388,
+"end": 22.608,
+"score": 0.921
+},
+{
+"word": "konu",
+"start": 22.648,
+"end": 22.868,
+"score": 1.0
+},
+{
+"word": "hala",
+"start": 22.908,
+"end": 23.248,
+"score": 0.958
+},
+{
+"word": "tartışmalı.",
+"start": 23.288,
+"end": 23.908,
+"score": 0.924
+},
+{
+"word": "Yine",
+"start": 24.349,
+"end": 24.569,
+"score": 0.919
+},
+{
+"word": "de",
+"start": 24.589,
+"end": 24.669,
+"score": 0.996
+},
+{
+"word": "bir",
+"start": 24.689,
+"end": 24.809,
+"score": 0.667
+},
+{
+"word": "ihtimal",
+"start": 24.829,
+"end": 25.189,
+"score": 0.95
+},
+{
+"word": "var.",
+"start": 25.229,
+"end": 25.429,
+"score": 0.843
+},
+{
+"word": "Ay",
+"start": 25.969,
+"end": 26.109,
+"score": 0.871
+},
+{
+"word": "gidince",
+"start": 26.149,
+"end": 26.629,
+"score": 0.97
+},
+{
+"word": "uykunun",
+"start": 26.769,
+"end": 27.15,
+"score": 0.879
+},
+{
+"word": "bu",
+"start": 27.17,
+"end": 27.27,
+"score": 0.838
+},
+{
+"word": "küçük",
+"start": 27.31,
+"end": 27.63,
+"score": 0.999
+},
+{
+"word": "dalgalanması",
+"start": 27.67,
+"end": 28.37,
+"score": 0.954
+},
+{
+"word": "da",
+"start": 28.39,
+"end": 28.47,
+"score": 0.993
+},
+{
+"word": "kaybolabilir.",
+"start": 28.51,
+"end": 29.19,
+"score": 0.954
+},
+{
+"word": "Milyonlarca",
+"start": 30.01,
+"end": 30.671,
+"score": 0.921
+},
+{
+"word": "yıl",
+"start": 30.691,
+"end": 30.811,
+"score": 0.999
+},
+{
+"word": "sonra.",
+"start": 30.851,
+"end": 31.191,
+"score": 0.872
+},
+{
+"word": "Asıl",
+"start": 31.831,
+"end": 32.091,
+"score": 0.913
+},
+{
+"word": "büyük",
+"start": 32.111,
+"end": 32.311,
+"score": 0.996
+},
+{
+"word": "değişiklik",
+"start": 32.351,
+"end": 32.811,
+"score": 0.89
+},
+{
+"word": "çok",
+"start": 32.871,
+"end": 33.071,
+"score": 0.764
+},
+{
+"word": "yavaş",
+"start": 33.111,
+"end": 33.371,
+"score": 0.996
+},
+{
+"word": "gelir.",
+"start": 33.391,
+"end": 33.672,
+"score": 0.909
+},
+{
+"word": "Dünya",
+"start": 34.332,
+"end": 34.592,
+"score": 0.928
+},
+{
+"word": "kendi",
+"start": 34.612,
+"end": 34.912,
+"score": 0.814
+},
+{
+"word": "ekseni",
+"start": 34.932,
+"end": 35.192,
+"score": 0.702
+},
+{
+"word": "etrafında",
+"start": 35.212,
+"end": 35.652,
+"score": 0.886
+},
+{
+"word": "dönerken",
+"start": 35.692,
+"end": 36.212,
+"score": 0.934
+},
+{
+"word": "bir",
+"start": 36.272,
+"end": 36.372,
+"score": 0.878
+},
+{
+"word": "topaç",
+"start": 36.412,
+"end": 36.813,
+"score": 0.936
+},
+{
+"word": "gibi",
+"start": 36.853,
+"end": 37.073,
+"score": 0.868
+},
+{
+"word": "hafifçe",
+"start": 37.133,
+"end": 37.593,
+"score": 0.923
+},
+{
+"word": "yalpalar.",
+"start": 37.613,
+"end": 38.133,
+"score": 0.856
+},
+{
+"word": "Ayın",
+"start": 38.724,
+"end": 38.924,
+"score": 0.865
+},
+{
+"word": "çekimi",
+"start": 38.944,
+"end": 39.425,
+"score": 0.932
+},
+{
+"word": "bu",
+"start": 39.485,
+"end": 39.585,
+"score": 0.852
+},
+{
+"word": "yalpalamayı",
+"start": 39.605,
+"end": 40.206,
+"score": 0.967
+},
+{
+"word": "dengeleyen",
+"start": 40.226,
+"end": 40.767,
+"score": 0.953
+},
+{
+"word": "bir",
+"start": 40.807,
+"end": 40.907,
+"score": 0.701
+},
+{
+"word": "el",
+"start": 40.947,
+"end": 41.067,
+"score": 0.944
+},
+{
+"word": "gibi",
+"start": 41.107,
+"end": 41.247,
+"score": 0.971
+},
+{
+"word": "çalışıyor.",
+"start": 41.267,
+"end": 41.768,
+"score": 1.0
+},
+{
+"word": "Dünyanın",
+"start": 42.228,
+"end": 42.569,
+"score": 0.879
+},
+{
+"word": "ekseni",
+"start": 42.629,
+"end": 43.029,
+"score": 0.848
+},
+{
+"word": "bu",
+"start": 43.109,
+"end": 43.209,
+"score": 0.711
+},
+{
+"word": "sayede",
+"start": 43.23,
+"end": 43.67,
+"score": 0.963
+},
+{
+"word": "yaklaşık",
+"start": 43.69,
+"end": 44.171,
+"score": 0.964
+},
+{
+"word": "22",
+"start": 44.251,
+"end": 44.611,
+"score": 0.65
+},
+{
+"word": "ile",
+"start": 44.831,
+"end": 45.152,
+"score": 0.85
+},
+{
+"word": "24,5",
+"start": 45.292,
+"end": 45.993,
+"score": 0.677
+},
+{
+"word": "derece",
+"start": 46.033,
+"end": 46.313,
+"score": 0.997
+},
+{
+"word": "arasında",
+"start": 46.353,
+"end": 46.714,
+"score": 0.858
+},
+{
+"word": "kalıyor.",
+"start": 46.754,
+"end": 47.094,
+"score": 0.99
+},
+{
+"word": "Bu",
+"start": 47.555,
+"end": 47.635,
+"score": 0.929
+},
+{
+"word": "küçük",
+"start": 47.695,
+"end": 47.975,
+"score": 0.933
+},
+{
+"word": "salınım",
+"start": 48.015,
+"end": 48.416,
+"score": 0.984
+},
+{
+"word": "yaklaşık",
+"start": 48.496,
+"end": 48.916,
+"score": 0.927
+},
+{
+"word": "41",
+"start": 49.097,
+"end": 49.197,
+"score": 0.736
+},
+{
+"word": "bin",
+"start": 49.297,
+"end": 49.637,
+"score": 0.73
+},
+{
+"word": "yılda",
+"start": 49.677,
+"end": 49.917,
+"score": 0.886
+},
+{
+"word": "bir",
+"start": 49.938,
+"end": 50.078,
+"score": 0.838
+},
+{
+"word": "tamamlanır.",
+"start": 50.118,
+"end": 50.698,
+"score": 0.865
+},
+{
+"word": "1993'te",
+"start": 51.966,
+"end": 52.587,
+"score": 0.692
+},
+{
+"word": "Fransız",
+"start": 52.627,
+"end": 53.007,
+"score": 0.914
+},
+{
+"word": "gökbilimçiler",
+"start": 53.027,
+"end": 53.668,
+"score": 0.868
+},
+{
+"word": "bir",
+"start": 53.688,
+"end": 53.768,
+"score": 0.903
+},
+{
+"word": "hesap",
+"start": 53.808,
+"end": 54.108,
+"score": 0.927
+},
+{
+"word": "yaptı.",
+"start": 54.128,
+"end": 54.449,
+"score": 0.944
+},
+{
+"word": "Ay",
+"start": 54.889,
+"end": 55.009,
+"score": 0.838
+},
+{
+"word": "olmasaydı",
+"start": 55.049,
+"end": 55.59,
+"score": 0.893
+},
+{
+"word": "dünyanın",
+"start": 55.63,
+"end": 56.07,
+"score": 0.73
+},
+{
+"word": "ekseninin",
+"start": 56.11,
+"end": 56.631,
+"score": 0.854
+},
+{
+"word": "milyonlarca",
+"start": 56.711,
+"end": 57.431,
+"score": 0.9
+},
+{
+"word": "yıl",
+"start": 57.471,
+"end": 57.591,
+"score": 0.878
+},
+{
+"word": "içinde",
+"start": 57.612,
+"end": 57.892,
+"score": 0.991
+},
+{
+"word": "çok",
+"start": 57.932,
+"end": 58.152,
+"score": 0.888
+},
+{
+"word": "daha",
+"start": 58.192,
+"end": 58.352,
+"score": 0.808
+},
+{
+"word": "büyük",
+"start": 58.392,
+"end": 58.592,
+"score": 0.948
+},
+{
+"word": "açılarla",
+"start": 58.632,
+"end": 59.013,
+"score": 0.873
+},
+{
+"word": "savrulabileceğini",
+"start": 59.053,
+"end": 59.854,
+"score": 0.889
+},
+{
+"word": "buldular.",
+"start": 59.894,
+"end": 60.274,
+"score": 0.857
+},
+{
+"word": "Bu",
+"start": 60.714,
+"end": 60.774,
+"score": 0.829
+},
+{
+"word": "da",
+"start": 60.794,
+"end": 60.874,
+"score": 0.748
+},
+{
+"word": "mevsimlerin",
+"start": 60.894,
+"end": 61.395,
+"score": 0.861
+},
+{
+"word": "çok",
+"start": 61.415,
+"end": 61.595,
+"score": 0.834
+},
+{
+"word": "daha",
+"start": 61.635,
+"end": 61.795,
+"score": 0.795
+},
+{
+"word": "sert",
+"start": 61.815,
+"end": 62.076,
+"score": 0.99
+},
+{
+"word": "olması",
+"start": 62.116,
+"end": 62.396,
+"score": 0.947
+},
+{
+"word": "demek.",
+"start": 62.436,
+"end": 62.736,
+"score": 0.999
+},
+{
+"word": "Ama",
+"start": 63.156,
+"end": 63.317,
+"score": 0.992
+},
+{
+"word": "2012'de",
+"start": 63.377,
+"end": 64.037,
+"score": 0.712
+},
+{
+"word": "başka",
+"start": 64.097,
+"end": 64.418,
+"score": 0.929
+},
+{
+"word": "bir",
+"start": 64.438,
+"end": 64.558,
+"score": 0.882
+},
+{
+"word": "ekip",
+"start": 64.578,
+"end": 64.838,
+"score": 0.83
+},
+{
+"word": "bu",
+"start": 64.978,
+"end": 65.038,
+"score": 0.998
+},
+{
+"word": "savrulmanın",
+"start": 65.078,
+"end": 65.659,
+"score": 0.929
+},
+{
+"word": "sanıldığından",
+"start": 65.699,
+"end": 66.299,
+"score": 0.941
+},
+{
+"word": "daha",
+"start": 66.379,
+"end": 66.56,
+"score": 0.938
+},
+{
+"word": "küçük",
+"start": 66.6,
+"end": 66.84,
+"score": 0.999
+},
+{
+"word": "kalabileceğini",
+"start": 66.88,
+"end": 67.42,
+"score": 0.845
+},
+{
+"word": "hesapladı.",
+"start": 67.44,
+"end": 67.921,
+"score": 0.892
+},
+{
+"word": "Yani",
+"start": 68.501,
+"end": 68.721,
+"score": 0.79
+},
+{
+"word": "bu",
+"start": 68.741,
+"end": 68.822,
+"score": 0.756
+},
+{
+"word": "konuda",
+"start": 68.842,
+"end": 69.122,
+"score": 0.884
+},
+{
+"word": "bilim",
+"start": 69.142,
+"end": 69.362,
+"score": 0.78
+},
+{
+"word": "insanları",
+"start": 69.382,
+"end": 69.802,
+"score": 0.942
+},
+{
+"word": "da",
+"start": 69.822,
+"end": 69.903,
+"score": 0.764
+},
+{
+"word": "henüz",
+"start": 69.923,
+"end": 70.123,
+"score": 0.845
+},
+{
+"word": "tam",
+"start": 70.163,
+"end": 70.283,
+"score": 0.996
+},
+{
+"word": "anlaşabilmiş",
+"start": 70.303,
+"end": 70.823,
+"score": 0.913
+},
+{
+"word": "değil.",
+"start": 70.863,
+"end": 71.024,
+"score": 0.831
+},
+{
+"word": "Kesin",
+"start": 71.684,
+"end": 71.945,
+"score": 0.904
+},
+{
+"word": "olan",
+"start": 71.965,
+"end": 72.145,
+"score": 0.898
+},
+{
+"word": "bir",
+"start": 72.165,
+"end": 72.225,
+"score": 0.989
+},
+{
+"word": "şey",
+"start": 72.265,
+"end": 72.385,
+"score": 0.794
+},
+{
+"word": "var.",
+"start": 72.426,
+"end": 72.586,
+"score": 0.935
+},
+{
+"word": "Ay",
+"start": 73.127,
+"end": 73.327,
+"score": 0.751
+},
+{
+"word": "dünyanın",
+"start": 73.427,
+"end": 73.928,
+"score": 0.863
+},
+{
+"word": "dönüşünü",
+"start": 73.968,
+"end": 74.349,
+"score": 0.999
+},
+{
+"word": "de",
+"start": 74.389,
+"end": 74.449,
+"score": 0.895
+},
+{
+"word": "yavaşlatıyor.",
+"start": 74.469,
+"end": 75.07,
+"score": 0.948
+},
+{
+"word": "Gelgitlerin",
+"start": 75.511,
+"end": 76.112,
+"score": 0.831
+},
+{
+"word": "sürtünmesi",
+"start": 76.152,
+"end": 76.853,
+"score": 0.833
+},
+{
+"word": "dünyayı",
+"start": 76.933,
+"end": 77.454,
+"score": 0.889
+},
+{
+"word": "her",
+"start": 77.514,
+"end": 77.795,
+"score": 0.836
+},
+{
+"word": "yüzyılda",
+"start": 77.855,
+"end": 78.356,
+"score": 0.956
+},
+{
+"word": "yaklaşık",
+"start": 78.396,
+"end": 78.837,
+"score": 0.931
+},
+{
+"word": "2",
+"start": 79.057,
+"end": 79.177,
+"score": 0.544
+},
+{
+"word": "milisaniye",
+"start": 79.217,
+"end": 79.839,
+"score": 0.833
+},
+{
+"word": "frenliyor.",
+"start": 79.879,
+"end": 80.4,
+"score": 0.88
+},
+{
+"word": "Yani",
+"start": 80.82,
+"end": 81.021,
+"score": 0.795
+},
+{
+"word": "günler",
+"start": 81.041,
+"end": 81.341,
+"score": 0.898
+},
+{
+"word": "çok",
+"start": 81.381,
+"end": 81.602,
+"score": 0.999
+},
+{
+"word": "yavaş",
+"start": 81.642,
+"end": 81.882,
+"score": 0.995
+},
+{
+"word": "da",
+"start": 81.922,
+"end": 81.982,
+"score": 0.51
+},
+{
+"word": "olsa",
+"start": 82.022,
+"end": 82.223,
+"score": 0.959
+},
+{
+"word": "uzuyor.",
+"start": 82.283,
+"end": 82.563,
+"score": 0.951
+},
+{
+"word": "Ay",
+"start": 83.044,
+"end": 83.164,
+"score": 0.993
+},
+{
+"word": "gidince",
+"start": 83.184,
+"end": 83.605,
+"score": 0.915
+},
+{
+"word": "bu",
+"start": 83.705,
+"end": 83.785,
+"score": 0.76
+},
+{
+"word": "frende",
+"start": 83.826,
+"end": 84.146,
+"score": 0.907
+},
+{
+"word": "kalkar.",
+"start": 84.186,
+"end": 84.547,
+"score": 0.951
+},
+{
+"word": "Peki",
+"start": 85.168,
+"end": 85.408,
+"score": 0.826
+},
+{
+"word": "gerçek",
+"start": 85.509,
+"end": 85.829,
+"score": 0.916
+},
+{
+"word": "hayatta",
+"start": 85.849,
+"end": 86.09,
+"score": 0.731
+},
+{
+"word": "ay",
+"start": 86.15,
+"end": 86.23,
+"score": 0.53
+},
+{
+"word": "kaybolacak",
+"start": 86.25,
+"end": 86.811,
+"score": 0.942
+},
+{
+"word": "mı?",
+"start": 86.871,
+"end": 87.011,
+"score": 0.677
+},
+{
+"word": "Hayır",
+"start": 87.392,
+"end": 87.672,
+"score": 0.828
+},
+{
+"word": "ama",
+"start": 87.973,
+"end": 88.113,
+"score": 0.723
+},
+{
+"word": "ilginç",
+"start": 88.193,
+"end": 88.474,
+"score": 0.861
+},
+{
+"word": "bir",
+"start": 88.514,
+"end": 88.594,
+"score": 0.844
+},
+{
+"word": "şey",
+"start": 88.634,
+"end": 88.774,
+"score": 0.808
+},
+{
+"word": "yapıyor.",
+"start": 88.794,
+"end": 89.135,
+"score": 0.934
+},
+{
+"word": "Apollo",
+"start": 89.676,
+"end": 90.016,
+"score": 0.785
+},
+{
+"word": "astronotlarının",
+"start": 90.036,
+"end": 90.898,
+"score": 0.9
+},
+{
+"word": "aya",
+"start": 90.998,
+"end": 91.138,
+"score": 0.827
+},
+{
+"word": "bıraktığı",
+"start": 91.158,
+"end": 91.599,
+"score": 0.892
+},
+{
+"word": "aynalara",
+"start": 91.659,
+"end": 92.1,
+"score": 0.926
+},
+{
+"word": "her",
+"start": 92.14,
+"end": 92.441,
+"score": 0.759
+},
+{
+"word": "gece",
+"start": 92.501,
+"end": 92.741,
+"score": 0.934
+},
+{
+"word": "lazer",
+"start": 92.761,
+"end": 93.082,
+"score": 0.899
+},
+{
+"word": "gönderiliyor.",
+"start": 93.122,
+"end": 93.703,
+"score": 0.956
+},
+{
+"word": "Işığın",
+"start": 94.204,
+"end": 94.524,
+"score": 0.82
+},
+{
+"word": "gidip",
+"start": 94.564,
+"end": 94.805,
+"score": 0.997
+},
+{
+"word": "gelme",
+"start": 94.845,
+"end": 95.145,
+"score": 0.97
+},
+{
+"word": "süresinden",
+"start": 95.186,
+"end": 95.767,
+"score": 0.909
+},
+{
+"word": "ayın",
+"start": 95.887,
+"end": 96.067,
+"score": 0.914
+},
+{
+"word": "uzaklığı",
+"start": 96.127,
+"end": 96.628,
+"score": 0.844
+},
+{
+"word": "santimine",
+"start": 96.688,
+"end": 97.349,
+"score": 0.979
+},
+{
+"word": "kadar",
+"start": 97.389,
+"end": 97.65,
+"score": 0.917
+},
+{
+"word": "ölçülüyor.",
+"start": 97.69,
+"end": 98.151,
+"score": 0.89
+}
+],
+"duration": 98.2816875
+}

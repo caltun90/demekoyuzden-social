@@ -1,0 +1,110 @@
+000 tamam 1.00 2.73 sn | Bu gece gökyüzüne baktın ve Ay yok.
+001 tamam 0.91 4.47 sn | Daha birkaç saat önce oradaydı, hem de yılın en büyük hâliyle.
+002 tamam 0.82 5.52 sn | Bu sabah saat dört buçukta Ay, iki bin on sekizden beri Dünya'ya en yakın dolunayını yaşadı.
+003 tamam 0.75 2.90 sn | Herkes balkona çıkıp süper Ay'ın fotoğrafını çekti.
+004 tamam 1.00 3.11 sn | Şimdi diyelim ki bir sonraki gece sen de balkona çıktın.
+005 tamam 1.00 3.47 sn | Gökyüzünde yıldızlar var, bulut yok, ama Ay yok.
+006 tamam 1.00 3.30 sn | Kaybolmadı, batmadı, yok.
+007 tamam 0.88 4.67 sn | Bu tabii ki bir varsayım, Ay'ın bir gecede yok olmasını sağlayacak bilinen bir olay yok.
+008 tamam 0.86 4.52 sn | Ama bu düşünce deneyi bize Ay'ın aslında ne kadar çok iş yaptığını gösteriyor.
+009 tamam 0.83 4.25 sn | Ve en şaşırtıcısı, Ay'ın yokluğunu ilk fark edecek olan sen değilsin.
+010 tamam 1.00 3.50 sn | Denizin dibinde, gözü bile olmayan canlılar olacak.
+011 tamam 1.00 0.50 sn | İlk dakika.
+012 tamam 1.00 3.60 sn | Balkondan baktığında ilk fark ettiğin şey karanlık.
+013 tamam 1.00 3.94 sn | Dolunaylı bir gece, aysız bir geceden kabaca yüz kat daha aydınlıktır.
+014 tamam 1.00 4.37 sn | Şehirde bunu pek hissetmezsin, çünkü sokak lambaları zaten her yeri aydınlatıyor.
+015 tamam 1.00 4.83 sn | Ama köyde, dağda ya da denizde, gece birden zifiri karanlığa döner.
+016 tamam 1.00 1.72 sn | Karşılığında bir hediye alırsın.
+017 ZAYIF 0.67 2.31 sn | Ay'ın ışığı artık yıldızları bastırmıyor.
+018 tamam 1.00 5.58 sn | Karanlık bir yerdeysen, Samanyolu gökyüzünü bir uçtan bir uca kesen soluk bir nehir gibi belirir.
+019 ZAYIF 0.60 2.95 sn | Bir şey daha: Ay'ın ışığı aslında Güneş'in ışığıdır.
+020 tamam 0.86 4.78 sn | Ay sadece dev bir ayna gibi, Güneş'ten gelen ışığın bir kısmını geceye yansıtıyordu.
+021 tamam 1.00 1.17 sn | O ayna gitti.
+022 tamam 1.00 2.33 sn | Karanlıktan herkes aynı şekilde etkilenmez.
+023 tamam 1.00 5.17 sn | Tanzanya'da aslanların insanlara saldırılarını inceleyen araştırmacılar ilginç bir düzen buldu.
+024 tamam 0.79 6.20 sn | Saldırılar en çok dolunaydan sonraki günlerde, Ay'ın geç doğduğu karanlık akşam saatlerinde oluyordu.
+025 tamam 1.00 3.29 sn | Yani karanlık, bazı avcıların en sevdiği saat.
+026 tamam 1.00 3.30 sn | Ay gidince her gece o karanlık akşamlara benzer.
+027 tamam 0.93 5.06 sn | Gece hayvanlarının bir kısmı için bu bir avantaj, bir kısmı içinse yeni bir tehlike.
+028 tamam 1.00 1.64 sn | Ertesi sabah.
+029 tamam 1.00 4.39 sn | Kahvaltıdan sonra haberleri açıyorsun ve ilk garip haber denizden geliyor.
+030 tamam 0.78 4.22 sn | Kanada'daki Fandi Körfezi, dünyanın en büyük gelgitleriyle ünlü.
+031 tamam 1.00 4.18 sn | Orada deniz suyu günde iki kez on altı metreye kadar yükselip alçalabiliyor.
+032 tamam 0.75 3.10 sn | Bu sabah ise gelgit beklenenden çok daha küçük.
+033 tamam 0.75 2.83 sn | Çünkü gelgiti yapan asıl güç Ay'ın çekimi.
+034 tamam 0.88 6.23 sn | Ay, Dünya'nın kendisine bakan tarafındaki suyu biraz daha güçlü çeker ve okyanusta bir kabarma oluşur.
+035 tamam 0.85 4.62 sn | Güneş de gelgit yapar, ama onun gelgit gücü Ay'ınkinin yaklaşık yarısı kadar.
+036 tamam 0.82 4.04 sn | Ay gidince geriye sadece Güneş'in yaptığı daha küçük gelgitler kalır.
+037 tamam 1.00 4.90 sn | Türkiye kıyılarında bu farkı pek görmezsin, çünkü Akdeniz'de gelgit zaten birkaç on santim.
+038 tamam 1.00 5.74 sn | Ama dünyanın başka yerlerinde limanlar, balıkçılar ve kıyıdaki canlılar bunu hemen hisseder.
+039 tamam 1.00 5.92 sn | Gelgitle açılıp kapanan kıyı şeritleri, yengeçlerin, salyangozların ve kuşların yemek masasıdır.
+040 tamam 1.00 1.25 sn | Bir hafta sonra.
+041 tamam 0.80 3.83 sn | Avustralya'daki Büyük Set Resifi'nden ilginç bir haber geliyor.
+042 tamam 1.00 5.85 sn | Resifteki mercanlar her yıl bu mevsimde, dolunaydan birkaç gece sonra aynı anda yumurta bırakır.
+043 tamam 1.00 5.45 sn | Milyarlarca küçük yumurta aynı gece suya yükselir, deniz pembe bir kar yağıyor gibi görünür.
+044 tamam 1.00 3.34 sn | Peki gözü olmayan bir mercan dolunayı nasıl biliyor?
+045 tamam 0.80 3.65 sn | iki bin yedide Kuinslınd Üniversitesi'nden araştırmacılar bir ipucu buldu.
+046 tamam 0.88 4.20 sn | Mercanlarda mavi ışığa duyarlı kriptokrom adlı moleküller var.
+047 tamam 1.00 5.38 sn | Bu moleküller, Ay ışığının zayıf mavisini algılayıp mercanın takvimi gibi çalışıyor olabilir.
+048 tamam 1.00 2.78 sn | Ay gidince o takvimin önemli bir sinyali de gider.
+049 tamam 1.00 6.97 sn | Sinyal kaybolursa mercanlar yumurtalarını aynı gece bırakmakta zorlanabilir ve yumurtaların buluşma şansı azalır.
+050 tamam 0.85 4.44 sn | Bu yüzden Ay'ın yokluğunu ilk fark edenler gözü bile olmayan canlılar olabilir.
+051 tamam 1.00 3.29 sn | Aynı hafta, Güney Afrika'da bir gübre böceği top yuvarlıyor.
+052 tamam 1.00 4.84 sn | Bu böcek gece, topunu rakiplerinden kaçırmak için dümdüz bir çizgide gitmek zorunda.
+053 tamam 0.92 5.34 sn | iki bin üçte araştırmacılar bu böceklerin yönünü Ay ışığının kutuplanmasıyla bulduğunu gösterdi.
+054 tamam 1.00 2.27 sn | Yani Ay, böceğin pusulasıydı.
+055 tamam 1.00 1.30 sn | Ama burada bir sürpriz var.
+056 tamam 0.93 4.85 sn | iki bin on üçte aynı ekip, aysız gecelerde de böceklerin dümdüz gidebildiğini fark etti.
+057 tamam 0.80 4.57 sn | Böcekleri bir planetaryuma götürdüler ve gökyüzünde sadece Samanyolu'nu bıraktılar.
+058 tamam 0.75 1.73 sn | Böcekler yine yollarını buldu.
+059 tamam 0.78 4.10 sn | Başlarına küçük karton şapkalar takılınca ise daireler çizip kayboldular.
+060 tamam 0.91 4.65 sn | Yani gübre böceği, Samanyolu'yla yön bulduğu bilinen ilk hayvan oldu.
+061 tamam 1.00 2.84 sn | Ay gidince böceğin yedek pusulası devreye girer.
+062 tamam 1.00 4.96 sn | Ve o gece gökyüzü daha karanlık olduğu için Samanyolu daha net görünür.
+063 tamam 1.00 1.37 sn | Bir ay sonra.
+064 tamam 0.86 2.02 sn | Bu arada Türkçede bir tuhaflık fark ediyorsun.
+065 tamam 0.78 3.93 sn | Takvimdeki aya da gökyüzündeki Ay'a aynı kelimeyi söylüyoruz.
+066 tamam 0.78 3.80 sn | Çünkü insanlar binlerce yıl zamanı Ay'ın evreleriyle ölçtü.
+067 tamam 0.90 3.72 sn | Yeni aydan yeni aya yaklaşık yirmi dokuz buçuk gün geçer.
+068 tamam 0.92 4.85 sn | Ay gidince o doğal takvim de gider ve geriye kâğıttaki takvim kalır.
+069 tamam 1.00 2.47 sn | Bir kayıp daha var: Güneş tutulmaları.
+070 tamam 0.88 5.63 sn | Güneş, Ay'dan yaklaşık dört yüz kat büyük ama aynı zamanda yaklaşık dört yüz kat daha uzakta.
+071 tamam 0.87 5.88 sn | Bu tesadüf yüzünden gökyüzünde ikisi neredeyse aynı boyda görünür ve Ay, Güneş'i tam örtebilir.
+072 tamam 1.00 3.31 sn | Ay gidince tam Güneş tutulması da tarihe karışır.
+073 tamam 1.00 1.61 sn | Peki senin uykun?
+074 tamam 0.88 4.76 sn | İsviçre'deki Basel Üniversitesi'nde iki bin on üçte yapılan bir çalışma ilginç bir şey buldu.
+075 tamam 0.82 4.00 sn | Penceresiz bir laboratuvarda uyuyan otuz üç gönüllü, Ay'ı hiç görmüyordu.
+076 tamam 1.00 3.83 sn | Ama dolunay günlerinde derin uykuları yüzde otuz azaldı.
+077 tamam 1.00 4.35 sn | Uykuya dalmaları beş dakika uzadı ve yirmi dakika daha az uyudular.
+078 tamam 0.89 6.69 sn | iki bin yirmi birde başka bir ekip, insanların dolunaydan önceki günlerde daha geç yatıp daha az uyuduğunu gösterdi.
+079 tamam 0.92 5.25 sn | Ama dikkat: başka bazı çalışmalar bu etkiyi bulamadı, yani konu hâlâ tartışmalı.
+080 tamam 1.00 5.45 sn | Yine de bir ihtimal var: Ay gidince uykunun bu küçük dalgalanması da kaybolabilir.
+081 tamam 1.00 1.93 sn | Milyonlarca yıl sonra.
+082 tamam 1.00 2.51 sn | Asıl büyük değişiklik çok yavaş gelir.
+083 tamam 1.00 4.37 sn | Dünya kendi ekseni etrafında dönerken bir topaç gibi hafifçe yalpalar.
+084 tamam 0.80 3.62 sn | Ay'ın çekimi bu yalpalamayı dengeleyen bir el gibi çalışıyor.
+085 tamam 0.80 5.30 sn | Dünya'nın ekseni bu sayede yaklaşık yirmi iki ile yirmi dört buçuk derece arasında kalıyor.
+086 tamam 1.00 3.77 sn | Bu küçük salınım yaklaşık kırk bir bin yılda bir tamamlanır.
+087 tamam 0.80 3.58 sn | bin dokuz yüz doksan üçte Fransız gökbilimciler bir hesap yaptı.
+088 tamam 0.86 5.84 sn | Ay olmasaydı Dünya'nın ekseninin milyonlarca yıl içinde çok daha büyük açılarla savrulabileceğini buldular.
+089 tamam 1.00 2.38 sn | Bu da mevsimlerin çok daha sert olması demek.
+090 tamam 0.93 5.32 sn | Ama iki bin on ikide başka bir ekip, bu savrulmanın sanıldığından daha küçük kalabileceğini hesapladı.
+091 tamam 1.00 3.14 sn | Yani bu konuda bilim insanları da henüz tam anlaşabilmiş değil.
+092 tamam 0.82 3.94 sn | Kesin olan bir şey var: Ay, Dünya'nın dönüşünü de yavaşlatıyor.
+093 tamam 0.80 5.31 sn | Gelgitlerin sürtünmesi, Dünya'yı her yüzyılda yaklaşık iki milisaniye frenliyor.
+094 tamam 1.00 2.17 sn | Yani günler çok yavaş da olsa uzuyor.
+095 ZAYIF 0.67 2.06 sn | Ay gidince bu fren de kalkar.
+096 tamam 1.00 2.37 sn | Peki gerçek hayatta Ay kaybolacak mı?
+097 tamam 1.00 2.14 sn | Hayır, ama ilginç bir şey yapıyor.
+098 tamam 0.80 4.53 sn | Apollo astronotlarının Ay'a bıraktığı aynalara her gece lazer gönderiliyor.
+099 tamam 0.80 4.41 sn | Işığın gidip gelme süresinden Ay'ın uzaklığı santimine kadar ölçülüyor.
+100 tamam 0.75 4.33 sn | Sonuç: Ay her yıl Dünya'dan yaklaşık üç virgül sekiz santim uzaklaşıyor.
+101 tamam 1.00 2.58 sn | Yani tırnaklarının uzama hızına yakın bir hızla.
+102 tamam 0.88 4.60 sn | Bu sabahki süper Ay'da aramızda yaklaşık üç yüz elli altı bin yedi yüz kilometre vardı.
+103 tamam 0.91 4.00 sn | Bir sonraki daha yakın dolunay iki bin yirmi sekizin şubat ayında.
+104 tamam 1.00 3.80 sn | Ay bir gecede kaybolmayacak, ama çok yavaş da olsa bizden uzaklaşıyor.
+105 tamam 0.86 5.91 sn | Yani bu gece gökyüzünde gördüğün Ay, ömrün boyunca göreceğin en yakın Ay'lardan biri.
+106 tamam 0.81 5.87 sn | Bu hikâyede Ay'ın bir gecede yok olması ve günlerin akışı varsayımdı, ama anlatılan bilgiler gerçek.
+107 tamam 0.78 2.73 sn | Sen olsan Ay'ın yokluğunu ilk neyde fark ederdin?
+108 tamam 1.00 0.89 sn | Yorumlara yaz.
+109 tamam 1.00 1.81 sn | Bir sonraki videoda görüşmek üzere!

@@ -1,0 +1,1308 @@
+{
+"text": "Bu yüzden ayın yokluğunu ilk fark edenler, gözü bile olmayan canlılar olabilir. Aynı hafta Güney Afrika'da bir gübre böceği top yuvarlıyor. Bu böcek gece topunu rakiplerinden kaçırmak için dümdüz bir çizgide gitmek zorunda. 2003'te araştırmacılar bu böceklerin yönünü ay ışığının kutuplanmasıyla bulduğunu gösterdi. Yani ay böceğin pusulasıydı. Ama burada bir sürpriz var. 2013'te aynı ekip, aysız gecelerde de böceklerin dümdüz gidebildiğini fark etti. Böcekleri bir planetaryuma götürdüler ve gökyüzünde sadece samayı onu bıraktılar. Böcekler yine olanı buldu. Başlarına küçük karton şapkalar takılıncaysa daireler çizip kayboldular. Yani gübre böceği, samanyolu ile yön bulduğu bilinen ilk hayvan oldu. Ay gidince böceğin yedek pusulası devreye girer. Ve o gece gökyüzü daha karanlık olduğu için samanyolu daha net görünür. Bir ay sonra. Bu arada Türkçe'de bir tuhaflık fark ediyorsun. Takvimdeki aya da gökyüzündeki aya aynı kelimeyi söylüyoruz. Çünkü insanlar binlerce yıl zamanı ayın evreleriyle ölçtü. Yeni aydan yeni aya yaklaşık 29,5 gün geçer. Ay gidince o doğal takvim de gider ve geriye kağıttaki takvim kalır. Bir kayıp daha var. Güneş tutulmaları. Güneş, aydan yaklaşık 400 kat büyük ama aynı zamanda yaklaşık 400 kat daha uzakta. Bu tesadüf yüzünden gökyüzünde ikisi neredeyse aynı boyda görünür ve ay güneşi tam örtebilir. Ay gidince tam güneş tutulması da tarihe karışır. Peki senin uykun. İsviçre'deki Bazel Üniversitesi'nde 2013'te yapılan bir çalışma ilginç bir şey buldu.",
+"words": [
+{
+"word": "Bu",
+"start": 0.392,
+"end": 0.452,
+"score": 1.0
+},
+{
+"word": "yüzden",
+"start": 0.492,
+"end": 0.772,
+"score": 0.955
+},
+{
+"word": "ayın",
+"start": 0.872,
+"end": 1.073,
+"score": 0.936
+},
+{
+"word": "yokluğunu",
+"start": 1.093,
+"end": 1.514,
+"score": 0.905
+},
+{
+"word": "ilk",
+"start": 1.634,
+"end": 1.774,
+"score": 0.835
+},
+{
+"word": "fark",
+"start": 1.814,
+"end": 2.034,
+"score": 0.949
+},
+{
+"word": "edenler,",
+"start": 2.055,
+"end": 2.475,
+"score": 0.947
+},
+{
+"word": "gözü",
+"start": 2.816,
+"end": 3.076,
+"score": 0.999
+},
+{
+"word": "bile",
+"start": 3.116,
+"end": 3.297,
+"score": 0.817
+},
+{
+"word": "olmayan",
+"start": 3.337,
+"end": 3.637,
+"score": 0.951
+},
+{
+"word": "canlılar",
+"start": 3.677,
+"end": 4.078,
+"score": 0.917
+},
+{
+"word": "olabilir.",
+"start": 4.098,
+"end": 4.479,
+"score": 0.92
+},
+{
+"word": "Aynı",
+"start": 5.0,
+"end": 5.2,
+"score": 0.891
+},
+{
+"word": "hafta",
+"start": 5.24,
+"end": 5.601,
+"score": 0.88
+},
+{
+"word": "Güney",
+"start": 5.661,
+"end": 5.881,
+"score": 0.9
+},
+{
+"word": "Afrika'da",
+"start": 5.901,
+"end": 6.282,
+"score": 0.905
+},
+{
+"word": "bir",
+"start": 6.302,
+"end": 6.402,
+"score": 0.709
+},
+{
+"word": "gübre",
+"start": 6.422,
+"end": 6.663,
+"score": 0.979
+},
+{
+"word": "böceği",
+"start": 6.683,
+"end": 6.983,
+"score": 0.752
+},
+{
+"word": "top",
+"start": 7.003,
+"end": 7.224,
+"score": 1.0
+},
+{
+"word": "yuvarlıyor.",
+"start": 7.264,
+"end": 7.684,
+"score": 0.9
+},
+{
+"word": "Bu",
+"start": 8.386,
+"end": 8.466,
+"score": 0.998
+},
+{
+"word": "böcek",
+"start": 8.506,
+"end": 8.766,
+"score": 0.705
+},
+{
+"word": "gece",
+"start": 8.866,
+"end": 9.207,
+"score": 0.94
+},
+{
+"word": "topunu",
+"start": 9.327,
+"end": 9.708,
+"score": 0.816
+},
+{
+"word": "rakiplerinden",
+"start": 9.728,
+"end": 10.309,
+"score": 0.921
+},
+{
+"word": "kaçırmak",
+"start": 10.349,
+"end": 10.73,
+"score": 0.829
+},
+{
+"word": "için",
+"start": 10.77,
+"end": 10.93,
+"score": 0.752
+},
+{
+"word": "dümdüz",
+"start": 11.05,
+"end": 11.411,
+"score": 0.944
+},
+{
+"word": "bir",
+"start": 11.451,
+"end": 11.511,
+"score": 0.964
+},
+{
+"word": "çizgide",
+"start": 11.531,
+"end": 11.832,
+"score": 0.899
+},
+{
+"word": "gitmek",
+"start": 11.852,
+"end": 12.132,
+"score": 0.917
+},
+{
+"word": "zorunda.",
+"start": 12.152,
+"end": 12.473,
+"score": 0.925
+},
+{
+"word": "2003'te",
+"start": 13.198,
+"end": 13.759,
+"score": 0.767
+},
+{
+"word": "araştırmacılar",
+"start": 13.819,
+"end": 14.499,
+"score": 0.872
+},
+{
+"word": "bu",
+"start": 14.539,
+"end": 14.599,
+"score": 0.997
+},
+{
+"word": "böceklerin",
+"start": 14.64,
+"end": 15.14,
+"score": 0.906
+},
+{
+"word": "yönünü",
+"start": 15.16,
+"end": 15.46,
+"score": 0.904
+},
+{
+"word": "ay",
+"start": 15.821,
+"end": 15.921,
+"score": 0.823
+},
+{
+"word": "ışığının",
+"start": 15.961,
+"end": 16.361,
+"score": 0.895
+},
+{
+"word": "kutuplanmasıyla",
+"start": 16.421,
+"end": 17.222,
+"score": 0.959
+},
+{
+"word": "bulduğunu",
+"start": 17.242,
+"end": 17.562,
+"score": 0.925
+},
+{
+"word": "gösterdi.",
+"start": 17.582,
+"end": 18.063,
+"score": 0.993
+},
+{
+"word": "Yani",
+"start": 18.303,
+"end": 18.583,
+"score": 0.844
+},
+{
+"word": "ay",
+"start": 18.763,
+"end": 18.964,
+"score": 0.9
+},
+{
+"word": "böceğin",
+"start": 19.164,
+"end": 19.504,
+"score": 0.83
+},
+{
+"word": "pusulasıydı.",
+"start": 19.564,
+"end": 20.185,
+"score": 0.97
+},
+{
+"word": "Ama",
+"start": 20.745,
+"end": 20.865,
+"score": 0.793
+},
+{
+"word": "burada",
+"start": 20.886,
+"end": 21.046,
+"score": 0.973
+},
+{
+"word": "bir",
+"start": 21.066,
+"end": 21.126,
+"score": 0.991
+},
+{
+"word": "sürpriz",
+"start": 21.146,
+"end": 21.426,
+"score": 0.708
+},
+{
+"word": "var.",
+"start": 21.446,
+"end": 22.067,
+"score": 0.762
+},
+{
+"word": "2013'te",
+"start": 22.087,
+"end": 22.567,
+"score": 0.759
+},
+{
+"word": "aynı",
+"start": 22.747,
+"end": 23.008,
+"score": 0.913
+},
+{
+"word": "ekip,",
+"start": 23.028,
+"end": 23.288,
+"score": 0.886
+},
+{
+"word": "aysız",
+"start": 23.688,
+"end": 24.009,
+"score": 0.948
+},
+{
+"word": "gecelerde",
+"start": 24.049,
+"end": 24.529,
+"score": 0.906
+},
+{
+"word": "de",
+"start": 24.569,
+"end": 24.609,
+"score": 0.987
+},
+{
+"word": "böceklerin",
+"start": 24.649,
+"end": 25.11,
+"score": 0.872
+},
+{
+"word": "dümdüz",
+"start": 25.15,
+"end": 25.41,
+"score": 0.86
+},
+{
+"word": "gidebildiğini",
+"start": 25.43,
+"end": 25.87,
+"score": 0.84
+},
+{
+"word": "fark",
+"start": 25.89,
+"end": 26.131,
+"score": 0.885
+},
+{
+"word": "etti.",
+"start": 26.171,
+"end": 26.391,
+"score": 0.838
+},
+{
+"word": "Böcekleri",
+"start": 26.831,
+"end": 27.232,
+"score": 0.923
+},
+{
+"word": "bir",
+"start": 27.252,
+"end": 27.372,
+"score": 0.758
+},
+{
+"word": "planetaryuma",
+"start": 27.412,
+"end": 28.092,
+"score": 0.871
+},
+{
+"word": "götürdüler",
+"start": 28.112,
+"end": 28.593,
+"score": 0.936
+},
+{
+"word": "ve",
+"start": 28.633,
+"end": 28.753,
+"score": 0.81
+},
+{
+"word": "gökyüzünde",
+"start": 29.033,
+"end": 29.574,
+"score": 0.911
+},
+{
+"word": "sadece",
+"start": 29.634,
+"end": 30.074,
+"score": 0.823
+},
+{
+"word": "samayı",
+"start": 30.094,
+"end": 30.435,
+"score": 0.775
+},
+{
+"word": "onu",
+"start": 30.455,
+"end": 30.555,
+"score": 0.42
+},
+{
+"word": "bıraktılar.",
+"start": 30.575,
+"end": 31.035,
+"score": 0.92
+},
+{
+"word": "Böcekler",
+"start": 31.396,
+"end": 31.816,
+"score": 0.916
+},
+{
+"word": "yine",
+"start": 31.876,
+"end": 32.116,
+"score": 0.884
+},
+{
+"word": "olanı",
+"start": 32.156,
+"end": 32.377,
+"score": 0.97
+},
+{
+"word": "buldu.",
+"start": 32.417,
+"end": 32.737,
+"score": 0.931
+},
+{
+"word": "Başlarına",
+"start": 33.057,
+"end": 33.478,
+"score": 0.899
+},
+{
+"word": "küçük",
+"start": 33.518,
+"end": 33.738,
+"score": 0.986
+},
+{
+"word": "karton",
+"start": 33.838,
+"end": 34.198,
+"score": 0.848
+},
+{
+"word": "şapkalar",
+"start": 34.218,
+"end": 34.619,
+"score": 0.901
+},
+{
+"word": "takılıncaysa",
+"start": 34.659,
+"end": 35.339,
+"score": 0.876
+},
+{
+"word": "daireler",
+"start": 35.54,
+"end": 35.96,
+"score": 0.876
+},
+{
+"word": "çizip",
+"start": 35.98,
+"end": 36.22,
+"score": 0.898
+},
+{
+"word": "kayboldular.",
+"start": 36.26,
+"end": 36.801,
+"score": 0.903
+},
+{
+"word": "Yani",
+"start": 37.216,
+"end": 37.476,
+"score": 0.8
+},
+{
+"word": "gübre",
+"start": 37.536,
+"end": 37.816,
+"score": 0.85
+},
+{
+"word": "böceği,",
+"start": 37.836,
+"end": 38.216,
+"score": 0.883
+},
+{
+"word": "samanyolu",
+"start": 38.517,
+"end": 39.097,
+"score": 0.849
+},
+{
+"word": "ile",
+"start": 39.117,
+"end": 39.237,
+"score": 0.665
+},
+{
+"word": "yön",
+"start": 39.277,
+"end": 39.477,
+"score": 0.973
+},
+{
+"word": "bulduğu",
+"start": 39.517,
+"end": 39.777,
+"score": 0.94
+},
+{
+"word": "bilinen",
+"start": 39.817,
+"end": 40.197,
+"score": 0.929
+},
+{
+"word": "ilk",
+"start": 40.497,
+"end": 40.697,
+"score": 0.9
+},
+{
+"word": "hayvan",
+"start": 40.757,
+"end": 41.098,
+"score": 0.938
+},
+{
+"word": "oldu.",
+"start": 41.158,
+"end": 41.358,
+"score": 0.989
+},
+{
+"word": "Ay",
+"start": 41.998,
+"end": 42.118,
+"score": 0.943
+},
+{
+"word": "gidince",
+"start": 42.158,
+"end": 42.538,
+"score": 0.959
+},
+{
+"word": "böceğin",
+"start": 42.578,
+"end": 42.978,
+"score": 0.857
+},
+{
+"word": "yedek",
+"start": 43.058,
+"end": 43.319,
+"score": 0.949
+},
+{
+"word": "pusulası",
+"start": 43.359,
+"end": 43.699,
+"score": 0.946
+},
+{
+"word": "devreye",
+"start": 43.739,
+"end": 44.039,
+"score": 0.752
+},
+{
+"word": "girer.",
+"start": 44.059,
+"end": 44.279,
+"score": 0.882
+},
+{
+"word": "Ve",
+"start": 44.719,
+"end": 44.819,
+"score": 0.872
+},
+{
+"word": "o",
+"start": 44.959,
+"end": 44.999,
+"score": 0.999
+},
+{
+"word": "gece",
+"start": 45.039,
+"end": 45.339,
+"score": 0.924
+},
+{
+"word": "gökyüzü",
+"start": 45.579,
+"end": 45.98,
+"score": 0.938
+},
+{
+"word": "daha",
+"start": 46.08,
+"end": 46.28,
+"score": 0.981
+},
+{
+"word": "karanlık",
+"start": 46.3,
+"end": 46.76,
+"score": 0.933
+},
+{
+"word": "olduğu",
+"start": 46.82,
+"end": 47.08,
+"score": 0.794
+},
+{
+"word": "için",
+"start": 47.12,
+"end": 47.32,
+"score": 0.959
+},
+{
+"word": "samanyolu",
+"start": 47.58,
+"end": 48.14,
+"score": 0.915
+},
+{
+"word": "daha",
+"start": 48.22,
+"end": 48.401,
+"score": 0.689
+},
+{
+"word": "net",
+"start": 48.441,
+"end": 48.581,
+"score": 0.999
+},
+{
+"word": "görünür.",
+"start": 48.621,
+"end": 48.961,
+"score": 0.927
+},
+{
+"word": "Bir",
+"start": 49.961,
+"end": 50.081,
+"score": 0.841
+},
+{
+"word": "ay",
+"start": 50.121,
+"end": 50.221,
+"score": 1.0
+},
+{
+"word": "sonra.",
+"start": 50.261,
+"end": 50.601,
+"score": 0.997
+},
+{
+"word": "Bu",
+"start": 51.042,
+"end": 51.082,
+"score": 0.99
+},
+{
+"word": "arada",
+"start": 51.122,
+"end": 51.342,
+"score": 0.667
+},
+{
+"word": "Türkçe'de",
+"start": 51.362,
+"end": 51.662,
+"score": 0.785
+},
+{
+"word": "bir",
+"start": 51.682,
+"end": 51.762,
+"score": 0.802
+},
+{
+"word": "tuhaflık",
+"start": 51.782,
+"end": 52.122,
+"score": 0.687
+},
+{
+"word": "fark",
+"start": 52.142,
+"end": 52.322,
+"score": 0.974
+},
+{
+"word": "ediyorsun.",
+"start": 52.342,
+"end": 52.682,
+"score": 0.962
+},
+{
+"word": "Takvimdeki",
+"start": 52.982,
+"end": 53.583,
+"score": 0.924
+},
+{
+"word": "aya",
+"start": 53.723,
+"end": 53.943,
+"score": 0.91
+},
+{
+"word": "da",
+"start": 53.983,
+"end": 54.163,
+"score": 0.791
+},
+{
+"word": "gökyüzündeki",
+"start": 54.303,
+"end": 55.063,
+"score": 0.923
+},
+{
+"word": "aya",
+"start": 55.203,
+"end": 55.443,
+"score": 0.985
+},
+{
+"word": "aynı",
+"start": 55.664,
+"end": 55.864,
+"score": 0.763
+},
+{
+"word": "kelimeyi",
+"start": 55.884,
+"end": 56.204,
+"score": 0.856
+},
+{
+"word": "söylüyoruz.",
+"start": 56.224,
+"end": 56.684,
+"score": 0.893
+},
+{
+"word": "Çünkü",
+"start": 57.044,
+"end": 57.224,
+"score": 0.632
+},
+{
+"word": "insanlar",
+"start": 57.264,
+"end": 57.644,
+"score": 0.934
+},
+{
+"word": "binlerce",
+"start": 57.724,
+"end": 58.165,
+"score": 0.921
+},
+{
+"word": "yıl",
+"start": 58.205,
+"end": 58.325,
+"score": 0.765
+},
+{
+"word": "zamanı",
+"start": 58.345,
+"end": 58.845,
+"score": 0.811
+},
+{
+"word": "ayın",
+"start": 59.005,
+"end": 59.225,
+"score": 0.971
+},
+{
+"word": "evreleriyle",
+"start": 59.325,
+"end": 59.845,
+"score": 0.906
+},
+{
+"word": "ölçtü.",
+"start": 59.885,
+"end": 60.225,
+"score": 0.982
+},
+{
+"word": "Yeni",
+"start": 60.946,
+"end": 61.166,
+"score": 0.938
+},
+{
+"word": "aydan",
+"start": 61.206,
+"end": 61.506,
+"score": 0.99
+},
+{
+"word": "yeni",
+"start": 61.566,
+"end": 61.786,
+"score": 0.792
+},
+{
+"word": "aya",
+"start": 61.826,
+"end": 62.066,
+"score": 0.862
+},
+{
+"word": "yaklaşık",
+"start": 62.326,
+"end": 62.746,
+"score": 0.912
+},
+{
+"word": "29,5",
+"start": 62.846,
+"end": 62.987,
+"score": 0.981
+},
+{
+"word": "gün",
+"start": 63.027,
+"end": 63.107,
+"score": 0.166
+},
+{
+"word": "geçer.",
+"start": 63.127,
+"end": 63.367,
+"score": 0.554
+},
+{
+"word": "Ay",
+"start": 64.62,
+"end": 64.72,
+"score": 1.0
+},
+{
+"word": "gidince",
+"start": 64.761,
+"end": 65.141,
+"score": 0.946
+},
+{
+"word": "o",
+"start": 65.442,
+"end": 65.502,
+"score": 0.812
+},
+{
+"word": "doğal",
+"start": 65.582,
+"end": 65.842,
+"score": 0.997
+},
+{
+"word": "takvim",
+"start": 65.883,
+"end": 66.203,
+"score": 0.97
+},
+{
+"word": "de",
+"start": 66.243,
+"end": 66.303,
+"score": 0.996
+},
+{
+"word": "gider",
+"start": 66.323,
+"end": 66.664,
+"score": 0.796
+},
+{
+"word": "ve",
+"start": 66.904,
+"end": 67.025,
+"score": 0.849
+},
+{
+"word": "geriye",
+"start": 67.085,
+"end": 67.465,
+"score": 0.985
+},
+{
+"word": "kağıttaki",
+"start": 67.646,
+"end": 68.126,
+"score": 0.838
+},
+{
+"word": "takvim",
+"start": 68.167,
+"end": 68.467,
+"score": 0.97
+},
+{
+"word": "kalır.",
+"start": 68.487,
+"end": 68.748,
+"score": 0.989
+},
+{
+"word": "Bir",
+"start": 69.529,
+"end": 69.609,
+"score": 0.826
+},
+{
+"word": "kayıp",
+"start": 69.649,
+"end": 69.87,
+"score": 0.916
+},
+{
+"word": "daha",
+"start": 69.91,
+"end": 70.09,
+"score": 0.833
+},
+{
+"word": "var.",
+"start": 70.11,
+"end": 70.27,
+"score": 0.915
+},
+{
+"word": "Güneş",
+"start": 70.551,
+"end": 70.811,
+"score": 0.817
+},
+{
+"word": "tutulmaları.",
+"start": 70.831,
+"end": 71.332,
+"score": 0.876
+},
+{
+"word": "Güneş,",
+"start": 71.953,
+"end": 72.274,
+"score": 0.999
+},
+{
+"word": "aydan",
+"start": 72.554,
+"end": 72.815,
+"score": 0.991
+},
+{
+"word": "yaklaşık",
+"start": 72.835,
+"end": 73.276,
+"score": 0.954
+},
+{
+"word": "400",
+"start": 73.396,
+"end": 73.596,
+"score": 0.678
+},
+{
+"word": "kat",
+"start": 73.776,
+"end": 73.937,
+"score": 0.972
+},
+{
+"word": "büyük",
+"start": 73.977,
+"end": 74.177,
+"score": 0.724
+},
+{
+"word": "ama",
+"start": 74.197,
+"end": 74.357,
+"score": 0.888
+},
+{
+"word": "aynı",
+"start": 74.698,
+"end": 74.898,
+"score": 0.942
+},
+{
+"word": "zamanda",
+"start": 74.918,
+"end": 75.339,
+"score": 0.895
+},
+{
+"word": "yaklaşık",
+"start": 75.359,
+"end": 75.74,
+"score": 0.974
+},
+{
+"word": "400",
+"start": 75.9,
+"end": 76.04,
+"score": 0.994
+},
+{
+"word": "kat",
+"start": 76.221,
+"end": 76.381,
+"score": 0.907
+},
+{
+"word": "daha",
+"start": 76.441,
+"end": 76.621,
+"score": 0.987
+},
+{
+"word": "uzakta.",
+"start": 76.682,
+"end": 77.062,
+"score": 0.978
+},
+{
+"word": "Bu",
+"start": 77.463,
+"end": 77.523,
+"score": 0.996
+},
+{
+"word": "tesadüf",
+"start": 77.563,
+"end": 77.964,
+"score": 0.863
+},
+{
+"word": "yüzünden",
+"start": 77.984,
+"end": 78.324,
+"score": 0.984
+},
+{
+"word": "gökyüzünde",
+"start": 78.625,
+"end": 79.186,
+"score": 0.938
+},
+{
+"word": "ikisi",
+"start": 79.266,
+"end": 79.607,
+"score": 0.885
+},
+{
+"word": "neredeyse",
+"start": 79.667,
+"end": 80.208,
+"score": 0.881
+},
+{
+"word": "aynı",
+"start": 80.328,
+"end": 80.528,
+"score": 0.918
+},
+{
+"word": "boyda",
+"start": 80.548,
+"end": 80.769,
+"score": 0.937
+},
+{
+"word": "görünür",
+"start": 80.789,
+"end": 81.109,
+"score": 0.753
+},
+{
+"word": "ve",
+"start": 81.129,
+"end": 81.25,
+"score": 0.843
+},
+{
+"word": "ay",
+"start": 81.61,
+"end": 81.771,
+"score": 0.884
+},
+{
+"word": "güneşi",
+"start": 81.811,
+"end": 82.171,
+"score": 0.973
+},
+{
+"word": "tam",
+"start": 82.251,
+"end": 82.452,
+"score": 0.999
+},
+{
+"word": "örtebilir.",
+"start": 82.512,
+"end": 82.953,
+"score": 0.887
+},
+{
+"word": "Ay",
+"start": 83.393,
+"end": 83.494,
+"score": 0.998
+},
+{
+"word": "gidince",
+"start": 83.534,
+"end": 83.894,
+"score": 0.969
+},
+{
+"word": "tam",
+"start": 84.115,
+"end": 84.335,
+"score": 0.877
+},
+{
+"word": "güneş",
+"start": 84.375,
+"end": 84.596,
+"score": 0.898
+},
+{
+"word": "tutulması",
+"start": 84.636,
+"end": 85.076,
+"score": 0.946
+},
+{
+"word": "da",
+"start": 85.116,
+"end": 85.217,
+"score": 0.769
+},
+{
+"word": "tarihe",
+"start": 85.297,
+"end": 85.617,
+"score": 0.94
+},
+{
+"word": "karışır.",
+"start": 85.637,
+"end": 85.998,
+"score": 0.937
+},
+{
+"word": "Peki",
+"start": 86.96,
+"end": 87.16,
+"score": 0.956
+},
+{
+"word": "senin",
+"start": 87.18,
+"end": 87.461,
+"score": 0.831
+},
+{
+"word": "uykun.",
+"start": 87.521,
+"end": 87.801,
+"score": 0.935
+},
+{
+"word": "İsviçre'deki",
+"start": 88.382,
+"end": 88.883,
+"score": 0.763
+},
+{
+"word": "Bazel",
+"start": 88.903,
+"end": 89.224,
+"score": 0.924
+},
+{
+"word": "Üniversitesi'nde",
+"start": 89.284,
+"end": 89.925,
+"score": 0.821
+},
+{
+"word": "2013'te",
+"start": 89.985,
+"end": 90.766,
+"score": 0.704
+},
+{
+"word": "yapılan",
+"start": 90.806,
+"end": 91.087,
+"score": 0.997
+},
+{
+"word": "bir",
+"start": 91.127,
+"end": 91.187,
+"score": 0.997
+},
+{
+"word": "çalışma",
+"start": 91.227,
+"end": 91.588,
+"score": 0.98
+},
+{
+"word": "ilginç",
+"start": 91.648,
+"end": 92.049,
+"score": 0.939
+},
+{
+"word": "bir",
+"start": 92.089,
+"end": 92.169,
+"score": 0.853
+},
+{
+"word": "şey",
+"start": 92.209,
+"end": 92.309,
+"score": 0.99
+},
+{
+"word": "buldu.",
+"start": 92.369,
+"end": 92.61,
+"score": 0.884
+}
+],
+"duration": 92.7816875
+}
