@@ -1880,5 +1880,13 @@
    "instagram": "6b2b7fcbb381c8984ad509cc"
   },
   "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 kapı kilidi Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi API ile yine kalıcı olmadı (12 eski video ve bu video denendi, geri okunmuyor); Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "ay-kayboldu",
+  "tur": "uzun",
+  "baslik": "Bu Gece Ay Kayboldu: Dünya'da İlk Ne Değişir?",
+  "yatay_youtube": "j1FgNGatT3E",
+  "stil": "cizgi"
  }
 ]
