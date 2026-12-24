@@ -1931,6 +1931,12 @@
   "sure_sn": 35.0,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "Music Box Lullaby Clip (AudioBitsAndBytes, CC0)"
+  "muzik": "Music Box Lullaby Clip (AudioBitsAndBytes, CC0)",
+  "youtube": "CaSkHATSO9s",
+  "buffer": {
+   "tiktok": "6b2cd1baa67e7d5caa7c4424",
+   "instagram": "6b2cd1baf4651c6202e2cef4"
+  },
+  "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 mikrodalga Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi: 12 video için videos.update yanıtı true döndü ama geri okumada alan yine boş; Studio'dan elle işaretlenmeli."
  }
 ]
