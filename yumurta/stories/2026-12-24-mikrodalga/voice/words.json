@@ -1,0 +1,527 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.038,
+"end": 0.157
+},
+{
+"word": "çorbanın",
+"start": 0.157,
+"end": 0.447
+},
+{
+"word": "içinde",
+"start": 0.447,
+"end": 0.736
+},
+{
+"word": "milyarlarca",
+"start": 0.736,
+"end": 1.11
+},
+{
+"word": "minik",
+"start": 1.11,
+"end": 1.314
+},
+{
+"word": "pervane",
+"start": 1.314,
+"end": 1.603
+},
+{
+"word": "dönüyor.",
+"start": 1.603,
+"end": 1.892
+},
+{
+"word": "Mikrodalgada",
+"start": 2.092,
+"end": 2.655
+},
+{
+"word": "iki",
+"start": 2.655,
+"end": 2.906
+},
+{
+"word": "dakika:",
+"start": 2.906,
+"end": 3.261
+},
+{
+"word": "çorba",
+"start": 3.499,
+"end": 3.77
+},
+{
+"word": "kaynıyor,",
+"start": 3.77,
+"end": 4.153
+},
+{
+"word": "tabak",
+"start": 4.415,
+"end": 4.889
+},
+{
+"word": "ılık.",
+"start": 4.889,
+"end": 5.362
+},
+{
+"word": "Fırındaki",
+"start": 5.562,
+"end": 6.23
+},
+{
+"word": "magnetron,",
+"start": 6.23,
+"end": 6.747
+},
+{
+"word": "saniyede",
+"start": 6.878,
+"end": 7.437
+},
+{
+"word": "iki",
+"start": 7.437,
+"end": 7.742
+},
+{
+"word": "buçuk",
+"start": 7.742,
+"end": 8.047
+},
+{
+"word": "milyar",
+"start": 8.047,
+"end": 8.352
+},
+{
+"word": "kez",
+"start": 8.352,
+"end": 8.53
+},
+{
+"word": "titreşen",
+"start": 8.53,
+"end": 8.963
+},
+{
+"word": "bir",
+"start": 8.963,
+"end": 9.14
+},
+{
+"word": "dalga",
+"start": 9.14,
+"end": 9.446
+},
+{
+"word": "yollar.",
+"start": 9.446,
+"end": 9.751
+},
+{
+"word": "Her",
+"start": 9.951,
+"end": 10.122
+},
+{
+"word": "su",
+"start": 10.122,
+"end": 10.293
+},
+{
+"word": "molekülünün",
+"start": 10.293,
+"end": 10.954
+},
+{
+"word": "bir",
+"start": 10.954,
+"end": 11.125
+},
+{
+"word": "ucu",
+"start": 11.125,
+"end": 11.419
+},
+{
+"word": "artı,",
+"start": 11.419,
+"end": 11.712
+},
+{
+"word": "bir",
+"start": 11.828,
+"end": 11.982
+},
+{
+"word": "ucu",
+"start": 11.982,
+"end": 12.247
+},
+{
+"word": "eksidir.",
+"start": 12.247,
+"end": 12.623
+},
+{
+"word": "Dalga",
+"start": 12.823,
+"end": 13.123
+},
+{
+"word": "yön",
+"start": 13.123,
+"end": 13.297
+},
+{
+"word": "değiştirdikçe",
+"start": 13.297,
+"end": 13.972
+},
+{
+"word": "molekül",
+"start": 13.972,
+"end": 14.396
+},
+{
+"word": "de",
+"start": 14.396,
+"end": 14.571
+},
+{
+"word": "peşinden",
+"start": 14.571,
+"end": 14.995
+},
+{
+"word": "döner.",
+"start": 14.995,
+"end": 15.295
+},
+{
+"word": "Milyarlarca",
+"start": 15.495,
+"end": 16.067
+},
+{
+"word": "molekül",
+"start": 16.067,
+"end": 16.508
+},
+{
+"word": "dönüp",
+"start": 16.508,
+"end": 16.82
+},
+{
+"word": "birbirine",
+"start": 16.82,
+"end": 17.392
+},
+{
+"word": "sürtünür,",
+"start": 17.392,
+"end": 17.834
+},
+{
+"word": "o",
+"start": 18.141,
+"end": 18.375
+},
+{
+"word": "sürtünme",
+"start": 18.375,
+"end": 18.943
+},
+{
+"word": "ısıdır.",
+"start": 18.943,
+"end": 19.511
+},
+{
+"word": "Kuru",
+"start": 19.711,
+"end": 19.986
+},
+{
+"word": "tabakta",
+"start": 19.986,
+"end": 20.377
+},
+{
+"word": "su",
+"start": 20.377,
+"end": 20.538
+},
+{
+"word": "yok",
+"start": 20.538,
+"end": 20.699
+},
+{
+"word": "denecek",
+"start": 20.699,
+"end": 21.089
+},
+{
+"word": "kadar",
+"start": 21.089,
+"end": 21.365
+},
+{
+"word": "az;",
+"start": 21.365,
+"end": 21.526
+},
+{
+"word": "tabak",
+"start": 21.811,
+"end": 22.114
+},
+{
+"word": "ısısını",
+"start": 22.114,
+"end": 22.67
+},
+{
+"word": "çorbadan",
+"start": 22.67,
+"end": 23.1
+},
+{
+"word": "alır.",
+"start": 23.1,
+"end": 23.403
+},
+{
+"word": "Ama",
+"start": 23.603,
+"end": 23.898
+},
+{
+"word": "dalga",
+"start": 23.898,
+"end": 24.193
+},
+{
+"word": "yemeğin",
+"start": 24.193,
+"end": 24.611
+},
+{
+"word": "yalnızca",
+"start": 24.611,
+"end": 25.029
+},
+{
+"word": "iki",
+"start": 25.029,
+"end": 25.324
+},
+{
+"word": "üç",
+"start": 25.324,
+"end": 25.496
+},
+{
+"word": "santimine",
+"start": 25.496,
+"end": 26.037
+},
+{
+"word": "girer.",
+"start": 26.037,
+"end": 26.332
+},
+{
+"word": "Ortası",
+"start": 26.532,
+"end": 26.895
+},
+{
+"word": "kenardan",
+"start": 26.895,
+"end": 27.258
+},
+{
+"word": "sızan",
+"start": 27.258,
+"end": 27.514
+},
+{
+"word": "ısıyla",
+"start": 27.514,
+"end": 27.877
+},
+{
+"word": "ısınır,",
+"start": 27.877,
+"end": 28.24
+},
+{
+"word": "o",
+"start": 28.609,
+"end": 28.739
+},
+{
+"word": "yüzden",
+"start": 28.739,
+"end": 28.963
+},
+{
+"word": "köftenin",
+"start": 28.963,
+"end": 29.28
+},
+{
+"word": "ortası",
+"start": 29.28,
+"end": 29.596
+},
+{
+"word": "soğuk",
+"start": 29.596,
+"end": 29.82
+},
+{
+"word": "kalabilir.",
+"start": 29.82,
+"end": 30.23
+},
+{
+"word": "Yani",
+"start": 30.43,
+"end": 30.727
+},
+{
+"word": "mikrodalga",
+"start": 30.727,
+"end": 31.273
+},
+{
+"word": "yemeği",
+"start": 31.273,
+"end": 31.694
+},
+{
+"word": "değil,",
+"start": 31.694,
+"end": 31.991
+},
+{
+"word": "içindeki",
+"start": 32.337,
+"end": 32.771
+},
+{
+"word": "suyu",
+"start": 32.771,
+"end": 33.008
+},
+{
+"word": "ısıtıyor.",
+"start": 33.008,
+"end": 33.441
+},
+{
+"word": "Kapağı",
+"start": 33.641,
+"end": 34.02
+},
+{
+"word": "açtığın",
+"start": 34.02,
+"end": 34.398
+},
+{
+"word": "anda",
+"start": 34.398,
+"end": 34.665
+},
+{
+"word": "o",
+"start": 34.665,
+"end": 34.821
+},
+{
+"word": "minik",
+"start": 34.821,
+"end": 35.088
+},
+{
+"word": "pervaneler",
+"start": 35.088,
+"end": 35.577
+},
+{
+"word": "duruyor.",
+"start": 35.577,
+"end": 35.956
+}
+],
+"lines": [
+{
+"text": "Bu çorbanın içinde milyarlarca minik pervane dönüyor.",
+"start": 0.038,
+"end": 1.892
+},
+{
+"text": "Mikrodalgada iki dakika: çorba kaynıyor, tabak ılık.",
+"start": 2.092,
+"end": 5.362
+},
+{
+"text": "Fırındaki magnetron, saniyede iki buçuk milyar kez titreşen bir dalga yollar.",
+"start": 5.562,
+"end": 9.751
+},
+{
+"text": "Her su molekülünün bir ucu artı, bir ucu eksidir.",
+"start": 9.951,
+"end": 12.623
+},
+{
+"text": "Dalga yön değiştirdikçe molekül de peşinden döner.",
+"start": 12.823,
+"end": 15.295
+},
+{
+"text": "Milyarlarca molekül dönüp birbirine sürtünür, o sürtünme ısıdır.",
+"start": 15.495,
+"end": 19.511
+},
+{
+"text": "Kuru tabakta su yok denecek kadar az; tabak ısısını çorbadan alır.",
+"start": 19.711,
+"end": 23.403
+},
+{
+"text": "Ama dalga yemeğin yalnızca iki üç santimine girer.",
+"start": 23.603,
+"end": 26.332
+},
+{
+"text": "Ortası kenardan sızan ısıyla ısınır, o yüzden köftenin ortası soğuk kalabilir.",
+"start": 26.532,
+"end": 30.23
+},
+{
+"text": "Yani mikrodalga yemeği değil, içindeki suyu ısıtıyor.",
+"start": 30.43,
+"end": 33.441
+},
+{
+"text": "Kapağı açtığın anda o minik pervaneler duruyor.",
+"start": 33.641,
+"end": 35.956
+}
+],
+"duration": 36.156
+}
