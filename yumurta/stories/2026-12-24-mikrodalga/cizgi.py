@@ -175,7 +175,7 @@ def kur(s):
 
     # 2) Magnetron, saniyede 2,45 milyar titreşen dalga yollar: fırın kesiti, dalgalar iner.
     t_m, t_d = W('magnetron') - .1, W('dalga') - .2
-    PL.append(Plan(c[2], c[3], ZEMIN, [(c[2], 640, 1180, 1.0), (c[3], 660, 1170, 1.04)],
+    PL.append(Plan(c[2], c[3], ZEMIN, [(c[2], 640, 1230, 1.0), (c[3], 660, 1225, 1.03)],
         efektler=[lambda o, t, cam: firin_kesit(o, cam, t, t_d),
                   lambda o, t, cam: ef_ok(o, t, t_m, c[3] + .1, (985, 420), (985, 540), cam=cam, renk=SARI),
                   lambda o, t, cam: ef_etiket(o, t, t_m, c[3] + .1, (985, 380), 'magnetron', cam, TURUNCU, 54)]))
@@ -299,7 +299,7 @@ def kur(s):
         'sure': son,
         'kapak': {'dev': 'mikrodalga', 'alt': 'yemeği nasıl ısıtıyor?', 'until': 1.45, 'y': .15},
         'sarsinti': [(t_kf + .1, 8)],
-        'kartlar': [(c[2] + .4, c[3] - .1, 'Fırın frekansı: 2,45 GHz', 'Saniyede yaklaşık 2,45 milyar titreşim', .62),
+        'kartlar': [(c[2] + .4, c[3] - .1, 'Fırın frekansı: 2,45 GHz', 'Saniyede yaklaşık 2,45 milyar titreşim', .56),
                     (c[7] + .3, c[8] - .1, 'Kaynak: USDA, Virginia Tech', 'Dalga yaklaşık 2,5 cm derine iner', .58)],
         'altyazi_y': .71,
         'cues': cues,

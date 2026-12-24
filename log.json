@@ -1888,5 +1888,24 @@
   "baslik": "Bu Gece Ay Kayboldu: Dünya'da İlk Ne Değişir?",
   "yatay_youtube": "j1FgNGatT3E",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "mikrodalga",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Mikrodalga fırın yemeği nasıl ısıtıyor? (magnetron yaklaşık 2,45 GHz dalga yollar; kutuplu su molekülleri alanı izleyip döner ve birbirine sürtünür, sürtünme ısıdır; kuru tabak az soğurur, ısıyı çorbadan alır; dalga yalnızca birkaç santim girer, ortası iletimle ısınır, köftenin ortası soğuk kalabilir; 'minik pervane' benzetmesi). Çizgi stili, kalıp B; mutfak, fırın kesiti, kâse, moleküller ve köfte kesiti kodla çizildi. Tavsiye yok.",
+  "baslik": "Mikrodalga yemeği nasıl ısıtıyor? Aslında yalnızca içindeki suyu ısıtıyor",
+  "kaynaklar": [
+   "Kiel Üniversitesi, Materials Science: Cooking with Microwaves",
+   "McGill Office for Science and Society: su moleküllerini saniyede milyarlarca kez döndüren cihaz",
+   "USDA FSIS: Microwave Ovens and Food Safety",
+   "Virginia Tech Extension FST-324",
+   "America's Test Kitchen: Getting the most from your microwave"
+  ],
+  "sure_sn": 36.6,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Ballad.wav (BuytheField, CC0)"
  }
 ]
