@@ -1906,6 +1906,31 @@
   "sure_sn": 36.6,
   "iskelet": "v1",
   "stil": "cizgi",
-  "muzik": "Ballad.wav (BuytheField, CC0)"
+  "muzik": "Ballad.wav (BuytheField, CC0)",
+  "youtube": "Buffer 2026-12-24 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b2cd07ea67e7d5caa7bc7bd",
+   "tiktok": "6b2cd07ef3f624c49fc86a78",
+   "instagram": "6b2cd07ff3f624c49fc86a79"
+  },
+  "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00."
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "ayak-alti",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Sağ ayakla saat yönünde daire çizerken sağ elle 6 yazınca ayak neden yön değiştirir? (6 saat yönünün tersine yazılır; aynı taraftaki el ve ayak aynı yöne gitmeye eğilimli, araştırmacılar 'yön ilkesi' diyor (Baldissera 1982); ters yön ayrı dikkat ister; sol elle daha kolay; kesin sinirsel mekanizma iddia edilmedi; el ele dans eden iki kişi benzetmesi). Çizgi stili, kalıp A (izleyici dener); bacak, ayakkabı, 6 izi, dansçılar kodla çizildi. Tavsiye yok.",
+  "baslik": "Elinle 6 yazınca ayağın neden yön değiştirir? Ayağın elini taklit ediyor",
+  "kaynaklar": [
+   "Baldissera, Cavallari ve Civaschi 1982, Preferential coupling between voluntary movements of ipsilateral limbs, Neurosci Lett 34:95-100 (PubMed 7162702)",
+   "Baldissera ve Tesio 2017, APAs constraints to voluntary movements, Front Hum Neurosci 11:152",
+   "Pearce ve ark. 2019, Hand-foot coupling: an advantage for crossed legs, Oxford Üniversitesi",
+   "Swinnen 2002, Intermanual coordination, Nature Reviews Neuroscience 3:348-359"
+  ],
+  "sure_sn": 35.0,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Music Box Lullaby Clip (AudioBitsAndBytes, CC0)"
  }
 ]
