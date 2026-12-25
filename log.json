@@ -1956,7 +1956,13 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Adventura (Vrymaa, CC0)",
-  "not": "Günlük görev üretti."
+  "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00 (üçünde de isAiGenerated true).",
+  "youtube": "Buffer 2026-12-25 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b2e212b6a8dfd2bf7aeab48",
+   "tiktok": "6b2e212b6a8dfd2bf7aeab57",
+   "instagram": "6b2e212b1444d0e1aa342584"
+  }
  },
  {
   "date": "2026-12-25",
@@ -1976,6 +1982,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Vestigium (Vrymaa, CC0)",
-  "not": "Günlük görev üretti. 19:00 listesinde 'Sabah sesi' iki güvenilir kaynakla doğrulanamadı (çalışmalar çelişkili), 'eski listeden kalanlar'dan seçildi."
+  "not": "Günlük görev üretti. 19:00 listesinde 'Sabah sesi' iki güvenilir kaynakla doğrulanamadı (çalışmalar çelişkili), 'eski listeden kalanlar'dan seçildi. Buffer'ın YouTube sınırı (günde 1) 12:00 uçak Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube API yapay zeka etiketi bu çalışmada da kalıcı olmadı (12 eski video denendi, hata yok ama değer boş kaldı).",
+  "youtube": "k0eOAf_a-1w",
+  "buffer": {
+   "tiktok": "6b2e21dbb153ef714d12f99f",
+   "instagram": "6b2e21db6a8dfd2bf7aed1d5"
+  }
  }
 ]
