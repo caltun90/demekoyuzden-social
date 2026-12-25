@@ -1957,5 +1957,25 @@
   "stil": "cizgi",
   "muzik": "Adventura (Vrymaa, CC0)",
   "not": "Günlük görev üretti."
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "gok-gurultusu",
+  "dilim": "19:00",
+  "konu_turu": "algı/doğa",
+  "konu": "Gök gürültüsü neden şimşekten sonra gelir? (ikisi aynı anda doğar; şimşek kanalındaki hava güneşin yüzeyinden yaklaşık beş kat ısınır, patlar gibi genişler, sesi gök gürültüsüdür; ışık neredeyse anında gelir, ses 1 km'yi yaklaşık 3 sn'de gider; saniyeyi üçe bölünce uzaklık km; uzaktaki birinin el çırpması benzetmesi). Çizgi stili, kalıp A (izleyici sayar); balkon, ova, şimşek, ses halkaları, termometre, uzaklık cetveli kodla çizildi. Tavsiye yok.",
+  "baslik": "Gök gürültüsü neden şimşekten sonra gelir? İkisi aynı anda doğuyor",
+  "kaynaklar": [
+   "NOAA National Weather Service: Lightning Science, Thunder ve Temperature",
+   "NOAA: How hot is lightning?",
+   "UCAR Center for Science Education: Thunder and Lightning",
+   "NWS Flagstaff: Lightning (saniyeyi 5'e böl, mil)",
+   "Penn State METEO 3: Thunder"
+  ],
+  "sure_sn": 36.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Vestigium (Vrymaa, CC0)",
+  "not": "Günlük görev üretti. 19:00 listesinde 'Sabah sesi' iki güvenilir kaynakla doğrulanamadı (çalışmalar çelişkili), 'eski listeden kalanlar'dan seçildi."
  }
 ]
