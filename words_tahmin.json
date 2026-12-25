@@ -1,0 +1,502 @@
+{
+"words": [
+{
+"word": "Gök",
+"start": 0.04,
+"end": 0.168
+},
+{
+"word": "gürültüsü",
+"start": 0.168,
+"end": 0.571
+},
+{
+"word": "aslında",
+"start": 0.571,
+"end": 0.882
+},
+{
+"word": "şimşekle",
+"start": 0.882,
+"end": 1.193
+},
+{
+"word": "aynı",
+"start": 1.193,
+"end": 1.412
+},
+{
+"word": "anda",
+"start": 1.412,
+"end": 1.632
+},
+{
+"word": "doğar.",
+"start": 1.632,
+"end": 1.851
+},
+{
+"word": "Bir",
+"start": 2.059,
+"end": 2.223
+},
+{
+"word": "dahaki",
+"start": 2.223,
+"end": 2.621
+},
+{
+"word": "şimşekte",
+"start": 2.621,
+"end": 3.019
+},
+{
+"word": "ışığı",
+"start": 3.019,
+"end": 3.418
+},
+{
+"word": "görünce",
+"start": 3.418,
+"end": 3.816
+},
+{
+"word": "içinden",
+"start": 3.816,
+"end": 4.214
+},
+{
+"word": "saymaya",
+"start": 4.214,
+"end": 4.612
+},
+{
+"word": "başla.",
+"start": 4.612,
+"end": 4.893
+},
+{
+"word": "Bir,",
+"start": 5.101,
+"end": 7.717
+},
+{
+"word": "iki,",
+"start": 8.101,
+"end": 8.205
+},
+{
+"word": "üç...",
+"start": 8.653,
+"end": 8.751
+},
+{
+"word": "ve",
+"start": 8.751,
+"end": 8.85
+},
+{
+"word": "gürültü",
+"start": 8.85,
+"end": 9.089
+},
+{
+"word": "geliyor.",
+"start": 9.089,
+"end": 9.328
+},
+{
+"word": "Şimşek,",
+"start": 9.536,
+"end": 10.088
+},
+{
+"word": "havayı",
+"start": 10.328,
+"end": 10.809
+},
+{
+"word": "bir",
+"start": 10.809,
+"end": 11.007
+},
+{
+"word": "anda",
+"start": 11.007,
+"end": 11.346
+},
+{
+"word": "güneşin",
+"start": 11.346,
+"end": 11.827
+},
+{
+"word": "yüzeyinden",
+"start": 11.827,
+"end": 12.45
+},
+{
+"word": "beş",
+"start": 12.45,
+"end": 12.648
+},
+{
+"word": "kat",
+"start": 12.648,
+"end": 12.846
+},
+{
+"word": "sıcak",
+"start": 12.846,
+"end": 13.185
+},
+{
+"word": "yapar.",
+"start": 13.185,
+"end": 13.525
+},
+{
+"word": "Isınan",
+"start": 13.733,
+"end": 14.18
+},
+{
+"word": "hava",
+"start": 14.18,
+"end": 14.495
+},
+{
+"word": "patlar",
+"start": 14.495,
+"end": 14.81
+},
+{
+"word": "gibi",
+"start": 14.81,
+"end": 15.126
+},
+{
+"word": "genişler;",
+"start": 15.126,
+"end": 15.573
+},
+{
+"word": "o",
+"start": 16.005,
+"end": 16.165
+},
+{
+"word": "patlamanın",
+"start": 16.165,
+"end": 16.669
+},
+{
+"word": "sesi",
+"start": 16.669,
+"end": 16.944
+},
+{
+"word": "gök",
+"start": 16.944,
+"end": 17.104
+},
+{
+"word": "gürültüsüdür.",
+"start": 17.104,
+"end": 17.723
+},
+{
+"word": "Işık",
+"start": 17.931,
+"end": 18.22
+},
+{
+"word": "sana",
+"start": 18.22,
+"end": 18.509
+},
+{
+"word": "neredeyse",
+"start": 18.509,
+"end": 19.038
+},
+{
+"word": "anında",
+"start": 19.038,
+"end": 19.447
+},
+{
+"word": "ulaşır.",
+"start": 19.447,
+"end": 19.856
+},
+{
+"word": "Ses",
+"start": 20.064,
+"end": 20.229
+},
+{
+"word": "ise",
+"start": 20.229,
+"end": 20.512
+},
+{
+"word": "yavaştır:",
+"start": 20.512,
+"end": 20.912
+},
+{
+"word": "bir",
+"start": 21.352,
+"end": 21.494
+},
+{
+"word": "kilometreyi",
+"start": 21.494,
+"end": 22.042
+},
+{
+"word": "yaklaşık",
+"start": 22.042,
+"end": 22.386
+},
+{
+"word": "üç",
+"start": 22.386,
+"end": 22.528
+},
+{
+"word": "saniyede",
+"start": 22.528,
+"end": 22.974
+},
+{
+"word": "gider.",
+"start": 22.974,
+"end": 23.217
+},
+{
+"word": "Yani",
+"start": 23.425,
+"end": 23.73
+},
+{
+"word": "saydığın",
+"start": 23.73,
+"end": 24.161
+},
+{
+"word": "saniyeyi",
+"start": 24.161,
+"end": 24.719
+},
+{
+"word": "üçe",
+"start": 24.719,
+"end": 25.024
+},
+{
+"word": "böl:",
+"start": 25.024,
+"end": 25.201
+},
+{
+"word": "şimşek",
+"start": 25.441,
+"end": 25.684
+},
+{
+"word": "o",
+"start": 25.684,
+"end": 25.826
+},
+{
+"word": "kadar",
+"start": 25.826,
+"end": 26.07
+},
+{
+"word": "kilometre",
+"start": 26.07,
+"end": 26.516
+},
+{
+"word": "uzakta.",
+"start": 26.516,
+"end": 26.861
+},
+{
+"word": "Dokuz",
+"start": 27.069,
+"end": 27.535
+},
+{
+"word": "saydıysan,",
+"start": 27.535,
+"end": 28.197
+},
+{
+"word": "yaklaşık",
+"start": 28.325,
+"end": 28.528
+},
+{
+"word": "üç",
+"start": 28.528,
+"end": 28.612
+},
+{
+"word": "kilometre.",
+"start": 28.612,
+"end": 28.876
+},
+{
+"word": "Tıpkı",
+"start": 29.084,
+"end": 29.395
+},
+{
+"word": "uzaktaki",
+"start": 29.395,
+"end": 29.964
+},
+{
+"word": "birinin",
+"start": 29.964,
+"end": 30.405
+},
+{
+"word": "el",
+"start": 30.405,
+"end": 30.586
+},
+{
+"word": "çırptığını,",
+"start": 30.586,
+"end": 31.156
+},
+{
+"word": "sesini",
+"start": 31.3,
+"end": 31.664
+},
+{
+"word": "duymadan",
+"start": 31.664,
+"end": 32.028
+},
+{
+"word": "önce",
+"start": 32.028,
+"end": 32.285
+},
+{
+"word": "görmen",
+"start": 32.285,
+"end": 32.542
+},
+{
+"word": "gibi.",
+"start": 32.542,
+"end": 32.8
+},
+{
+"word": "İkisi",
+"start": 33.008,
+"end": 33.369
+},
+{
+"word": "aynı",
+"start": 33.369,
+"end": 33.625
+},
+{
+"word": "anda",
+"start": 33.625,
+"end": 33.88
+},
+{
+"word": "doğdu;",
+"start": 33.88,
+"end": 34.136
+},
+{
+"word": "ses",
+"start": 34.352,
+"end": 34.513
+},
+{
+"word": "sadece",
+"start": 34.513,
+"end": 34.905
+},
+{
+"word": "yolda",
+"start": 34.905,
+"end": 35.182
+},
+{
+"word": "kaldı.",
+"start": 35.182,
+"end": 35.459
+}
+],
+"lines": [
+{
+"text": "Gök gürültüsü aslında şimşekle aynı anda doğar.",
+"start": 0.04,
+"end": 1.851
+},
+{
+"text": "Bir dahaki şimşekte ışığı görünce içinden saymaya başla.",
+"start": 2.059,
+"end": 4.893
+},
+{
+"text": "Bir, iki, üç... ve gürültü geliyor.",
+"start": 5.101,
+"end": 9.328
+},
+{
+"text": "Şimşek, havayı bir anda güneşin yüzeyinden beş kat sıcak yapar.",
+"start": 9.536,
+"end": 13.525
+},
+{
+"text": "Isınan hava patlar gibi genişler; o patlamanın sesi gök gürültüsüdür.",
+"start": 13.733,
+"end": 17.723
+},
+{
+"text": "Işık sana neredeyse anında ulaşır.",
+"start": 17.931,
+"end": 19.856
+},
+{
+"text": "Ses ise yavaştır: bir kilometreyi yaklaşık üç saniyede gider.",
+"start": 20.064,
+"end": 23.217
+},
+{
+"text": "Yani saydığın saniyeyi üçe böl: şimşek o kadar kilometre uzakta.",
+"start": 23.425,
+"end": 26.861
+},
+{
+"text": "Dokuz saydıysan, yaklaşık üç kilometre.",
+"start": 27.069,
+"end": 28.876
+},
+{
+"text": "Tıpkı uzaktaki birinin el çırptığını, sesini duymadan önce görmen gibi.",
+"start": 29.084,
+"end": 32.8
+},
+{
+"text": "İkisi aynı anda doğdu; ses sadece yolda kaldı.",
+"start": 33.008,
+"end": 35.459
+}
+],
+"duration": 35.667
+}

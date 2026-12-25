@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 88 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.15 sn, en büyük 2.12 sn
+00 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.19 sn | Gök gürültüsü aslında şimşekle aynı anda doğar.
+01 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.20 sn | Bir dahaki şimşekte ışığı görünce içinden saymaya başla.
+02 tamam  skor 0.82  ort. fark 0.91 sn  en büyük 2.12 sn | Bir, iki, üç... ve gürültü geliyor.
+03 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.11 sn | Şimşek, havayı bir anda güneşin yüzeyinden beş kat sıcak yapar.
+04 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.28 sn | Isınan hava patlar gibi genişler; o patlamanın sesi gök gürültüsüdür.
+05 tamam  skor 0.91  ort. fark 0.17 sn  en büyük 0.24 sn | Işık sana neredeyse anında ulaşır.
+06 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.09 sn | Ses ise yavaştır: bir kilometreyi yaklaşık üç saniyede gider.
+07 tamam  skor 0.90  ort. fark 0.12 sn  en büyük 0.22 sn | Yani saydığın saniyeyi üçe böl: şimşek o kadar kilometre uzakta.
+08 tamam  skor 0.80  ort. fark 0.19 sn  en büyük 0.43 sn | Dokuz saydıysan, yaklaşık üç kilometre.
+09 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.35 sn | Tıpkı uzaktaki birinin el çırptığını, sesini duymadan önce görmen gibi.
+10 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.22 sn | İkisi aynı anda doğdu; ses sadece yolda kaldı.
