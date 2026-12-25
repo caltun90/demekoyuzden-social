@@ -1938,5 +1938,24 @@
    "instagram": "6b2cd1baf4651c6202e2cef4"
   },
   "not": "Buffer'ın YouTube sınırı (günde 1) 12:00 mikrodalga Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube yapay zeka etiketi: 12 video için videos.update yanıtı true döndü ama geri okumada alan yine boş; Studio'dan elle işaretlenmeli."
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "ucak-irtifa",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Yolcu uçakları neden 10 km yükseklikte uçar? (yere yakın hava kalın, moleküller uçağı frenler, yakıt bu frene gider; 10 km'de hava yoğunluğu yerdekinin yaklaşık üçte biri, fren azalır, aynı yakıtla daha uzağa gidilir; ama kanadı taşıyan ve motora hava veren de aynı hava, çok incelirse taşıma ve itki düşer; 10-12 km denge aralığı). Çizgi stili, kalıp B; gökyüzü, irtifa cetveli, uçak, hava molekülleri, yakıt göstergesi kodla çizildi. Tavsiye yok.",
+  "baslik": "Uçaklar neden 10 km yükseklikte uçar? Orada hava üçte bir ince",
+  "kaynaklar": [
+   "NASA Glenn Research Center: Earth Atmosphere Model (metrik)",
+   "FAA Pilot's Handbook of Aeronautical Knowledge, Bölüm 5 ve 11",
+   "MIT OCW 16.687 Private Pilot Ground School",
+   "Military & Aerospace Electronics: Why commercial aircraft cruise around 35,000 feet"
+  ],
+  "sure_sn": 36.2,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Adventura (Vrymaa, CC0)",
+  "not": "Günlük görev üretti."
  }
 ]

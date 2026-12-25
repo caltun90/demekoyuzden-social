@@ -172,8 +172,8 @@ def kur(s):
         ucak(o, cam, 560, 1330, 700, egim=1)
         a = _fade(t, t_y - .2, c[3] + .1, .2)
         if a > 0:
-            gosterge(o, cam, 1000, 1130, 120, 1 - .75 * yuk(t, t_y, c[3]), int(255 * a))
-            lbl(o, cam, (1000, 1190), 'yakıt', 44, TURUNCU, a)
+            gosterge(o, cam, 920, 1120, 100, 1 - .75 * yuk(t, t_y, c[3]), int(255 * a))
+            lbl(o, cam, (920, 1175), 'yakıt', 44, TURUNCU, a)
     PL.append(Plan(c[2], c[3], GOK, [(c[2], 800, 1330, 2.0), (c[3], 820, 1330, 2.1)],
         efektler=[ef2]))
 
