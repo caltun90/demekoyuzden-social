@@ -1,0 +1,527 @@
+{
+"words": [
+{
+"word": "Uçağın",
+"start": 0.04,
+"end": 0.34
+},
+{
+"word": "en",
+"start": 0.34,
+"end": 0.464
+},
+{
+"word": "büyük",
+"start": 0.464,
+"end": 0.676
+},
+{
+"word": "düşmanı,",
+"start": 0.676,
+"end": 0.976
+},
+{
+"word": "içinden",
+"start": 1.088,
+"end": 1.369
+},
+{
+"word": "geçtiği",
+"start": 1.369,
+"end": 1.649
+},
+{
+"word": "hava.",
+"start": 1.649,
+"end": 1.847
+},
+{
+"word": "Yere",
+"start": 2.055,
+"end": 2.349
+},
+{
+"word": "yakın",
+"start": 2.349,
+"end": 2.642
+},
+{
+"word": "uçarken",
+"start": 2.642,
+"end": 3.058
+},
+{
+"word": "her",
+"start": 3.058,
+"end": 3.229
+},
+{
+"word": "saniye",
+"start": 3.229,
+"end": 3.645
+},
+{
+"word": "kalın",
+"start": 3.645,
+"end": 3.938
+},
+{
+"word": "bir",
+"start": 3.938,
+"end": 4.11
+},
+{
+"word": "hava",
+"start": 4.11,
+"end": 4.403
+},
+{
+"word": "duvarını",
+"start": 4.403,
+"end": 4.941
+},
+{
+"word": "itiyor.",
+"start": 4.941,
+"end": 5.357
+},
+{
+"word": "Her",
+"start": 5.565,
+"end": 5.76
+},
+{
+"word": "molekül",
+"start": 5.76,
+"end": 6.233
+},
+{
+"word": "onu",
+"start": 6.233,
+"end": 6.567
+},
+{
+"word": "biraz",
+"start": 6.567,
+"end": 6.9
+},
+{
+"word": "frenliyor,",
+"start": 6.9,
+"end": 7.373
+},
+{
+"word": "motor",
+"start": 7.693,
+"end": 7.958
+},
+{
+"word": "da",
+"start": 7.958,
+"end": 8.113
+},
+{
+"word": "yakıtı",
+"start": 8.113,
+"end": 8.488
+},
+{
+"word": "bu",
+"start": 8.488,
+"end": 8.643
+},
+{
+"word": "frene",
+"start": 8.643,
+"end": 8.908
+},
+{
+"word": "harcıyor.",
+"start": 8.908,
+"end": 9.283
+},
+{
+"word": "On",
+"start": 9.491,
+"end": 9.658
+},
+{
+"word": "kilometre",
+"start": 9.658,
+"end": 10.183
+},
+{
+"word": "yukarıda",
+"start": 10.183,
+"end": 10.709
+},
+{
+"word": "hava,",
+"start": 10.709,
+"end": 10.995
+},
+{
+"word": "yerdekinin",
+"start": 11.227,
+"end": 11.779
+},
+{
+"word": "yalnızca",
+"start": 11.779,
+"end": 12.206
+},
+{
+"word": "üçte",
+"start": 12.206,
+"end": 12.507
+},
+{
+"word": "biri",
+"start": 12.507,
+"end": 12.809
+},
+{
+"word": "kadar",
+"start": 12.809,
+"end": 13.11
+},
+{
+"word": "yoğun.",
+"start": 13.11,
+"end": 13.411
+},
+{
+"word": "Fren",
+"start": 13.619,
+"end": 13.781
+},
+{
+"word": "azalınca",
+"start": 13.781,
+"end": 14.289
+},
+{
+"word": "aynı",
+"start": 14.289,
+"end": 14.567
+},
+{
+"word": "yakıtla",
+"start": 14.567,
+"end": 14.96
+},
+{
+"word": "çok",
+"start": 14.96,
+"end": 15.121
+},
+{
+"word": "daha",
+"start": 15.121,
+"end": 15.399
+},
+{
+"word": "uzağa",
+"start": 15.399,
+"end": 15.792
+},
+{
+"word": "gidiyor.",
+"start": 15.792,
+"end": 16.185
+},
+{
+"word": "Peki",
+"start": 16.393,
+"end": 16.72
+},
+{
+"word": "daha",
+"start": 16.72,
+"end": 17.048
+},
+{
+"word": "da",
+"start": 17.048,
+"end": 17.239
+},
+{
+"word": "yükseğe",
+"start": 17.239,
+"end": 17.704
+},
+{
+"word": "neden",
+"start": 17.704,
+"end": 18.032
+},
+{
+"word": "çıkmıyor?",
+"start": 18.032,
+"end": 18.496
+},
+{
+"word": "Çünkü",
+"start": 18.704,
+"end": 19.041
+},
+{
+"word": "kanadı",
+"start": 19.041,
+"end": 19.519
+},
+{
+"word": "taşıyan",
+"start": 19.519,
+"end": 19.996
+},
+{
+"word": "da,",
+"start": 19.996,
+"end": 20.192
+},
+{
+"word": "motora",
+"start": 20.424,
+"end": 20.874
+},
+{
+"word": "nefes",
+"start": 20.874,
+"end": 21.191
+},
+{
+"word": "veren",
+"start": 21.191,
+"end": 21.509
+},
+{
+"word": "de",
+"start": 21.509,
+"end": 21.694
+},
+{
+"word": "aynı",
+"start": 21.694,
+"end": 22.011
+},
+{
+"word": "hava.",
+"start": 22.011,
+"end": 22.328
+},
+{
+"word": "Hava",
+"start": 22.536,
+"end": 22.874
+},
+{
+"word": "fazla",
+"start": 22.874,
+"end": 23.211
+},
+{
+"word": "incelirse",
+"start": 23.211,
+"end": 23.829
+},
+{
+"word": "kanat",
+"start": 23.829,
+"end": 24.166
+},
+{
+"word": "tutunamaz,",
+"start": 24.166,
+"end": 24.784
+},
+{
+"word": "motor",
+"start": 24.944,
+"end": 25.338
+},
+{
+"word": "güç",
+"start": 25.338,
+"end": 25.567
+},
+{
+"word": "kaybeder.",
+"start": 25.567,
+"end": 26.124
+},
+{
+"word": "On",
+"start": 26.332,
+"end": 26.505
+},
+{
+"word": "ile",
+"start": 26.505,
+"end": 26.801
+},
+{
+"word": "on",
+"start": 26.801,
+"end": 26.974
+},
+{
+"word": "iki",
+"start": 26.974,
+"end": 27.27
+},
+{
+"word": "kilometre,",
+"start": 27.27,
+"end": 27.812
+},
+{
+"word": "bu",
+"start": 28.06,
+"end": 28.272
+},
+{
+"word": "ikisinin",
+"start": 28.272,
+"end": 28.936
+},
+{
+"word": "tam",
+"start": 28.936,
+"end": 29.147
+},
+{
+"word": "dengesi.",
+"start": 29.147,
+"end": 29.66
+},
+{
+"word": "Yani",
+"start": 29.868,
+"end": 30.209
+},
+{
+"word": "uçak",
+"start": 30.209,
+"end": 30.549
+},
+{
+"word": "havadan",
+"start": 30.549,
+"end": 31.032
+},
+{
+"word": "kaçıyor",
+"start": 31.032,
+"end": 31.514
+},
+{
+"word": "ama",
+"start": 31.514,
+"end": 31.855
+},
+{
+"word": "ondan",
+"start": 31.855,
+"end": 32.195
+},
+{
+"word": "vazgeçemiyor.",
+"start": 32.195,
+"end": 32.961
+},
+{
+"word": "Düşmanı",
+"start": 33.169,
+"end": 33.77
+},
+{
+"word": "da,",
+"start": 33.77,
+"end": 34.017
+},
+{
+"word": "onu",
+"start": 34.233,
+"end": 34.502
+},
+{
+"word": "taşıyan",
+"start": 34.502,
+"end": 34.883
+},
+{
+"word": "da",
+"start": 34.883,
+"end": 35.04
+},
+{
+"word": "aynı",
+"start": 35.04,
+"end": 35.309
+},
+{
+"word": "hava.",
+"start": 35.309,
+"end": 35.578
+}
+],
+"lines": [
+{
+"text": "Uçağın en büyük düşmanı, içinden geçtiği hava.",
+"start": 0.04,
+"end": 1.847
+},
+{
+"text": "Yere yakın uçarken her saniye kalın bir hava duvarını itiyor.",
+"start": 2.055,
+"end": 5.357
+},
+{
+"text": "Her molekül onu biraz frenliyor, motor da yakıtı bu frene harcıyor.",
+"start": 5.565,
+"end": 9.283
+},
+{
+"text": "On kilometre yukarıda hava, yerdekinin yalnızca üçte biri kadar yoğun.",
+"start": 9.491,
+"end": 13.411
+},
+{
+"text": "Fren azalınca aynı yakıtla çok daha uzağa gidiyor.",
+"start": 13.619,
+"end": 16.185
+},
+{
+"text": "Peki daha da yükseğe neden çıkmıyor?",
+"start": 16.393,
+"end": 18.496
+},
+{
+"text": "Çünkü kanadı taşıyan da, motora nefes veren de aynı hava.",
+"start": 18.704,
+"end": 22.328
+},
+{
+"text": "Hava fazla incelirse kanat tutunamaz, motor güç kaybeder.",
+"start": 22.536,
+"end": 26.124
+},
+{
+"text": "On ile on iki kilometre, bu ikisinin tam dengesi.",
+"start": 26.332,
+"end": 29.66
+},
+{
+"text": "Yani uçak havadan kaçıyor ama ondan vazgeçemiyor.",
+"start": 29.868,
+"end": 32.961
+},
+{
+"text": "Düşmanı da, onu taşıyan da aynı hava.",
+"start": 33.169,
+"end": 35.578
+}
+],
+"duration": 35.785
+}
