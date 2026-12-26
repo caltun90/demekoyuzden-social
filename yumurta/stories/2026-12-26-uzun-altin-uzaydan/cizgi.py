@@ -106,7 +106,7 @@ def kur(s):
 
     # ---------------------------------------------------------------- GİRİŞ (0-9)
     b0 = WL(0, 'altın')
-    P.append(Plan(0, c[1], KAPAK, [(0, 1500, 1100, 1.7), (b0, 1560, 1100, 1.85), (c[1], 1500, 950, 1.35)],
+    P.append(Plan(0, c[1], KAPAK, [(0, 1500, 1050, 1.45), (b0, 1540, 1080, 1.6), (c[1], 1500, 950, 1.3)],
                   efektler=[vurgu(0, kutu(KULCE, 300, 200), ALTIN, t0=b0)]))
     cues.append({'t': round(b0, 3), 'type': 'boom'})
     plan(1, BAHCE, kay(KUREK_B := (2100, 1080), CUKUR, 1.35), [], [vurgu(1, kutu(CUKUR_ALTIN, 180, 130), ALTIN, t0=WL(1, 'sarı'))])
