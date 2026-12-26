@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 94 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.08 sn, en büyük 0.79 sn
+00 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.15 sn | Termosun sırrı, iki duvar arasındaki hiçlik.
+01 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.13 sn | Sıcak çay ısısını üç yoldan kaybeder.
+02 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.21 sn | Birincisi dokunarak: sıcaklık bardaktan eline geçer.
+03 tamam  skor 0.91  ort. fark 0.12 sn  en büyük 0.41 sn | İkincisi havayla: ısınan hava kalkar, yerine soğuk hava gelir.
+04 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.23 sn | Termosta iç içe iki şişe var, aradaki hava çekilmiş.
+05 tamam  skor 0.92  ort. fark 0.02 sn  en büyük 0.05 sn | Hava yoksa, ısıyı taşıyacak hiçbir şey de yok.
+06 tamam  skor 0.90  ort. fark 0.29 sn  en büyük 0.79 sn | Üçüncü yol ışınım: ısı, görünmez bir ışık gibi kaçar.
+07 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.11 sn | Onu da ayna gibi parlak duvarlar çaya geri yansıtır.
+08 tamam  skor 0.88  ort. fark 0.02 sn  en büyük 0.06 sn | Peki yine de neden bir gün soğuyor?
+09 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.20 sn | Çünkü ısı, kapaktan ve iki şişenin birleştiği boyundan sızar.
+10 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.06 sn | Aynı boşluk, buzlu suyu da saatlerce soğuk tutar.
+11 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.16 sn | Yani çayını sıcak tutan şey, aslında hiçbir şey.
