@@ -1,0 +1,113 @@
+WhisperX hizalama (tr, ses: voice.ogg): 1024 kelime, 112/112 satır ölçüldü, tahminle ortalama fark 0.31 sn, en büyük 3.26 sn
+00 tamam  skor 0.82  ort. fark 0.03 sn  en büyük 0.08 sn | Bahçeyi kazdın ve altın çıktı.
+01 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.23 sn | Kürek bir şeye çarptı, toprağı eledin ve çamurun içinden sarı bir köşe parladı.
+02 tamam  skor 0.89  ort. fark 0.22 sn  en büyük 0.51 sn | Elini uzattın, çektin ve avucunda bir kiloluk külçe altın duruyor.
+03 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.11 sn | Bu hafta gram altın yeniden altı bin lirayı geçti.
+04 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.13 sn | Yani elindeki parça yaklaşık altı milyon lira ediyor.
+05 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.10 sn | Tabii bu bir varsayım, bahçende altın külçesi bulman pek olası değil.
+06 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.22 sn | Ama bu düşünce deneyi bize altın hakkında çok tuhaf bir şeyi gösteriyor.
+07 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.27 sn | Elindeki altının içindeki atomlar, Dünya'dan daha yaşlı.
+08 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.24 sn | Ve onları buraya getiren şey, uzayda iki ölü yıldızın çarpışması olabilir.
+09 tamam  skor 0.78  ort. fark 0.50 sn  en büyük 1.11 sn | Ama önce, elindeki şeye bir bak.
+10 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.05 sn | İlk şaşkınlık: ağırlık.
+11 tamam  skor 0.79  ort. fark 0.44 sn  en büyük 0.54 sn | Külçeyi kaldırdığında bileğin bir an geriye gidiyor.
+12 tamam  skor 0.82  ort. fark 0.35 sn  en büyük 0.68 sn | Çünkü altın, boyuna göre beklediğinden çok daha ağır.
+13 tamam  skor 0.55  ort. fark 0.40 sn  en büyük 0.52 sn | Bir litrelik süt kutusu yaklaşık bir kilo gelir.
+14 tamam  skor 0.91  ort. fark 1.13 sn  en büyük 1.65 sn | Aynı kutuyu altınla doldursaydın, yaklaşık on dokuz kilo gelirdi.
+15 tamam  skor 0.85  ort. fark 0.09 sn  en büyük 0.18 sn | Altın sudan on dokuz kat daha yoğun.
+16 tamam  skor 0.80  ort. fark 0.27 sn  en büyük 0.43 sn | Avucundaki küçük parça bu yüzden bir paket şeker kadar ağır hissettiriyor.
+17 tamam  skor 0.82  ort. fark 0.88 sn  en büyük 1.36 sn | Bir kiloluk altın külçe, aslında bir akıllı telefondan bile küçüktür.
+18 tamam  skor 0.97  ort. fark 0.63 sn  en büyük 0.90 sn | İkinci şaşkınlık: hâlâ parlıyor.
+19 tamam  skor 0.84  ort. fark 0.06 sn  en büyük 0.13 sn | Bu külçe kim bilir kaç yıldır toprağın altındaydı.
+20 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.25 sn | Ama üzerinde tek bir pas lekesi yok.
+21 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.22 sn | Demir olsaydı çoktan kırmızı bir pas yığınına dönmüştü.
+22 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.19 sn | Altın ise havadaki oksijenle ve sudaki tuzla neredeyse hiç tepkimeye girmez.
+23 tamam  skor 0.84  ort. fark 0.07 sn  en büyük 0.15 sn | Bunu en iyi batık gemiler gösterir.
+24 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.21 sn | Yüzyıllardır denizin dibinde yatan gemilerde demir çapalar ve toplar paramparça olur.
+25 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.15 sn | Ama aynı gemiden çıkan altın sikkeler, temizlendiğinde ilk günkü gibi parlar.
+26 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.34 sn | Altının bir tuhaflığı daha var: inanılmaz derecede esnek.
+27 tamam  skor 0.84  ort. fark 0.38 sn  en büyük 0.46 sn | Ustalar altını döve döve varağa çevirir.
+28 tamam  skor 0.91  ort. fark 0.51 sn  en büyük 0.62 sn | Bir altın varak yaklaşık on binde bir milimetre kalınlığındadır.
+29 tamam  skor 0.87  ort. fark 0.26 sn  en büyük 0.38 sn | Bu kadar inceyken ışık içinden geçebilir.
+30 tamam  skor 0.92  ort. fark 0.15 sn  en büyük 0.36 sn | Yani elindeki bir gram altını dövseydin, yaklaşık yarım metrekarelik bir yüzeyi kaplayabilirdin.
+31 tamam  skor 0.85  ort. fark 0.04 sn  en büyük 0.08 sn | Üçüncü şaşkınlık: ne kadar az.
+32 tamam  skor 0.96  ort. fark 0.07 sn  en büyük 0.20 sn | İnsanlık bugüne kadar kaç ton altın çıkardı sence?
+33 tamam  skor 0.83  ort. fark 0.54 sn  en büyük 0.68 sn | Dünya Altın Konseyi'ne göre tarih boyunca yaklaşık iki yüz yirmi iki bin ton altın çıkarıldı.
+34 tamam  skor 0.91  ort. fark 0.39 sn  en büyük 1.12 sn | Kulağa çok geliyor, ama hepsini eritip tek bir küp yapsaydın, küpün bir kenarı sadece yirmi iki buçuk metre olurdu.
+35 tamam  skor 0.90  ort. fark 0.30 sn  en büyük 0.58 sn | Bu, yaklaşık yedi katlı bir apartman yüksekliği.
+36 tamam  skor 0.90  ort. fark 0.54 sn  en büyük 1.04 sn | Bütün yüzükler, bütün sikkeler, bütün bankaların kasaları, tek bir meydana sığıyor.
+37 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.18 sn | Ve bu küp hâlâ büyüyor.
+38 tamam  skor 0.89  ort. fark 0.87 sn  en büyük 2.54 sn | Dünya Altın Konseyi'ne göre merkez bankaları 2022, 2023 ve 2024'te üst üste bin tonun üzerinde altın aldı.
+39 tamam  skor 0.91  ort. fark 0.20 sn  en büyük 0.36 sn | Peki altın neden bu kadar az?
+40 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.15 sn | Yer kabuğunun bir tonunda ortalama sadece birkaç miligram altın bulunuyor.
+41 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.16 sn | Yani bir kiloluk külçe için, ortalama bir kayadan yüz binlerce ton kazman gerekirdi.
+42 tamam  skor 0.93  ort. fark 0.13 sn  en büyük 0.27 sn | Sen bunu bahçende tek kürekle buldun, tebrikler.
+43 tamam  skor 0.93  ort. fark 0.48 sn  en büyük 0.88 sn | İşte burada hikâye bahçeden çıkıp uzaya gidiyor.
+44 tamam  skor 0.59  ort. fark 0.06 sn  en büyük 0.15 sn | Dört buçuk milyar yıl önce.
+45 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.28 sn | Dünya henüz yeni oluşmuştu ve bir lav topuydu.
+46 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.22 sn | Bu erimiş gezegende ağır metaller yavaş yavaş merkeze doğru battı.
+47 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.27 sn | Demir battı, nikel battı ve altın da onlarla birlikte aşağı indi.
+48 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.24 sn | Bilim insanlarına göre Dünya'daki altının yüzde doksan dokuzdan fazlası bugün çekirdekte duruyor.
+49 tamam  skor 0.90  ort. fark 0.88 sn  en büyük 1.65 sn | Yani gezegenin altını, ayağının altında, binlerce kilometre derinde kilitli.
+50 tamam  skor 0.85  ort. fark 0.03 sn  en büyük 0.06 sn | O zaman bir soru çıkıyor ortaya.
+51 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.14 sn | Altın çekirdeğe battıysa, senin bahçendeki altın nereden geldi?
+52 tamam  skor 0.86  ort. fark 0.02 sn  en büyük 0.02 sn | Meteor yağmuru.
+53 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.11 sn | Bilim insanlarının en çok kabul gören açıklaması, gökyüzünden gelen bir yağmur.
+54 tamam  skor 0.89  ort. fark 0.40 sn  en büyük 0.85 sn | 2011'de Bristol Üniversitesi'nden bir ekip, Grönland'daki yaklaşık 3,8 milyar yaşındaki kayaları inceledi.
+55 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.11 sn | Bu kayalar, bugünkü kayalardan biraz farklı bir kimyasal iz taşıyordu.
+56 tamam  skor 0.84  ort. fark 0.17 sn  en büyük 0.39 sn | Araştırmacılara göre bu fark, Dünya oluştuktan iki yüz milyon yıldan fazla sonra başlayan büyük bir meteor yağmurunu gösteriyor.
+57 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.16 sn | Gökten düşen milyarlarca ton kaya, yüzeye yeniden altın ve platin serpti.
+58 tamam  skor 0.93  ort. fark 1.28 sn  en büyük 2.29 sn | Yani bahçende bulduğun altının bir kısmı, büyük ihtimalle gökten düşmüş bir taştan geliyor.
+59 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.12 sn | Ama durum burada da bitmiyor.
+60 tamam  skor 0.91  ort. fark 0.11 sn  en büyük 0.29 sn | Peki meteorların içindeki altın nereden geldi?
+61 tamam  skor 0.90  ort. fark 0.02 sn  en büyük 0.02 sn | Yıldızlar.
+62 tamam  skor 0.86  ort. fark 0.98 sn  en büyük 2.33 sn | Güneş gibi yıldızlar, merkezlerinde hafif atomları birleştirip daha ağır atomlar yapar.
+63 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.08 sn | Hidrojenden helyum, helyumdan karbon, karbondan oksijen.
+64 tamam  skor 0.90  ort. fark 0.12 sn  en büyük 0.28 sn | Ama bu fırın, demire gelince durur.
+65 tamam  skor 0.86  ort. fark 0.07 sn  en büyük 0.17 sn | Demirden daha ağır bir atom yapmak, yıldıza enerji kazandırmaz, tam tersine enerji harcatır.
+66 tamam  skor 0.81  ort. fark 0.26 sn  en büyük 0.34 sn | Altın ise demirden çok daha ağır.
+67 tamam  skor 0.87  ort. fark 0.25 sn  en büyük 0.70 sn | O yüzden altını yapmak için sıradan bir yıldızdan çok daha şiddetli bir olay gerekiyor.
+68 tamam  skor 0.83  ort. fark 0.30 sn  en büyük 0.66 sn | 2017'de bilim insanları bu olaylardan birini ilk kez canlı izledi.
+69 tamam  skor 0.86  ort. fark 0.34 sn  en büyük 0.75 sn | On yedi Ağustos 2017'de dedektörler, uzay zamanında bir titreşim yakaladı.
+70 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.21 sn | Saniyeler sonra uzay teleskopları aynı noktadan gelen bir ışık patlaması gördü.
+71 tamam  skor 0.84  ort. fark 0.11 sn  en büyük 0.27 sn | Yüz otuz milyon ışık yılı uzaktaki bir galakside iki nötron yıldızı çarpışmıştı.
+72 tamam  skor 0.88  ort. fark 0.85 sn  en büyük 1.44 sn | Yani o ışık yola çıktığında, Dünya'da hâlâ dinozorlar yaşıyordu.
+73 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.09 sn | Nötron yıldızı, ölmüş bir yıldızın geride kalan çekirdeğidir.
+74 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.05 sn | Bir çay kaşığı malzemesi, milyarlarca ton gelir.
+75 tamam  skor 0.91  ort. fark 1.31 sn  en büyük 2.86 sn | İki tanesi çarpıştığında, saçılan malzemede çok hızlı tepkimeler olur ve ağır atomlar oluşur.
+76 tamam  skor 0.90  ort. fark 0.17 sn  en büyük 0.50 sn | NASA'ya göre bu tür çarpışmalar, evrendeki altının ve platinin başlıca kaynağı olabilir.
+77 tamam  skor 0.91  ort. fark 0.59 sn  en büyük 1.01 sn | Bazı tahminlere göre o tek çarpışma, Dünya'nın kütlesine yakın miktarda altın üretmiş olabilir.
+78 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.30 sn | Ama bilim insanları altının ne kadarının bu yolla, ne kadarının başka patlamalarla oluştuğunu hâlâ tartışıyor.
+79 tamam  skor 0.93  ort. fark 0.61 sn  en büyük 1.69 sn | Kesin olan şu: altın atomları, Güneş Sistemi oluşmadan önce, uzayda bir yerde dövüldü.
+80 tamam  skor 0.89  ort. fark 0.15 sn  en büyük 0.21 sn | Sonra bir toz bulutuna karıştı.
+81 tamam  skor 0.88  ort. fark 0.36 sn  en büyük 0.54 sn | O bulut Güneş'i, Dünya'yı ve meteorları oluşturdu.
+82 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.34 sn | Yani avucundaki külçenin atomları, Dünya'dan daha yaşlı.
+83 tamam  skor 0.83  ort. fark 0.06 sn  en büyük 0.13 sn | Altının Anadolu'da da çok özel bir hikâyesi var.
+84 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.40 sn | Bugünkü Manisa'nın Salihli ilçesinde, Sart'ta, eski Lidya Krallığı'nın başkenti Sardes vardı.
+85 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.20 sn | Şehrin içinden geçen Paktolos nehri, kumunda altın tozu taşırdı.
+86 tamam  skor 0.87  ort. fark 0.21 sn  en büyük 0.35 sn | Sardes'in kalıntıları bugün hâlâ orada duruyor ve gezilebiliyor.
+87 tamam  skor 0.91  ort. fark 1.44 sn  en büyük 2.68 sn | Lidyalılar bu topraklarda, bilinen en eski sikkelerden bazılarını bastı.
+88 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.14 sn | İlk sikkeler, altınla gümüşün doğal karışımı olan elektrumdan yapıldı.
+89 tamam  skor 0.90  ort. fark 0.60 sn  en büyük 1.04 sn | Sonra milattan önce 550 civarında Kral Kroisos, saf altından sikke bastırdı.
+90 tamam  skor 0.88  ort. fark 0.31 sn  en büyük 0.60 sn | Bu sikkelerin üzerinde bir aslan ve bir boğa vardı.
+91 tamam  skor 0.89  ort. fark 1.93 sn  en büyük 3.26 sn | Yani bugün cebimizde taşıdığımız madeni paranın fikri, büyük ölçüde Anadolu'dan çıktı.
+92 tamam  skor 0.95  ort. fark 0.04 sn  en büyük 0.08 sn | Bir de denizlerde altın var.
+93 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.23 sn | Okyanus suyunun içinde gerçekten çözünmüş altın bulunuyor.
+94 tamam  skor 0.89  ort. fark 0.23 sn  en büyük 0.94 sn | 1920'lerde Alman kimyager Fritz Haber, bu altını çıkarmak için bir gemiyi laboratuvara çevirdi.
+95 tamam  skor 0.87  ort. fark 0.30 sn  en büyük 0.43 sn | Haber başta bir ton deniz suyunda yaklaşık altmış beş miligram altın olduğunu düşünüyordu.
+96 tamam  skor 0.92  ort. fark 0.28 sn  en büyük 0.50 sn | Ama ölçümler derinleştikçe gerçek miktarın bunun yaklaşık binde biri olduğu ortaya çıktı.
+97 tamam  skor 0.89  ort. fark 0.51 sn  en büyük 1.02 sn | Altını çıkarmanın maliyeti, altının değerinden çok daha fazlaydı ve proje rafa kalktı.
+98 tamam  skor 0.89  ort. fark 0.59 sn  en büyük 1.21 sn | Yani altın her yerde var, ama hep çok az ve hep çok dağınık.
+99 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.09 sn | Belki de altını değerli yapan şey tam olarak bu: bulmak zor, saklamak kolay.
+100 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.22 sn | Şimdi bahçene geri dön.
+101 tamam  skor 0.79  ort. fark 0.11 sn  en büyük 0.23 sn | Elinde bir kiloluk altın var.
+102 tamam  skor 0.91  ort. fark 0.67 sn  en büyük 1.30 sn | Bu altının atomları, belki de bir zamanlar iki ölü yıldızın çarpışmasında doğdu.
+103 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.31 sn | Sonra bir toz bulutunun içinde milyarlarca yıl yolculuk etti.
+104 tamam  skor 0.90  ort. fark 0.16 sn  en büyük 0.43 sn | Bir meteora bindi, genç Dünya'ya çarptı ve kayaların içine gömüldü.
+105 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.34 sn | Su onu taşıdı, toprak onu sakladı, ve sonunda senin küreğin ona çarptı.
+106 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.17 sn | Bu hafta altının fiyatı herkesin konuştuğu konu.
+107 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.30 sn | Ama altının asıl ilginç tarafı fiyatı değil, buraya kadar nasıl geldiği.
+108 tamam  skor 0.91  ort. fark 0.19 sn  en büyük 0.29 sn | Bu hikâyede bahçede altın bulman varsayımdı, ama anlatılan bilgiler gerçek.
+109 tamam  skor 0.82  ort. fark 0.06 sn  en büyük 0.11 sn | Sen olsan bu altını ne yapardın?
+110 tamam  skor 0.82  ort. fark 0.06 sn  en büyük 0.08 sn | Yorumlara yaz.
+111 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Bir sonraki videoda görüşmek üzere!
