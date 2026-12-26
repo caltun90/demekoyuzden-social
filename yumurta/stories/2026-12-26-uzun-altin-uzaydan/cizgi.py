@@ -230,7 +230,7 @@ def kur(s):
     # ---------------------------------------------------------------- ANADOLU (83-91)
     baslik(83, 'ANADOLU', 'ilk sikkeler')
     plan(83, NEHIR, gen(1440, 960, 1.0, 1.05))
-    plan(84, NEHIR, yak(TAPINAK, 1.4, 1.6, 100), [], [et(84, (TAPINAK[0] - 300, TAPINAK[1] + 500), 'Sardes, Sart (Manisa)', size=62)])
+    plan(84, NEHIR, yak(TAPINAK, 1.4, 1.6, 100), [], [et(84, (TAPINAK[0] - 300, TAPINAK[1] - 150), 'Sardes, Sart (Manisa)', size=62)])
     plan(85, NEHIR, kay(NEHIRP, TAVA, 1.35), [], [et(85, (1440, 300), 'Paktolos', t0=WL(85, 'Paktolos'), size=90)])
     plan(86, NEHIR, yak(TAPINAK, 1.7, 1.9, 100))
     plan(87, SIKKE, gen(1440, 960, 1.0, 1.06))
