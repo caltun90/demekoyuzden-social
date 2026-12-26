@@ -1,0 +1,1542 @@
+{
+"text": "İki tanesi çarpıştığında saçılan malzemede çok hızlı tepkimeler olur ve ağır atomlar oluşur. NASA'ya göre bu tür çarpışmalar evrendeki altının ve platinin başlıca kaynağı olabilir. Bazı tahminlere göre o tek çarpışma dünyanın kütlesine yakın miktarda altın üretmiş olabilir. Ama bilim insanları altının ne kadarının bu yolla, ne kadarının başka patlamalarla oluştuğunu hala tartışıyor. Kesin olan şu, altın atomları güneş sistemi oluşmadan önce uzayda bir yerde dövüldü. Sonra bir toz bulutuna karıştı. O bulut güneşi, dünyayı ve meteorları oluşturdu. Yani avucundaki külçenin atomları dünyadan daha yaşlı. Altının Anadolu'da da çok özel bir hikayesi var. Bugünkü Manisa'nın Salihli ilçesinde Sart'ta eski Lidya Krallığı'nın başkenti Sardes vardı. Şehrin içinden geçen Paktolos Nehri kumunda altın tozu taşırdı. Sardes'in kalıntıları bugün hala orada duruyor ve gezilebiliyor. Lidyalılar bu topraklarda bilinen en eski sikkelerden bazılarını bastı. İlk sikkeler altınla gümüşün doğal karışımı olan elektrondan yapıldı. Sonra M.Ö. 550 civarında Kral Kroisos saf altından sikke bastırdı. Bu sikkelerin üzerinde bir aslan ve bir boğa vardı. Yani bugün cebimizde taşıdığımız madeni paranın fikri büyük ölçüde Anadolu'dan çıktı. Bir de denizlerde altın var. Okyanus suyunun içinde gerçekten çözünmüş altın bulunuyor. 1920'lerde Alman kimyager Fritz Haber bu altını çıkarmak için bir gemiyi laboratuvara çevirdi. Haber başta bir ton deniz suyunda yaklaşık 65 mg altın olduğunu düşünüyordu. Ama ölçümler derinleştikçe gerçek miktarın bunun yaklaşık binde biri olduğu ortaya çıktı. Altını çıkartmanın maliyeti altının değerinden çok daha fazlaydı ve proje rafa kalktı. Yani altın her yerde var ama hep çok az ve hep çok dağınık. Belki de altını değerli yapan şey tam olarak bu. Bulmak zor, saklamak kolay.",
+"words": [
+{
+"word": "İki",
+"start": 0.031,
+"end": 0.111,
+"score": 0.802
+},
+{
+"word": "tanesi",
+"start": 0.151,
+"end": 0.491,
+"score": 0.938
+},
+{
+"word": "çarpıştığında",
+"start": 0.531,
+"end": 1.292,
+"score": 0.908
+},
+{
+"word": "saçılan",
+"start": 1.372,
+"end": 1.913,
+"score": 0.999
+},
+{
+"word": "malzemede",
+"start": 1.953,
+"end": 2.433,
+"score": 0.91
+},
+{
+"word": "çok",
+"start": 2.473,
+"end": 2.674,
+"score": 0.835
+},
+{
+"word": "hızlı",
+"start": 2.714,
+"end": 2.974,
+"score": 0.831
+},
+{
+"word": "tepkimeler",
+"start": 3.014,
+"end": 3.534,
+"score": 0.928
+},
+{
+"word": "olur",
+"start": 3.575,
+"end": 3.835,
+"score": 0.942
+},
+{
+"word": "ve",
+"start": 3.875,
+"end": 4.055,
+"score": 0.994
+},
+{
+"word": "ağır",
+"start": 4.115,
+"end": 4.435,
+"score": 0.934
+},
+{
+"word": "atomlar",
+"start": 4.455,
+"end": 4.856,
+"score": 0.841
+},
+{
+"word": "oluşur.",
+"start": 4.876,
+"end": 5.256,
+"score": 0.933
+},
+{
+"word": "NASA'ya",
+"start": 5.276,
+"end": 6.057,
+"score": 0.611
+},
+{
+"word": "göre",
+"start": 6.097,
+"end": 6.297,
+"score": 0.794
+},
+{
+"word": "bu",
+"start": 6.357,
+"end": 6.437,
+"score": 1.0
+},
+{
+"word": "tür",
+"start": 6.477,
+"end": 6.598,
+"score": 0.953
+},
+{
+"word": "çarpışmalar",
+"start": 6.638,
+"end": 7.318,
+"score": 0.953
+},
+{
+"word": "evrendeki",
+"start": 7.378,
+"end": 8.039,
+"score": 0.917
+},
+{
+"word": "altının",
+"start": 8.079,
+"end": 8.579,
+"score": 0.993
+},
+{
+"word": "ve",
+"start": 8.62,
+"end": 8.7,
+"score": 0.982
+},
+{
+"word": "platinin",
+"start": 8.76,
+"end": 9.22,
+"score": 0.945
+},
+{
+"word": "başlıca",
+"start": 9.26,
+"end": 9.681,
+"score": 0.908
+},
+{
+"word": "kaynağı",
+"start": 9.721,
+"end": 10.061,
+"score": 0.745
+},
+{
+"word": "olabilir.",
+"start": 10.081,
+"end": 10.481,
+"score": 0.795
+},
+{
+"word": "Bazı",
+"start": 10.501,
+"end": 11.262,
+"score": 0.882
+},
+{
+"word": "tahminlere",
+"start": 11.302,
+"end": 11.783,
+"score": 0.932
+},
+{
+"word": "göre",
+"start": 11.823,
+"end": 12.003,
+"score": 0.98
+},
+{
+"word": "o",
+"start": 12.083,
+"end": 12.183,
+"score": 0.998
+},
+{
+"word": "tek",
+"start": 12.243,
+"end": 12.483,
+"score": 0.967
+},
+{
+"word": "çarpışma",
+"start": 12.523,
+"end": 13.084,
+"score": 0.992
+},
+{
+"word": "dünyanın",
+"start": 13.184,
+"end": 13.745,
+"score": 0.839
+},
+{
+"word": "kütlesine",
+"start": 13.765,
+"end": 14.245,
+"score": 0.904
+},
+{
+"word": "yakın",
+"start": 14.285,
+"end": 14.605,
+"score": 0.979
+},
+{
+"word": "miktarda",
+"start": 14.645,
+"end": 15.066,
+"score": 0.898
+},
+{
+"word": "altın",
+"start": 15.086,
+"end": 15.326,
+"score": 0.846
+},
+{
+"word": "üretmiş",
+"start": 15.386,
+"end": 15.666,
+"score": 0.817
+},
+{
+"word": "olabilir.",
+"start": 15.727,
+"end": 16.107,
+"score": 0.835
+},
+{
+"word": "Ama",
+"start": 16.127,
+"end": 16.788,
+"score": 1.0
+},
+{
+"word": "bilim",
+"start": 16.828,
+"end": 17.028,
+"score": 0.976
+},
+{
+"word": "insanları",
+"start": 17.068,
+"end": 17.568,
+"score": 0.927
+},
+{
+"word": "altının",
+"start": 17.628,
+"end": 18.089,
+"score": 0.996
+},
+{
+"word": "ne",
+"start": 18.129,
+"end": 18.249,
+"score": 0.86
+},
+{
+"word": "kadarının",
+"start": 18.289,
+"end": 18.689,
+"score": 0.888
+},
+{
+"word": "bu",
+"start": 18.71,
+"end": 18.81,
+"score": 0.834
+},
+{
+"word": "yolla,",
+"start": 18.85,
+"end": 19.23,
+"score": 0.995
+},
+{
+"word": "ne",
+"start": 19.25,
+"end": 19.61,
+"score": 0.968
+},
+{
+"word": "kadarının",
+"start": 19.65,
+"end": 20.071,
+"score": 0.987
+},
+{
+"word": "başka",
+"start": 20.111,
+"end": 20.471,
+"score": 0.944
+},
+{
+"word": "patlamalarla",
+"start": 20.511,
+"end": 21.172,
+"score": 0.966
+},
+{
+"word": "oluştuğunu",
+"start": 21.212,
+"end": 21.672,
+"score": 0.888
+},
+{
+"word": "hala",
+"start": 21.712,
+"end": 22.053,
+"score": 0.889
+},
+{
+"word": "tartışıyor.",
+"start": 22.093,
+"end": 22.593,
+"score": 0.895
+},
+{
+"word": "Kesin",
+"start": 23.354,
+"end": 23.614,
+"score": 0.978
+},
+{
+"word": "olan",
+"start": 23.634,
+"end": 23.834,
+"score": 0.958
+},
+{
+"word": "şu,",
+"start": 23.874,
+"end": 24.035,
+"score": 0.997
+},
+{
+"word": "altın",
+"start": 24.475,
+"end": 24.755,
+"score": 0.974
+},
+{
+"word": "atomları",
+"start": 24.775,
+"end": 25.256,
+"score": 0.912
+},
+{
+"word": "güneş",
+"start": 25.336,
+"end": 25.596,
+"score": 0.802
+},
+{
+"word": "sistemi",
+"start": 25.636,
+"end": 26.036,
+"score": 0.935
+},
+{
+"word": "oluşmadan",
+"start": 26.096,
+"end": 26.557,
+"score": 0.919
+},
+{
+"word": "önce",
+"start": 26.597,
+"end": 26.877,
+"score": 0.855
+},
+{
+"word": "uzayda",
+"start": 27.057,
+"end": 27.437,
+"score": 0.967
+},
+{
+"word": "bir",
+"start": 27.477,
+"end": 27.577,
+"score": 0.674
+},
+{
+"word": "yerde",
+"start": 27.597,
+"end": 27.837,
+"score": 0.949
+},
+{
+"word": "dövüldü.",
+"start": 27.878,
+"end": 28.298,
+"score": 0.932
+},
+{
+"word": "Sonra",
+"start": 28.718,
+"end": 28.978,
+"score": 0.895
+},
+{
+"word": "bir",
+"start": 28.998,
+"end": 29.118,
+"score": 0.797
+},
+{
+"word": "toz",
+"start": 29.178,
+"end": 29.399,
+"score": 0.979
+},
+{
+"word": "bulutuna",
+"start": 29.419,
+"end": 29.779,
+"score": 0.963
+},
+{
+"word": "karıştı.",
+"start": 29.819,
+"end": 30.219,
+"score": 0.973
+},
+{
+"word": "O",
+"start": 30.76,
+"end": 30.8,
+"score": 0.989
+},
+{
+"word": "bulut",
+"start": 30.84,
+"end": 31.14,
+"score": 0.928
+},
+{
+"word": "güneşi,",
+"start": 31.28,
+"end": 31.78,
+"score": 0.928
+},
+{
+"word": "dünyayı",
+"start": 31.84,
+"end": 32.321,
+"score": 0.914
+},
+{
+"word": "ve",
+"start": 32.361,
+"end": 32.461,
+"score": 0.996
+},
+{
+"word": "meteorları",
+"start": 32.501,
+"end": 33.021,
+"score": 0.923
+},
+{
+"word": "oluşturdu.",
+"start": 33.061,
+"end": 33.542,
+"score": 0.919
+},
+{
+"word": "Yani",
+"start": 34.122,
+"end": 34.402,
+"score": 0.863
+},
+{
+"word": "avucundaki",
+"start": 34.543,
+"end": 35.123,
+"score": 0.952
+},
+{
+"word": "külçenin",
+"start": 35.143,
+"end": 35.623,
+"score": 0.928
+},
+{
+"word": "atomları",
+"start": 35.703,
+"end": 36.284,
+"score": 0.96
+},
+{
+"word": "dünyadan",
+"start": 36.464,
+"end": 36.944,
+"score": 0.922
+},
+{
+"word": "daha",
+"start": 36.984,
+"end": 37.165,
+"score": 0.985
+},
+{
+"word": "yaşlı.",
+"start": 37.185,
+"end": 37.545,
+"score": 0.986
+},
+{
+"word": "Altının",
+"start": 38.385,
+"end": 38.766,
+"score": 0.925
+},
+{
+"word": "Anadolu'da",
+"start": 38.866,
+"end": 39.366,
+"score": 0.871
+},
+{
+"word": "da",
+"start": 39.406,
+"end": 39.526,
+"score": 0.984
+},
+{
+"word": "çok",
+"start": 39.586,
+"end": 39.746,
+"score": 0.834
+},
+{
+"word": "özel",
+"start": 39.806,
+"end": 40.047,
+"score": 0.949
+},
+{
+"word": "bir",
+"start": 40.067,
+"end": 40.147,
+"score": 0.771
+},
+{
+"word": "hikayesi",
+"start": 40.167,
+"end": 40.567,
+"score": 0.784
+},
+{
+"word": "var.",
+"start": 40.587,
+"end": 40.767,
+"score": 0.891
+},
+{
+"word": "Bugünkü",
+"start": 41.047,
+"end": 41.448,
+"score": 0.89
+},
+{
+"word": "Manisa'nın",
+"start": 41.508,
+"end": 41.988,
+"score": 0.796
+},
+{
+"word": "Salihli",
+"start": 42.028,
+"end": 42.509,
+"score": 0.818
+},
+{
+"word": "ilçesinde",
+"start": 42.549,
+"end": 43.169,
+"score": 0.924
+},
+{
+"word": "Sart'ta",
+"start": 43.329,
+"end": 43.87,
+"score": 0.921
+},
+{
+"word": "eski",
+"start": 44.25,
+"end": 44.49,
+"score": 0.944
+},
+{
+"word": "Lidya",
+"start": 44.57,
+"end": 44.83,
+"score": 0.882
+},
+{
+"word": "Krallığı'nın",
+"start": 44.87,
+"end": 45.431,
+"score": 0.792
+},
+{
+"word": "başkenti",
+"start": 45.471,
+"end": 45.951,
+"score": 0.906
+},
+{
+"word": "Sardes",
+"start": 45.971,
+"end": 46.391,
+"score": 0.911
+},
+{
+"word": "vardı.",
+"start": 46.411,
+"end": 46.712,
+"score": 0.99
+},
+{
+"word": "Şehrin",
+"start": 47.152,
+"end": 47.492,
+"score": 0.703
+},
+{
+"word": "içinden",
+"start": 47.512,
+"end": 47.873,
+"score": 0.913
+},
+{
+"word": "geçen",
+"start": 47.913,
+"end": 48.233,
+"score": 0.912
+},
+{
+"word": "Paktolos",
+"start": 48.333,
+"end": 48.853,
+"score": 0.954
+},
+{
+"word": "Nehri",
+"start": 48.873,
+"end": 49.214,
+"score": 0.692
+},
+{
+"word": "kumunda",
+"start": 49.354,
+"end": 49.814,
+"score": 0.972
+},
+{
+"word": "altın",
+"start": 49.974,
+"end": 50.214,
+"score": 0.997
+},
+{
+"word": "tozu",
+"start": 50.254,
+"end": 50.475,
+"score": 0.818
+},
+{
+"word": "taşırdı.",
+"start": 50.495,
+"end": 50.895,
+"score": 0.845
+},
+{
+"word": "Sardes'in",
+"start": 51.498,
+"end": 51.898,
+"score": 0.901
+},
+{
+"word": "kalıntıları",
+"start": 51.938,
+"end": 52.439,
+"score": 0.956
+},
+{
+"word": "bugün",
+"start": 52.479,
+"end": 52.679,
+"score": 0.934
+},
+{
+"word": "hala",
+"start": 52.719,
+"end": 52.979,
+"score": 0.876
+},
+{
+"word": "orada",
+"start": 53.06,
+"end": 53.22,
+"score": 0.615
+},
+{
+"word": "duruyor",
+"start": 53.26,
+"end": 53.62,
+"score": 0.891
+},
+{
+"word": "ve",
+"start": 53.66,
+"end": 53.76,
+"score": 0.996
+},
+{
+"word": "gezilebiliyor.",
+"start": 53.8,
+"end": 54.441,
+"score": 0.882
+},
+{
+"word": "Lidyalılar",
+"start": 55.021,
+"end": 55.562,
+"score": 0.865
+},
+{
+"word": "bu",
+"start": 55.582,
+"end": 55.662,
+"score": 0.868
+},
+{
+"word": "topraklarda",
+"start": 55.682,
+"end": 56.342,
+"score": 0.895
+},
+{
+"word": "bilinen",
+"start": 56.403,
+"end": 56.783,
+"score": 0.86
+},
+{
+"word": "en",
+"start": 56.943,
+"end": 57.043,
+"score": 0.995
+},
+{
+"word": "eski",
+"start": 57.083,
+"end": 57.363,
+"score": 0.855
+},
+{
+"word": "sikkelerden",
+"start": 57.383,
+"end": 58.004,
+"score": 0.928
+},
+{
+"word": "bazılarını",
+"start": 58.044,
+"end": 58.504,
+"score": 0.899
+},
+{
+"word": "bastı.",
+"start": 58.544,
+"end": 58.865,
+"score": 0.73
+},
+{
+"word": "İlk",
+"start": 59.385,
+"end": 59.465,
+"score": 0.667
+},
+{
+"word": "sikkeler",
+"start": 59.505,
+"end": 60.026,
+"score": 0.94
+},
+{
+"word": "altınla",
+"start": 60.086,
+"end": 60.626,
+"score": 0.892
+},
+{
+"word": "gümüşün",
+"start": 60.646,
+"end": 61.047,
+"score": 0.803
+},
+{
+"word": "doğal",
+"start": 61.107,
+"end": 61.427,
+"score": 0.99
+},
+{
+"word": "karışımı",
+"start": 61.447,
+"end": 61.847,
+"score": 0.963
+},
+{
+"word": "olan",
+"start": 61.888,
+"end": 62.088,
+"score": 0.998
+},
+{
+"word": "elektrondan",
+"start": 62.128,
+"end": 62.768,
+"score": 0.919
+},
+{
+"word": "yapıldı.",
+"start": 62.788,
+"end": 63.149,
+"score": 0.938
+},
+{
+"word": "Sonra",
+"start": 63.169,
+"end": 63.909,
+"score": 0.851
+},
+{
+"word": "M.Ö.",
+"start": 63.969,
+"end": 64.55,
+"score": 0.697
+},
+{
+"word": "550",
+"start": 64.69,
+"end": 65.17,
+"score": 0.517
+},
+{
+"word": "civarında",
+"start": 65.231,
+"end": 65.771,
+"score": 0.943
+},
+{
+"word": "Kral",
+"start": 65.851,
+"end": 66.392,
+"score": 0.877
+},
+{
+"word": "Kroisos",
+"start": 66.432,
+"end": 66.932,
+"score": 0.934
+},
+{
+"word": "saf",
+"start": 67.012,
+"end": 67.292,
+"score": 0.962
+},
+{
+"word": "altından",
+"start": 67.332,
+"end": 67.733,
+"score": 0.882
+},
+{
+"word": "sikke",
+"start": 67.753,
+"end": 68.033,
+"score": 0.847
+},
+{
+"word": "bastırdı.",
+"start": 68.053,
+"end": 68.514,
+"score": 0.971
+},
+{
+"word": "Bu",
+"start": 68.534,
+"end": 69.194,
+"score": 1.0
+},
+{
+"word": "sikkelerin",
+"start": 69.234,
+"end": 69.715,
+"score": 0.967
+},
+{
+"word": "üzerinde",
+"start": 69.755,
+"end": 70.155,
+"score": 0.943
+},
+{
+"word": "bir",
+"start": 70.215,
+"end": 70.335,
+"score": 0.898
+},
+{
+"word": "aslan",
+"start": 70.355,
+"end": 70.876,
+"score": 0.968
+},
+{
+"word": "ve",
+"start": 70.936,
+"end": 71.096,
+"score": 0.938
+},
+{
+"word": "bir",
+"start": 71.136,
+"end": 71.276,
+"score": 0.727
+},
+{
+"word": "boğa",
+"start": 71.316,
+"end": 71.556,
+"score": 0.981
+},
+{
+"word": "vardı.",
+"start": 71.616,
+"end": 71.957,
+"score": 0.958
+},
+{
+"word": "Yani",
+"start": 71.977,
+"end": 72.717,
+"score": 0.815
+},
+{
+"word": "bugün",
+"start": 72.757,
+"end": 73.078,
+"score": 0.967
+},
+{
+"word": "cebimizde",
+"start": 73.118,
+"end": 73.618,
+"score": 0.939
+},
+{
+"word": "taşıdığımız",
+"start": 73.638,
+"end": 74.159,
+"score": 0.884
+},
+{
+"word": "madeni",
+"start": 74.219,
+"end": 74.619,
+"score": 0.902
+},
+{
+"word": "paranın",
+"start": 74.659,
+"end": 74.999,
+"score": 0.912
+},
+{
+"word": "fikri",
+"start": 75.019,
+"end": 75.3,
+"score": 0.893
+},
+{
+"word": "büyük",
+"start": 75.36,
+"end": 75.84,
+"score": 0.977
+},
+{
+"word": "ölçüde",
+"start": 75.9,
+"end": 76.241,
+"score": 0.945
+},
+{
+"word": "Anadolu'dan",
+"start": 76.301,
+"end": 76.861,
+"score": 0.834
+},
+{
+"word": "çıktı.",
+"start": 76.901,
+"end": 77.141,
+"score": 0.914
+},
+{
+"word": "Bir",
+"start": 78.002,
+"end": 78.102,
+"score": 0.684
+},
+{
+"word": "de",
+"start": 78.122,
+"end": 78.242,
+"score": 0.938
+},
+{
+"word": "denizlerde",
+"start": 78.302,
+"end": 78.843,
+"score": 0.87
+},
+{
+"word": "altın",
+"start": 78.883,
+"end": 79.123,
+"score": 0.838
+},
+{
+"word": "var.",
+"start": 79.143,
+"end": 79.323,
+"score": 0.904
+},
+{
+"word": "Okyanus",
+"start": 79.743,
+"end": 80.104,
+"score": 0.754
+},
+{
+"word": "suyunun",
+"start": 80.144,
+"end": 80.484,
+"score": 0.86
+},
+{
+"word": "içinde",
+"start": 80.524,
+"end": 80.884,
+"score": 0.993
+},
+{
+"word": "gerçekten",
+"start": 80.984,
+"end": 81.525,
+"score": 0.96
+},
+{
+"word": "çözünmüş",
+"start": 81.565,
+"end": 82.045,
+"score": 0.947
+},
+{
+"word": "altın",
+"start": 82.105,
+"end": 82.345,
+"score": 0.856
+},
+{
+"word": "bulunuyor.",
+"start": 82.365,
+"end": 83.346,
+"score": 0.922
+},
+{
+"word": "1920'lerde",
+"start": 83.406,
+"end": 84.367,
+"score": 0.869
+},
+{
+"word": "Alman",
+"start": 84.547,
+"end": 84.847,
+"score": 0.913
+},
+{
+"word": "kimyager",
+"start": 84.867,
+"end": 85.448,
+"score": 0.909
+},
+{
+"word": "Fritz",
+"start": 85.508,
+"end": 85.748,
+"score": 0.622
+},
+{
+"word": "Haber",
+"start": 85.768,
+"end": 86.028,
+"score": 0.711
+},
+{
+"word": "bu",
+"start": 86.328,
+"end": 86.428,
+"score": 0.992
+},
+{
+"word": "altını",
+"start": 86.488,
+"end": 86.769,
+"score": 0.89
+},
+{
+"word": "çıkarmak",
+"start": 86.809,
+"end": 87.229,
+"score": 0.948
+},
+{
+"word": "için",
+"start": 87.269,
+"end": 87.469,
+"score": 0.937
+},
+{
+"word": "bir",
+"start": 87.569,
+"end": 87.669,
+"score": 0.8
+},
+{
+"word": "gemiyi",
+"start": 87.709,
+"end": 88.07,
+"score": 0.834
+},
+{
+"word": "laboratuvara",
+"start": 88.15,
+"end": 88.69,
+"score": 0.783
+},
+{
+"word": "çevirdi.",
+"start": 88.73,
+"end": 89.11,
+"score": 0.937
+},
+{
+"word": "Haber",
+"start": 89.631,
+"end": 89.871,
+"score": 0.77
+},
+{
+"word": "başta",
+"start": 89.971,
+"end": 90.271,
+"score": 0.915
+},
+{
+"word": "bir",
+"start": 90.391,
+"end": 90.491,
+"score": 0.851
+},
+{
+"word": "ton",
+"start": 90.511,
+"end": 90.692,
+"score": 0.985
+},
+{
+"word": "deniz",
+"start": 90.732,
+"end": 90.952,
+"score": 0.945
+},
+{
+"word": "suyunda",
+"start": 90.992,
+"end": 91.452,
+"score": 0.89
+},
+{
+"word": "yaklaşık",
+"start": 91.572,
+"end": 92.033,
+"score": 0.945
+},
+{
+"word": "65",
+"start": 92.333,
+"end": 92.593,
+"score": 0.774
+},
+{
+"word": "mg",
+"start": 92.653,
+"end": 92.993,
+"score": 0.65
+},
+{
+"word": "altın",
+"start": 93.053,
+"end": 93.293,
+"score": 0.882
+},
+{
+"word": "olduğunu",
+"start": 93.333,
+"end": 93.594,
+"score": 0.873
+},
+{
+"word": "düşünüyordu.",
+"start": 93.634,
+"end": 94.094,
+"score": 0.987
+},
+{
+"word": "Ama",
+"start": 94.554,
+"end": 94.714,
+"score": 0.806
+},
+{
+"word": "ölçümler",
+"start": 94.835,
+"end": 95.235,
+"score": 0.932
+},
+{
+"word": "derinleştikçe",
+"start": 95.275,
+"end": 96.035,
+"score": 0.953
+},
+{
+"word": "gerçek",
+"start": 96.216,
+"end": 96.576,
+"score": 0.958
+},
+{
+"word": "miktarın",
+"start": 96.616,
+"end": 97.096,
+"score": 0.941
+},
+{
+"word": "bunun",
+"start": 97.156,
+"end": 97.416,
+"score": 0.972
+},
+{
+"word": "yaklaşık",
+"start": 97.497,
+"end": 97.937,
+"score": 0.911
+},
+{
+"word": "binde",
+"start": 98.017,
+"end": 98.357,
+"score": 0.948
+},
+{
+"word": "biri",
+"start": 98.377,
+"end": 98.557,
+"score": 0.605
+},
+{
+"word": "olduğu",
+"start": 98.617,
+"end": 98.858,
+"score": 0.8
+},
+{
+"word": "ortaya",
+"start": 98.898,
+"end": 99.138,
+"score": 0.995
+},
+{
+"word": "çıktı.",
+"start": 99.158,
+"end": 99.438,
+"score": 0.993
+},
+{
+"word": "Altını",
+"start": 100.098,
+"end": 100.359,
+"score": 0.951
+},
+{
+"word": "çıkartmanın",
+"start": 100.379,
+"end": 100.859,
+"score": 0.894
+},
+{
+"word": "maliyeti",
+"start": 100.879,
+"end": 101.5,
+"score": 0.914
+},
+{
+"word": "altının",
+"start": 101.68,
+"end": 102.04,
+"score": 0.867
+},
+{
+"word": "değerinden",
+"start": 102.06,
+"end": 102.56,
+"score": 0.912
+},
+{
+"word": "çok",
+"start": 102.68,
+"end": 102.881,
+"score": 0.934
+},
+{
+"word": "daha",
+"start": 102.901,
+"end": 103.041,
+"score": 0.666
+},
+{
+"word": "fazlaydı",
+"start": 103.081,
+"end": 103.581,
+"score": 0.922
+},
+{
+"word": "ve",
+"start": 103.681,
+"end": 103.781,
+"score": 0.851
+},
+{
+"word": "proje",
+"start": 103.841,
+"end": 104.121,
+"score": 0.868
+},
+{
+"word": "rafa",
+"start": 104.161,
+"end": 104.342,
+"score": 0.858
+},
+{
+"word": "kalktı.",
+"start": 104.382,
+"end": 104.722,
+"score": 0.852
+},
+{
+"word": "Yani",
+"start": 105.283,
+"end": 105.484,
+"score": 0.814
+},
+{
+"word": "altın",
+"start": 105.544,
+"end": 105.866,
+"score": 0.901
+},
+{
+"word": "her",
+"start": 106.026,
+"end": 106.187,
+"score": 0.991
+},
+{
+"word": "yerde",
+"start": 106.227,
+"end": 106.488,
+"score": 0.865
+},
+{
+"word": "var",
+"start": 106.528,
+"end": 106.809,
+"score": 0.843
+},
+{
+"word": "ama",
+"start": 107.05,
+"end": 107.251,
+"score": 0.847
+},
+{
+"word": "hep",
+"start": 107.372,
+"end": 107.533,
+"score": 0.997
+},
+{
+"word": "çok",
+"start": 107.573,
+"end": 107.774,
+"score": 0.998
+},
+{
+"word": "az",
+"start": 107.834,
+"end": 108.015,
+"score": 0.9
+},
+{
+"word": "ve",
+"start": 108.235,
+"end": 108.316,
+"score": 0.998
+},
+{
+"word": "hep",
+"start": 108.356,
+"end": 108.497,
+"score": 0.888
+},
+{
+"word": "çok",
+"start": 108.517,
+"end": 108.677,
+"score": 0.998
+},
+{
+"word": "dağınık.",
+"start": 108.717,
+"end": 109.079,
+"score": 0.735
+},
+{
+"word": "Belki",
+"start": 109.702,
+"end": 109.963,
+"score": 0.937
+},
+{
+"word": "de",
+"start": 109.983,
+"end": 110.063,
+"score": 0.997
+},
+{
+"word": "altını",
+"start": 110.143,
+"end": 110.485,
+"score": 0.895
+},
+{
+"word": "değerli",
+"start": 110.525,
+"end": 110.867,
+"score": 0.997
+},
+{
+"word": "yapan",
+"start": 110.887,
+"end": 111.168,
+"score": 0.921
+},
+{
+"word": "şey",
+"start": 111.188,
+"end": 111.369,
+"score": 0.807
+},
+{
+"word": "tam",
+"start": 111.409,
+"end": 111.59,
+"score": 0.931
+},
+{
+"word": "olarak",
+"start": 111.63,
+"end": 111.931,
+"score": 0.869
+},
+{
+"word": "bu.",
+"start": 111.991,
+"end": 112.112,
+"score": 0.999
+},
+{
+"word": "Bulmak",
+"start": 112.533,
+"end": 112.895,
+"score": 1.0
+},
+{
+"word": "zor,",
+"start": 112.975,
+"end": 113.317,
+"score": 0.958
+},
+{
+"word": "saklamak",
+"start": 113.558,
+"end": 114.08,
+"score": 0.956
+},
+{
+"word": "kolay.",
+"start": 114.12,
+"end": 114.401,
+"score": 0.834
+}
+],
+"duration": 114.5316875
+}

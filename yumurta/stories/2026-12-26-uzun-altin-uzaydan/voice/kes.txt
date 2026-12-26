@@ -1,0 +1,112 @@
+000 tamam 1.00 1.92 sn | Bahçeyi kazdın ve altın çıktı.
+001 tamam 1.00 5.10 sn | Kürek bir şeye çarptı, toprağı eledin ve çamurun içinden sarı bir köşe parladı.
+002 tamam 1.00 4.67 sn | Elini uzattın, çektin ve avucunda bir kiloluk külçe altın duruyor.
+003 tamam 1.00 2.63 sn | Bu hafta gram altın yeniden altı bin lirayı geçti.
+004 tamam 1.00 2.86 sn | Yani elindeki parça yaklaşık altı milyon lira ediyor.
+005 tamam 0.91 3.62 sn | Tabii bu bir varsayım, bahçende altın külçesi bulman pek olası değil.
+006 tamam 0.92 4.05 sn | Ama bu düşünce deneyi bize altın hakkında çok tuhaf bir şeyi gösteriyor.
+007 tamam 0.75 3.41 sn | Elindeki altının içindeki atomlar, Dünya'dan daha yaşlı.
+008 tamam 1.00 4.62 sn | Ve onları buraya getiren şey, uzayda iki ölü yıldızın çarpışması olabilir.
+009 tamam 1.00 2.22 sn | Ama önce, elindeki şeye bir bak.
+010 tamam 1.00 1.41 sn | İlk şaşkınlık: ağırlık.
+011 tamam 1.00 2.76 sn | Külçeyi kaldırdığında bileğin bir an geriye gidiyor.
+012 tamam 0.88 3.06 sn | Çünkü altın, boyuna göre beklediğinden çok daha ağır.
+013 tamam 1.00 2.26 sn | Bir litrelik süt kutusu yaklaşık bir kilo gelir.
+014 tamam 1.00 4.23 sn | Aynı kutuyu altınla doldursaydın, yaklaşık on dokuz kilo gelirdi.
+015 tamam 1.00 2.90 sn | Altın sudan on dokuz kat daha yoğun.
+016 tamam 0.91 3.32 sn | Avucundaki küçük parça bu yüzden bir paket şeker kadar ağır hissettiriyor.
+017 tamam 1.00 3.89 sn | Bir kiloluk altın külçe, aslında bir akıllı telefondan bile küçüktür.
+018 tamam 0.75 3.01 sn | İkinci şaşkınlık: hâlâ parlıyor.
+019 tamam 1.00 2.77 sn | Bu külçe kim bilir kaç yıldır toprağın altındaydı.
+020 tamam 1.00 2.13 sn | Ama üzerinde tek bir pas lekesi yok.
+021 tamam 0.88 3.09 sn | Demir olsaydı çoktan kırmızı bir pas yığınına dönmüştü.
+022 tamam 0.82 4.85 sn | Altın ise havadaki oksijenle ve sudaki tuzla neredeyse hiç tepkimeye girmez.
+023 tamam 1.00 2.19 sn | Bunu en iyi batık gemiler gösterir.
+024 tamam 1.00 5.02 sn | Yüzyıllardır denizin dibinde yatan gemilerde demir çapalar ve toplar paramparça olur.
+025 tamam 0.91 4.65 sn | Ama aynı gemiden çıkan altın sikkeler, temizlendiğinde ilk günkü gibi parlar.
+026 tamam 1.00 3.37 sn | Altının bir tuhaflığı daha var: inanılmaz derecede esnek.
+027 tamam 0.83 2.35 sn | Ustalar altını döve döve varağa çevirir.
+028 tamam 1.00 3.76 sn | Bir altın varak yaklaşık on binde bir milimetre kalınlığındadır.
+029 tamam 1.00 2.44 sn | Bu kadar inceyken ışık içinden geçebilir.
+030 tamam 1.00 5.99 sn | Yani elindeki bir gram altını dövseydin, yaklaşık yarım metrekarelik bir yüzeyi kaplayabilirdin.
+031 tamam 1.00 2.66 sn | Üçüncü şaşkınlık: ne kadar az.
+032 tamam 1.00 2.91 sn | İnsanlık bugüne kadar kaç ton altın çıkardı sence?
+033 tamam 1.00 4.60 sn | Dünya Altın Konseyi'ne göre tarih boyunca yaklaşık iki yüz yirmi iki bin ton altın çıkarıldı.
+034 tamam 0.89 6.74 sn | Kulağa çok geliyor, ama hepsini eritip tek bir küp yapsaydın, küpün bir kenarı sadece yirmi iki buçuk metre olurdu.
+035 tamam 1.00 2.57 sn | Bu, yaklaşık yedi katlı bir apartman yüksekliği.
+036 tamam 1.00 5.52 sn | Bütün yüzükler, bütün sikkeler, bütün bankaların kasaları, tek bir meydana sığıyor.
+037 tamam 0.80 1.90 sn | Ve bu küp hâlâ büyüyor.
+038 tamam 0.96 7.69 sn | Dünya Altın Konseyi'ne göre merkez bankaları iki bin yirmi iki, iki bin yirmi üç ve iki bin yirmi dörtte üst üste bin tonun üzerinde altın aldı.
+039 tamam 1.00 2.21 sn | Peki altın neden bu kadar az?
+040 tamam 1.00 4.20 sn | Yer kabuğunun bir tonunda ortalama sadece birkaç miligram altın bulunuyor.
+041 tamam 1.00 4.55 sn | Yani bir kiloluk külçe için, ortalama bir kayadan yüz binlerce ton kazman gerekirdi.
+042 tamam 0.86 3.10 sn | Sen bunu bahçende tek kürekle buldun, tebrikler.
+043 tamam 0.86 4.21 sn | İşte burada hikâye bahçeden çıkıp uzaya gidiyor.
+044 tamam 0.80 1.47 sn | Dört buçuk milyar yıl önce.
+045 tamam 1.00 2.91 sn | Dünya henüz yeni oluşmuştu ve bir lav topuydu.
+046 tamam 1.00 4.12 sn | Bu erimiş gezegende ağır metaller yavaş yavaş merkeze doğru battı.
+047 tamam 1.00 4.37 sn | Demir battı, nikel battı ve altın da onlarla birlikte aşağı indi.
+048 tamam 0.77 5.15 sn | Bilim insanlarına göre Dünya'daki altının yüzde doksan dokuzdan fazlası bugün çekirdekte duruyor.
+049 tamam 1.00 4.62 sn | Yani gezegenin altını, ayağının altında, binlerce kilometre derinde kilitli.
+050 tamam 1.00 1.65 sn | O zaman bir soru çıkıyor ortaya.
+051 tamam 1.00 4.21 sn | Altın çekirdeğe battıysa, senin bahçendeki altın nereden geldi?
+052 tamam 1.00 1.66 sn | Meteor yağmuru.
+053 tamam 1.00 4.91 sn | Bilim insanlarının en çok kabul gören açıklaması, gökyüzünden gelen bir yağmur.
+054 tamam 0.84 7.22 sn | iki bin on birde Bristol Üniversitesi'nden bir ekip, Grönland'daki yaklaşık üç virgül sekiz milyar yaşındaki kayaları inceledi.
+055 tamam 0.90 3.95 sn | Bu kayalar, bugünkü kayalardan biraz farklı bir kimyasal iz taşıyordu.
+056 tamam 1.00 7.30 sn | Araştırmacılara göre bu fark, Dünya oluştuktan iki yüz milyon yıldan fazla sonra başlayan büyük bir meteor yağmurunu gösteriyor.
+057 tamam 0.82 5.16 sn | Gökten düşen milyarlarca ton kaya, yüzeye yeniden altın ve platin serpti.
+058 tamam 1.00 5.92 sn | Yani bahçende bulduğun altının bir kısmı, büyük ihtimalle gökten düşmüş bir taştan geliyor.
+059 tamam 1.00 1.71 sn | Ama durum burada da bitmiyor.
+060 tamam 1.00 3.12 sn | Peki meteorların içindeki altın nereden geldi?
+061 tamam 1.00 1.16 sn | Yıldızlar.
+062 tamam 1.00 5.20 sn | Güneş gibi yıldızlar, merkezlerinde hafif atomları birleştirip daha ağır atomlar yapar.
+063 tamam 1.00 4.20 sn | Hidrojenden helyum, helyumdan karbon, karbondan oksijen.
+064 tamam 1.00 2.59 sn | Ama bu fırın, demire gelince durur.
+065 tamam 1.00 5.45 sn | Demirden daha ağır bir atom yapmak, yıldıza enerji kazandırmaz, tam tersine enerji harcatır.
+066 ZAYIF 0.67 2.42 sn | Altın ise demirden çok daha ağır.
+067 tamam 1.00 5.36 sn | O yüzden altını yapmak için sıradan bir yıldızdan çok daha şiddetli bir olay gerekiyor.
+068 tamam 0.92 4.14 sn | iki bin on yedide bilim insanları bu olaylardan birini ilk kez canlı izledi.
+069 tamam 0.92 5.00 sn | On yedi Ağustos iki bin on yedide dedektörler, uzay zamanında bir titreşim yakaladı.
+070 tamam 1.00 4.84 sn | Saniyeler sonra uzay teleskopları aynı noktadan gelen bir ışık patlaması gördü.
+071 tamam 1.00 4.68 sn | Yüz otuz milyon ışık yılı uzaktaki bir galakside iki nötron yıldızı çarpışmıştı.
+072 tamam 0.70 4.38 sn | Yani o ışık yola çıktığında, Dünya'da hâlâ dinozorlar yaşıyordu.
+073 tamam 1.00 3.61 sn | Nötron yıldızı, ölmüş bir yıldızın geride kalan çekirdeğidir.
+074 tamam 1.00 3.17 sn | Bir çay kaşığı malzemesi, milyarlarca ton gelir.
+075 tamam 1.00 5.27 sn | İki tanesi çarpıştığında, saçılan malzemede çok hızlı tepkimeler olur ve ağır atomlar oluşur.
+076 tamam 1.00 5.22 sn | NASA'ya göre bu tür çarpışmalar, evrendeki altının ve platinin başlıca kaynağı olabilir.
+077 tamam 0.86 5.63 sn | Bazı tahminlere göre o tek çarpışma, Dünya'nın kütlesine yakın miktarda altın üretmiş olabilir.
+078 tamam 0.93 6.86 sn | Ama bilim insanları altının ne kadarının bu yolla, ne kadarının başka patlamalarla oluştuğunu hâlâ tartışıyor.
+079 tamam 1.00 5.52 sn | Kesin olan şu: altın atomları, Güneş Sistemi oluşmadan önce, uzayda bir yerde dövüldü.
+080 tamam 1.00 1.98 sn | Sonra bir toz bulutuna karıştı.
+081 ZAYIF 0.56 3.36 sn | O bulut Güneş'i, Dünya'yı ve meteorları oluşturdu.
+082 tamam 0.75 4.10 sn | Yani avucundaki külçenin atomları, Dünya'dan daha yaşlı.
+083 tamam 0.89 2.99 sn | Altının Anadolu'da da çok özel bir hikâyesi var.
+084 tamam 1.00 5.99 sn | Bugünkü Manisa'nın Salihli ilçesinde, Sart'ta, eski Lidya Krallığı'nın başkenti Sardes vardı.
+085 tamam 1.00 4.28 sn | Şehrin içinden geçen Paktolos nehri, kumunda altın tozu taşırdı.
+086 tamam 0.89 3.54 sn | Sardes'in kalıntıları bugün hâlâ orada duruyor ve gezilebiliyor.
+087 tamam 1.00 4.49 sn | Lidyalılar bu topraklarda, bilinen en eski sikkelerden bazılarını bastı.
+088 tamam 0.89 3.94 sn | İlk sikkeler, altınla gümüşün doğal karışımı olan elektrumdan yapıldı.
+089 tamam 0.77 5.37 sn | Sonra milattan önce beş yüz elli civarında Kral Kroysos, saf altından sikke bastırdı.
+090 tamam 1.00 3.33 sn | Bu sikkelerin üzerinde bir aslan ve bir boğa vardı.
+091 tamam 1.00 5.71 sn | Yani bugün cebimizde taşıdığımız madeni paranın fikri, büyük ölçüde Anadolu'dan çıktı.
+092 tamam 1.00 1.95 sn | Bir de denizlerde altın var.
+093 tamam 1.00 3.48 sn | Okyanus suyunun içinde gerçekten çözünmüş altın bulunuyor.
+094 tamam 0.94 6.38 sn | bin dokuz yüz yirmilerde Alman kimyager Fritz Haber, bu altını çıkarmak için bir gemiyi laboratuvara çevirdi.
+095 tamam 0.92 5.03 sn | Haber başta bir ton deniz suyunda yaklaşık altmış beş miligram altın olduğunu düşünüyordu.
+096 tamam 1.00 5.30 sn | Ama ölçümler derinleştikçe gerçek miktarın bunun yaklaşık binde biri olduğu ortaya çıktı.
+097 tamam 0.92 5.30 sn | Altını çıkarmanın maliyeti, altının değerinden çok daha fazlaydı ve proje rafa kalktı.
+098 tamam 1.00 4.33 sn | Yani altın her yerde var, ama hep çok az ve hep çok dağınık.
+099 tamam 1.00 5.21 sn | Belki de altını değerli yapan şey tam olarak bu: bulmak zor, saklamak kolay.
+100 tamam 1.00 1.48 sn | Şimdi bahçene geri dön.
+101 tamam 1.00 1.90 sn | Elinde bir kiloluk altın var.
+102 tamam 1.00 4.90 sn | Bu altının atomları, belki de bir zamanlar iki ölü yıldızın çarpışmasında doğdu.
+103 tamam 1.00 3.80 sn | Sonra bir toz bulutunun içinde milyarlarca yıl yolculuk etti.
+104 tamam 0.82 4.58 sn | Bir meteora bindi, genç Dünya'ya çarptı ve kayaların içine gömüldü.
+105 tamam 1.00 5.51 sn | Su onu taşıdı, toprak onu sakladı, ve sonunda senin küreğin ona çarptı.
+106 tamam 1.00 2.66 sn | Bu hafta altının fiyatı herkesin konuştuğu konu.
+107 tamam 1.00 4.38 sn | Ama altının asıl ilginç tarafı fiyatı değil, buraya kadar nasıl geldiği.
+108 tamam 0.90 4.71 sn | Bu hikâyede bahçede altın bulman varsayımdı, ama anlatılan bilgiler gerçek.
+109 tamam 1.00 1.80 sn | Sen olsan bu altını ne yapardın?
+110 tamam 1.00 0.96 sn | Yorumlara yaz.
+111 tamam 1.00 1.66 sn | Bir sonraki videoda görüşmek üzere!
