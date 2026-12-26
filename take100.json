@@ -1,0 +1,564 @@
+{
+"text": "Şimdi bahçene geri dön. Elinde bir kiloluk altın var. Bu altının atomları belki de bir zamanlar iki ölü yıldızın çarpışmasında doğdu. Sonra bir toz bulutunun içinde milyarlarca yıl yolculuk etti. Bir meteora bindi, genç dünyaya çarptı ve kayaların içine gömüldü. Su onu taşıdı, toprak onu sakladı ve sonunda senin küreğin ona çarptı. Bu hafta altının fiyatı herkesin konuştuğu konu. Ama altının asıl ilginç tarafı fiyatı değil, buraya kadar nasıl geldiği. Bu hikayede bahçede altın bulman varsayımdı. Ama anlatılan bilgiler gerçek. Sen olsan bu altını ne yapardın? Yorumlara yaz. Bir sonraki videoda görüşmek üzere.",
+"words": [
+{
+"word": "Şimdi",
+"start": 0.051,
+"end": 0.371,
+"score": 0.902
+},
+{
+"word": "bahçene",
+"start": 0.551,
+"end": 0.912,
+"score": 0.912
+},
+{
+"word": "geri",
+"start": 0.952,
+"end": 1.112,
+"score": 0.873
+},
+{
+"word": "dön.",
+"start": 1.132,
+"end": 1.292,
+"score": 0.762
+},
+{
+"word": "Elinde",
+"start": 1.732,
+"end": 2.032,
+"score": 0.859
+},
+{
+"word": "bir",
+"start": 2.092,
+"end": 2.253,
+"score": 0.983
+},
+{
+"word": "kiloluk",
+"start": 2.293,
+"end": 2.633,
+"score": 0.975
+},
+{
+"word": "altın",
+"start": 2.693,
+"end": 2.913,
+"score": 0.968
+},
+{
+"word": "var.",
+"start": 2.953,
+"end": 3.133,
+"score": 0.923
+},
+{
+"word": "Bu",
+"start": 3.654,
+"end": 3.754,
+"score": 0.998
+},
+{
+"word": "altının",
+"start": 3.814,
+"end": 4.134,
+"score": 0.834
+},
+{
+"word": "atomları",
+"start": 4.194,
+"end": 4.694,
+"score": 0.954
+},
+{
+"word": "belki",
+"start": 4.814,
+"end": 5.055,
+"score": 0.827
+},
+{
+"word": "de",
+"start": 5.075,
+"end": 5.155,
+"score": 0.83
+},
+{
+"word": "bir",
+"start": 5.195,
+"end": 5.315,
+"score": 0.69
+},
+{
+"word": "zamanlar",
+"start": 5.355,
+"end": 5.935,
+"score": 0.969
+},
+{
+"word": "iki",
+"start": 6.115,
+"end": 6.396,
+"score": 0.958
+},
+{
+"word": "ölü",
+"start": 6.536,
+"end": 6.676,
+"score": 0.904
+},
+{
+"word": "yıldızın",
+"start": 6.716,
+"end": 7.096,
+"score": 0.845
+},
+{
+"word": "çarpışmasında",
+"start": 7.116,
+"end": 7.797,
+"score": 0.93
+},
+{
+"word": "doğdu.",
+"start": 7.837,
+"end": 8.117,
+"score": 0.94
+},
+{
+"word": "Sonra",
+"start": 8.517,
+"end": 8.777,
+"score": 0.801
+},
+{
+"word": "bir",
+"start": 8.797,
+"end": 8.937,
+"score": 0.952
+},
+{
+"word": "toz",
+"start": 9.097,
+"end": 9.458,
+"score": 0.907
+},
+{
+"word": "bulutunun",
+"start": 9.498,
+"end": 9.978,
+"score": 0.778
+},
+{
+"word": "içinde",
+"start": 9.998,
+"end": 10.278,
+"score": 0.934
+},
+{
+"word": "milyarlarca",
+"start": 10.318,
+"end": 11.019,
+"score": 0.969
+},
+{
+"word": "yıl",
+"start": 11.039,
+"end": 11.179,
+"score": 0.916
+},
+{
+"word": "yolculuk",
+"start": 11.219,
+"end": 11.599,
+"score": 0.862
+},
+{
+"word": "etti.",
+"start": 11.639,
+"end": 11.879,
+"score": 0.952
+},
+{
+"word": "Bir",
+"start": 12.28,
+"end": 12.38,
+"score": 0.942
+},
+{
+"word": "meteora",
+"start": 12.42,
+"end": 12.8,
+"score": 0.924
+},
+{
+"word": "bindi,",
+"start": 12.84,
+"end": 13.16,
+"score": 0.962
+},
+{
+"word": "genç",
+"start": 13.561,
+"end": 13.861,
+"score": 0.938
+},
+{
+"word": "dünyaya",
+"start": 13.901,
+"end": 14.341,
+"score": 0.881
+},
+{
+"word": "çarptı",
+"start": 14.381,
+"end": 15.002,
+"score": 0.933
+},
+{
+"word": "ve",
+"start": 15.062,
+"end": 15.182,
+"score": 0.999
+},
+{
+"word": "kayaların",
+"start": 15.222,
+"end": 15.802,
+"score": 0.823
+},
+{
+"word": "içine",
+"start": 15.822,
+"end": 16.062,
+"score": 0.806
+},
+{
+"word": "gömüldü.",
+"start": 16.082,
+"end": 16.463,
+"score": 0.899
+},
+{
+"word": "Su",
+"start": 17.003,
+"end": 17.143,
+"score": 0.5
+},
+{
+"word": "onu",
+"start": 17.163,
+"end": 17.323,
+"score": 0.948
+},
+{
+"word": "taşıdı,",
+"start": 17.343,
+"end": 17.744,
+"score": 0.948
+},
+{
+"word": "toprak",
+"start": 18.144,
+"end": 18.464,
+"score": 0.884
+},
+{
+"word": "onu",
+"start": 18.504,
+"end": 18.624,
+"score": 0.753
+},
+{
+"word": "sakladı",
+"start": 18.644,
+"end": 19.165,
+"score": 0.876
+},
+{
+"word": "ve",
+"start": 19.525,
+"end": 19.625,
+"score": 0.834
+},
+{
+"word": "sonunda",
+"start": 19.725,
+"end": 20.305,
+"score": 0.925
+},
+{
+"word": "senin",
+"start": 20.506,
+"end": 20.806,
+"score": 0.916
+},
+{
+"word": "küreğin",
+"start": 20.866,
+"end": 21.286,
+"score": 0.855
+},
+{
+"word": "ona",
+"start": 21.326,
+"end": 21.466,
+"score": 0.993
+},
+{
+"word": "çarptı.",
+"start": 21.506,
+"end": 21.867,
+"score": 0.811
+},
+{
+"word": "Bu",
+"start": 22.487,
+"end": 22.547,
+"score": 0.981
+},
+{
+"word": "hafta",
+"start": 22.567,
+"end": 22.808,
+"score": 0.93
+},
+{
+"word": "altının",
+"start": 22.868,
+"end": 23.169,
+"score": 0.868
+},
+{
+"word": "fiyatı",
+"start": 23.209,
+"end": 23.47,
+"score": 0.998
+},
+{
+"word": "herkesin",
+"start": 23.51,
+"end": 23.972,
+"score": 0.848
+},
+{
+"word": "konuştuğu",
+"start": 24.012,
+"end": 24.413,
+"score": 0.911
+},
+{
+"word": "konu.",
+"start": 24.453,
+"end": 24.694,
+"score": 0.997
+},
+{
+"word": "Ama",
+"start": 25.035,
+"end": 25.195,
+"score": 0.92
+},
+{
+"word": "altının",
+"start": 25.275,
+"end": 25.637,
+"score": 0.857
+},
+{
+"word": "asıl",
+"start": 25.857,
+"end": 26.118,
+"score": 0.9
+},
+{
+"word": "ilginç",
+"start": 26.158,
+"end": 26.419,
+"score": 0.83
+},
+{
+"word": "tarafı",
+"start": 26.459,
+"end": 26.72,
+"score": 0.814
+},
+{
+"word": "fiyatı",
+"start": 26.74,
+"end": 27.021,
+"score": 0.822
+},
+{
+"word": "değil,",
+"start": 27.061,
+"end": 27.362,
+"score": 0.957
+},
+{
+"word": "buraya",
+"start": 27.642,
+"end": 27.923,
+"score": 0.942
+},
+{
+"word": "kadar",
+"start": 27.963,
+"end": 28.244,
+"score": 0.969
+},
+{
+"word": "nasıl",
+"start": 28.324,
+"end": 28.585,
+"score": 0.998
+},
+{
+"word": "geldiği.",
+"start": 28.605,
+"end": 28.966,
+"score": 0.814
+},
+{
+"word": "Bu",
+"start": 29.528,
+"end": 29.608,
+"score": 0.654
+},
+{
+"word": "hikayede",
+"start": 29.628,
+"end": 30.13,
+"score": 0.854
+},
+{
+"word": "bahçede",
+"start": 30.27,
+"end": 30.671,
+"score": 0.967
+},
+{
+"word": "altın",
+"start": 30.711,
+"end": 30.952,
+"score": 0.771
+},
+{
+"word": "bulman",
+"start": 30.992,
+"end": 31.233,
+"score": 0.942
+},
+{
+"word": "varsayımdı.",
+"start": 31.273,
+"end": 31.795,
+"score": 0.961
+},
+{
+"word": "Ama",
+"start": 32.136,
+"end": 32.276,
+"score": 0.974
+},
+{
+"word": "anlatılan",
+"start": 32.356,
+"end": 32.818,
+"score": 0.872
+},
+{
+"word": "bilgiler",
+"start": 32.838,
+"end": 33.259,
+"score": 0.904
+},
+{
+"word": "gerçek.",
+"start": 33.299,
+"end": 33.76,
+"score": 0.992
+},
+{
+"word": "Sen",
+"start": 34.262,
+"end": 34.402,
+"score": 0.991
+},
+{
+"word": "olsan",
+"start": 34.442,
+"end": 34.683,
+"score": 0.891
+},
+{
+"word": "bu",
+"start": 34.703,
+"end": 34.763,
+"score": 0.738
+},
+{
+"word": "altını",
+"start": 34.783,
+"end": 35.024,
+"score": 0.84
+},
+{
+"word": "ne",
+"start": 35.064,
+"end": 35.145,
+"score": 0.682
+},
+{
+"word": "yapardın?",
+"start": 35.165,
+"end": 35.967,
+"score": 0.718
+},
+{
+"word": "Yorumlara",
+"start": 35.987,
+"end": 36.348,
+"score": 0.941
+},
+{
+"word": "yaz.",
+"start": 36.368,
+"end": 36.569,
+"score": 0.798
+},
+{
+"word": "Bir",
+"start": 36.89,
+"end": 36.97,
+"score": 0.97
+},
+{
+"word": "sonraki",
+"start": 37.01,
+"end": 37.271,
+"score": 0.876
+},
+{
+"word": "videoda",
+"start": 37.311,
+"end": 37.592,
+"score": 0.904
+},
+{
+"word": "görüşmek",
+"start": 37.612,
+"end": 37.953,
+"score": 0.948
+},
+{
+"word": "üzere.",
+"start": 37.973,
+"end": 38.173,
+"score": 0.846
+}
+],
+"duration": 38.3316875
+}
