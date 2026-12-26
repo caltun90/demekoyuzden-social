@@ -1988,5 +1988,43 @@
    "tiktok": "6b2e21dbb153ef714d12f99f",
    "instagram": "6b2e21db6a8dfd2bf7aed1d5"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "termos",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Termos çayı nasıl saatlerce sıcak tutuyor? (ısı üç yoldan kaçar: dokunma/iletim, hava/taşınım, ışınım; termos iç içe iki şişe, arası havası çekilmiş boşluk, iletim ve taşınım kesilir; gümüş duvarlar ışınımı çaya geri yansıtır; ısı yine de kapaktan ve iki şişenin birleştiği boyundan sızar; aynı boşluk buzlu suyu da soğuk tutar). Çizgi stili, kalıp B; termos kesiti, ısı okları, ışınım dalgaları kodla çizildi, kahve ve durak zeminleri kadrodan. Tavsiye yok.",
+  "baslik": "Termos çayı nasıl saatlerce sıcak tutuyor? Sırrı iki duvar arasındaki boşluk",
+  "kaynaklar": [
+   "Royal Institution: James Dewar's vacuum flask",
+   "Physics Today (AIP), R. Soulen: James Dewar, his flask and other achievements",
+   "University of Sydney School of Physics: Thermos Flask",
+   "University of Illinois Physics Van: Characteristics of Dewars",
+   "HowStuffWorks: How Thermoses Work"
+  ],
+  "sure_sn": 36.8,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Piano Remix (cheesepuff, CC0)",
+  "not": "Günlük görev üretti."
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "burun-tat",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Burnunu tutunca yemeğin tadı neden kaybolur? (dil yalnızca tatlı, tuzlu, ekşi, acı, umami alır; çileği, naneyi, kahveyi tanıtan aroma, çiğnerken ağzın arkasından burna çıkan koku (retronazal); burun kapanınca hava akmaz, koku koku hücrelerine ulaşamaz; nezlede yemeğin tatsız gelmesi de bu yüzden; yüzde verilmedi). Çizgi stili, kalıp A (izleyici meyveli şekerle dener); çileğin solması, dil, ikonlar ve koku yolu kodla çizildi, çilek, salon ve burun kesiti zeminleri kadrodan. Tavsiye yok.",
+  "baslik": "Burnunu tutunca yemeğin tadı neden kaybolur? Dilin çileği hiç tanımıyor",
+  "kaynaklar": [
+   "Spence 2015, Just how much of what we taste derives from the sense of smell?, Flavour 4:30 (Oxford Üniversitesi)",
+   "Columbia University Zuckerman Institute: Jelly Bean Taste Test ders planı ve eğitmen rehberi",
+   "American Museum of Natural History: Taste a Smell Test"
+  ],
+  "sure_sn": 35.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "bird on a fence song (elaineaeris, CC0)",
+  "not": "Günlük görev üretti."
  }
 ]
