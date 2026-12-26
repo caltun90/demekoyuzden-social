@@ -1,0 +1,498 @@
+{
+"words": [
+{
+"word": "Burnunu",
+"start": 0.06,
+"end": 0.302
+},
+{
+"word": "tutunca",
+"start": 0.343,
+"end": 0.645
+},
+{
+"word": "çilek,",
+"start": 0.827,
+"end": 1.028
+},
+{
+"word": "çilek",
+"start": 1.069,
+"end": 1.27
+},
+{
+"word": "olmaktan",
+"start": 1.311,
+"end": 1.533
+},
+{
+"word": "çıkar.",
+"start": 1.553,
+"end": 1.734
+},
+{
+"word": "Meyveli",
+"start": 2.009,
+"end": 2.29
+},
+{
+"word": "bir",
+"start": 2.31,
+"end": 2.391
+},
+{
+"word": "şeker",
+"start": 2.411,
+"end": 2.672
+},
+{
+"word": "al,",
+"start": 2.712,
+"end": 2.853
+},
+{
+"word": "burnunu",
+"start": 3.195,
+"end": 3.516
+},
+{
+"word": "sıkıca",
+"start": 3.557,
+"end": 3.959
+},
+{
+"word": "tut",
+"start": 3.979,
+"end": 4.12
+},
+{
+"word": "ve",
+"start": 4.14,
+"end": 4.2
+},
+{
+"word": "çiğne.",
+"start": 4.24,
+"end": 4.481
+},
+{
+"word": "Tatlı",
+"start": 4.737,
+"end": 5.02
+},
+{
+"word": "bir",
+"start": 5.06,
+"end": 5.161
+},
+{
+"word": "şey",
+"start": 5.181,
+"end": 5.343
+},
+{
+"word": "var",
+"start": 5.404,
+"end": 5.667
+},
+{
+"word": "ama",
+"start": 5.788,
+"end": 5.929
+},
+{
+"word": "ne",
+"start": 5.99,
+"end": 6.111
+},
+{
+"word": "olduğunu",
+"start": 6.172,
+"end": 6.414
+},
+{
+"word": "bilemezsin.",
+"start": 6.435,
+"end": 6.879
+},
+{
+"word": "Şimdi",
+"start": 7.074,
+"end": 7.298
+},
+{
+"word": "burnunu",
+"start": 7.38,
+"end": 7.624
+},
+{
+"word": "bırak.",
+"start": 7.665,
+"end": 7.848
+},
+{
+"word": "Bir",
+"start": 8.206,
+"end": 8.308
+},
+{
+"word": "anda,",
+"start": 8.409,
+"end": 8.673
+},
+{
+"word": "çilek!",
+"start": 9.079,
+"end": 9.363
+},
+{
+"word": "Çünkü",
+"start": 9.839,
+"end": 10.06
+},
+{
+"word": "dilin",
+"start": 10.12,
+"end": 10.421
+},
+{
+"word": "yalnızca",
+"start": 10.461,
+"end": 10.902
+},
+{
+"word": "beş",
+"start": 10.983,
+"end": 11.183
+},
+{
+"word": "tadı",
+"start": 11.243,
+"end": 11.424
+},
+{
+"word": "alır:",
+"start": 11.444,
+"end": 11.625
+},
+{
+"word": "tatlı,",
+"start": 12.026,
+"end": 12.467
+},
+{
+"word": "tuzlu,",
+"start": 12.768,
+"end": 13.23
+},
+{
+"word": "ekşi,",
+"start": 13.591,
+"end": 14.012
+},
+{
+"word": "acı",
+"start": 14.373,
+"end": 14.674
+},
+{
+"word": "ve",
+"start": 14.895,
+"end": 14.995
+},
+{
+"word": "umami.",
+"start": 15.096,
+"end": 15.437
+},
+{
+"word": "Çileği,",
+"start": 15.951,
+"end": 16.433
+},
+{
+"word": "naneyi,",
+"start": 16.693,
+"end": 17.175
+},
+{
+"word": "kahveyi",
+"start": 17.295,
+"end": 17.676
+},
+{
+"word": "tanıtan",
+"start": 17.716,
+"end": 18.057
+},
+{
+"word": "asıl",
+"start": 18.198,
+"end": 18.439
+},
+{
+"word": "şey",
+"start": 18.499,
+"end": 18.659
+},
+{
+"word": "koku.",
+"start": 18.88,
+"end": 19.161
+},
+{
+"word": "Çiğnerken",
+"start": 19.394,
+"end": 19.918
+},
+{
+"word": "koku,",
+"start": 19.958,
+"end": 20.32
+},
+{
+"word": "ağzının",
+"start": 20.602,
+"end": 20.924
+},
+{
+"word": "arkasından",
+"start": 21.064,
+"end": 21.567
+},
+{
+"word": "yukarı,",
+"start": 21.608,
+"end": 21.95
+},
+{
+"word": "burnuna",
+"start": 22.091,
+"end": 22.392
+},
+{
+"word": "çıkar.",
+"start": 22.413,
+"end": 22.654
+},
+{
+"word": "Burnunu",
+"start": 22.989,
+"end": 23.27
+},
+{
+"word": "tutunca",
+"start": 23.29,
+"end": 23.612
+},
+{
+"word": "hava",
+"start": 23.632,
+"end": 23.834
+},
+{
+"word": "akmaz,",
+"start": 23.894,
+"end": 24.296
+},
+{
+"word": "koku",
+"start": 24.518,
+"end": 24.699
+},
+{
+"word": "da",
+"start": 24.719,
+"end": 24.799
+},
+{
+"word": "oraya",
+"start": 24.86,
+"end": 25.061
+},
+{
+"word": "ulaşamaz.",
+"start": 25.101,
+"end": 25.544
+},
+{
+"word": "Nezle",
+"start": 26.101,
+"end": 26.383
+},
+{
+"word": "olunca",
+"start": 26.423,
+"end": 26.665
+},
+{
+"word": "yemeğin",
+"start": 26.706,
+"end": 27.008
+},
+{
+"word": "tatsız",
+"start": 27.028,
+"end": 27.391
+},
+{
+"word": "gelmesi",
+"start": 27.411,
+"end": 27.714
+},
+{
+"word": "de",
+"start": 27.754,
+"end": 27.815
+},
+{
+"word": "bu",
+"start": 27.835,
+"end": 27.916
+},
+{
+"word": "yüzden.",
+"start": 27.936,
+"end": 28.178
+},
+{
+"word": "Yani",
+"start": 28.372,
+"end": 28.573
+},
+{
+"word": "tat",
+"start": 28.694,
+"end": 28.895
+},
+{
+"word": "sandığın",
+"start": 28.936,
+"end": 29.278
+},
+{
+"word": "şeyin",
+"start": 29.318,
+"end": 29.52
+},
+{
+"word": "büyük",
+"start": 29.641,
+"end": 29.882
+},
+{
+"word": "kısmını",
+"start": 29.943,
+"end": 30.305
+},
+{
+"word": "aslında",
+"start": 30.547,
+"end": 30.889
+},
+{
+"word": "kokluyorsun.",
+"start": 30.99,
+"end": 31.494
+},
+{
+"word": "Burnunu",
+"start": 31.728,
+"end": 32.01
+},
+{
+"word": "tut,",
+"start": 32.051,
+"end": 32.272
+},
+{
+"word": "çilek",
+"start": 32.534,
+"end": 32.776
+},
+{
+"word": "gider;",
+"start": 32.817,
+"end": 33.159
+},
+{
+"word": "bırak,",
+"start": 33.522,
+"end": 33.845
+},
+{
+"word": "geri",
+"start": 34.046,
+"end": 34.188
+},
+{
+"word": "gelir.",
+"start": 34.208,
+"end": 34.389
+}
+],
+"lines": [
+{
+"text": "Burnunu tutunca çilek, çilek olmaktan çıkar.",
+"start": 0.041,
+"end": 1.755
+},
+{
+"text": "Meyveli bir şeker al, burnunu sıkıca tut ve çiğne.",
+"start": 1.968,
+"end": 4.522
+},
+{
+"text": "Tatlı bir şey var ama ne olduğunu bilemezsin.",
+"start": 4.736,
+"end": 6.88
+},
+{
+"text": "Şimdi burnunu bırak.",
+"start": 7.093,
+"end": 7.931
+},
+{
+"text": "Bir anda, çilek!",
+"start": 8.144,
+"end": 9.385
+},
+{
+"text": "Çünkü dilin yalnızca beş tadı alır: tatlı, tuzlu, ekşi, acı ve umami.",
+"start": 9.598,
+"end": 15.417
+},
+{
+"text": "Çileği, naneyi, kahveyi tanıtan asıl şey koku.",
+"start": 15.63,
+"end": 19.201
+},
+{
+"text": "Çiğnerken koku, ağzının arkasından yukarı, burnuna çıkar.",
+"start": 19.414,
+"end": 22.735
+},
+{
+"text": "Burnunu tutunca hava akmaz, koku da oraya ulaşamaz.",
+"start": 22.948,
+"end": 25.544
+},
+{
+"text": "Nezle olunca yemeğin tatsız gelmesi de bu yüzden.",
+"start": 25.757,
+"end": 28.138
+},
+{
+"text": "Yani tat sandığın şeyin büyük kısmını aslında kokluyorsun.",
+"start": 28.351,
+"end": 31.474
+},
+{
+"text": "Burnunu tut, çilek gider; bırak, geri gelir.",
+"start": 31.687,
+"end": 34.41
+}
+],
+"duration": 34.624,
+"hizalama": "whisperx-tr"
+}

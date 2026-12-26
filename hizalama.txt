@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 86 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 1.61 sn
+00 tamam  skor 0.81  ort. fark 0.16 sn  en büyük 0.34 sn | Burnunu tutunca çilek, çilek olmaktan çıkar.
+01 tamam  skor 0.90  ort. fark 0.02 sn  en büyük 0.04 sn | Meyveli bir şeker al, burnunu sıkıca tut ve çiğne.
+02 tamam  skor 0.84  ort. fark 0.13 sn  en büyük 0.32 sn | Tatlı bir şey var ama ne olduğunu bilemezsin.
+03 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.04 sn | Şimdi burnunu bırak.
+04 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.07 sn | Bir anda, çilek!
+05 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.29 sn | Çünkü dilin yalnızca beş tadı alır: tatlı, tuzlu, ekşi, acı ve umami.
+06 tamam  skor 0.90  ort. fark 0.71 sn  en büyük 1.61 sn | Çileği, naneyi, kahveyi tanıtan asıl şey koku.
+07 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.09 sn | Çiğnerken koku, ağzının arkasından yukarı, burnuna çıkar.
+08 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.11 sn | Burnunu tutunca hava akmaz, koku da oraya ulaşamaz.
+09 tamam  skor 0.83  ort. fark 0.24 sn  en büyük 0.38 sn | Nezle olunca yemeğin tatsız gelmesi de bu yüzden.
+10 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Yani tat sandığın şeyin büyük kısmını aslında kokluyorsun.
+11 tamam  skor 0.85  ort. fark 0.02 sn  en büyük 0.05 sn | Burnunu tut, çilek gider; bırak, geri gelir.
