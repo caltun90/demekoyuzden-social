@@ -35,15 +35,15 @@ def _circ(o, cam, xy, r, renk, A=255, kont=5):
 
 
 # ---- gri çilek: cilek-masa.png'deki çileğin (kırmızı ve yeşil pikseller) gri hâli, RGBA, dünya kutusu GK
-GK = (960, 380, 2020, 1300)
+GK = (960, 380, 2020, 1380)
 def _gri_cilek():
     im = cv2.imread(os.path.join(ROOT, 'arkaplan', CILEK)); s = 1920 / im.shape[0]
     x0, y0, x1, y1 = [int(v / s) for v in GK]
     cr = im[y0:y1, x0:x1]
     hsv = cv2.cvtColor(cr, cv2.COLOR_BGR2HSV)
-    m = ((hsv[:, :, 1] > 70) & (hsv[:, :, 2] > 40)).astype(np.uint8) * 255
+    m = ((hsv[:, :, 1] > 55) & (hsv[:, :, 2] > 12)).astype(np.uint8) * 255
     m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
-    m = cv2.dilate(m, np.ones((7, 7), np.uint8))
+    m = cv2.dilate(m, np.ones((5, 5), np.uint8))
     m = cv2.GaussianBlur(m, (0, 0), 1.2)
     g = cv2.cvtColor(cr, cv2.COLOR_BGR2GRAY).astype(np.float32)
     g = np.clip(g * .55 + 95, 0, 255).astype(np.uint8)
@@ -249,7 +249,7 @@ def kur(s):
     return {
         'planlar': PL,
         'sure': son,
-        'kapak': {'ust': 'burnunu tutunca', 'dev': 'tat', 'alt': 'neden kaybolur?', 'until': 1.45, 'y': .66},
+        'kapak': {'ust': 'burnunu tutunca', 'dev': 'tat', 'alt': 'neden kaybolur?', 'until': 1.45, 'y': .62},
         'altyazi_gizle': [(0, 1.45)],
         'sarsinti': [(t_ck, 6)],
         'kartlar': [(c[9] + .3, c[10] - .1, 'Kaynak: Spence 2015, Flavour', 'Yemeğin aroması burundan algılanır', .50)],
