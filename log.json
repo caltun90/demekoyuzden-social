@@ -2007,7 +2007,13 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Piano Remix (cheesepuff, CC0)",
-  "not": "Günlük görev üretti."
+  "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00 (üçünde de isAiGenerated true).",
+  "youtube": "Buffer 2026-12-26 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b2f72c86a8dfd2bf71ed0a1",
+   "tiktok": "6b2f72c91190b2fe84ee37b9",
+   "instagram": "6b2f72c973b72b98a4046540"
+  }
  },
  {
   "date": "2026-12-26",
@@ -2025,7 +2031,12 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "bird on a fence song (elaineaeris, CC0)",
-  "not": "Günlük görev üretti."
+  "not": "Günlük görev üretti. Buffer'ın YouTube sınırı (günde 1) 12:00 termos Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 video denendi, yanıt true ama okuyunca boş).",
+  "youtube": "vVuMe0G2evs",
+  "buffer": {
+   "tiktok": "6b2f72d23b7750b7eae47029",
+   "instagram": "6b2f72d2b240e18b87d7ac9e"
+  }
  },
  {
   "date": "2026-12-26",
