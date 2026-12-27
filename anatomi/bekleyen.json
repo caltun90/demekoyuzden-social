@@ -3,6 +3,6 @@
   "date": "2026-12-20",
   "slug": "ic-su-isitici",
   "durum": "video hazır, Buffer'a planlanmadı",
-  "not": "Video, kaynaklar ve açıklama depoda (videos/2026-12-20-ic-su-isitici-dikey.mp4, yumurta/stories/2026-12-20-ic-su-isitici/yayin.txt). Buffer artık videoyu yalnızca uploads.buffer.com'a yüklenmiş varlık kimliğiyle alıyor; bu görevin ağ ayarlarında uploads.buffer.com kapalı (proxy 403), yükleme yapılamadı. Sonraki çalışma önce bu videoyu 16:00'ya planlar (Buffer'da Cem elle planladıysa tekrar planlamaz, yalnızca log.json'a ekler). 20 Aralık'ta Buffer'ın YouTube günlük sınırı (1) zaten doluydu."
+  "not": "Video, kaynaklar ve açıklama depoda (videos/2026-12-20-ic-su-isitici-dikey.mp4, yumurta/stories/2026-12-20-ic-su-isitici/yayin.txt). Buffer artık videoyu yalnızca uploads.buffer.com'a yüklenmiş varlık kimliğiyle alıyor; bu görevin ağ ayarlarında uploads.buffer.com kapalı (proxy 403), yükleme yapılamadı. Sonraki çalışma önce bu videoyu 16:00'ya planlar (Buffer'da Cem elle planladıysa tekrar planlamaz, yalnızca log.json'a ekler). 20 Aralık'ta Buffer'ın YouTube günlük sınırı (1) zaten doluydu. 27 Aralık: yine denendi, uploads.buffer.com bu görevin ağ ayarlarında hâlâ kapalı (proxy 403), yüklenemedi; yeni eşyaya başlanmadı. Ayrıca Buffer'ın YouTube günlük sınırı 27-31 Aralık her gün 1 ve 12:00 Short'u bunu dolduruyor; bu görevde yt_upload.py anahtarları yok, yükleme açılsa da 16:00 Short'u YouTube'a ancak sınır izin verirse gider (TikTok ve Instagram'ın sınırı geniş)."
  }
 ]
