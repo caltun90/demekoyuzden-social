@@ -1,0 +1,11 @@
+Kartında pil yok, peki çip nasıl çalışıyor?
+Fırından ekmeğini aldın, kartını okuyucuya yaklaştırıyorsun.
+Kartın içinde, kenarları dolaşan ince bir tel halkası var.
+Okuyucu da kendi halkasıyla, saniyede on üç milyon kez titreşen bir mıknatıs alanı yayar.
+Bu alan karttaki halkanın içinden geçince, telde elektrik akımı doğar.
+Tıpkı bisiklet dinamosu gibi: değişen mıknatıs, telde elektrik üretir.
+O minicik akım, çipi uyandırmaya yeter.
+Çip de cevabını, aynı alanda küçük dalgalanmalar yaparak geri yollar.
+Peki kartı neden bu kadar yaklaştırman gerekiyor?
+Çünkü alan birkaç santimde hızla zayıflar ve uzaktaki çipi besleyemez.
+Yani kartına elektriği, ödeme yaptığın cihazın kendisi veriyor.

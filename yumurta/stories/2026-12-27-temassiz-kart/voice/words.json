@@ -1,0 +1,542 @@
+{
+"words": [
+{
+"word": "Kartında",
+"start": 0.041,
+"end": 0.401
+},
+{
+"word": "pil",
+"start": 0.401,
+"end": 0.549
+},
+{
+"word": "yok,",
+"start": 0.549,
+"end": 0.697
+},
+{
+"word": "peki",
+"start": 0.82,
+"end": 1.029
+},
+{
+"word": "çip",
+"start": 1.029,
+"end": 1.151
+},
+{
+"word": "nasıl",
+"start": 1.151,
+"end": 1.36
+},
+{
+"word": "çalışıyor?",
+"start": 1.36,
+"end": 1.744
+},
+{
+"word": "Fırından",
+"start": 1.957,
+"end": 2.388
+},
+{
+"word": "ekmeğini",
+"start": 2.388,
+"end": 2.947
+},
+{
+"word": "aldın,",
+"start": 2.947,
+"end": 3.252
+},
+{
+"word": "kartını",
+"start": 3.44,
+"end": 3.742
+},
+{
+"word": "okuyucuya",
+"start": 3.742,
+"end": 4.222
+},
+{
+"word": "yaklaştırıyorsun.",
+"start": 4.222,
+"end": 4.79
+},
+{
+"word": "Kartın",
+"start": 5.003,
+"end": 5.397
+},
+{
+"word": "içinde,",
+"start": 5.397,
+"end": 5.954
+},
+{
+"word": "kenarları",
+"start": 6.11,
+"end": 6.626
+},
+{
+"word": "dolaşan",
+"start": 6.626,
+"end": 7.025
+},
+{
+"word": "ince",
+"start": 7.025,
+"end": 7.306
+},
+{
+"word": "bir",
+"start": 7.306,
+"end": 7.47
+},
+{
+"word": "tel",
+"start": 7.47,
+"end": 7.635
+},
+{
+"word": "halkası",
+"start": 7.635,
+"end": 8.034
+},
+{
+"word": "var.",
+"start": 8.034,
+"end": 8.198
+},
+{
+"word": "Okuyucu",
+"start": 8.411,
+"end": 9.006
+},
+{
+"word": "da",
+"start": 9.006,
+"end": 9.196
+},
+{
+"word": "kendi",
+"start": 9.196,
+"end": 9.52
+},
+{
+"word": "halkasıyla,",
+"start": 9.52,
+"end": 10.116
+},
+{
+"word": "saniyede",
+"start": 10.313,
+"end": 10.827
+},
+{
+"word": "on",
+"start": 10.827,
+"end": 10.99
+},
+{
+"word": "üç",
+"start": 10.99,
+"end": 11.154
+},
+{
+"word": "milyon",
+"start": 11.154,
+"end": 11.434
+},
+{
+"word": "kez",
+"start": 11.434,
+"end": 11.598
+},
+{
+"word": "titreşen",
+"start": 11.598,
+"end": 11.995
+},
+{
+"word": "bir",
+"start": 11.995,
+"end": 12.158
+},
+{
+"word": "mıknatıs",
+"start": 12.158,
+"end": 12.555
+},
+{
+"word": "alanı",
+"start": 12.555,
+"end": 12.953
+},
+{
+"word": "yayar.",
+"start": 12.953,
+"end": 13.233
+},
+{
+"word": "Bu",
+"start": 13.446,
+"end": 13.619
+},
+{
+"word": "alan",
+"start": 13.619,
+"end": 13.915
+},
+{
+"word": "karttaki",
+"start": 13.915,
+"end": 14.335
+},
+{
+"word": "halkanın",
+"start": 14.335,
+"end": 14.754
+},
+{
+"word": "içinden",
+"start": 14.754,
+"end": 15.174
+},
+{
+"word": "geçince,",
+"start": 15.174,
+"end": 15.594
+},
+{
+"word": "telde",
+"start": 15.872,
+"end": 16.129
+},
+{
+"word": "elektrik",
+"start": 16.129,
+"end": 16.493
+},
+{
+"word": "akımı",
+"start": 16.493,
+"end": 16.856
+},
+{
+"word": "doğar.",
+"start": 16.856,
+"end": 17.113
+},
+{
+"word": "Tıpkı",
+"start": 17.326,
+"end": 17.53
+},
+{
+"word": "bisiklet",
+"start": 17.53,
+"end": 17.82
+},
+{
+"word": "dinamosu",
+"start": 17.82,
+"end": 18.195
+},
+{
+"word": "gibi:",
+"start": 18.195,
+"end": 18.4
+},
+{
+"word": "değişen",
+"start": 18.736,
+"end": 19.146
+},
+{
+"word": "mıknatıs,",
+"start": 19.146,
+"end": 19.555
+},
+{
+"word": "telde",
+"start": 19.678,
+"end": 19.918
+},
+{
+"word": "elektrik",
+"start": 19.918,
+"end": 20.257
+},
+{
+"word": "üretir.",
+"start": 20.257,
+"end": 20.596
+},
+{
+"word": "O",
+"start": 20.809,
+"end": 20.825
+},
+{
+"word": "minicik",
+"start": 20.825,
+"end": 20.863
+},
+{
+"word": "akım,",
+"start": 20.863,
+"end": 20.891
+},
+{
+"word": "çipi",
+"start": 21.071,
+"end": 21.561
+},
+{
+"word": "uyandırmaya",
+"start": 21.561,
+"end": 22.663
+},
+{
+"word": "yeter.",
+"start": 22.663,
+"end": 23.153
+},
+{
+"word": "Çip",
+"start": 23.366,
+"end": 23.556
+},
+{
+"word": "de",
+"start": 23.556,
+"end": 23.746
+},
+{
+"word": "cevabını,",
+"start": 23.746,
+"end": 24.342
+},
+{
+"word": "aynı",
+"start": 24.497,
+"end": 24.75
+},
+{
+"word": "alanda",
+"start": 24.75,
+"end": 25.107
+},
+{
+"word": "küçük",
+"start": 25.107,
+"end": 25.36
+},
+{
+"word": "dalgalanmalar",
+"start": 25.36,
+"end": 25.927
+},
+{
+"word": "yaparak",
+"start": 25.927,
+"end": 26.285
+},
+{
+"word": "geri",
+"start": 26.285,
+"end": 26.537
+},
+{
+"word": "yollar.",
+"start": 26.537,
+"end": 26.789
+},
+{
+"word": "Peki",
+"start": 27.002,
+"end": 27.284
+},
+{
+"word": "kartı",
+"start": 27.284,
+"end": 27.566
+},
+{
+"word": "neden",
+"start": 27.566,
+"end": 27.847
+},
+{
+"word": "bu",
+"start": 27.847,
+"end": 28.012
+},
+{
+"word": "kadar",
+"start": 28.012,
+"end": 28.293
+},
+{
+"word": "yaklaştırman",
+"start": 28.293,
+"end": 28.81
+},
+{
+"word": "gerekiyor?",
+"start": 28.81,
+"end": 29.326
+},
+{
+"word": "Çünkü",
+"start": 29.539,
+"end": 29.839
+},
+{
+"word": "alan",
+"start": 29.839,
+"end": 30.138
+},
+{
+"word": "birkaç",
+"start": 30.138,
+"end": 30.438
+},
+{
+"word": "santimde",
+"start": 30.438,
+"end": 30.862
+},
+{
+"word": "hızla",
+"start": 30.862,
+"end": 31.162
+},
+{
+"word": "zayıflar",
+"start": 31.162,
+"end": 31.586
+},
+{
+"word": "ve",
+"start": 31.586,
+"end": 31.761
+},
+{
+"word": "uzaktaki",
+"start": 31.761,
+"end": 32.31
+},
+{
+"word": "çipi",
+"start": 32.31,
+"end": 32.61
+},
+{
+"word": "besleyemez.",
+"start": 32.61,
+"end": 33.159
+},
+{
+"word": "Yani",
+"start": 33.372,
+"end": 33.712
+},
+{
+"word": "kartına",
+"start": 33.712,
+"end": 34.193
+},
+{
+"word": "elektriği,",
+"start": 34.193,
+"end": 34.815
+},
+{
+"word": "ödeme",
+"start": 35.012,
+"end": 35.334
+},
+{
+"word": "yaptığın",
+"start": 35.334,
+"end": 35.657
+},
+{
+"word": "cihazın",
+"start": 35.657,
+"end": 35.98
+},
+{
+"word": "kendisi",
+"start": 35.98,
+"end": 36.302
+},
+{
+"word": "veriyor.",
+"start": 36.302,
+"end": 36.625
+}
+],
+"lines": [
+{
+"text": "Kartında pil yok, peki çip nasıl çalışıyor?",
+"start": 0.041,
+"end": 1.744
+},
+{
+"text": "Fırından ekmeğini aldın, kartını okuyucuya yaklaştırıyorsun.",
+"start": 1.957,
+"end": 4.79
+},
+{
+"text": "Kartın içinde, kenarları dolaşan ince bir tel halkası var.",
+"start": 5.003,
+"end": 8.198
+},
+{
+"text": "Okuyucu da kendi halkasıyla, saniyede on üç milyon kez titreşen bir mıknatıs alanı yayar.",
+"start": 8.411,
+"end": 13.233
+},
+{
+"text": "Bu alan karttaki halkanın içinden geçince, telde elektrik akımı doğar.",
+"start": 13.446,
+"end": 17.113
+},
+{
+"text": "Tıpkı bisiklet dinamosu gibi: değişen mıknatıs, telde elektrik üretir.",
+"start": 17.326,
+"end": 20.596
+},
+{
+"text": "O minicik akım, çipi uyandırmaya yeter.",
+"start": 20.809,
+"end": 23.153
+},
+{
+"text": "Çip de cevabını, aynı alanda küçük dalgalanmalar yaparak geri yollar.",
+"start": 23.366,
+"end": 26.789
+},
+{
+"text": "Peki kartı neden bu kadar yaklaştırman gerekiyor?",
+"start": 27.002,
+"end": 29.326
+},
+{
+"text": "Çünkü alan birkaç santimde hızla zayıflar ve uzaktaki çipi besleyemez.",
+"start": 29.539,
+"end": 33.159
+},
+{
+"text": "Yani kartına elektriği, ödeme yaptığın cihazın kendisi veriyor.",
+"start": 33.372,
+"end": 36.625
+}
+],
+"duration": 36.838
+}
