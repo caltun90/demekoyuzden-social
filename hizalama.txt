@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 96 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.14 sn, en büyük 0.95 sn
+00 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.08 sn | Kartında pil yok, peki çip nasıl çalışıyor?
+01 tamam  skor 0.86  ort. fark 0.10 sn  en büyük 0.26 sn | Fırından ekmeğini aldın, kartını okuyucuya yaklaştırıyorsun.
+02 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.24 sn | Kartın içinde, kenarları dolaşan ince bir tel halkası var.
+03 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.24 sn | Okuyucu da kendi halkasıyla, saniyede on üç milyon kez titreşen bir mıknatıs alanı yayar.
+04 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.20 sn | Bu alan karttaki halkanın içinden geçince, telde elektrik akımı doğar.
+05 tamam  skor 0.85  ort. fark 0.04 sn  en büyük 0.13 sn | Tıpkı bisiklet dinamosu gibi: değişen mıknatıs, telde elektrik üretir.
+06 tamam  skor 0.92  ort. fark 0.57 sn  en büyük 0.95 sn | O minicik akım, çipi uyandırmaya yeter.
+07 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.20 sn | Çip de cevabını, aynı alanda küçük dalgalanmalar yaparak geri yollar.
+08 tamam  skor 0.90  ort. fark 0.21 sn  en büyük 0.29 sn | Peki kartı neden bu kadar yaklaştırman gerekiyor?
+09 tamam  skor 0.91  ort. fark 0.20 sn  en büyük 0.29 sn | Çünkü alan birkaç santimde hızla zayıflar ve uzaktaki çipi besleyemez.
+10 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.22 sn | Yani kartına elektriği, ödeme yaptığın cihazın kendisi veriyor.
