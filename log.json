@@ -2045,5 +2045,26 @@
   "baslik": "Bahçende Altın Buldun: Peki Bu Altın Nereden Geldi?",
   "yatay_youtube": "MV0V-OFxuY0",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "temassiz-kart",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Temassız kart pili olmadan nasıl ödeme yapıyor? (kartın kenarında ince tel halka (anten) ve çip var, pil yok; okuyucu 13,56 MHz'de titreşen bir mıknatıs alanı yayar; alan halkadan geçince telde akım doğar (indüksiyon, bisiklet dinamosu benzetmesi); bu akım çipi uyandırır; çip cevabını aynı alanda yük değiştirerek yollar; alan birkaç santimde zayıfladığı için kart yaklaştırılır). Çizgi stili, kalıp B; kart kesiti, okuyucu, alan halkaları, akım noktaları ve dinamo kodla çizildi, fırın zemini kadrodan. Güvenlik açığı anlatılmadı.",
+  "baslik": "Temassız kart pili olmadan nasıl ödeme yapıyor? Elektriğini okuyucu veriyor",
+  "kaynaklar": [
+   "NFC Forum: NFC Technology",
+   "Cambridge Üniversitesi Bilgisayar Laboratuvarı: Top Issues L3, RFID",
+   "MIT MAS.S60 Ders 5 (2022): RFID",
+   "CMU kablosuz ağlar L22: RFID",
+   "KTH IS2500: RFID Systems (2022)",
+   "Virginia Tech MICS: RFID genel bakış"
+  ],
+  "sure_sn": 37.3,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "mysterious electronic music (mehraniiii, CC0)",
+  "not": "Günlük görev üretti."
  }
 ]
