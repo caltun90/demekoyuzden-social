@@ -2090,6 +2090,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Strings with Percussion (BuytheField, CC0)",
-  "not": "Günlük görev üretti. 19:00 listesinde 'Ellerini kenetleyince' ertelendi: kaynaklar nedenin belirsiz olduğunu söylüyor (tek gen değil, ikizlerde bile farklı), 'demek o yüzden' cevabı verilemiyor; sıradaki 5. konu yapıldı."
+  "not": "Günlük görev üretti. 19:00 listesinde 'Ellerini kenetleyince' ertelendi: kaynaklar nedenin belirsiz olduğunu söylüyor (tek gen değil, ikizlerde bile farklı), 'demek o yüzden' cevabı verilemiyor; sıradaki 5. konu yapıldı. Buffer'ın YouTube sınırı (günde 1) 12:00 kart Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "lIW-nWfPnWM",
+  "buffer": {
+   "tiktok": "6b30c483c0bef71c691d83b2",
+   "instagram": "6b30c4837c55a0d325861b24"
+  }
  }
 ]
