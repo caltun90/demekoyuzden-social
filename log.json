@@ -2065,6 +2065,31 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "mysterious electronic music (mehraniiii, CC0)",
-  "not": "Günlük görev üretti."
+  "not": "Günlük görev üretti. Buffer YouTube, TikTok ve Instagram 12:00 (üçünde de isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 eski video denendi, yanıt true ama okuyunca boş).",
+  "youtube": "Buffer 2026-12-27 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b30c3bfc0bef71c691d42b0",
+   "tiktok": "6b30c3bf6a8dfd2bf796d751",
+   "instagram": "6b30c3c03b7750b7ea5ccd3a"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "tek-ayak-denge",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Gözün kapalıyken tek ayak üstünde neden duramazsın? (beyin dengeyi üç habercinin bilgisiyle kurar: gözler odaya göre eğimi görür, iç kulağın sıvı dolu kanalları başın dönüşünü ve eğimini algılar, ayak tabanı ve eklemler ağırlığın kaymasını hisseder; tek ayakta destek tabanı daralır, sürekli düzeltme gerekir; göz kapanınca bir haberci susar, kalan ikisinin işi zorlaşır; süre verilmedi). Çizgi stili, kalıp A (izleyici dener); Emre'nin tek ayak pozları dur.png'den kodla türetildi; beyin, ikonlar, destek tabanı kodla çizildi, oda ve iç kulak zeminleri kadrodan. Tavsiye yok.",
+  "baslik": "Gözün kapalıyken tek ayak üstünde neden sallanırsın? Dengeni gözlerin de taşıyor",
+  "kaynaklar": [
+   "NIH NIDCD: Balance Disorders",
+   "Vestibular Disorders Association: The Human Balance System",
+   "UC Davis Health, Odyoloji: Balance",
+   "Springer ve ark. 2007, Journal of Geriatric Physical Therapy 30:8-15"
+  ],
+  "sure_sn": 34.9,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Strings with Percussion (BuytheField, CC0)",
+  "not": "Günlük görev üretti. 19:00 listesinde 'Ellerini kenetleyince' ertelendi: kaynaklar nedenin belirsiz olduğunu söylüyor (tek gen değil, ikizlerde bile farklı), 'demek o yüzden' cevabı verilemiyor; sıradaki 5. konu yapıldı."
  }
 ]
