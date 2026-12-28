@@ -1,0 +1,532 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.039,
+"end": 0.165
+},
+{
+"word": "cümleyi",
+"start": 0.165,
+"end": 0.47
+},
+{
+"word": "kimin",
+"start": 0.47,
+"end": 0.686
+},
+{
+"word": "sesiyle",
+"start": 0.686,
+"end": 0.991
+},
+{
+"word": "okuyorsun?",
+"start": 0.991,
+"end": 1.387
+},
+{
+"word": "Ağzın",
+"start": 1.59,
+"end": 1.881
+},
+{
+"word": "kapalı,",
+"start": 1.881,
+"end": 2.293
+},
+{
+"word": "odada",
+"start": 2.527,
+"end": 2.904
+},
+{
+"word": "ses",
+"start": 2.904,
+"end": 3.06
+},
+{
+"word": "yok,",
+"start": 3.06,
+"end": 3.215
+},
+{
+"word": "ama",
+"start": 3.512,
+"end": 3.74
+},
+{
+"word": "kafanın",
+"start": 3.74,
+"end": 4.063
+},
+{
+"word": "içinde",
+"start": 4.063,
+"end": 4.387
+},
+{
+"word": "biri",
+"start": 4.387,
+"end": 4.615
+},
+{
+"word": "konuşuyor.",
+"start": 4.615,
+"end": 5.034
+},
+{
+"word": "Fransız",
+"start": 5.237,
+"end": 5.576
+},
+{
+"word": "araştırmacılar",
+"start": 5.576,
+"end": 6.48
+},
+{
+"word": "bu",
+"start": 6.48,
+"end": 6.678
+},
+{
+"word": "sesi",
+"start": 6.678,
+"end": 7.017
+},
+{
+"word": "beynin",
+"start": 7.017,
+"end": 7.356
+},
+{
+"word": "içinden",
+"start": 7.356,
+"end": 7.836
+},
+{
+"word": "dinledi.",
+"start": 7.836,
+"end": 8.317
+},
+{
+"word": "Tedavi",
+"start": 8.52,
+"end": 8.961
+},
+{
+"word": "için",
+"start": 8.961,
+"end": 9.272
+},
+{
+"word": "beyninde",
+"start": 9.272,
+"end": 9.714
+},
+{
+"word": "elektrot",
+"start": 9.714,
+"end": 10.155
+},
+{
+"word": "olan",
+"start": 10.155,
+"end": 10.466
+},
+{
+"word": "hastalar",
+"start": 10.466,
+"end": 10.908
+},
+{
+"word": "sessizce",
+"start": 10.908,
+"end": 11.349
+},
+{
+"word": "kelime",
+"start": 11.349,
+"end": 11.79
+},
+{
+"word": "okudu.",
+"start": 11.79,
+"end": 12.231
+},
+{
+"word": "Okurken,",
+"start": 12.435,
+"end": 14.685
+},
+{
+"word": "beynin",
+"start": 14.872,
+"end": 15.025
+},
+{
+"word": "ses",
+"start": 15.025,
+"end": 15.114
+},
+{
+"word": "duyma",
+"start": 15.114,
+"end": 15.266
+},
+{
+"word": "bölgeleri",
+"start": 15.266,
+"end": 15.546
+},
+{
+"word": "sanki",
+"start": 15.546,
+"end": 15.698
+},
+{
+"word": "biri",
+"start": 15.698,
+"end": 15.851
+},
+{
+"word": "konuşuyormuş",
+"start": 15.851,
+"end": 16.194
+},
+{
+"word": "gibi",
+"start": 16.194,
+"end": 16.346
+},
+{
+"word": "çalıştı.",
+"start": 16.346,
+"end": 16.562
+},
+{
+"word": "Yani",
+"start": 16.765,
+"end": 17.238
+},
+{
+"word": "beynin,",
+"start": 17.238,
+"end": 17.711
+},
+{
+"word": "okuduğun",
+"start": 17.898,
+"end": 18.381
+},
+{
+"word": "her",
+"start": 18.381,
+"end": 18.535
+},
+{
+"word": "kelimeyi",
+"start": 18.535,
+"end": 19.018
+},
+{
+"word": "kendi",
+"start": 19.018,
+"end": 19.281
+},
+{
+"word": "kendine",
+"start": 19.281,
+"end": 19.655
+},
+{
+"word": "seslendiriyor.",
+"start": 19.655,
+"end": 20.247
+},
+{
+"word": "Şimdi",
+"start": 20.45,
+"end": 20.794
+},
+{
+"word": "dene:",
+"start": 20.794,
+"end": 21.138
+},
+{
+"word": "bu",
+"start": 21.599,
+"end": 21.749
+},
+{
+"word": "cümleyi",
+"start": 21.749,
+"end": 22.113
+},
+{
+"word": "kızgın",
+"start": 22.113,
+"end": 22.371
+},
+{
+"word": "bir",
+"start": 22.371,
+"end": 22.521
+},
+{
+"word": "öğretmen",
+"start": 22.521,
+"end": 22.885
+},
+{
+"word": "sesiyle",
+"start": 22.885,
+"end": 23.25
+},
+{
+"word": "oku.",
+"start": 23.25,
+"end": 23.507
+},
+{
+"word": "Ses",
+"start": 23.71,
+"end": 23.963
+},
+{
+"word": "değişti,",
+"start": 23.963,
+"end": 24.577
+},
+{
+"word": "değil",
+"start": 24.82,
+"end": 25.087
+},
+{
+"word": "mi?",
+"start": 25.087,
+"end": 25.242
+},
+{
+"word": "Çünkü",
+"start": 25.242,
+"end": 25.509
+},
+{
+"word": "o",
+"start": 25.509,
+"end": 25.665
+},
+{
+"word": "sesi",
+"start": 25.665,
+"end": 25.932
+},
+{
+"word": "sen",
+"start": 25.932,
+"end": 26.088
+},
+{
+"word": "üretiyorsun.",
+"start": 26.088,
+"end": 26.689
+},
+{
+"word": "Hikâyede",
+"start": 26.892,
+"end": 27.493
+},
+{
+"word": "biri",
+"start": 27.493,
+"end": 27.821
+},
+{
+"word": "konuşunca,",
+"start": 27.821,
+"end": 28.423
+},
+{
+"word": "beynin",
+"start": 28.595,
+"end": 28.906
+},
+{
+"word": "onun",
+"start": 28.906,
+"end": 29.217
+},
+{
+"word": "sesini",
+"start": 29.217,
+"end": 29.657
+},
+{
+"word": "daha",
+"start": 29.657,
+"end": 29.968
+},
+{
+"word": "güçlü",
+"start": 29.968,
+"end": 30.279
+},
+{
+"word": "canlandırır.",
+"start": 30.279,
+"end": 30.849
+},
+{
+"word": "Bazı",
+"start": 31.052,
+"end": 31.333
+},
+{
+"word": "insanlarsa",
+"start": 31.333,
+"end": 31.849
+},
+{
+"word": "okurken",
+"start": 31.849,
+"end": 32.248
+},
+{
+"word": "bu",
+"start": 32.248,
+"end": 32.412
+},
+{
+"word": "sesi",
+"start": 32.412,
+"end": 32.694
+},
+{
+"word": "çok",
+"start": 32.694,
+"end": 32.858
+},
+{
+"word": "az",
+"start": 32.858,
+"end": 33.022
+},
+{
+"word": "duyduğunu",
+"start": 33.022,
+"end": 33.538
+},
+{
+"word": "söylüyor.",
+"start": 33.538,
+"end": 33.937
+},
+{
+"word": "Yani",
+"start": 34.14,
+"end": 34.48
+},
+{
+"word": "kafandaki",
+"start": 34.48,
+"end": 35.105
+},
+{
+"word": "ses",
+"start": 35.105,
+"end": 35.304
+},
+{
+"word": "kimin",
+"start": 35.304,
+"end": 35.645
+},
+{
+"word": "olursa",
+"start": 35.645,
+"end": 36.127
+},
+{
+"word": "olsun,",
+"start": 36.127,
+"end": 36.468
+},
+{
+"word": "onu",
+"start": 36.765,
+"end": 37.06
+},
+{
+"word": "konuşturan",
+"start": 37.06,
+"end": 37.601
+},
+{
+"word": "sensin.",
+"start": 37.601,
+"end": 37.896
+}
+],
+"lines": [
+{
+"text": "Bu cümleyi kimin sesiyle okuyorsun?",
+"start": 0.039,
+"end": 1.387
+},
+{
+"text": "Ağzın kapalı, odada ses yok, ama kafanın içinde biri konuşuyor.",
+"start": 1.59,
+"end": 5.034
+},
+{
+"text": "Fransız araştırmacılar bu sesi beynin içinden dinledi.",
+"start": 5.237,
+"end": 8.317
+},
+{
+"text": "Tedavi için beyninde elektrot olan hastalar sessizce kelime okudu.",
+"start": 8.52,
+"end": 12.231
+},
+{
+"text": "Okurken, beynin ses duyma bölgeleri sanki biri konuşuyormuş gibi çalıştı.",
+"start": 12.435,
+"end": 16.562
+},
+{
+"text": "Yani beynin, okuduğun her kelimeyi kendi kendine seslendiriyor.",
+"start": 16.765,
+"end": 20.247
+},
+{
+"text": "Şimdi dene: bu cümleyi kızgın bir öğretmen sesiyle oku.",
+"start": 20.45,
+"end": 23.507
+},
+{
+"text": "Ses değişti, değil mi? Çünkü o sesi sen üretiyorsun.",
+"start": 23.71,
+"end": 26.689
+},
+{
+"text": "Hikâyede biri konuşunca, beynin onun sesini daha güçlü canlandırır.",
+"start": 26.892,
+"end": 30.849
+},
+{
+"text": "Bazı insanlarsa okurken bu sesi çok az duyduğunu söylüyor.",
+"start": 31.052,
+"end": 33.937
+},
+{
+"text": "Yani kafandaki ses kimin olursa olsun, onu konuşturan sensin.",
+"start": 34.14,
+"end": 37.896
+}
+],
+"duration": 38.1
+}
