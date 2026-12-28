@@ -1,0 +1,573 @@
+{
+"words": [
+{
+"word": "Aynanın",
+"start": 0.08,
+"end": 0.382
+},
+{
+"word": "arkasından",
+"start": 0.422,
+"end": 0.863
+},
+{
+"word": "biri",
+"start": 0.904,
+"end": 1.084
+},
+{
+"word": "seni",
+"start": 1.104,
+"end": 1.305
+},
+{
+"word": "izliyor.",
+"start": 1.365,
+"end": 1.687
+},
+{
+"word": "Aydınlık",
+"start": 1.945,
+"end": 2.288
+},
+{
+"word": "odadasın,",
+"start": 2.329,
+"end": 2.752
+},
+{
+"word": "camda",
+"start": 3.075,
+"end": 3.317
+},
+{
+"word": "sadece",
+"start": 3.358,
+"end": 3.681
+},
+{
+"word": "kendini",
+"start": 3.721,
+"end": 4.024
+},
+{
+"word": "görüyorsun.",
+"start": 4.044,
+"end": 4.447
+},
+{
+"word": "Oysa",
+"start": 4.645,
+"end": 4.906
+},
+{
+"word": "camda",
+"start": 4.987,
+"end": 5.268
+},
+{
+"word": "sihir",
+"start": 5.288,
+"end": 5.569
+},
+{
+"word": "yok,",
+"start": 5.609,
+"end": 5.89
+},
+{
+"word": "yalnızca",
+"start": 6.191,
+"end": 6.613
+},
+{
+"word": "incecik",
+"start": 6.753,
+"end": 7.155
+},
+{
+"word": "bir",
+"start": 7.175,
+"end": 7.275
+},
+{
+"word": "metal",
+"start": 7.315,
+"end": 7.576
+},
+{
+"word": "kaplama",
+"start": 7.617,
+"end": 7.938
+},
+{
+"word": "var.",
+"start": 7.958,
+"end": 8.078
+},
+{
+"word": "Bu",
+"start": 8.395,
+"end": 8.456
+},
+{
+"word": "kaplama",
+"start": 8.476,
+"end": 8.817
+},
+{
+"word": "ışığın",
+"start": 8.917,
+"end": 9.218
+},
+{
+"word": "bir",
+"start": 9.379,
+"end": 9.479
+},
+{
+"word": "kısmını",
+"start": 9.499,
+"end": 9.84
+},
+{
+"word": "yansıtır,",
+"start": 9.86,
+"end": 10.342
+},
+{
+"word": "bir",
+"start": 10.543,
+"end": 10.623
+},
+{
+"word": "kısmını",
+"start": 10.643,
+"end": 10.944
+},
+{
+"word": "geçirir.",
+"start": 10.964,
+"end": 11.285
+},
+{
+"word": "Peki",
+"start": 11.584,
+"end": 11.826
+},
+{
+"word": "o",
+"start": 11.968,
+"end": 12.008
+},
+{
+"word": "zaman",
+"start": 12.048,
+"end": 12.25
+},
+{
+"word": "neden",
+"start": 12.311,
+"end": 12.553
+},
+{
+"word": "yalnızca",
+"start": 12.594,
+"end": 12.937
+},
+{
+"word": "bir",
+"start": 12.957,
+"end": 13.038
+},
+{
+"word": "taraf",
+"start": 13.078,
+"end": 13.321
+},
+{
+"word": "görüyor?",
+"start": 13.361,
+"end": 13.664
+},
+{
+"word": "İşin",
+"start": 13.921,
+"end": 14.122
+},
+{
+"word": "sırrı",
+"start": 14.162,
+"end": 14.503
+},
+{
+"word": "lambada:",
+"start": 14.584,
+"end": 15.065
+},
+{
+"word": "senin",
+"start": 15.086,
+"end": 15.768
+},
+{
+"word": "odan",
+"start": 15.788,
+"end": 15.989
+},
+{
+"word": "çok",
+"start": 16.009,
+"end": 16.21
+},
+{
+"word": "aydınlık,",
+"start": 16.25,
+"end": 16.732
+},
+{
+"word": "arka",
+"start": 16.752,
+"end": 17.193
+},
+{
+"word": "oda",
+"start": 17.233,
+"end": 17.374
+},
+{
+"word": "karanlık.",
+"start": 17.414,
+"end": 17.856
+},
+{
+"word": "Senin",
+"start": 18.153,
+"end": 18.434
+},
+{
+"word": "odandaki",
+"start": 18.474,
+"end": 18.936
+},
+{
+"word": "bol",
+"start": 19.036,
+"end": 19.256
+},
+{
+"word": "ışık",
+"start": 19.357,
+"end": 19.698
+},
+{
+"word": "camdan",
+"start": 19.878,
+"end": 20.259
+},
+{
+"word": "geri",
+"start": 20.319,
+"end": 20.54
+},
+{
+"word": "yansır",
+"start": 20.58,
+"end": 21.081
+},
+{
+"word": "ve",
+"start": 21.162,
+"end": 21.282
+},
+{
+"word": "aynayı",
+"start": 21.402,
+"end": 21.723
+},
+{
+"word": "doldurur.",
+"start": 21.763,
+"end": 22.144
+},
+{
+"word": "Karanlık",
+"start": 22.825,
+"end": 23.187
+},
+{
+"word": "odadan",
+"start": 23.227,
+"end": 23.468
+},
+{
+"word": "gelen",
+"start": 23.509,
+"end": 23.73
+},
+{
+"word": "azıcık",
+"start": 23.851,
+"end": 24.152
+},
+{
+"word": "ışık,",
+"start": 24.213,
+"end": 24.454
+},
+{
+"word": "o",
+"start": 24.655,
+"end": 24.696
+},
+{
+"word": "parlaklığın",
+"start": 24.736,
+"end": 25.279
+},
+{
+"word": "içinde",
+"start": 25.299,
+"end": 25.541
+},
+{
+"word": "kaybolur.",
+"start": 25.581,
+"end": 25.963
+},
+{
+"word": "Tıpkı",
+"start": 26.644,
+"end": 26.866
+},
+{
+"word": "gece,",
+"start": 26.926,
+"end": 27.147
+},
+{
+"word": "ışık",
+"start": 27.268,
+"end": 27.49
+},
+{
+"word": "yanan",
+"start": 27.51,
+"end": 27.711
+},
+{
+"word": "odadan",
+"start": 27.751,
+"end": 27.993
+},
+{
+"word": "pencereye",
+"start": 28.033,
+"end": 28.436
+},
+{
+"word": "bakınca",
+"start": 28.456,
+"end": 28.758
+},
+{
+"word": "kendini",
+"start": 28.778,
+"end": 29.08
+},
+{
+"word": "görmen",
+"start": 29.1,
+"end": 29.422
+},
+{
+"word": "gibi.",
+"start": 29.442,
+"end": 29.603
+},
+{
+"word": "Arka",
+"start": 29.88,
+"end": 30.101
+},
+{
+"word": "odada",
+"start": 30.142,
+"end": 30.362
+},
+{
+"word": "biri",
+"start": 30.403,
+"end": 30.563
+},
+{
+"word": "lambayı",
+"start": 30.583,
+"end": 30.905
+},
+{
+"word": "yakarsa",
+"start": 30.945,
+"end": 31.306
+},
+{
+"word": "ne",
+"start": 31.326,
+"end": 31.407
+},
+{
+"word": "olur?",
+"start": 31.427,
+"end": 31.607
+},
+{
+"word": "Ayna",
+"start": 31.924,
+"end": 32.145
+},
+{
+"word": "bir",
+"start": 32.245,
+"end": 32.325
+},
+{
+"word": "anda",
+"start": 32.405,
+"end": 32.605
+},
+{
+"word": "cama",
+"start": 32.646,
+"end": 32.866
+},
+{
+"word": "döner,",
+"start": 32.886,
+"end": 33.166
+},
+{
+"word": "izleyen",
+"start": 33.487,
+"end": 33.828
+},
+{
+"word": "ortaya",
+"start": 33.888,
+"end": 34.148
+},
+{
+"word": "çıkar.",
+"start": 34.168,
+"end": 34.409
+},
+{
+"word": "Yani",
+"start": 35.047,
+"end": 35.308
+},
+{
+"word": "ayna",
+"start": 35.428,
+"end": 35.648
+},
+{
+"word": "tek",
+"start": 35.709,
+"end": 35.889
+},
+{
+"word": "yönlü",
+"start": 35.929,
+"end": 36.15
+},
+{
+"word": "değil;",
+"start": 36.19,
+"end": 36.47
+},
+{
+"word": "karanlık",
+"start": 36.771,
+"end": 37.172
+},
+{
+"word": "taraf",
+"start": 37.212,
+"end": 37.413
+},
+{
+"word": "seni",
+"start": 37.453,
+"end": 37.633
+},
+{
+"word": "izliyor.",
+"start": 37.673,
+"end": 37.974
+}
+],
+"lines": [
+{
+"text": "Aynanın arkasından biri seni izliyor.",
+"start": 0.042,
+"end": 1.687
+},
+{
+"text": "Aydınlık odadasın, camda sadece kendini görüyorsun.",
+"start": 1.904,
+"end": 4.428
+},
+{
+"text": "Oysa camda sihir yok, yalnızca incecik bir metal kaplama var.",
+"start": 4.645,
+"end": 8.159
+},
+{
+"text": "Bu kaplama ışığın bir kısmını yansıtır, bir kısmını geçirir.",
+"start": 8.375,
+"end": 11.366
+},
+{
+"text": "Peki o zaman neden yalnızca bir taraf görüyor?",
+"start": 11.583,
+"end": 13.685
+},
+{
+"text": "İşin sırrı lambada: senin odan çok aydınlık, arka oda karanlık.",
+"start": 13.901,
+"end": 17.896
+},
+{
+"text": "Senin odandaki bol ışık camdan geri yansır ve aynayı doldurur.",
+"start": 18.113,
+"end": 22.265
+},
+{
+"text": "Karanlık odadan gelen azıcık ışık, o parlaklığın içinde kaybolur.",
+"start": 22.482,
+"end": 26.004
+},
+{
+"text": "Tıpkı gece, ışık yanan odadan pencereye bakınca kendini görmen gibi.",
+"start": 26.221,
+"end": 29.624
+},
+{
+"text": "Arka odada biri lambayı yakarsa ne olur?",
+"start": 29.84,
+"end": 31.668
+},
+{
+"text": "Ayna bir anda cama döner, izleyen ortaya çıkar.",
+"start": 31.884,
+"end": 34.469
+},
+{
+"text": "Yani ayna tek yönlü değil; karanlık taraf seni izliyor.",
+"start": 34.686,
+"end": 37.934
+}
+],
+"duration": 38.151,
+"hizalama": "whisperx-tr"
+}
