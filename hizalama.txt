@@ -1,0 +1,117 @@
+WhisperX hizalama (tr, ses: voice.ogg): 980 kelime, 115/116 satır ölçüldü, tahminle ortalama fark 0.28 sn, en büyük 3.28 sn
+00 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.05 sn | Yılbaşı biletine 1 milyar lira çıktı.
+01 tamam  skor 0.83  ort. fark 0.13 sn  en büyük 0.47 sn | Saat 23.15, televizyonda çekiliş başladı.
+02 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.28 sn | Elinde bir bilet var, ekranda numaralar tek tek düşüyor.
+03 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.17 sn | Birinci rakam tutuyor, ikinci rakam tutuyor, son rakam da tutuyor.
+04 tamam  skor 0.85  ort. fark 0.12 sn  en büyük 0.36 sn | Bu yılbaşında Milli Piyango'nun büyük ikramiyesi ilk kez 1 milyar lira.
+05 tamam  skor 0.82  ort. fark 0.07 sn  en büyük 0.15 sn | Geçen yıl 800 milyon liraydı.
+06 tamam  skor 0.86  ort. fark 0.56 sn  en büyük 1.07 sn | Tabii bu bir varsayım, biletin sana çıkma ihtimali son derece düşük.
+07 tamam  skor 0.88  ort. fark 0.16 sn  en büyük 0.25 sn | Ama bu düşünce deneyi bize para ve mutluluk hakkında şaşırtıcı şeyler gösteriyor.
+08 tamam  skor 0.93  ort. fark 0.09 sn  en büyük 0.20 sn | Çünkü bilim insanları, büyük ikramiye kazanan binlerce insanı yıllarca takip etti.
+09 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.11 sn | Ve sonuçlar, çoğumuzun tahmin ettiğinden çok farklı.
+10 TAHMİN KALDI (skor 0.02, ölçülen 2/2) | İlk dakika.
+11 tamam  skor 0.82  ort. fark 0.95 sn  en büyük 1.21 sn | Kalbin küt küt atıyor, ellerin titriyor.
+12 tamam  skor 0.84  ort. fark 0.24 sn  en büyük 0.32 sn | Bileti beş kere kontrol ediyorsun, sonra bir kere daha.
+13 tamam  skor 0.85  ort. fark 0.14 sn  en büyük 0.42 sn | Telefonu açıp sonuçlara bakıyorsun, rakamlar yine aynı.
+14 tamam  skor 0.87  ort. fark 0.90 sn  en büyük 1.27 sn | Kimseye söylemeli misin, yoksa sessiz mi kalmalısın, onu bile düşünemiyorsun.
+15 tamam  skor 0.92  ort. fark 0.48 sn  en büyük 0.71 sn | Bu çok normal, çünkü beynin az önce imkânsız sandığı bir şeyle karşılaştı.
+16 tamam  skor 0.88  ort. fark 0.22 sn  en büyük 0.35 sn | Peki gerçekten ne kadar imkânsızdı?
+17 tamam  skor 0.92  ort. fark 0.22 sn  en büyük 0.33 sn | Türkiye'deki çekilişin tam ihtimali her yıl basılan bilet sayısına göre değişiyor.
+18 tamam  skor 0.84  ort. fark 0.08 sn  en büyük 0.18 sn | Ama dünyanın en ünlü piyangolarından biri olan Amerika'daki Powerball'un ihtimali açıkça yazıyor.
+19 tamam  skor 0.77  ort. fark 0.16 sn  en büyük 0.44 sn | Büyük ikramiye ihtimali, 292 milyonda bir.
+20 tamam  skor 0.93  ort. fark 0.13 sn  en büyük 0.28 sn | Bunu şöyle düşün.
+21 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.20 sn | Türkiye'nin bütün nüfusunu, yaklaşık 86 milyon kişiyi, dev bir stadyuma doldurdun.
+22 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.20 sn | Sonra bunu üç kere daha yaptın, ama sonuncusunu yarısında durdurdun.
+23 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.26 sn | Yani yaklaşık üç buçuk Türkiye dolusu insan aynı tribünde oturuyor.
+24 tamam  skor 0.87  ort. fark 0.09 sn  en büyük 0.22 sn | Ve bu kalabalığın içinden sadece tek bir kişi seçiliyor.
+25 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.09 sn | O kişi sensin.
+26 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.34 sn | Peki madem ihtimal bu kadar küçük, neden milyonlarca insan yine de bilet alıyor?
+27 tamam  skor 0.89  ort. fark 0.40 sn  en büyük 0.76 sn | Psikologlar Daniel Kahneman ve Amos Tversky bunun bir açıklamasını buldu.
+28 tamam  skor 0.72  ort. fark 0.17 sn  en büyük 0.35 sn | İnsanlar çok küçük ihtimallere, gerçekte olduğundan daha fazla ağırlık veriyor.
+29 tamam  skor 0.88  ort. fark 1.03 sn  en büyük 1.96 sn | Binde bir ile milyarda bir, kafamızın içinde neredeyse aynı yere düşüyor: "belki".
+30 tamam  skor 0.90  ort. fark 0.58 sn  en büyük 0.94 sn | Ve o "belki", bir biletin fiyatına satın alınabilen bir hayal gibi geliyor.
+31 tamam  skor 0.80  ort. fark 0.11 sn  en büyük 0.21 sn | Beynimiz bu kadar büyük sayıları hissetmekte çok kötü.
+32 tamam  skor 0.83  ort. fark 2.12 sn  en büyük 3.28 sn | Bir milyonla bir milyar arasındaki farkı kâğıt üzerinde biliriz, ama içimizde hissetmeyiz.
+33 tamam  skor 0.88  ort. fark 0.64 sn  en büyük 0.88 sn | O yüzden 1 milyar liranın ne kadar büyük olduğuna bir bakalım.
+34 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.09 sn | 1 milyar ne kadar?
+35 tamam  skor 0.91  ort. fark 0.20 sn  en büyük 0.27 sn | Diyelim ki her gün 100 bin lira harcadın.
+36 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.13 sn | Her gün yeni bir araba peşinatı, her gün lüks bir tatil.
+37 tamam  skor 0.94  ort. fark 0.14 sn  en büyük 0.26 sn | 1 milyar lirayı bu hızla bitirmen yaklaşık 27 yıl sürerdi.
+38 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.11 sn | Ya da parayı 200 liralık banknotlarla aldın.
+39 tamam  skor 0.86  ort. fark 0.13 sn  en büyük 0.20 sn | Tam 5 milyon banknot eder.
+40 tamam  skor 0.92  ort. fark 0.31 sn  en büyük 0.44 sn | Bir banknot yaklaşık onda bir milimetre kalınlığında.
+41 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.39 sn | Hepsini üst üste dizseydin, yaklaşık 500 metrelik bir kule olurdu.
+42 tamam  skor 0.89  ort. fark 0.34 sn  en büyük 0.87 sn | Bu, İstanbul'daki en yüksek gökdelenlerden bile daha yüksek.
+43 tamam  skor 0.80  ort. fark 0.32 sn  en büyük 0.47 sn | Tepesine çıkmak için asansör lazım olan bir para kulesi.
+44 tamam  skor 0.75  ort. fark 1.63 sn  en büyük 2.30 sn | Yani rakam kâğıt üzerinde küçük duruyor, ama gerçek hayatta bir şehrin silüetini değiştirecek kadar büyük.
+45 tamam  skor 0.87  ort. fark 0.77 sn  en büyük 1.05 sn | Ve şimdi asıl soru geliyor.
+46 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.06 sn | Bu para seni mutlu eder mi?
+47 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.08 sn | Mutluluk deneyi.
+48 tamam  skor 0.93  ort. fark 0.29 sn  en büyük 1.23 sn | 1978'de Amerikalı psikologlar, piyango kazanan 22 kişiyle konuştu.
+49 tamam  skor 0.91  ort. fark 0.26 sn  en büyük 0.41 sn | Sonuç herkesi şaşırttı.
+50 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.15 sn | Kazananlar, kazanmayanlardan belirgin şekilde daha mutlu değildi.
+51 tamam  skor 0.90  ort. fark 0.83 sn  en büyük 1.65 sn | Üstelik arkadaşla sohbet etmek, güzel bir kahvaltı gibi küçük günlük zevklerden daha az keyif aldıklarını söylediler.
+52 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.26 sn | Aynı araştırmada, ağır bir kaza geçirmiş insanlarla da konuşuldu.
+53 tamam  skor 0.86  ort. fark 0.11 sn  en büyük 0.26 sn | Onlar da zamanla, beklenenden çok daha fazla yeni hayatlarına alışmıştı.
+54 tamam  skor 0.90  ort. fark 0.10 sn  en büyük 0.19 sn | Psikologlar buna sonradan hedonik uyum dedi.
+55 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.11 sn | Yani insan, iyi ya da kötü, yeni durumuna zamanla alışıyor.
+56 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.13 sn | Yeni araba ilk hafta heyecan verir, bir yıl sonra sadece bir araba olur.
+57 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.22 sn | Bu araştırma yıllarca "para mutluluk getirmez" diye anlatıldı.
+58 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.14 sn | Ama bir sorun vardı: sadece 22 kişiydi.
+59 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.06 sn | İsveç'ten gelen cevap.
+60 tamam  skor 0.91  ort. fark 0.40 sn  en büyük 0.64 sn | 2020'de İsveçli araştırmacılar çok daha büyük bir çalışma yayımladı.
+61 tamam  skor 0.84  ort. fark 0.20 sn  en büyük 0.52 sn | İsveç'te devlet kayıtları çok düzenli tutuluyor, bu da araştırmacılara büyük bir fırsat veriyor.
+62 tamam  skor 0.82  ort. fark 1.26 sn  en büyük 1.76 sn | Binlerce piyango kazananını, yıllarca takip ettiler.
+63 tamam  skor 0.90  ort. fark 0.45 sn  en büyük 0.70 sn | Onları, daha küçük ikramiye kazanan ya da hiç kazanmayan benzer insanlarla karşılaştırdılar.
+64 tamam  skor 0.93  ort. fark 0.32 sn  en büyük 0.56 sn | Böylece paranın etkisini, şanstan ayırabildiler.
+65 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.12 sn | Ve bu kez sonuç farklıydı.
+66 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.11 sn | Büyük ikramiye kazananların hayat memnuniyeti belirgin şekilde arttı.
+67 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.13 sn | Üstelik bu artış, on yıldan uzun süre devam etti ve kaybolmadı.
+68 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.11 sn | Peki bu iki araştırma nasıl bu kadar farklı çıkabilir?
+69 tamam  skor 0.88  ort. fark 0.12 sn  en büyük 0.21 sn | Sırrı sorulan sorudaydı.
+70 tamam  skor 0.88  ort. fark 0.35 sn  en büyük 0.76 sn | Kazananlara hayatından ne kadar memnun olduklarını sorunca, memnuniyet artmıştı.
+71 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.16 sn | Ama gün içinde ne kadar neşeli ya da kaygılı hissettiklerine bakınca, fark çok daha küçüktü.
+72 tamam  skor 0.89  ort. fark 0.22 sn  en büyük 0.39 sn | Yani para, hayatına dışarıdan baktığında seni daha memnun ediyor.
+73 tamam  skor 0.84  ort. fark 0.11 sn  en büyük 0.22 sn | Ama sabah kahveni içerken hissettiğin neşeyi pek değiştirmiyor.
+74 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.34 sn | Araştırmacılara göre bu memnuniyetin önemli bir kısmı, para derdinin azalmasından geliyor.
+75 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.09 sn | Para nereye gider?
+76 tamam  skor 0.92  ort. fark 0.28 sn  en büyük 0.37 sn | Şimdi işin karanlık tarafına bakalım.
+77 tamam  skor 0.87  ort. fark 0.36 sn  en büyük 0.57 sn | Herkes piyango kazanıp birkaç yıl içinde her şeyini kaybeden insanların hikâyesini duymuştur.
+78 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.14 sn | Bu gerçekten oluyor mu?
+79 tamam  skor 0.88  ort. fark 0.27 sn  en büyük 0.56 sn | Amerikalı ekonomistler, Florida'da yaklaşık 35 bin piyango kazananının kayıtlarını inceledi.
+80 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.32 sn | Bazıları birkaç bin dolar, bazıları 50 bin ile 150 bin dolar arası kazanmıştı.
+81 tamam  skor 0.85  ort. fark 0.13 sn  en büyük 0.30 sn | Büyük kazananlar, ilk yıllarda iflastan daha uzak duruyordu.
+82 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.56 sn | Ama 3 ila 5 yıl sonra, iflas etme ihtimalleri küçük kazananlara göre yaklaşık %50 daha yüksekti.
+83 tamam  skor 0.94  ort. fark 0.15 sn  en büyük 0.27 sn | Araştırmacılara göre para borçları kapatmak yerine harcanıyordu.
+84 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.20 sn | Yani ikramiye, iflası çoğu zaman önlemedi, sadece birkaç yıl erteledi.
+85 tamam  skor 0.95  ort. fark 0.04 sn  en büyük 0.09 sn | Burada önemli bir ayrıntı var.
+86 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.20 sn | Bu kişiler 1 milyar lira değil, çok daha küçük paralar kazanmıştı.
+87 tamam  skor 0.91  ort. fark 0.83 sn  en büyük 1.31 sn | Ama ders aynı: para hızlı gelince, hızlı da gidebiliyor.
+88 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.28 sn | Çünkü harcamak birkaç dakika sürüyor, ama alışkanlıkları değiştirmek yıllar alıyor.
+89 tamam  skor 0.89  ort. fark 0.00 sn  en büyük 0.00 sn | Komşular.
+90 tamam  skor 0.91  ort. fark 0.34 sn  en büyük 0.48 sn | Hikâyenin belki de en tuhaf kısmı, kazanmayan insanlarla ilgili.
+91 tamam  skor 0.90  ort. fark 0.51 sn  en büyük 1.18 sn | Kanada'da araştırmacılar, piyango kazananların hemen yanındaki komşularına baktı.
+92 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.15 sn | Aynı posta kodunda, yani aynı birkaç sokakta yaşayan insanlara.
+93 tamam  skor 0.83  ort. fark 0.16 sn  en büyük 0.42 sn | Ve şunu buldular: ikramiye ne kadar büyükse, sonraki iki yılda yakın komşuların iflas etme ihtimali o kadar artıyordu.
+94 tamam  skor 0.92  ort. fark 1.48 sn  en büyük 2.32 sn | Üstelik iflas eden komşuların borçları, daha çok ev ve araba gibi dışarıdan görünen şeylerdendi.
+95 tamam  skor 0.90  ort. fark 0.34 sn  en büyük 0.62 sn | Araştırmacılara göre komşular, kazananla aynı hayatı yaşamaya çalışıyordu.
+96 tamam  skor 0.84  ort. fark 0.10 sn  en büyük 0.14 sn | Yani 1 milyar lira sadece senin hayatını değil, sokağındaki hayatı da değiştirebilir.
+97 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.45 sn | Sen yeni bir araba aldığında, yan komşun da yeni bir araba almak isteyebilir.
+98 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.14 sn | Ama onun bileti tutmadı.
+99 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.07 sn | Ve bu görünmez yarış, bütün sokağa pahalıya patlayabiliyor.
+100 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.10 sn | Peki ne öğrendik?
+101 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.14 sn | Para hayat memnuniyetini artırabiliyor, bu doğru.
+102 tamam  skor 0.94  ort. fark 0.07 sn  en büyük 0.17 sn | Özellikle kira, fatura ve borç kaygısını hafiflettiğinde.
+103 tamam  skor 0.93  ort. fark 0.29 sn  en büyük 0.44 sn | Ama günlük neşen büyük ölçüde senin alışkanlıklarına bağlı kalıyor.
+104 tamam  skor 0.89  ort. fark 0.10 sn  en büyük 0.26 sn | Ve para hızlı geldiğinde, onu korumak kazanmaktan çok daha zor olabiliyor.
+105 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.19 sn | Bir de unutma: piyangoda kazananlardan çok kaybedenler var.
+106 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.18 sn | Bu video bilet almaya teşvik değil, sadece bir düşünce deneyi.
+107 tamam  skor 0.83  ort. fark 0.04 sn  en büyük 0.05 sn | Şimdi salona geri dön.
+108 tamam  skor 0.89  ort. fark 0.07 sn  en büyük 0.14 sn | Saat gece yarısına yaklaşıyor, dışarıda havai fişekler patlıyor.
+109 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.13 sn | Elinde 1 milyar liralık bir bilet var.
+110 tamam  skor 0.87  ort. fark 0.02 sn  en büyük 0.05 sn | Belki ertesi sabah her şey değişecek.
+111 tamam  skor 0.87  ort. fark 0.15 sn  en büyük 0.32 sn | Ama belki de en çok değişmeyecek olan şey, sen olacaksın.
+112 tamam  skor 0.92  ort. fark 0.14 sn  en büyük 0.32 sn | Bu hikâyede biletin sana çıkması varsayımdı, ama anlatılan araştırmalar gerçek.
+113 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.16 sn | Sen olsan ikramiyeyle ilk ne yapardın?
+114 tamam  skor 0.82  ort. fark 0.05 sn  en büyük 0.08 sn | Yorumlara yaz.
+115 tamam  skor 0.86  ort. fark 0.07 sn  en büyük 0.15 sn | Bir sonraki videoda görüşmek üzere!
