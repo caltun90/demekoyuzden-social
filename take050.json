@@ -1,0 +1,1338 @@
+{
+"text": "Kazananlar kazanmayanlardan belirgin şekilde daha mutlu değildi. Üstelik arkadaşla sohbet etmek, güzel bir kahvaltı gibi küçük günlük zevklerden daha az keyif aldıklarını söylediler. Aynı araştırmada ağır bir kaza geçirmiş insanlarla da konuşuldu. Onlar da zamanla beklenenden çok daha fazla yeni hayatlarına alışmıştı. Psikologlar buna sonradan hedonik uyum dedi. Yani insan iyi ya da kötü yeni durumuna zamanla alışıyor. Yeni araba ilk hafta heyecan verir, bir yıl sonra sadece bir araba olur. Bu araştırma yıllarca para mutluluk getirmez diye anlatıldı. Ama bir sorun vardı. Sadece 22 kişiydi. İsveç'ten gelen cevap. 2020'de İsveçli araştırmacılar çok daha büyük bir çalışma yayımladı. İsveç'te devlet kayıtları çok düzenli tutuluyor, bu da araştırmacılara büyük bir fırsat veriyor. Binlerce piyango kazananını yıllarca takip ettiler. Onları daha küçük ikramiye kazanan ya da hiç kazanmayan benzen insanlarla karşılaştırdılar. Böylece paranın etkisini şanstan ayırabildiler. Ve bu kez sonuç farklıydı. Büyük ikramiye kazananların hayat memnuniyeti belirgin şekilde arttı. Üstelik bu artış 10 yıldan uzun süre devam etti ve kaybolmadı. Peki bu iki araştırma nasıl bu kadar farklı çıkabilir? Sırrı sorulan sorudaydı. Kazananlara hayatından ne kadar memnun olduklarını sorunca memnuniyet artmıştı. Ama gün içinde ne kadar neşeli ya da kaygılı hissettiklerine bakınca fark çok daha küçüktü. Yani para hayatına dışarıdan baktığında seni daha memnun ediyor. Ama sabah kahveni içerken hissettiğin neşeyi pek değiştirmiyor. Araştırmacılara göre bu memnuniyetin önemli bir kısmı para derdinin azalmasından geliyor.",
+"words": [
+{
+"word": "Kazananlar",
+"start": 0.031,
+"end": 0.712,
+"score": 0.9
+},
+{
+"word": "kazanmayanlardan",
+"start": 0.912,
+"end": 1.833,
+"score": 0.942
+},
+{
+"word": "belirgin",
+"start": 1.893,
+"end": 2.314,
+"score": 0.968
+},
+{
+"word": "şekilde",
+"start": 2.354,
+"end": 2.774,
+"score": 0.948
+},
+{
+"word": "daha",
+"start": 2.814,
+"end": 2.995,
+"score": 0.999
+},
+{
+"word": "mutlu",
+"start": 3.055,
+"end": 3.315,
+"score": 0.889
+},
+{
+"word": "değildi.",
+"start": 3.335,
+"end": 3.715,
+"score": 0.976
+},
+{
+"word": "Üstelik",
+"start": 4.216,
+"end": 4.557,
+"score": 0.881
+},
+{
+"word": "arkadaşla",
+"start": 4.617,
+"end": 5.097,
+"score": 0.887
+},
+{
+"word": "sohbet",
+"start": 5.137,
+"end": 5.458,
+"score": 0.801
+},
+{
+"word": "etmek,",
+"start": 5.498,
+"end": 5.858,
+"score": 0.958
+},
+{
+"word": "güzel",
+"start": 5.958,
+"end": 6.239,
+"score": 0.95
+},
+{
+"word": "bir",
+"start": 6.259,
+"end": 6.339,
+"score": 0.99
+},
+{
+"word": "kahvaltı",
+"start": 6.379,
+"end": 6.819,
+"score": 0.903
+},
+{
+"word": "gibi",
+"start": 6.839,
+"end": 7.02,
+"score": 0.766
+},
+{
+"word": "küçük",
+"start": 7.06,
+"end": 7.36,
+"score": 0.999
+},
+{
+"word": "günlük",
+"start": 7.56,
+"end": 7.881,
+"score": 0.928
+},
+{
+"word": "zevklerden",
+"start": 7.921,
+"end": 8.481,
+"score": 0.916
+},
+{
+"word": "daha",
+"start": 8.561,
+"end": 8.782,
+"score": 0.733
+},
+{
+"word": "az",
+"start": 8.822,
+"end": 8.942,
+"score": 0.999
+},
+{
+"word": "keyif",
+"start": 8.982,
+"end": 9.222,
+"score": 0.884
+},
+{
+"word": "aldıklarını",
+"start": 9.262,
+"end": 9.723,
+"score": 0.83
+},
+{
+"word": "söylediler.",
+"start": 9.743,
+"end": 10.223,
+"score": 0.926
+},
+{
+"word": "Aynı",
+"start": 10.824,
+"end": 11.024,
+"score": 0.887
+},
+{
+"word": "araştırmada",
+"start": 11.064,
+"end": 11.705,
+"score": 0.9
+},
+{
+"word": "ağır",
+"start": 12.026,
+"end": 12.206,
+"score": 0.865
+},
+{
+"word": "bir",
+"start": 12.246,
+"end": 12.346,
+"score": 0.954
+},
+{
+"word": "kaza",
+"start": 12.366,
+"end": 12.646,
+"score": 0.871
+},
+{
+"word": "geçirmiş",
+"start": 12.686,
+"end": 13.047,
+"score": 0.865
+},
+{
+"word": "insanlarla",
+"start": 13.067,
+"end": 13.547,
+"score": 0.852
+},
+{
+"word": "da",
+"start": 13.588,
+"end": 13.648,
+"score": 0.95
+},
+{
+"word": "konuşuldu.",
+"start": 13.668,
+"end": 14.128,
+"score": 0.961
+},
+{
+"word": "Onlar",
+"start": 14.629,
+"end": 14.909,
+"score": 0.92
+},
+{
+"word": "da",
+"start": 14.949,
+"end": 15.029,
+"score": 0.784
+},
+{
+"word": "zamanla",
+"start": 15.069,
+"end": 15.57,
+"score": 0.95
+},
+{
+"word": "beklenenden",
+"start": 15.67,
+"end": 16.291,
+"score": 0.934
+},
+{
+"word": "çok",
+"start": 16.371,
+"end": 16.591,
+"score": 0.916
+},
+{
+"word": "daha",
+"start": 16.631,
+"end": 16.771,
+"score": 0.874
+},
+{
+"word": "fazla",
+"start": 16.811,
+"end": 17.112,
+"score": 0.853
+},
+{
+"word": "yeni",
+"start": 17.132,
+"end": 17.292,
+"score": 0.736
+},
+{
+"word": "hayatlarına",
+"start": 17.312,
+"end": 17.793,
+"score": 0.765
+},
+{
+"word": "alışmıştı.",
+"start": 17.833,
+"end": 18.313,
+"score": 0.901
+},
+{
+"word": "Psikologlar",
+"start": 18.994,
+"end": 19.655,
+"score": 0.915
+},
+{
+"word": "buna",
+"start": 19.795,
+"end": 19.995,
+"score": 0.836
+},
+{
+"word": "sonradan",
+"start": 20.035,
+"end": 20.536,
+"score": 0.841
+},
+{
+"word": "hedonik",
+"start": 20.756,
+"end": 21.216,
+"score": 0.916
+},
+{
+"word": "uyum",
+"start": 21.316,
+"end": 21.557,
+"score": 0.769
+},
+{
+"word": "dedi.",
+"start": 21.577,
+"end": 21.817,
+"score": 0.854
+},
+{
+"word": "Yani",
+"start": 22.317,
+"end": 22.558,
+"score": 0.903
+},
+{
+"word": "insan",
+"start": 22.598,
+"end": 22.978,
+"score": 0.919
+},
+{
+"word": "iyi",
+"start": 23.218,
+"end": 23.379,
+"score": 0.887
+},
+{
+"word": "ya",
+"start": 23.399,
+"end": 23.479,
+"score": 0.992
+},
+{
+"word": "da",
+"start": 23.519,
+"end": 23.599,
+"score": 0.992
+},
+{
+"word": "kötü",
+"start": 23.639,
+"end": 23.979,
+"score": 0.981
+},
+{
+"word": "yeni",
+"start": 24.099,
+"end": 24.3,
+"score": 0.999
+},
+{
+"word": "durumuna",
+"start": 24.34,
+"end": 24.7,
+"score": 0.96
+},
+{
+"word": "zamanla",
+"start": 24.74,
+"end": 25.14,
+"score": 0.906
+},
+{
+"word": "alışıyor.",
+"start": 25.18,
+"end": 25.541,
+"score": 0.889
+},
+{
+"word": "Yeni",
+"start": 26.161,
+"end": 26.382,
+"score": 0.915
+},
+{
+"word": "araba",
+"start": 26.422,
+"end": 26.662,
+"score": 0.967
+},
+{
+"word": "ilk",
+"start": 26.762,
+"end": 26.922,
+"score": 0.944
+},
+{
+"word": "hafta",
+"start": 26.962,
+"end": 27.222,
+"score": 0.864
+},
+{
+"word": "heyecan",
+"start": 27.243,
+"end": 27.663,
+"score": 0.923
+},
+{
+"word": "verir,",
+"start": 27.703,
+"end": 28.023,
+"score": 0.927
+},
+{
+"word": "bir",
+"start": 28.264,
+"end": 28.344,
+"score": 0.773
+},
+{
+"word": "yıl",
+"start": 28.364,
+"end": 28.464,
+"score": 0.8
+},
+{
+"word": "sonra",
+"start": 28.484,
+"end": 28.744,
+"score": 0.769
+},
+{
+"word": "sadece",
+"start": 28.804,
+"end": 29.325,
+"score": 0.89
+},
+{
+"word": "bir",
+"start": 29.345,
+"end": 29.465,
+"score": 0.645
+},
+{
+"word": "araba",
+"start": 29.505,
+"end": 29.705,
+"score": 0.997
+},
+{
+"word": "olur.",
+"start": 29.765,
+"end": 29.965,
+"score": 0.944
+},
+{
+"word": "Bu",
+"start": 30.646,
+"end": 30.726,
+"score": 0.67
+},
+{
+"word": "araştırma",
+"start": 30.766,
+"end": 31.287,
+"score": 0.914
+},
+{
+"word": "yıllarca",
+"start": 31.327,
+"end": 31.867,
+"score": 0.914
+},
+{
+"word": "para",
+"start": 32.047,
+"end": 32.268,
+"score": 0.981
+},
+{
+"word": "mutluluk",
+"start": 32.328,
+"end": 32.688,
+"score": 0.915
+},
+{
+"word": "getirmez",
+"start": 32.728,
+"end": 33.249,
+"score": 0.982
+},
+{
+"word": "diye",
+"start": 33.289,
+"end": 33.429,
+"score": 0.475
+},
+{
+"word": "anlatıldı.",
+"start": 33.469,
+"end": 33.929,
+"score": 0.914
+},
+{
+"word": "Ama",
+"start": 34.31,
+"end": 34.43,
+"score": 0.867
+},
+{
+"word": "bir",
+"start": 34.45,
+"end": 34.55,
+"score": 0.746
+},
+{
+"word": "sorun",
+"start": 34.57,
+"end": 34.77,
+"score": 0.988
+},
+{
+"word": "vardı.",
+"start": 34.81,
+"end": 35.111,
+"score": 0.964
+},
+{
+"word": "Sadece",
+"start": 35.471,
+"end": 35.891,
+"score": 0.926
+},
+{
+"word": "22",
+"start": 35.931,
+"end": 36.011,
+"score": 0.998
+},
+{
+"word": "kişiydi.",
+"start": 36.092,
+"end": 36.352,
+"score": 0.664
+},
+{
+"word": "İsveç'ten",
+"start": 37.673,
+"end": 38.154,
+"score": 0.88
+},
+{
+"word": "gelen",
+"start": 38.194,
+"end": 38.494,
+"score": 0.995
+},
+{
+"word": "cevap.",
+"start": 38.534,
+"end": 39.675,
+"score": 0.93
+},
+{
+"word": "2020'de",
+"start": 39.775,
+"end": 40.275,
+"score": 0.734
+},
+{
+"word": "İsveçli",
+"start": 40.355,
+"end": 40.816,
+"score": 0.81
+},
+{
+"word": "araştırmacılar",
+"start": 40.856,
+"end": 41.476,
+"score": 0.834
+},
+{
+"word": "çok",
+"start": 41.517,
+"end": 41.717,
+"score": 0.994
+},
+{
+"word": "daha",
+"start": 41.817,
+"end": 42.017,
+"score": 0.898
+},
+{
+"word": "büyük",
+"start": 42.057,
+"end": 42.257,
+"score": 0.802
+},
+{
+"word": "bir",
+"start": 42.297,
+"end": 42.357,
+"score": 0.998
+},
+{
+"word": "çalışma",
+"start": 42.397,
+"end": 42.698,
+"score": 0.999
+},
+{
+"word": "yayımladı.",
+"start": 42.738,
+"end": 43.138,
+"score": 0.892
+},
+{
+"word": "İsveç'te",
+"start": 43.178,
+"end": 43.999,
+"score": 0.891
+},
+{
+"word": "devlet",
+"start": 44.039,
+"end": 44.279,
+"score": 0.843
+},
+{
+"word": "kayıtları",
+"start": 44.339,
+"end": 44.679,
+"score": 0.916
+},
+{
+"word": "çok",
+"start": 44.719,
+"end": 44.799,
+"score": 0.844
+},
+{
+"word": "düzenli",
+"start": 44.859,
+"end": 45.2,
+"score": 0.94
+},
+{
+"word": "tutuluyor,",
+"start": 45.26,
+"end": 45.7,
+"score": 0.956
+},
+{
+"word": "bu",
+"start": 45.76,
+"end": 45.82,
+"score": 0.88
+},
+{
+"word": "da",
+"start": 45.98,
+"end": 46.06,
+"score": 0.768
+},
+{
+"word": "araştırmacılara",
+"start": 46.081,
+"end": 46.801,
+"score": 0.944
+},
+{
+"word": "büyük",
+"start": 46.821,
+"end": 47.161,
+"score": 0.914
+},
+{
+"word": "bir",
+"start": 47.181,
+"end": 47.262,
+"score": 0.998
+},
+{
+"word": "fırsat",
+"start": 47.302,
+"end": 47.522,
+"score": 0.839
+},
+{
+"word": "veriyor.",
+"start": 47.602,
+"end": 47.922,
+"score": 0.937
+},
+{
+"word": "Binlerce",
+"start": 47.962,
+"end": 48.803,
+"score": 0.877
+},
+{
+"word": "piyango",
+"start": 48.883,
+"end": 49.223,
+"score": 0.894
+},
+{
+"word": "kazananını",
+"start": 49.263,
+"end": 49.764,
+"score": 0.949
+},
+{
+"word": "yıllarca",
+"start": 49.824,
+"end": 50.604,
+"score": 0.957
+},
+{
+"word": "takip",
+"start": 50.685,
+"end": 51.005,
+"score": 0.888
+},
+{
+"word": "ettiler.",
+"start": 51.065,
+"end": 51.365,
+"score": 0.92
+},
+{
+"word": "Onları",
+"start": 51.425,
+"end": 52.186,
+"score": 0.999
+},
+{
+"word": "daha",
+"start": 52.226,
+"end": 52.586,
+"score": 0.96
+},
+{
+"word": "küçük",
+"start": 52.646,
+"end": 52.926,
+"score": 0.935
+},
+{
+"word": "ikramiye",
+"start": 53.007,
+"end": 53.447,
+"score": 0.79
+},
+{
+"word": "kazanan",
+"start": 53.487,
+"end": 53.847,
+"score": 0.928
+},
+{
+"word": "ya",
+"start": 53.907,
+"end": 54.007,
+"score": 0.996
+},
+{
+"word": "da",
+"start": 54.168,
+"end": 54.248,
+"score": 0.881
+},
+{
+"word": "hiç",
+"start": 54.268,
+"end": 54.488,
+"score": 0.978
+},
+{
+"word": "kazanmayan",
+"start": 54.548,
+"end": 55.108,
+"score": 0.919
+},
+{
+"word": "benzen",
+"start": 55.168,
+"end": 55.409,
+"score": 0.932
+},
+{
+"word": "insanlarla",
+"start": 55.469,
+"end": 55.889,
+"score": 0.716
+},
+{
+"word": "karşılaştırdılar.",
+"start": 55.949,
+"end": 56.67,
+"score": 0.865
+},
+{
+"word": "Böylece",
+"start": 56.71,
+"end": 57.49,
+"score": 0.862
+},
+{
+"word": "paranın",
+"start": 57.571,
+"end": 58.071,
+"score": 0.914
+},
+{
+"word": "etkisini",
+"start": 58.111,
+"end": 58.551,
+"score": 0.909
+},
+{
+"word": "şanstan",
+"start": 58.611,
+"end": 59.292,
+"score": 0.849
+},
+{
+"word": "ayırabildiler.",
+"start": 59.352,
+"end": 59.993,
+"score": 0.919
+},
+{
+"word": "Ve",
+"start": 61.057,
+"end": 61.137,
+"score": 0.998
+},
+{
+"word": "bu",
+"start": 61.237,
+"end": 61.337,
+"score": 0.999
+},
+{
+"word": "kez",
+"start": 61.377,
+"end": 61.657,
+"score": 0.812
+},
+{
+"word": "sonuç",
+"start": 61.737,
+"end": 62.077,
+"score": 0.99
+},
+{
+"word": "farklıydı.",
+"start": 62.157,
+"end": 62.658,
+"score": 0.953
+},
+{
+"word": "Büyük",
+"start": 63.138,
+"end": 63.318,
+"score": 0.94
+},
+{
+"word": "ikramiye",
+"start": 63.358,
+"end": 63.798,
+"score": 0.968
+},
+{
+"word": "kazananların",
+"start": 63.838,
+"end": 64.398,
+"score": 0.939
+},
+{
+"word": "hayat",
+"start": 64.438,
+"end": 64.698,
+"score": 0.807
+},
+{
+"word": "memnuniyeti",
+"start": 64.738,
+"end": 65.259,
+"score": 0.827
+},
+{
+"word": "belirgin",
+"start": 65.339,
+"end": 65.759,
+"score": 0.847
+},
+{
+"word": "şekilde",
+"start": 65.779,
+"end": 66.159,
+"score": 0.929
+},
+{
+"word": "arttı.",
+"start": 66.199,
+"end": 66.479,
+"score": 0.883
+},
+{
+"word": "Üstelik",
+"start": 66.979,
+"end": 67.299,
+"score": 0.977
+},
+{
+"word": "bu",
+"start": 67.359,
+"end": 67.479,
+"score": 0.956
+},
+{
+"word": "artış",
+"start": 67.56,
+"end": 67.92,
+"score": 0.886
+},
+{
+"word": "10",
+"start": 68.1,
+"end": 68.26,
+"score": 0.818
+},
+{
+"word": "yıldan",
+"start": 68.32,
+"end": 68.6,
+"score": 0.899
+},
+{
+"word": "uzun",
+"start": 68.62,
+"end": 68.8,
+"score": 0.878
+},
+{
+"word": "süre",
+"start": 68.84,
+"end": 69.0,
+"score": 0.999
+},
+{
+"word": "devam",
+"start": 69.04,
+"end": 69.32,
+"score": 0.9
+},
+{
+"word": "etti",
+"start": 69.38,
+"end": 69.54,
+"score": 0.92
+},
+{
+"word": "ve",
+"start": 69.56,
+"end": 69.64,
+"score": 0.75
+},
+{
+"word": "kaybolmadı.",
+"start": 69.68,
+"end": 70.241,
+"score": 0.919
+},
+{
+"word": "Peki",
+"start": 71.181,
+"end": 71.441,
+"score": 0.916
+},
+{
+"word": "bu",
+"start": 71.521,
+"end": 71.661,
+"score": 0.896
+},
+{
+"word": "iki",
+"start": 71.701,
+"end": 71.881,
+"score": 0.892
+},
+{
+"word": "araştırma",
+"start": 71.941,
+"end": 72.441,
+"score": 0.981
+},
+{
+"word": "nasıl",
+"start": 72.481,
+"end": 72.822,
+"score": 0.978
+},
+{
+"word": "bu",
+"start": 72.982,
+"end": 73.062,
+"score": 0.522
+},
+{
+"word": "kadar",
+"start": 73.082,
+"end": 73.342,
+"score": 0.929
+},
+{
+"word": "farklı",
+"start": 73.402,
+"end": 73.682,
+"score": 0.984
+},
+{
+"word": "çıkabilir?",
+"start": 73.722,
+"end": 74.202,
+"score": 0.928
+},
+{
+"word": "Sırrı",
+"start": 74.922,
+"end": 75.323,
+"score": 0.974
+},
+{
+"word": "sorulan",
+"start": 75.483,
+"end": 75.903,
+"score": 0.851
+},
+{
+"word": "sorudaydı.",
+"start": 75.943,
+"end": 76.463,
+"score": 0.935
+},
+{
+"word": "Kazananlara",
+"start": 76.963,
+"end": 77.523,
+"score": 0.897
+},
+{
+"word": "hayatından",
+"start": 77.563,
+"end": 78.104,
+"score": 0.828
+},
+{
+"word": "ne",
+"start": 78.184,
+"end": 78.284,
+"score": 0.832
+},
+{
+"word": "kadar",
+"start": 78.324,
+"end": 78.564,
+"score": 0.914
+},
+{
+"word": "memnun",
+"start": 78.624,
+"end": 78.964,
+"score": 0.895
+},
+{
+"word": "olduklarını",
+"start": 79.004,
+"end": 79.404,
+"score": 0.872
+},
+{
+"word": "sorunca",
+"start": 79.444,
+"end": 79.924,
+"score": 0.931
+},
+{
+"word": "memnuniyet",
+"start": 80.044,
+"end": 80.605,
+"score": 0.876
+},
+{
+"word": "artmıştı.",
+"start": 80.665,
+"end": 81.105,
+"score": 0.957
+},
+{
+"word": "Ama",
+"start": 81.625,
+"end": 81.785,
+"score": 0.932
+},
+{
+"word": "gün",
+"start": 81.985,
+"end": 82.185,
+"score": 0.806
+},
+{
+"word": "içinde",
+"start": 82.205,
+"end": 82.565,
+"score": 0.956
+},
+{
+"word": "ne",
+"start": 82.625,
+"end": 82.725,
+"score": 0.876
+},
+{
+"word": "kadar",
+"start": 82.765,
+"end": 83.026,
+"score": 0.942
+},
+{
+"word": "neşeli",
+"start": 83.086,
+"end": 83.466,
+"score": 0.936
+},
+{
+"word": "ya",
+"start": 83.486,
+"end": 83.546,
+"score": 0.901
+},
+{
+"word": "da",
+"start": 83.586,
+"end": 83.686,
+"score": 0.838
+},
+{
+"word": "kaygılı",
+"start": 83.726,
+"end": 84.186,
+"score": 0.833
+},
+{
+"word": "hissettiklerine",
+"start": 84.206,
+"end": 84.866,
+"score": 0.9
+},
+{
+"word": "bakınca",
+"start": 84.886,
+"end": 85.346,
+"score": 0.943
+},
+{
+"word": "fark",
+"start": 85.607,
+"end": 85.827,
+"score": 0.982
+},
+{
+"word": "çok",
+"start": 85.887,
+"end": 86.147,
+"score": 0.889
+},
+{
+"word": "daha",
+"start": 86.187,
+"end": 86.327,
+"score": 0.995
+},
+{
+"word": "küçüktü.",
+"start": 86.367,
+"end": 86.747,
+"score": 0.872
+},
+{
+"word": "Yani",
+"start": 87.388,
+"end": 87.649,
+"score": 0.898
+},
+{
+"word": "para",
+"start": 87.769,
+"end": 88.07,
+"score": 0.908
+},
+{
+"word": "hayatına",
+"start": 88.191,
+"end": 88.612,
+"score": 0.909
+},
+{
+"word": "dışarıdan",
+"start": 88.652,
+"end": 89.154,
+"score": 0.843
+},
+{
+"word": "baktığında",
+"start": 89.194,
+"end": 89.756,
+"score": 0.922
+},
+{
+"word": "seni",
+"start": 89.816,
+"end": 90.037,
+"score": 0.988
+},
+{
+"word": "daha",
+"start": 90.077,
+"end": 90.278,
+"score": 0.642
+},
+{
+"word": "memnun",
+"start": 90.298,
+"end": 90.619,
+"score": 0.936
+},
+{
+"word": "ediyor.",
+"start": 90.659,
+"end": 90.9,
+"score": 0.79
+},
+{
+"word": "Ama",
+"start": 91.381,
+"end": 91.522,
+"score": 0.889
+},
+{
+"word": "sabah",
+"start": 91.582,
+"end": 91.883,
+"score": 0.871
+},
+{
+"word": "kahveni",
+"start": 91.923,
+"end": 92.304,
+"score": 0.85
+},
+{
+"word": "içerken",
+"start": 92.324,
+"end": 92.665,
+"score": 0.856
+},
+{
+"word": "hissettiğin",
+"start": 92.685,
+"end": 93.147,
+"score": 0.822
+},
+{
+"word": "neşeyi",
+"start": 93.207,
+"end": 93.528,
+"score": 0.801
+},
+{
+"word": "pek",
+"start": 93.568,
+"end": 93.749,
+"score": 0.999
+},
+{
+"word": "değiştirmiyor.",
+"start": 93.809,
+"end": 94.411,
+"score": 0.883
+},
+{
+"word": "Araştırmacılara",
+"start": 95.213,
+"end": 95.896,
+"score": 0.953
+},
+{
+"word": "göre",
+"start": 95.936,
+"end": 96.177,
+"score": 0.999
+},
+{
+"word": "bu",
+"start": 96.297,
+"end": 96.417,
+"score": 0.78
+},
+{
+"word": "memnuniyetin",
+"start": 96.457,
+"end": 97.059,
+"score": 0.881
+},
+{
+"word": "önemli",
+"start": 97.16,
+"end": 97.481,
+"score": 0.907
+},
+{
+"word": "bir",
+"start": 97.521,
+"end": 97.621,
+"score": 0.827
+},
+{
+"word": "kısmı",
+"start": 97.641,
+"end": 98.043,
+"score": 0.91
+},
+{
+"word": "para",
+"start": 98.243,
+"end": 98.464,
+"score": 0.855
+},
+{
+"word": "derdinin",
+"start": 98.504,
+"end": 98.925,
+"score": 0.75
+},
+{
+"word": "azalmasından",
+"start": 98.966,
+"end": 99.588,
+"score": 0.902
+},
+{
+"word": "geliyor.",
+"start": 99.628,
+"end": 99.909,
+"score": 0.848
+}
+],
+"duration": 100.0316875
+}
