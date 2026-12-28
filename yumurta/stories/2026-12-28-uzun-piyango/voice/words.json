@@ -1,0 +1,5487 @@
+{
+"words": [
+{
+"word": "Yılbaşı",
+"start": 0.05,
+"end": 0.322
+},
+{
+"word": "biletine",
+"start": 0.322,
+"end": 0.675
+},
+{
+"word": "1",
+"start": 0.675,
+"end": 0.787
+},
+{
+"word": "milyar",
+"start": 0.787,
+"end": 0.979
+},
+{
+"word": "lira",
+"start": 0.979,
+"end": 1.171
+},
+{
+"word": "çıktı.",
+"start": 1.171,
+"end": 1.363
+},
+{
+"word": "Saat",
+"start": 1.623,
+"end": 2.419
+},
+{
+"word": "23.15,",
+"start": 2.419,
+"end": 2.883
+},
+{
+"word": "televizyonda",
+"start": 3.223,
+"end": 3.807
+},
+{
+"word": "çekiliş",
+"start": 3.807,
+"end": 4.174
+},
+{
+"word": "başladı.",
+"start": 4.174,
+"end": 4.542
+},
+{
+"word": "Elinde",
+"start": 4.802,
+"end": 5.268
+},
+{
+"word": "bir",
+"start": 5.268,
+"end": 5.46
+},
+{
+"word": "bilet",
+"start": 5.46,
+"end": 5.79
+},
+{
+"word": "var,",
+"start": 5.79,
+"end": 5.982
+},
+{
+"word": "ekranda",
+"start": 6.312,
+"end": 6.701
+},
+{
+"word": "numaralar",
+"start": 6.701,
+"end": 7.205
+},
+{
+"word": "tek",
+"start": 7.205,
+"end": 7.366
+},
+{
+"word": "tek",
+"start": 7.366,
+"end": 7.526
+},
+{
+"word": "düşüyor.",
+"start": 7.526,
+"end": 7.915
+},
+{
+"word": "Birinci",
+"start": 8.175,
+"end": 8.53
+},
+{
+"word": "rakam",
+"start": 8.53,
+"end": 8.78
+},
+{
+"word": "tutuyor,",
+"start": 8.78,
+"end": 9.135
+},
+{
+"word": "ikinci",
+"start": 9.485,
+"end": 9.866
+},
+{
+"word": "rakam",
+"start": 9.866,
+"end": 10.135
+},
+{
+"word": "tutuyor,",
+"start": 10.135,
+"end": 10.515
+},
+{
+"word": "son",
+"start": 10.755,
+"end": 10.934
+},
+{
+"word": "rakam",
+"start": 10.934,
+"end": 11.24
+},
+{
+"word": "da",
+"start": 11.24,
+"end": 11.418
+},
+{
+"word": "tutuyor.",
+"start": 11.418,
+"end": 11.852
+},
+{
+"word": "Bu",
+"start": 12.112,
+"end": 12.297
+},
+{
+"word": "yılbaşında",
+"start": 12.297,
+"end": 12.877
+},
+{
+"word": "Milli",
+"start": 12.877,
+"end": 13.193
+},
+{
+"word": "Piyango'nun",
+"start": 13.193,
+"end": 13.773
+},
+{
+"word": "büyük",
+"start": 13.773,
+"end": 14.089
+},
+{
+"word": "ikramiyesi",
+"start": 14.089,
+"end": 14.801
+},
+{
+"word": "ilk",
+"start": 14.801,
+"end": 14.986
+},
+{
+"word": "kez",
+"start": 14.986,
+"end": 15.17
+},
+{
+"word": "1",
+"start": 15.17,
+"end": 15.355
+},
+{
+"word": "milyar",
+"start": 15.355,
+"end": 15.671
+},
+{
+"word": "lira.",
+"start": 15.671,
+"end": 15.988
+},
+{
+"word": "Geçen",
+"start": 16.248,
+"end": 16.58
+},
+{
+"word": "yıl",
+"start": 16.58,
+"end": 16.773
+},
+{
+"word": "800",
+"start": 16.773,
+"end": 16.967
+},
+{
+"word": "milyon",
+"start": 16.967,
+"end": 17.298
+},
+{
+"word": "liraydı.",
+"start": 17.298,
+"end": 17.768
+},
+{
+"word": "Tabii",
+"start": 18.028,
+"end": 18.085
+},
+{
+"word": "bu",
+"start": 18.085,
+"end": 18.108
+},
+{
+"word": "bir",
+"start": 18.108,
+"end": 18.132
+},
+{
+"word": "varsayım,",
+"start": 18.132,
+"end": 18.188
+},
+{
+"word": "biletin",
+"start": 18.388,
+"end": 18.903
+},
+{
+"word": "sana",
+"start": 18.903,
+"end": 19.266
+},
+{
+"word": "çıkma",
+"start": 19.266,
+"end": 19.629
+},
+{
+"word": "ihtimali",
+"start": 19.629,
+"end": 20.295
+},
+{
+"word": "son",
+"start": 20.295,
+"end": 20.507
+},
+{
+"word": "derece",
+"start": 20.507,
+"end": 21.022
+},
+{
+"word": "düşük.",
+"start": 21.022,
+"end": 21.385
+},
+{
+"word": "Ama",
+"start": 21.645,
+"end": 21.928
+},
+{
+"word": "bu",
+"start": 21.928,
+"end": 22.093
+},
+{
+"word": "düşünce",
+"start": 22.093,
+"end": 22.494
+},
+{
+"word": "deneyi",
+"start": 22.494,
+"end": 22.894
+},
+{
+"word": "bize",
+"start": 22.894,
+"end": 23.177
+},
+{
+"word": "para",
+"start": 23.177,
+"end": 23.46
+},
+{
+"word": "ve",
+"start": 23.46,
+"end": 23.625
+},
+{
+"word": "mutluluk",
+"start": 23.625,
+"end": 24.026
+},
+{
+"word": "hakkında",
+"start": 24.026,
+"end": 24.426
+},
+{
+"word": "şaşırtıcı",
+"start": 24.426,
+"end": 24.945
+},
+{
+"word": "şeyler",
+"start": 24.945,
+"end": 25.228
+},
+{
+"word": "gösteriyor.",
+"start": 25.228,
+"end": 25.746
+},
+{
+"word": "Çünkü",
+"start": 26.006,
+"end": 26.324
+},
+{
+"word": "bilim",
+"start": 26.324,
+"end": 26.643
+},
+{
+"word": "insanları,",
+"start": 26.643,
+"end": 27.226
+},
+{
+"word": "büyük",
+"start": 27.486,
+"end": 27.771
+},
+{
+"word": "ikramiye",
+"start": 27.771,
+"end": 28.293
+},
+{
+"word": "kazanan",
+"start": 28.293,
+"end": 28.696
+},
+{
+"word": "binlerce",
+"start": 28.696,
+"end": 29.1
+},
+{
+"word": "insanı",
+"start": 29.1,
+"end": 29.503
+},
+{
+"word": "yıllarca",
+"start": 29.503,
+"end": 29.907
+},
+{
+"word": "takip",
+"start": 29.907,
+"end": 30.191
+},
+{
+"word": "etti.",
+"start": 30.191,
+"end": 30.476
+},
+{
+"word": "Ve",
+"start": 30.736,
+"end": 30.92
+},
+{
+"word": "sonuçlar,",
+"start": 30.92,
+"end": 31.366
+},
+{
+"word": "çoğumuzun",
+"start": 31.636,
+"end": 32.185
+},
+{
+"word": "tahmin",
+"start": 32.185,
+"end": 32.484
+},
+{
+"word": "ettiğinden",
+"start": 32.484,
+"end": 33.032
+},
+{
+"word": "çok",
+"start": 33.032,
+"end": 33.207
+},
+{
+"word": "farklı.",
+"start": 33.207,
+"end": 33.506
+},
+{
+"word": "İlk",
+"start": 33.766,
+"end": 33.932
+},
+{
+"word": "dakika.",
+"start": 33.932,
+"end": 34.335
+},
+{
+"word": "Kalbin",
+"start": 35.995,
+"end": 36.104
+},
+{
+"word": "küt",
+"start": 36.104,
+"end": 36.168
+},
+{
+"word": "küt",
+"start": 36.168,
+"end": 36.231
+},
+{
+"word": "atıyor,",
+"start": 36.231,
+"end": 36.385
+},
+{
+"word": "ellerin",
+"start": 36.775,
+"end": 37.724
+},
+{
+"word": "titriyor.",
+"start": 37.724,
+"end": 38.673
+},
+{
+"word": "Bileti",
+"start": 38.932,
+"end": 39.291
+},
+{
+"word": "beş",
+"start": 39.291,
+"end": 39.438
+},
+{
+"word": "kere",
+"start": 39.438,
+"end": 39.691
+},
+{
+"word": "kontrol",
+"start": 39.691,
+"end": 39.944
+},
+{
+"word": "ediyorsun,",
+"start": 39.944,
+"end": 40.408
+},
+{
+"word": "sonra",
+"start": 40.408,
+"end": 40.661
+},
+{
+"word": "bir",
+"start": 40.661,
+"end": 40.809
+},
+{
+"word": "kere",
+"start": 40.809,
+"end": 41.062
+},
+{
+"word": "daha.",
+"start": 41.062,
+"end": 41.314
+},
+{
+"word": "Telefonu",
+"start": 41.574,
+"end": 42.102
+},
+{
+"word": "açıp",
+"start": 42.102,
+"end": 42.39
+},
+{
+"word": "sonuçlara",
+"start": 42.39,
+"end": 42.917
+},
+{
+"word": "bakıyorsun,",
+"start": 42.917,
+"end": 43.444
+},
+{
+"word": "rakamlar",
+"start": 43.624,
+"end": 44.027
+},
+{
+"word": "yine",
+"start": 44.027,
+"end": 44.311
+},
+{
+"word": "aynı.",
+"start": 44.311,
+"end": 44.595
+},
+{
+"word": "Kimseye",
+"start": 44.855,
+"end": 44.902
+},
+{
+"word": "söylemeli",
+"start": 44.902,
+"end": 44.963
+},
+{
+"word": "misin,",
+"start": 44.963,
+"end": 44.995
+},
+{
+"word": "yoksa",
+"start": 45.135,
+"end": 45.357
+},
+{
+"word": "sessiz",
+"start": 45.357,
+"end": 45.579
+},
+{
+"word": "mi",
+"start": 45.579,
+"end": 45.709
+},
+{
+"word": "kalmalısın,",
+"start": 45.709,
+"end": 46.115
+},
+{
+"word": "onu",
+"start": 46.175,
+"end": 46.65
+},
+{
+"word": "bile",
+"start": 46.65,
+"end": 47.125
+},
+{
+"word": "düşünemiyorsun.",
+"start": 47.125,
+"end": 48.39
+},
+{
+"word": "Bu",
+"start": 48.65,
+"end": 48.685
+},
+{
+"word": "çok",
+"start": 48.685,
+"end": 48.72
+},
+{
+"word": "normal,",
+"start": 48.72,
+"end": 48.78
+},
+{
+"word": "çünkü",
+"start": 49.06,
+"end": 49.435
+},
+{
+"word": "beynin",
+"start": 49.435,
+"end": 49.809
+},
+{
+"word": "az",
+"start": 49.809,
+"end": 50.027
+},
+{
+"word": "önce",
+"start": 50.027,
+"end": 50.402
+},
+{
+"word": "imkânsız",
+"start": 50.402,
+"end": 50.932
+},
+{
+"word": "sandığı",
+"start": 50.932,
+"end": 51.463
+},
+{
+"word": "bir",
+"start": 51.463,
+"end": 51.681
+},
+{
+"word": "şeyle",
+"start": 51.681,
+"end": 52.056
+},
+{
+"word": "karşılaştı.",
+"start": 52.056,
+"end": 52.742
+},
+{
+"word": "Peki",
+"start": 53.002,
+"end": 53.418
+},
+{
+"word": "gerçekten",
+"start": 53.418,
+"end": 54.006
+},
+{
+"word": "ne",
+"start": 54.006,
+"end": 54.249
+},
+{
+"word": "kadar",
+"start": 54.249,
+"end": 54.664
+},
+{
+"word": "imkânsızdı?",
+"start": 54.664,
+"end": 55.426
+},
+{
+"word": "Türkiye'deki",
+"start": 55.686,
+"end": 56.287
+},
+{
+"word": "çekilişin",
+"start": 56.287,
+"end": 56.777
+},
+{
+"word": "tam",
+"start": 56.777,
+"end": 56.933
+},
+{
+"word": "ihtimali",
+"start": 56.933,
+"end": 57.423
+},
+{
+"word": "her",
+"start": 57.423,
+"end": 57.579
+},
+{
+"word": "yıl",
+"start": 57.579,
+"end": 57.734
+},
+{
+"word": "basılan",
+"start": 57.734,
+"end": 58.113
+},
+{
+"word": "bilet",
+"start": 58.113,
+"end": 58.38
+},
+{
+"word": "sayısına",
+"start": 58.38,
+"end": 58.87
+},
+{
+"word": "göre",
+"start": 58.87,
+"end": 59.137
+},
+{
+"word": "değişiyor.",
+"start": 59.137,
+"end": 59.627
+},
+{
+"word": "Ama",
+"start": 59.887,
+"end": 60.151
+},
+{
+"word": "dünyanın",
+"start": 60.151,
+"end": 60.526
+},
+{
+"word": "en",
+"start": 60.526,
+"end": 60.68
+},
+{
+"word": "ünlü",
+"start": 60.68,
+"end": 60.944
+},
+{
+"word": "piyangolarından",
+"start": 60.944,
+"end": 61.648
+},
+{
+"word": "biri",
+"start": 61.648,
+"end": 61.913
+},
+{
+"word": "olan",
+"start": 61.913,
+"end": 62.177
+},
+{
+"word": "Amerika'daki",
+"start": 62.177,
+"end": 62.881
+},
+{
+"word": "Powerball'un",
+"start": 62.881,
+"end": 63.366
+},
+{
+"word": "ihtimali",
+"start": 63.366,
+"end": 63.85
+},
+{
+"word": "açıkça",
+"start": 63.85,
+"end": 64.224
+},
+{
+"word": "yazıyor.",
+"start": 64.224,
+"end": 64.599
+},
+{
+"word": "Büyük",
+"start": 64.859,
+"end": 65.163
+},
+{
+"word": "ikramiye",
+"start": 65.163,
+"end": 65.721
+},
+{
+"word": "ihtimali,",
+"start": 65.721,
+"end": 66.279
+},
+{
+"word": "292",
+"start": 66.549,
+"end": 66.91
+},
+{
+"word": "milyonda",
+"start": 66.91,
+"end": 67.788
+},
+{
+"word": "bir.",
+"start": 67.788,
+"end": 68.149
+},
+{
+"word": "Bunu",
+"start": 68.409,
+"end": 68.753
+},
+{
+"word": "şöyle",
+"start": 68.753,
+"end": 69.096
+},
+{
+"word": "düşün.",
+"start": 69.096,
+"end": 69.44
+},
+{
+"word": "Türkiye'nin",
+"start": 69.7,
+"end": 70.215
+},
+{
+"word": "bütün",
+"start": 70.215,
+"end": 70.495
+},
+{
+"word": "nüfusunu,",
+"start": 70.495,
+"end": 71.01
+},
+{
+"word": "yaklaşık",
+"start": 71.24,
+"end": 71.753
+},
+{
+"word": "86",
+"start": 71.753,
+"end": 71.965
+},
+{
+"word": "milyon",
+"start": 71.965,
+"end": 72.327
+},
+{
+"word": "kişiyi,",
+"start": 72.327,
+"end": 72.84
+},
+{
+"word": "dev",
+"start": 73.02,
+"end": 73.232
+},
+{
+"word": "bir",
+"start": 73.232,
+"end": 73.443
+},
+{
+"word": "stadyuma",
+"start": 73.443,
+"end": 73.957
+},
+{
+"word": "doldurdun.",
+"start": 73.957,
+"end": 74.471
+},
+{
+"word": "Sonra",
+"start": 74.731,
+"end": 74.999
+},
+{
+"word": "bunu",
+"start": 74.999,
+"end": 75.268
+},
+{
+"word": "üç",
+"start": 75.268,
+"end": 75.425
+},
+{
+"word": "kere",
+"start": 75.425,
+"end": 75.693
+},
+{
+"word": "daha",
+"start": 75.693,
+"end": 75.962
+},
+{
+"word": "yaptın,",
+"start": 75.962,
+"end": 76.231
+},
+{
+"word": "ama",
+"start": 76.441,
+"end": 76.698
+},
+{
+"word": "sonuncusunu",
+"start": 76.698,
+"end": 77.278
+},
+{
+"word": "yarısında",
+"start": 77.278,
+"end": 77.75
+},
+{
+"word": "durdurdun.",
+"start": 77.75,
+"end": 78.115
+},
+{
+"word": "Yani",
+"start": 78.375,
+"end": 78.655
+},
+{
+"word": "yaklaşık",
+"start": 78.655,
+"end": 79.052
+},
+{
+"word": "üç",
+"start": 79.052,
+"end": 79.215
+},
+{
+"word": "buçuk",
+"start": 79.215,
+"end": 79.495
+},
+{
+"word": "Türkiye",
+"start": 79.495,
+"end": 79.892
+},
+{
+"word": "dolusu",
+"start": 79.892,
+"end": 80.288
+},
+{
+"word": "insan",
+"start": 80.288,
+"end": 80.568
+},
+{
+"word": "aynı",
+"start": 80.568,
+"end": 80.848
+},
+{
+"word": "tribünde",
+"start": 80.848,
+"end": 81.245
+},
+{
+"word": "oturuyor.",
+"start": 81.245,
+"end": 81.758
+},
+{
+"word": "Ve",
+"start": 82.018,
+"end": 82.179
+},
+{
+"word": "bu",
+"start": 82.179,
+"end": 82.34
+},
+{
+"word": "kalabalığın",
+"start": 82.34,
+"end": 82.962
+},
+{
+"word": "içinden",
+"start": 82.962,
+"end": 83.353
+},
+{
+"word": "sadece",
+"start": 83.353,
+"end": 83.745
+},
+{
+"word": "tek",
+"start": 83.745,
+"end": 83.906
+},
+{
+"word": "bir",
+"start": 83.906,
+"end": 84.067
+},
+{
+"word": "kişi",
+"start": 84.067,
+"end": 84.343
+},
+{
+"word": "seçiliyor.",
+"start": 84.343,
+"end": 84.85
+},
+{
+"word": "O",
+"start": 85.11,
+"end": 85.299
+},
+{
+"word": "kişi",
+"start": 85.299,
+"end": 85.624
+},
+{
+"word": "sensin.",
+"start": 85.624,
+"end": 85.948
+},
+{
+"word": "Peki",
+"start": 86.208,
+"end": 86.515
+},
+{
+"word": "madem",
+"start": 86.515,
+"end": 86.822
+},
+{
+"word": "ihtimal",
+"start": 86.822,
+"end": 87.256
+},
+{
+"word": "bu",
+"start": 87.256,
+"end": 87.435
+},
+{
+"word": "kadar",
+"start": 87.435,
+"end": 87.742
+},
+{
+"word": "küçük,",
+"start": 87.742,
+"end": 88.048
+},
+{
+"word": "neden",
+"start": 88.298,
+"end": 88.595
+},
+{
+"word": "milyonlarca",
+"start": 88.595,
+"end": 89.138
+},
+{
+"word": "insan",
+"start": 89.138,
+"end": 89.434
+},
+{
+"word": "yine",
+"start": 89.434,
+"end": 89.731
+},
+{
+"word": "de",
+"start": 89.731,
+"end": 89.904
+},
+{
+"word": "bilet",
+"start": 89.904,
+"end": 90.2
+},
+{
+"word": "alıyor?",
+"start": 90.2,
+"end": 90.62
+},
+{
+"word": "Psikologlar",
+"start": 90.88,
+"end": 91.581
+},
+{
+"word": "Daniel",
+"start": 91.581,
+"end": 92.123
+},
+{
+"word": "Kahneman",
+"start": 92.123,
+"end": 92.665
+},
+{
+"word": "ve",
+"start": 92.665,
+"end": 92.888
+},
+{
+"word": "Amos",
+"start": 92.888,
+"end": 93.27
+},
+{
+"word": "Tversky",
+"start": 93.27,
+"end": 93.493
+},
+{
+"word": "bunun",
+"start": 93.493,
+"end": 93.876
+},
+{
+"word": "bir",
+"start": 93.876,
+"end": 94.099
+},
+{
+"word": "açıklamasını",
+"start": 94.099,
+"end": 95.119
+},
+{
+"word": "buldu.",
+"start": 95.119,
+"end": 95.501
+},
+{
+"word": "İnsanlar",
+"start": 95.761,
+"end": 96.206
+},
+{
+"word": "çok",
+"start": 96.206,
+"end": 96.39
+},
+{
+"word": "küçük",
+"start": 96.39,
+"end": 96.704
+},
+{
+"word": "ihtimallere,",
+"start": 96.704,
+"end": 97.411
+},
+{
+"word": "gerçekte",
+"start": 97.661,
+"end": 97.967
+},
+{
+"word": "olduğundan",
+"start": 97.967,
+"end": 98.363
+},
+{
+"word": "daha",
+"start": 98.363,
+"end": 98.579
+},
+{
+"word": "fazla",
+"start": 98.579,
+"end": 98.795
+},
+{
+"word": "ağırlık",
+"start": 98.795,
+"end": 99.101
+},
+{
+"word": "veriyor.",
+"start": 99.101,
+"end": 99.407
+},
+{
+"word": "Binde",
+"start": 99.667,
+"end": 99.728
+},
+{
+"word": "bir",
+"start": 99.728,
+"end": 99.763
+},
+{
+"word": "ile",
+"start": 99.763,
+"end": 99.824
+},
+{
+"word": "milyarda",
+"start": 99.824,
+"end": 99.911
+},
+{
+"word": "bir,",
+"start": 99.911,
+"end": 99.947
+},
+{
+"word": "kafamızın",
+"start": 100.497,
+"end": 101.308
+},
+{
+"word": "içinde",
+"start": 101.308,
+"end": 101.934
+},
+{
+"word": "neredeyse",
+"start": 101.934,
+"end": 102.745
+},
+{
+"word": "aynı",
+"start": 102.745,
+"end": 103.188
+},
+{
+"word": "yere",
+"start": 103.188,
+"end": 103.63
+},
+{
+"word": "düşüyor:",
+"start": 103.63,
+"end": 104.257
+},
+{
+"word": "\"belki\".",
+"start": 104.567,
+"end": 104.857
+},
+{
+"word": "Ve",
+"start": 105.117,
+"end": 105.146
+},
+{
+"word": "o",
+"start": 105.146,
+"end": 105.176
+},
+{
+"word": "\"belki\",",
+"start": 105.176,
+"end": 105.227
+},
+{
+"word": "bir",
+"start": 105.697,
+"end": 105.882
+},
+{
+"word": "biletin",
+"start": 105.882,
+"end": 106.333
+},
+{
+"word": "fiyatına",
+"start": 106.333,
+"end": 106.917
+},
+{
+"word": "satın",
+"start": 106.917,
+"end": 107.235
+},
+{
+"word": "alınabilen",
+"start": 107.235,
+"end": 107.951
+},
+{
+"word": "bir",
+"start": 107.951,
+"end": 108.137
+},
+{
+"word": "hayal",
+"start": 108.137,
+"end": 108.455
+},
+{
+"word": "gibi",
+"start": 108.455,
+"end": 108.773
+},
+{
+"word": "geliyor.",
+"start": 108.773,
+"end": 109.224
+},
+{
+"word": "Beynimiz",
+"start": 109.484,
+"end": 109.836
+},
+{
+"word": "bu",
+"start": 109.836,
+"end": 109.982
+},
+{
+"word": "kadar",
+"start": 109.982,
+"end": 110.23
+},
+{
+"word": "büyük",
+"start": 110.23,
+"end": 110.479
+},
+{
+"word": "sayıları",
+"start": 110.479,
+"end": 110.935
+},
+{
+"word": "hissetmekte",
+"start": 110.935,
+"end": 111.391
+},
+{
+"word": "çok",
+"start": 111.391,
+"end": 111.537
+},
+{
+"word": "kötü.",
+"start": 111.537,
+"end": 111.785
+},
+{
+"word": "Bir",
+"start": 112.045,
+"end": 112.058
+},
+{
+"word": "milyonla",
+"start": 112.058,
+"end": 112.089
+},
+{
+"word": "bir",
+"start": 112.089,
+"end": 112.101
+},
+{
+"word": "milyar",
+"start": 112.101,
+"end": 112.123
+},
+{
+"word": "arasındaki",
+"start": 112.123,
+"end": 112.172
+},
+{
+"word": "farkı",
+"start": 112.172,
+"end": 112.193
+},
+{
+"word": "kâğıt",
+"start": 112.193,
+"end": 112.215
+},
+{
+"word": "üzerinde",
+"start": 112.215,
+"end": 112.255
+},
+{
+"word": "biliriz,",
+"start": 112.255,
+"end": 112.285
+},
+{
+"word": "ama",
+"start": 112.895,
+"end": 113.806
+},
+{
+"word": "içimizde",
+"start": 113.806,
+"end": 115.475
+},
+{
+"word": "hissetmeyiz.",
+"start": 115.475,
+"end": 117.145
+},
+{
+"word": "O",
+"start": 117.405,
+"end": 117.607
+},
+{
+"word": "yüzden",
+"start": 117.607,
+"end": 117.953
+},
+{
+"word": "1",
+"start": 117.953,
+"end": 118.155
+},
+{
+"word": "milyar",
+"start": 118.155,
+"end": 118.501
+},
+{
+"word": "liranın",
+"start": 118.501,
+"end": 118.991
+},
+{
+"word": "ne",
+"start": 118.991,
+"end": 119.193
+},
+{
+"word": "kadar",
+"start": 119.193,
+"end": 119.539
+},
+{
+"word": "büyük",
+"start": 119.539,
+"end": 119.885
+},
+{
+"word": "olduğuna",
+"start": 119.885,
+"end": 120.52
+},
+{
+"word": "bir",
+"start": 120.52,
+"end": 120.722
+},
+{
+"word": "bakalım.",
+"start": 120.722,
+"end": 121.212
+},
+{
+"word": "1",
+"start": 121.472,
+"end": 121.671
+},
+{
+"word": "milyar",
+"start": 121.671,
+"end": 122.011
+},
+{
+"word": "ne",
+"start": 122.011,
+"end": 122.21
+},
+{
+"word": "kadar?",
+"start": 122.21,
+"end": 122.55
+},
+{
+"word": "Diyelim",
+"start": 124.21,
+"end": 124.681
+},
+{
+"word": "ki",
+"start": 124.681,
+"end": 124.875
+},
+{
+"word": "her",
+"start": 124.875,
+"end": 125.068
+},
+{
+"word": "gün",
+"start": 125.068,
+"end": 125.262
+},
+{
+"word": "100",
+"start": 125.262,
+"end": 125.456
+},
+{
+"word": "bin",
+"start": 125.456,
+"end": 125.65
+},
+{
+"word": "lira",
+"start": 125.65,
+"end": 125.982
+},
+{
+"word": "harcadın.",
+"start": 125.982,
+"end": 126.453
+},
+{
+"word": "Her",
+"start": 126.713,
+"end": 126.87
+},
+{
+"word": "gün",
+"start": 126.87,
+"end": 127.028
+},
+{
+"word": "yeni",
+"start": 127.028,
+"end": 127.298
+},
+{
+"word": "bir",
+"start": 127.298,
+"end": 127.455
+},
+{
+"word": "araba",
+"start": 127.455,
+"end": 127.838
+},
+{
+"word": "peşinatı,",
+"start": 127.838,
+"end": 128.333
+},
+{
+"word": "her",
+"start": 128.663,
+"end": 128.864
+},
+{
+"word": "gün",
+"start": 128.864,
+"end": 129.064
+},
+{
+"word": "lüks",
+"start": 129.064,
+"end": 129.265
+},
+{
+"word": "bir",
+"start": 129.265,
+"end": 129.466
+},
+{
+"word": "tatil.",
+"start": 129.466,
+"end": 129.81
+},
+{
+"word": "1",
+"start": 130.07,
+"end": 130.294
+},
+{
+"word": "milyar",
+"start": 130.294,
+"end": 130.679
+},
+{
+"word": "lirayı",
+"start": 130.679,
+"end": 131.223
+},
+{
+"word": "bu",
+"start": 131.223,
+"end": 131.448
+},
+{
+"word": "hızla",
+"start": 131.448,
+"end": 131.832
+},
+{
+"word": "bitirmen",
+"start": 131.832,
+"end": 132.377
+},
+{
+"word": "yaklaşık",
+"start": 132.377,
+"end": 132.922
+},
+{
+"word": "27",
+"start": 132.922,
+"end": 133.146
+},
+{
+"word": "yıl",
+"start": 133.146,
+"end": 133.371
+},
+{
+"word": "sürerdi.",
+"start": 133.371,
+"end": 133.916
+},
+{
+"word": "Ya",
+"start": 134.176,
+"end": 134.361
+},
+{
+"word": "da",
+"start": 134.361,
+"end": 134.546
+},
+{
+"word": "parayı",
+"start": 134.546,
+"end": 134.995
+},
+{
+"word": "200",
+"start": 134.995,
+"end": 135.18
+},
+{
+"word": "liralık",
+"start": 135.18,
+"end": 135.63
+},
+{
+"word": "banknotlarla",
+"start": 135.63,
+"end": 136.211
+},
+{
+"word": "aldın.",
+"start": 136.211,
+"end": 136.529
+},
+{
+"word": "Tam",
+"start": 136.789,
+"end": 137.042
+},
+{
+"word": "5",
+"start": 137.042,
+"end": 137.296
+},
+{
+"word": "milyon",
+"start": 137.296,
+"end": 137.732
+},
+{
+"word": "banknot",
+"start": 137.732,
+"end": 138.167
+},
+{
+"word": "eder.",
+"start": 138.167,
+"end": 138.602
+},
+{
+"word": "Bir",
+"start": 138.862,
+"end": 139.069
+},
+{
+"word": "banknot",
+"start": 139.069,
+"end": 139.423
+},
+{
+"word": "yaklaşık",
+"start": 139.423,
+"end": 139.924
+},
+{
+"word": "onda",
+"start": 139.924,
+"end": 140.278
+},
+{
+"word": "bir",
+"start": 140.278,
+"end": 140.484
+},
+{
+"word": "milimetre",
+"start": 140.484,
+"end": 141.133
+},
+{
+"word": "kalınlığında.",
+"start": 141.133,
+"end": 141.929
+},
+{
+"word": "Hepsini",
+"start": 142.189,
+"end": 142.641
+},
+{
+"word": "üst",
+"start": 142.641,
+"end": 142.828
+},
+{
+"word": "üste",
+"start": 142.828,
+"end": 143.147
+},
+{
+"word": "dizseydin,",
+"start": 143.147,
+"end": 143.599
+},
+{
+"word": "yaklaşık",
+"start": 143.859,
+"end": 144.332
+},
+{
+"word": "500",
+"start": 144.332,
+"end": 144.527
+},
+{
+"word": "metrelik",
+"start": 144.527,
+"end": 145.0
+},
+{
+"word": "bir",
+"start": 145.0,
+"end": 145.195
+},
+{
+"word": "kule",
+"start": 145.195,
+"end": 145.529
+},
+{
+"word": "olurdu.",
+"start": 145.529,
+"end": 146.002
+},
+{
+"word": "Bu,",
+"start": 146.262,
+"end": 147.252
+},
+{
+"word": "İstanbul'daki",
+"start": 147.412,
+"end": 147.929
+},
+{
+"word": "en",
+"start": 147.929,
+"end": 148.062
+},
+{
+"word": "yüksek",
+"start": 148.062,
+"end": 148.292
+},
+{
+"word": "gökdelenlerden",
+"start": 148.292,
+"end": 148.808
+},
+{
+"word": "bile",
+"start": 148.808,
+"end": 149.038
+},
+{
+"word": "daha",
+"start": 149.038,
+"end": 149.267
+},
+{
+"word": "yüksek.",
+"start": 149.267,
+"end": 149.497
+},
+{
+"word": "Tepesine",
+"start": 149.757,
+"end": 150.259
+},
+{
+"word": "çıkmak",
+"start": 150.259,
+"end": 150.533
+},
+{
+"word": "için",
+"start": 150.533,
+"end": 150.807
+},
+{
+"word": "asansör",
+"start": 150.807,
+"end": 151.195
+},
+{
+"word": "lazım",
+"start": 151.195,
+"end": 151.469
+},
+{
+"word": "olan",
+"start": 151.469,
+"end": 151.743
+},
+{
+"word": "bir",
+"start": 151.743,
+"end": 151.903
+},
+{
+"word": "para",
+"start": 151.903,
+"end": 152.177
+},
+{
+"word": "kulesi.",
+"start": 152.177,
+"end": 152.565
+},
+{
+"word": "Yani",
+"start": 152.825,
+"end": 152.878
+},
+{
+"word": "rakam",
+"start": 152.878,
+"end": 152.93
+},
+{
+"word": "kâğıt",
+"start": 152.93,
+"end": 152.983
+},
+{
+"word": "üzerinde",
+"start": 152.983,
+"end": 153.079
+},
+{
+"word": "küçük",
+"start": 153.079,
+"end": 153.131
+},
+{
+"word": "duruyor,",
+"start": 153.131,
+"end": 153.205
+},
+{
+"word": "ama",
+"start": 153.775,
+"end": 154.224
+},
+{
+"word": "gerçek",
+"start": 154.224,
+"end": 154.674
+},
+{
+"word": "hayatta",
+"start": 154.674,
+"end": 155.31
+},
+{
+"word": "bir",
+"start": 155.31,
+"end": 155.572
+},
+{
+"word": "şehrin",
+"start": 155.572,
+"end": 156.021
+},
+{
+"word": "silüetini",
+"start": 156.021,
+"end": 157.032
+},
+{
+"word": "değiştirecek",
+"start": 157.032,
+"end": 158.042
+},
+{
+"word": "kadar",
+"start": 158.042,
+"end": 158.491
+},
+{
+"word": "büyük.",
+"start": 158.491,
+"end": 158.94
+},
+{
+"word": "Ve",
+"start": 159.2,
+"end": 159.471
+},
+{
+"word": "şimdi",
+"start": 159.471,
+"end": 159.934
+},
+{
+"word": "asıl",
+"start": 159.934,
+"end": 160.398
+},
+{
+"word": "soru",
+"start": 160.398,
+"end": 160.861
+},
+{
+"word": "geliyor.",
+"start": 160.861,
+"end": 161.518
+},
+{
+"word": "Bu",
+"start": 161.778,
+"end": 161.938
+},
+{
+"word": "para",
+"start": 161.938,
+"end": 162.212
+},
+{
+"word": "seni",
+"start": 162.212,
+"end": 162.486
+},
+{
+"word": "mutlu",
+"start": 162.486,
+"end": 162.76
+},
+{
+"word": "eder",
+"start": 162.76,
+"end": 163.034
+},
+{
+"word": "mi?",
+"start": 163.034,
+"end": 163.194
+},
+{
+"word": "Mutluluk",
+"start": 163.454,
+"end": 163.846
+},
+{
+"word": "deneyi.",
+"start": 163.846,
+"end": 164.238
+},
+{
+"word": "1978'de",
+"start": 165.898,
+"end": 166.231
+},
+{
+"word": "Amerikalı",
+"start": 166.231,
+"end": 167.513
+},
+{
+"word": "psikologlar,",
+"start": 167.513,
+"end": 168.558
+},
+{
+"word": "piyango",
+"start": 168.818,
+"end": 169.286
+},
+{
+"word": "kazanan",
+"start": 169.286,
+"end": 169.753
+},
+{
+"word": "22",
+"start": 169.753,
+"end": 169.946
+},
+{
+"word": "kişiyle",
+"start": 169.946,
+"end": 170.413
+},
+{
+"word": "konuştu.",
+"start": 170.413,
+"end": 170.881
+},
+{
+"word": "Sonuç",
+"start": 171.141,
+"end": 171.632
+},
+{
+"word": "herkesi",
+"start": 171.632,
+"end": 172.327
+},
+{
+"word": "şaşırttı.",
+"start": 172.327,
+"end": 173.023
+},
+{
+"word": "Kazananlar,",
+"start": 173.283,
+"end": 174.003
+},
+{
+"word": "kazanmayanlardan",
+"start": 174.203,
+"end": 175.048
+},
+{
+"word": "belirgin",
+"start": 175.048,
+"end": 175.497
+},
+{
+"word": "şekilde",
+"start": 175.497,
+"end": 175.945
+},
+{
+"word": "daha",
+"start": 175.945,
+"end": 176.262
+},
+{
+"word": "mutlu",
+"start": 176.262,
+"end": 176.579
+},
+{
+"word": "değildi.",
+"start": 176.579,
+"end": 177.028
+},
+{
+"word": "Üstelik",
+"start": 177.288,
+"end": 178.195
+},
+{
+"word": "arkadaşla",
+"start": 178.195,
+"end": 179.368
+},
+{
+"word": "sohbet",
+"start": 179.368,
+"end": 180.008
+},
+{
+"word": "etmek,",
+"start": 180.008,
+"end": 180.648
+},
+{
+"word": "güzel",
+"start": 180.898,
+"end": 181.085
+},
+{
+"word": "bir",
+"start": 181.085,
+"end": 181.194
+},
+{
+"word": "kahvaltı",
+"start": 181.194,
+"end": 181.459
+},
+{
+"word": "gibi",
+"start": 181.459,
+"end": 181.646
+},
+{
+"word": "küçük",
+"start": 181.646,
+"end": 181.833
+},
+{
+"word": "günlük",
+"start": 181.833,
+"end": 182.02
+},
+{
+"word": "zevklerden",
+"start": 182.02,
+"end": 182.286
+},
+{
+"word": "daha",
+"start": 182.286,
+"end": 182.473
+},
+{
+"word": "az",
+"start": 182.473,
+"end": 182.582
+},
+{
+"word": "keyif",
+"start": 182.582,
+"end": 182.769
+},
+{
+"word": "aldıklarını",
+"start": 182.769,
+"end": 183.19
+},
+{
+"word": "söylediler.",
+"start": 183.19,
+"end": 183.533
+},
+{
+"word": "Aynı",
+"start": 183.793,
+"end": 184.156
+},
+{
+"word": "araştırmada,",
+"start": 184.156,
+"end": 184.973
+},
+{
+"word": "ağır",
+"start": 185.253,
+"end": 185.515
+},
+{
+"word": "bir",
+"start": 185.515,
+"end": 185.668
+},
+{
+"word": "kaza",
+"start": 185.668,
+"end": 185.93
+},
+{
+"word": "geçirmiş",
+"start": 185.93,
+"end": 186.302
+},
+{
+"word": "insanlarla",
+"start": 186.302,
+"end": 186.783
+},
+{
+"word": "da",
+"start": 186.783,
+"end": 186.936
+},
+{
+"word": "konuşuldu.",
+"start": 186.936,
+"end": 187.417
+},
+{
+"word": "Onlar",
+"start": 187.677,
+"end": 188.014
+},
+{
+"word": "da",
+"start": 188.014,
+"end": 188.21
+},
+{
+"word": "zamanla,",
+"start": 188.21,
+"end": 188.687
+},
+{
+"word": "beklenenden",
+"start": 188.797,
+"end": 189.306
+},
+{
+"word": "çok",
+"start": 189.306,
+"end": 189.468
+},
+{
+"word": "daha",
+"start": 189.468,
+"end": 189.746
+},
+{
+"word": "fazla",
+"start": 189.746,
+"end": 190.024
+},
+{
+"word": "yeni",
+"start": 190.024,
+"end": 190.301
+},
+{
+"word": "hayatlarına",
+"start": 190.301,
+"end": 190.926
+},
+{
+"word": "alışmıştı.",
+"start": 190.926,
+"end": 191.435
+},
+{
+"word": "Psikologlar",
+"start": 191.695,
+"end": 192.387
+},
+{
+"word": "buna",
+"start": 192.387,
+"end": 192.764
+},
+{
+"word": "sonradan",
+"start": 192.764,
+"end": 193.299
+},
+{
+"word": "hedonik",
+"start": 193.299,
+"end": 193.833
+},
+{
+"word": "uyum",
+"start": 193.833,
+"end": 194.21
+},
+{
+"word": "dedi.",
+"start": 194.21,
+"end": 194.588
+},
+{
+"word": "Yani",
+"start": 194.848,
+"end": 195.198
+},
+{
+"word": "insan,",
+"start": 195.198,
+"end": 195.548
+},
+{
+"word": "iyi",
+"start": 195.748,
+"end": 196.008
+},
+{
+"word": "ya",
+"start": 196.008,
+"end": 196.159
+},
+{
+"word": "da",
+"start": 196.159,
+"end": 196.311
+},
+{
+"word": "kötü,",
+"start": 196.311,
+"end": 196.571
+},
+{
+"word": "yeni",
+"start": 196.571,
+"end": 196.831
+},
+{
+"word": "durumuna",
+"start": 196.831,
+"end": 197.307
+},
+{
+"word": "zamanla",
+"start": 197.307,
+"end": 197.676
+},
+{
+"word": "alışıyor.",
+"start": 197.676,
+"end": 198.152
+},
+{
+"word": "Yeni",
+"start": 198.412,
+"end": 198.699
+},
+{
+"word": "araba",
+"start": 198.699,
+"end": 199.105
+},
+{
+"word": "ilk",
+"start": 199.105,
+"end": 199.273
+},
+{
+"word": "hafta",
+"start": 199.273,
+"end": 199.559
+},
+{
+"word": "heyecan",
+"start": 199.559,
+"end": 199.966
+},
+{
+"word": "verir,",
+"start": 199.966,
+"end": 200.252
+},
+{
+"word": "bir",
+"start": 200.562,
+"end": 200.714
+},
+{
+"word": "yıl",
+"start": 200.714,
+"end": 200.866
+},
+{
+"word": "sonra",
+"start": 200.866,
+"end": 201.127
+},
+{
+"word": "sadece",
+"start": 201.127,
+"end": 201.496
+},
+{
+"word": "bir",
+"start": 201.496,
+"end": 201.648
+},
+{
+"word": "araba",
+"start": 201.648,
+"end": 202.017
+},
+{
+"word": "olur.",
+"start": 202.017,
+"end": 202.277
+},
+{
+"word": "Bu",
+"start": 202.537,
+"end": 202.722
+},
+{
+"word": "araştırma",
+"start": 202.722,
+"end": 203.305
+},
+{
+"word": "yıllarca",
+"start": 203.305,
+"end": 203.754
+},
+{
+"word": "\"para",
+"start": 203.754,
+"end": 204.072
+},
+{
+"word": "mutluluk",
+"start": 204.072,
+"end": 204.522
+},
+{
+"word": "getirmez\"",
+"start": 204.522,
+"end": 204.971
+},
+{
+"word": "diye",
+"start": 204.971,
+"end": 205.289
+},
+{
+"word": "anlatıldı.",
+"start": 205.289,
+"end": 205.871
+},
+{
+"word": "Ama",
+"start": 206.131,
+"end": 206.374
+},
+{
+"word": "bir",
+"start": 206.374,
+"end": 206.516
+},
+{
+"word": "sorun",
+"start": 206.516,
+"end": 206.758
+},
+{
+"word": "vardı:",
+"start": 206.758,
+"end": 207.001
+},
+{
+"word": "sadece",
+"start": 207.361,
+"end": 207.921
+},
+{
+"word": "22",
+"start": 207.921,
+"end": 208.152
+},
+{
+"word": "kişiydi.",
+"start": 208.152,
+"end": 208.712
+},
+{
+"word": "İsveç'ten",
+"start": 208.972,
+"end": 209.526
+},
+{
+"word": "gelen",
+"start": 209.526,
+"end": 209.917
+},
+{
+"word": "cevap.",
+"start": 209.917,
+"end": 210.308
+},
+{
+"word": "2020'de",
+"start": 211.968,
+"end": 212.157
+},
+{
+"word": "İsveçli",
+"start": 212.157,
+"end": 212.617
+},
+{
+"word": "araştırmacılar",
+"start": 212.617,
+"end": 213.482
+},
+{
+"word": "çok",
+"start": 213.482,
+"end": 213.671
+},
+{
+"word": "daha",
+"start": 213.671,
+"end": 213.996
+},
+{
+"word": "büyük",
+"start": 213.996,
+"end": 214.32
+},
+{
+"word": "bir",
+"start": 214.32,
+"end": 214.51
+},
+{
+"word": "çalışma",
+"start": 214.51,
+"end": 214.969
+},
+{
+"word": "yayımladı.",
+"start": 214.969,
+"end": 215.564
+},
+{
+"word": "İsveç'te",
+"start": 215.824,
+"end": 216.297
+},
+{
+"word": "devlet",
+"start": 216.297,
+"end": 216.631
+},
+{
+"word": "kayıtları",
+"start": 216.631,
+"end": 217.244
+},
+{
+"word": "çok",
+"start": 217.244,
+"end": 217.439
+},
+{
+"word": "düzenli",
+"start": 217.439,
+"end": 217.912
+},
+{
+"word": "tutuluyor,",
+"start": 217.912,
+"end": 218.524
+},
+{
+"word": "bu",
+"start": 218.604,
+"end": 218.728
+},
+{
+"word": "da",
+"start": 218.728,
+"end": 218.851
+},
+{
+"word": "araştırmacılara",
+"start": 218.851,
+"end": 219.504
+},
+{
+"word": "büyük",
+"start": 219.504,
+"end": 219.716
+},
+{
+"word": "bir",
+"start": 219.716,
+"end": 219.839
+},
+{
+"word": "fırsat",
+"start": 219.839,
+"end": 220.051
+},
+{
+"word": "veriyor.",
+"start": 220.051,
+"end": 220.351
+},
+{
+"word": "Binlerce",
+"start": 220.611,
+"end": 220.689
+},
+{
+"word": "piyango",
+"start": 220.689,
+"end": 220.767
+},
+{
+"word": "kazananını,",
+"start": 220.767,
+"end": 220.891
+},
+{
+"word": "yıllarca",
+"start": 221.401,
+"end": 222.421
+},
+{
+"word": "takip",
+"start": 222.421,
+"end": 223.141
+},
+{
+"word": "ettiler.",
+"start": 223.141,
+"end": 224.161
+},
+{
+"word": "Onları,",
+"start": 224.421,
+"end": 224.621
+},
+{
+"word": "daha",
+"start": 225.091,
+"end": 225.423
+},
+{
+"word": "küçük",
+"start": 225.423,
+"end": 225.756
+},
+{
+"word": "ikramiye",
+"start": 225.756,
+"end": 226.365
+},
+{
+"word": "kazanan",
+"start": 226.365,
+"end": 226.835
+},
+{
+"word": "ya",
+"start": 226.835,
+"end": 227.029
+},
+{
+"word": "da",
+"start": 227.029,
+"end": 227.223
+},
+{
+"word": "hiç",
+"start": 227.223,
+"end": 227.417
+},
+{
+"word": "kazanmayan",
+"start": 227.417,
+"end": 228.026
+},
+{
+"word": "benzer",
+"start": 228.026,
+"end": 228.358
+},
+{
+"word": "insanlarla",
+"start": 228.358,
+"end": 228.967
+},
+{
+"word": "karşılaştırdılar.",
+"start": 228.967,
+"end": 229.853
+},
+{
+"word": "Böylece",
+"start": 230.113,
+"end": 230.735
+},
+{
+"word": "paranın",
+"start": 230.735,
+"end": 231.357
+},
+{
+"word": "etkisini,",
+"start": 231.357,
+"end": 232.163
+},
+{
+"word": "şanstan",
+"start": 232.343,
+"end": 232.663
+},
+{
+"word": "ayırabildiler.",
+"start": 232.663,
+"end": 233.516
+},
+{
+"word": "Ve",
+"start": 233.776,
+"end": 234.01
+},
+{
+"word": "bu",
+"start": 234.01,
+"end": 234.243
+},
+{
+"word": "kez",
+"start": 234.243,
+"end": 234.477
+},
+{
+"word": "sonuç",
+"start": 234.477,
+"end": 234.878
+},
+{
+"word": "farklıydı.",
+"start": 234.878,
+"end": 235.446
+},
+{
+"word": "Büyük",
+"start": 235.706,
+"end": 235.987
+},
+{
+"word": "ikramiye",
+"start": 235.987,
+"end": 236.503
+},
+{
+"word": "kazananların",
+"start": 236.503,
+"end": 237.135
+},
+{
+"word": "hayat",
+"start": 237.135,
+"end": 237.416
+},
+{
+"word": "memnuniyeti",
+"start": 237.416,
+"end": 238.049
+},
+{
+"word": "belirgin",
+"start": 238.049,
+"end": 238.447
+},
+{
+"word": "şekilde",
+"start": 238.447,
+"end": 238.845
+},
+{
+"word": "arttı.",
+"start": 238.845,
+"end": 239.126
+},
+{
+"word": "Üstelik",
+"start": 239.386,
+"end": 239.872
+},
+{
+"word": "bu",
+"start": 239.872,
+"end": 240.073
+},
+{
+"word": "artış,",
+"start": 240.073,
+"end": 240.416
+},
+{
+"word": "on",
+"start": 240.516,
+"end": 240.679
+},
+{
+"word": "yıldan",
+"start": 240.679,
+"end": 240.958
+},
+{
+"word": "uzun",
+"start": 240.958,
+"end": 241.238
+},
+{
+"word": "süre",
+"start": 241.238,
+"end": 241.517
+},
+{
+"word": "devam",
+"start": 241.517,
+"end": 241.796
+},
+{
+"word": "etti",
+"start": 241.796,
+"end": 242.076
+},
+{
+"word": "ve",
+"start": 242.076,
+"end": 242.239
+},
+{
+"word": "kaybolmadı.",
+"start": 242.239,
+"end": 242.751
+},
+{
+"word": "Peki",
+"start": 243.011,
+"end": 243.322
+},
+{
+"word": "bu",
+"start": 243.322,
+"end": 243.504
+},
+{
+"word": "iki",
+"start": 243.504,
+"end": 243.816
+},
+{
+"word": "araştırma",
+"start": 243.816,
+"end": 244.387
+},
+{
+"word": "nasıl",
+"start": 244.387,
+"end": 244.699
+},
+{
+"word": "bu",
+"start": 244.699,
+"end": 244.881
+},
+{
+"word": "kadar",
+"start": 244.881,
+"end": 245.192
+},
+{
+"word": "farklı",
+"start": 245.192,
+"end": 245.504
+},
+{
+"word": "çıkabilir?",
+"start": 245.504,
+"end": 246.075
+},
+{
+"word": "Sırrı",
+"start": 246.335,
+"end": 246.713
+},
+{
+"word": "sorulan",
+"start": 246.713,
+"end": 247.249
+},
+{
+"word": "sorudaydı.",
+"start": 247.249,
+"end": 247.942
+},
+{
+"word": "Kazananlara",
+"start": 248.202,
+"end": 249.069
+},
+{
+"word": "hayatından",
+"start": 249.069,
+"end": 249.775
+},
+{
+"word": "ne",
+"start": 249.775,
+"end": 250.0
+},
+{
+"word": "kadar",
+"start": 250.0,
+"end": 250.385
+},
+{
+"word": "memnun",
+"start": 250.385,
+"end": 250.77
+},
+{
+"word": "olduklarını",
+"start": 250.77,
+"end": 251.637
+},
+{
+"word": "sorunca,",
+"start": 251.637,
+"end": 252.182
+},
+{
+"word": "memnuniyet",
+"start": 252.282,
+"end": 252.465
+},
+{
+"word": "artmıştı.",
+"start": 252.465,
+"end": 252.606
+},
+{
+"word": "Ama",
+"start": 252.866,
+"end": 253.167
+},
+{
+"word": "gün",
+"start": 253.167,
+"end": 253.342
+},
+{
+"word": "içinde",
+"start": 253.342,
+"end": 253.768
+},
+{
+"word": "ne",
+"start": 253.768,
+"end": 253.944
+},
+{
+"word": "kadar",
+"start": 253.944,
+"end": 254.245
+},
+{
+"word": "neşeli",
+"start": 254.245,
+"end": 254.671
+},
+{
+"word": "ya",
+"start": 254.671,
+"end": 254.846
+},
+{
+"word": "da",
+"start": 254.846,
+"end": 255.022
+},
+{
+"word": "kaygılı",
+"start": 255.022,
+"end": 255.448
+},
+{
+"word": "hissettiklerine",
+"start": 255.448,
+"end": 256.25
+},
+{
+"word": "bakınca,",
+"start": 256.25,
+"end": 256.676
+},
+{
+"word": "fark",
+"start": 256.946,
+"end": 257.133
+},
+{
+"word": "çok",
+"start": 257.133,
+"end": 257.32
+},
+{
+"word": "daha",
+"start": 257.32,
+"end": 257.641
+},
+{
+"word": "küçüktü.",
+"start": 257.641,
+"end": 258.096
+},
+{
+"word": "Yani",
+"start": 258.356,
+"end": 258.556
+},
+{
+"word": "para,",
+"start": 258.556,
+"end": 258.756
+},
+{
+"word": "hayatına",
+"start": 258.816,
+"end": 259.394
+},
+{
+"word": "dışarıdan",
+"start": 259.394,
+"end": 259.972
+},
+{
+"word": "baktığında",
+"start": 259.972,
+"end": 260.549
+},
+{
+"word": "seni",
+"start": 260.549,
+"end": 260.865
+},
+{
+"word": "daha",
+"start": 260.865,
+"end": 261.18
+},
+{
+"word": "memnun",
+"start": 261.18,
+"end": 261.495
+},
+{
+"word": "ediyor.",
+"start": 261.495,
+"end": 261.941
+},
+{
+"word": "Ama",
+"start": 262.201,
+"end": 262.502
+},
+{
+"word": "sabah",
+"start": 262.502,
+"end": 262.803
+},
+{
+"word": "kahveni",
+"start": 262.803,
+"end": 263.229
+},
+{
+"word": "içerken",
+"start": 263.229,
+"end": 263.655
+},
+{
+"word": "hissettiğin",
+"start": 263.655,
+"end": 264.206
+},
+{
+"word": "neşeyi",
+"start": 264.206,
+"end": 264.632
+},
+{
+"word": "pek",
+"start": 264.632,
+"end": 264.807
+},
+{
+"word": "değiştirmiyor.",
+"start": 264.807,
+"end": 265.484
+},
+{
+"word": "Araştırmacılara",
+"start": 265.744,
+"end": 266.738
+},
+{
+"word": "göre",
+"start": 266.738,
+"end": 267.061
+},
+{
+"word": "bu",
+"start": 267.061,
+"end": 267.249
+},
+{
+"word": "memnuniyetin",
+"start": 267.249,
+"end": 267.975
+},
+{
+"word": "önemli",
+"start": 267.975,
+"end": 268.433
+},
+{
+"word": "bir",
+"start": 268.433,
+"end": 268.621
+},
+{
+"word": "kısmı,",
+"start": 268.621,
+"end": 268.944
+},
+{
+"word": "para",
+"start": 269.114,
+"end": 269.412
+},
+{
+"word": "derdinin",
+"start": 269.412,
+"end": 269.835
+},
+{
+"word": "azalmasından",
+"start": 269.835,
+"end": 270.507
+},
+{
+"word": "geliyor.",
+"start": 270.507,
+"end": 270.93
+},
+{
+"word": "Para",
+"start": 271.19,
+"end": 271.513
+},
+{
+"word": "nereye",
+"start": 271.513,
+"end": 271.971
+},
+{
+"word": "gider?",
+"start": 271.971,
+"end": 272.294
+},
+{
+"word": "Şimdi",
+"start": 273.954,
+"end": 274.271
+},
+{
+"word": "işin",
+"start": 274.271,
+"end": 274.587
+},
+{
+"word": "karanlık",
+"start": 274.587,
+"end": 275.036
+},
+{
+"word": "tarafına",
+"start": 275.036,
+"end": 275.617
+},
+{
+"word": "bakalım.",
+"start": 275.617,
+"end": 276.066
+},
+{
+"word": "Herkes",
+"start": 276.326,
+"end": 276.641
+},
+{
+"word": "piyango",
+"start": 276.641,
+"end": 277.087
+},
+{
+"word": "kazanıp",
+"start": 277.087,
+"end": 277.533
+},
+{
+"word": "birkaç",
+"start": 277.533,
+"end": 277.847
+},
+{
+"word": "yıl",
+"start": 277.847,
+"end": 278.031
+},
+{
+"word": "içinde",
+"start": 278.031,
+"end": 278.477
+},
+{
+"word": "her",
+"start": 278.477,
+"end": 278.66
+},
+{
+"word": "şeyini",
+"start": 278.66,
+"end": 279.106
+},
+{
+"word": "kaybeden",
+"start": 279.106,
+"end": 279.552
+},
+{
+"word": "insanların",
+"start": 279.552,
+"end": 280.129
+},
+{
+"word": "hikâyesini",
+"start": 280.129,
+"end": 280.837
+},
+{
+"word": "duymuştur.",
+"start": 280.837,
+"end": 281.283
+},
+{
+"word": "Bu",
+"start": 281.543,
+"end": 281.697
+},
+{
+"word": "gerçekten",
+"start": 281.697,
+"end": 282.072
+},
+{
+"word": "oluyor",
+"start": 282.072,
+"end": 282.446
+},
+{
+"word": "mu?",
+"start": 282.446,
+"end": 282.6
+},
+{
+"word": "Amerikalı",
+"start": 282.86,
+"end": 283.72
+},
+{
+"word": "ekonomistler,",
+"start": 283.72,
+"end": 284.58
+},
+{
+"word": "Florida'da",
+"start": 284.69,
+"end": 285.228
+},
+{
+"word": "yaklaşık",
+"start": 285.228,
+"end": 285.643
+},
+{
+"word": "35",
+"start": 285.643,
+"end": 285.814
+},
+{
+"word": "bin",
+"start": 285.814,
+"end": 285.985
+},
+{
+"word": "piyango",
+"start": 285.985,
+"end": 286.401
+},
+{
+"word": "kazananının",
+"start": 286.401,
+"end": 287.061
+},
+{
+"word": "kayıtlarını",
+"start": 287.061,
+"end": 287.72
+},
+{
+"word": "inceledi.",
+"start": 287.72,
+"end": 288.258
+},
+{
+"word": "Bazıları",
+"start": 288.518,
+"end": 289.145
+},
+{
+"word": "birkaç",
+"start": 289.145,
+"end": 289.487
+},
+{
+"word": "bin",
+"start": 289.487,
+"end": 289.686
+},
+{
+"word": "dolar,",
+"start": 289.686,
+"end": 290.028
+},
+{
+"word": "bazıları",
+"start": 290.418,
+"end": 291.0
+},
+{
+"word": "50",
+"start": 291.0,
+"end": 291.185
+},
+{
+"word": "bin",
+"start": 291.185,
+"end": 291.37
+},
+{
+"word": "ile",
+"start": 291.37,
+"end": 291.687
+},
+{
+"word": "150",
+"start": 291.687,
+"end": 291.872
+},
+{
+"word": "bin",
+"start": 291.872,
+"end": 292.057
+},
+{
+"word": "dolar",
+"start": 292.057,
+"end": 292.374
+},
+{
+"word": "arası",
+"start": 292.374,
+"end": 292.823
+},
+{
+"word": "kazanmıştı.",
+"start": 292.823,
+"end": 293.405
+},
+{
+"word": "Büyük",
+"start": 293.665,
+"end": 294.194
+},
+{
+"word": "kazananlar,",
+"start": 294.194,
+"end": 295.165
+},
+{
+"word": "ilk",
+"start": 295.265,
+"end": 295.418
+},
+{
+"word": "yıllarda",
+"start": 295.418,
+"end": 295.791
+},
+{
+"word": "iflastan",
+"start": 295.791,
+"end": 296.163
+},
+{
+"word": "daha",
+"start": 296.163,
+"end": 296.426
+},
+{
+"word": "uzak",
+"start": 296.426,
+"end": 296.689
+},
+{
+"word": "duruyordu.",
+"start": 296.689,
+"end": 297.17
+},
+{
+"word": "Ama",
+"start": 297.43,
+"end": 297.805
+},
+{
+"word": "3",
+"start": 297.805,
+"end": 298.024
+},
+{
+"word": "ila",
+"start": 298.024,
+"end": 298.398
+},
+{
+"word": "5",
+"start": 298.398,
+"end": 298.617
+},
+{
+"word": "yıl",
+"start": 298.617,
+"end": 298.836
+},
+{
+"word": "sonra,",
+"start": 298.836,
+"end": 299.21
+},
+{
+"word": "iflas",
+"start": 299.45,
+"end": 299.812
+},
+{
+"word": "etme",
+"start": 299.812,
+"end": 300.174
+},
+{
+"word": "ihtimalleri",
+"start": 300.174,
+"end": 300.988
+},
+{
+"word": "küçük",
+"start": 300.988,
+"end": 301.35
+},
+{
+"word": "kazananlara",
+"start": 301.35,
+"end": 302.165
+},
+{
+"word": "göre",
+"start": 302.165,
+"end": 302.527
+},
+{
+"word": "yaklaşık",
+"start": 302.527,
+"end": 303.039
+},
+{
+"word": "%50",
+"start": 303.039,
+"end": 303.25
+},
+{
+"word": "daha",
+"start": 303.25,
+"end": 303.612
+},
+{
+"word": "yüksekti.",
+"start": 303.612,
+"end": 304.125
+},
+{
+"word": "Araştırmacılara",
+"start": 304.385,
+"end": 305.358
+},
+{
+"word": "göre",
+"start": 305.358,
+"end": 305.673
+},
+{
+"word": "para",
+"start": 305.673,
+"end": 305.989
+},
+{
+"word": "borçları",
+"start": 305.989,
+"end": 306.436
+},
+{
+"word": "kapatmak",
+"start": 306.436,
+"end": 306.883
+},
+{
+"word": "yerine",
+"start": 306.883,
+"end": 307.33
+},
+{
+"word": "harcanıyordu.",
+"start": 307.33,
+"end": 308.039
+},
+{
+"word": "Yani",
+"start": 308.299,
+"end": 308.734
+},
+{
+"word": "ikramiye,",
+"start": 308.734,
+"end": 309.529
+},
+{
+"word": "iflası",
+"start": 309.649,
+"end": 310.033
+},
+{
+"word": "çoğu",
+"start": 310.033,
+"end": 310.303
+},
+{
+"word": "zaman",
+"start": 310.303,
+"end": 310.574
+},
+{
+"word": "önlemedi,",
+"start": 310.574,
+"end": 311.069
+},
+{
+"word": "sadece",
+"start": 311.299,
+"end": 311.781
+},
+{
+"word": "birkaç",
+"start": 311.781,
+"end": 312.121
+},
+{
+"word": "yıl",
+"start": 312.121,
+"end": 312.319
+},
+{
+"word": "erteledi.",
+"start": 312.319,
+"end": 312.942
+},
+{
+"word": "Burada",
+"start": 313.202,
+"end": 313.578
+},
+{
+"word": "önemli",
+"start": 313.578,
+"end": 313.954
+},
+{
+"word": "bir",
+"start": 313.954,
+"end": 314.109
+},
+{
+"word": "ayrıntı",
+"start": 314.109,
+"end": 314.485
+},
+{
+"word": "var.",
+"start": 314.485,
+"end": 314.64
+},
+{
+"word": "Bu",
+"start": 314.9,
+"end": 315.081
+},
+{
+"word": "kişiler",
+"start": 315.081,
+"end": 315.52
+},
+{
+"word": "1",
+"start": 315.52,
+"end": 315.701
+},
+{
+"word": "milyar",
+"start": 315.701,
+"end": 316.01
+},
+{
+"word": "lira",
+"start": 316.01,
+"end": 316.32
+},
+{
+"word": "değil,",
+"start": 316.32,
+"end": 316.63
+},
+{
+"word": "çok",
+"start": 316.98,
+"end": 317.142
+},
+{
+"word": "daha",
+"start": 317.142,
+"end": 317.42
+},
+{
+"word": "küçük",
+"start": 317.42,
+"end": 317.698
+},
+{
+"word": "paralar",
+"start": 317.698,
+"end": 318.091
+},
+{
+"word": "kazanmıştı.",
+"start": 318.091,
+"end": 318.601
+},
+{
+"word": "Ama",
+"start": 318.861,
+"end": 318.985
+},
+{
+"word": "ders",
+"start": 318.985,
+"end": 319.057
+},
+{
+"word": "aynı:",
+"start": 319.057,
+"end": 319.181
+},
+{
+"word": "para",
+"start": 319.371,
+"end": 319.514
+},
+{
+"word": "hızlı",
+"start": 319.514,
+"end": 319.658
+},
+{
+"word": "gelince,",
+"start": 319.658,
+"end": 319.861
+},
+{
+"word": "hızlı",
+"start": 320.371,
+"end": 320.94
+},
+{
+"word": "da",
+"start": 320.94,
+"end": 321.272
+},
+{
+"word": "gidebiliyor.",
+"start": 321.272,
+"end": 322.552
+},
+{
+"word": "Çünkü",
+"start": 322.812,
+"end": 323.183
+},
+{
+"word": "harcamak",
+"start": 323.183,
+"end": 323.709
+},
+{
+"word": "birkaç",
+"start": 323.709,
+"end": 324.08
+},
+{
+"word": "dakika",
+"start": 324.08,
+"end": 324.606
+},
+{
+"word": "sürüyor,",
+"start": 324.606,
+"end": 325.132
+},
+{
+"word": "ama",
+"start": 325.352,
+"end": 325.656
+},
+{
+"word": "alışkanlıkları",
+"start": 325.656,
+"end": 326.468
+},
+{
+"word": "değiştirmek",
+"start": 326.468,
+"end": 327.025
+},
+{
+"word": "yıllar",
+"start": 327.025,
+"end": 327.33
+},
+{
+"word": "alıyor.",
+"start": 327.33,
+"end": 327.761
+},
+{
+"word": "Komşular.",
+"start": 328.021,
+"end": 328.599
+},
+{
+"word": "Hikâyenin",
+"start": 330.259,
+"end": 330.733
+},
+{
+"word": "belki",
+"start": 330.733,
+"end": 330.991
+},
+{
+"word": "de",
+"start": 330.991,
+"end": 331.142
+},
+{
+"word": "en",
+"start": 331.142,
+"end": 331.292
+},
+{
+"word": "tuhaf",
+"start": 331.292,
+"end": 331.551
+},
+{
+"word": "kısmı,",
+"start": 331.551,
+"end": 331.809
+},
+{
+"word": "kazanmayan",
+"start": 331.889,
+"end": 332.625
+},
+{
+"word": "insanlarla",
+"start": 332.625,
+"end": 333.361
+},
+{
+"word": "ilgili.",
+"start": 333.361,
+"end": 333.93
+},
+{
+"word": "Kanada'da",
+"start": 334.19,
+"end": 335.22
+},
+{
+"word": "araştırmacılar,",
+"start": 335.22,
+"end": 336.72
+},
+{
+"word": "piyango",
+"start": 336.86,
+"end": 337.091
+},
+{
+"word": "kazananların",
+"start": 337.091,
+"end": 337.458
+},
+{
+"word": "hemen",
+"start": 337.458,
+"end": 337.621
+},
+{
+"word": "yanındaki",
+"start": 337.621,
+"end": 337.92
+},
+{
+"word": "komşularına",
+"start": 337.92,
+"end": 338.287
+},
+{
+"word": "baktı.",
+"start": 338.287,
+"end": 338.45
+},
+{
+"word": "Aynı",
+"start": 338.71,
+"end": 339.046
+},
+{
+"word": "posta",
+"start": 339.046,
+"end": 339.383
+},
+{
+"word": "kodunda,",
+"start": 339.383,
+"end": 339.86
+},
+{
+"word": "yani",
+"start": 340.11,
+"end": 340.409
+},
+{
+"word": "aynı",
+"start": 340.409,
+"end": 340.708
+},
+{
+"word": "birkaç",
+"start": 340.708,
+"end": 341.007
+},
+{
+"word": "sokakta",
+"start": 341.007,
+"end": 341.431
+},
+{
+"word": "yaşayan",
+"start": 341.431,
+"end": 341.855
+},
+{
+"word": "insanlara.",
+"start": 341.855,
+"end": 342.403
+},
+{
+"word": "Ve",
+"start": 342.663,
+"end": 342.848
+},
+{
+"word": "şunu",
+"start": 342.848,
+"end": 343.165
+},
+{
+"word": "buldular:",
+"start": 343.165,
+"end": 343.613
+},
+{
+"word": "ikramiye",
+"start": 344.113,
+"end": 344.773
+},
+{
+"word": "ne",
+"start": 344.773,
+"end": 344.983
+},
+{
+"word": "kadar",
+"start": 344.983,
+"end": 345.343
+},
+{
+"word": "büyükse,",
+"start": 345.343,
+"end": 345.853
+},
+{
+"word": "sonraki",
+"start": 346.083,
+"end": 346.513
+},
+{
+"word": "iki",
+"start": 346.513,
+"end": 346.816
+},
+{
+"word": "yılda",
+"start": 346.816,
+"end": 347.119
+},
+{
+"word": "yakın",
+"start": 347.119,
+"end": 347.422
+},
+{
+"word": "komşuların",
+"start": 347.422,
+"end": 347.978
+},
+{
+"word": "iflas",
+"start": 347.978,
+"end": 348.281
+},
+{
+"word": "etme",
+"start": 348.281,
+"end": 348.584
+},
+{
+"word": "ihtimali",
+"start": 348.584,
+"end": 349.14
+},
+{
+"word": "o",
+"start": 349.14,
+"end": 349.317
+},
+{
+"word": "kadar",
+"start": 349.317,
+"end": 349.62
+},
+{
+"word": "artıyordu.",
+"start": 349.62,
+"end": 350.176
+},
+{
+"word": "Üstelik",
+"start": 350.436,
+"end": 350.491
+},
+{
+"word": "iflas",
+"start": 350.491,
+"end": 350.53
+},
+{
+"word": "eden",
+"start": 350.53,
+"end": 350.569
+},
+{
+"word": "komşuların",
+"start": 350.569,
+"end": 350.641
+},
+{
+"word": "borçları,",
+"start": 350.641,
+"end": 350.696
+},
+{
+"word": "daha",
+"start": 351.286,
+"end": 351.789
+},
+{
+"word": "çok",
+"start": 351.789,
+"end": 352.082
+},
+{
+"word": "ev",
+"start": 352.082,
+"end": 352.375
+},
+{
+"word": "ve",
+"start": 352.375,
+"end": 352.668
+},
+{
+"word": "araba",
+"start": 352.668,
+"end": 353.38
+},
+{
+"word": "gibi",
+"start": 353.38,
+"end": 353.883
+},
+{
+"word": "dışarıdan",
+"start": 353.883,
+"end": 354.805
+},
+{
+"word": "görünen",
+"start": 354.805,
+"end": 355.517
+},
+{
+"word": "şeylerdendi.",
+"start": 355.517,
+"end": 356.439
+},
+{
+"word": "Araştırmacılara",
+"start": 356.699,
+"end": 357.355
+},
+{
+"word": "göre",
+"start": 357.355,
+"end": 357.567
+},
+{
+"word": "komşular,",
+"start": 357.567,
+"end": 357.869
+},
+{
+"word": "kazananla",
+"start": 357.929,
+"end": 358.527
+},
+{
+"word": "aynı",
+"start": 358.527,
+"end": 358.854
+},
+{
+"word": "hayatı",
+"start": 358.854,
+"end": 359.317
+},
+{
+"word": "yaşamaya",
+"start": 359.317,
+"end": 359.915
+},
+{
+"word": "çalışıyordu.",
+"start": 359.915,
+"end": 360.65
+},
+{
+"word": "Yani",
+"start": 360.91,
+"end": 361.221
+},
+{
+"word": "1",
+"start": 361.221,
+"end": 361.403
+},
+{
+"word": "milyar",
+"start": 361.403,
+"end": 361.714
+},
+{
+"word": "lira",
+"start": 361.714,
+"end": 362.026
+},
+{
+"word": "sadece",
+"start": 362.026,
+"end": 362.467
+},
+{
+"word": "senin",
+"start": 362.467,
+"end": 362.778
+},
+{
+"word": "hayatını",
+"start": 362.778,
+"end": 363.349
+},
+{
+"word": "değil,",
+"start": 363.349,
+"end": 363.66
+},
+{
+"word": "sokağındaki",
+"start": 363.75,
+"end": 364.323
+},
+{
+"word": "hayatı",
+"start": 364.323,
+"end": 364.684
+},
+{
+"word": "da",
+"start": 364.684,
+"end": 364.832
+},
+{
+"word": "değiştirebilir.",
+"start": 364.832,
+"end": 365.511
+},
+{
+"word": "Sen",
+"start": 365.771,
+"end": 365.968
+},
+{
+"word": "yeni",
+"start": 365.968,
+"end": 366.306
+},
+{
+"word": "bir",
+"start": 366.306,
+"end": 366.503
+},
+{
+"word": "araba",
+"start": 366.503,
+"end": 366.982
+},
+{
+"word": "aldığında,",
+"start": 366.982,
+"end": 367.601
+},
+{
+"word": "yan",
+"start": 367.661,
+"end": 367.803
+},
+{
+"word": "komşun",
+"start": 367.803,
+"end": 368.047
+},
+{
+"word": "da",
+"start": 368.047,
+"end": 368.189
+},
+{
+"word": "yeni",
+"start": 368.189,
+"end": 368.433
+},
+{
+"word": "bir",
+"start": 368.433,
+"end": 368.575
+},
+{
+"word": "araba",
+"start": 368.575,
+"end": 368.92
+},
+{
+"word": "almak",
+"start": 368.92,
+"end": 369.163
+},
+{
+"word": "isteyebilir.",
+"start": 369.163,
+"end": 369.712
+},
+{
+"word": "Ama",
+"start": 369.972,
+"end": 370.277
+},
+{
+"word": "onun",
+"start": 370.277,
+"end": 370.582
+},
+{
+"word": "bileti",
+"start": 370.582,
+"end": 371.014
+},
+{
+"word": "tutmadı.",
+"start": 371.014,
+"end": 371.446
+},
+{
+"word": "Ve",
+"start": 371.706,
+"end": 371.925
+},
+{
+"word": "bu",
+"start": 371.925,
+"end": 372.145
+},
+{
+"word": "görünmez",
+"start": 372.145,
+"end": 372.679
+},
+{
+"word": "yarış,",
+"start": 372.679,
+"end": 373.056
+},
+{
+"word": "bütün",
+"start": 373.356,
+"end": 373.65
+},
+{
+"word": "sokağa",
+"start": 373.65,
+"end": 374.066
+},
+{
+"word": "pahalıya",
+"start": 374.066,
+"end": 374.605
+},
+{
+"word": "patlayabiliyor.",
+"start": 374.605,
+"end": 375.389
+},
+{
+"word": "Peki",
+"start": 375.649,
+"end": 375.94
+},
+{
+"word": "ne",
+"start": 375.94,
+"end": 376.11
+},
+{
+"word": "öğrendik?",
+"start": 376.11,
+"end": 376.523
+},
+{
+"word": "Para",
+"start": 378.183,
+"end": 378.421
+},
+{
+"word": "hayat",
+"start": 378.421,
+"end": 378.66
+},
+{
+"word": "memnuniyetini",
+"start": 378.66,
+"end": 379.296
+},
+{
+"word": "artırabiliyor,",
+"start": 379.296,
+"end": 379.933
+},
+{
+"word": "bu",
+"start": 380.163,
+"end": 380.304
+},
+{
+"word": "doğru.",
+"start": 380.304,
+"end": 380.546
+},
+{
+"word": "Özellikle",
+"start": 380.806,
+"end": 381.472
+},
+{
+"word": "kira,",
+"start": 381.472,
+"end": 381.836
+},
+{
+"word": "fatura",
+"start": 382.006,
+"end": 382.425
+},
+{
+"word": "ve",
+"start": 382.425,
+"end": 382.598
+},
+{
+"word": "borç",
+"start": 382.598,
+"end": 382.77
+},
+{
+"word": "kaygısını",
+"start": 382.77,
+"end": 383.313
+},
+{
+"word": "hafiflettiğinde.",
+"start": 383.313,
+"end": 384.102
+},
+{
+"word": "Ama",
+"start": 384.362,
+"end": 384.671
+},
+{
+"word": "günlük",
+"start": 384.671,
+"end": 384.98
+},
+{
+"word": "neşen",
+"start": 384.98,
+"end": 385.289
+},
+{
+"word": "büyük",
+"start": 385.289,
+"end": 385.597
+},
+{
+"word": "ölçüde",
+"start": 385.597,
+"end": 386.035
+},
+{
+"word": "senin",
+"start": 386.035,
+"end": 386.344
+},
+{
+"word": "alışkanlıklarına",
+"start": 386.344,
+"end": 387.297
+},
+{
+"word": "bağlı",
+"start": 387.297,
+"end": 387.606
+},
+{
+"word": "kalıyor.",
+"start": 387.606,
+"end": 388.044
+},
+{
+"word": "Ve",
+"start": 388.304,
+"end": 388.465
+},
+{
+"word": "para",
+"start": 388.465,
+"end": 388.741
+},
+{
+"word": "hızlı",
+"start": 388.741,
+"end": 389.017
+},
+{
+"word": "geldiğinde,",
+"start": 389.017,
+"end": 389.524
+},
+{
+"word": "onu",
+"start": 389.774,
+"end": 390.046
+},
+{
+"word": "korumak",
+"start": 390.046,
+"end": 390.432
+},
+{
+"word": "kazanmaktan",
+"start": 390.432,
+"end": 390.932
+},
+{
+"word": "çok",
+"start": 390.932,
+"end": 391.091
+},
+{
+"word": "daha",
+"start": 391.091,
+"end": 391.364
+},
+{
+"word": "zor",
+"start": 391.364,
+"end": 391.523
+},
+{
+"word": "olabiliyor.",
+"start": 391.523,
+"end": 392.136
+},
+{
+"word": "Bir",
+"start": 392.396,
+"end": 392.511
+},
+{
+"word": "de",
+"start": 392.511,
+"end": 392.626
+},
+{
+"word": "unutma:",
+"start": 392.626,
+"end": 392.906
+},
+{
+"word": "piyangoda",
+"start": 393.256,
+"end": 393.86
+},
+{
+"word": "kazananlardan",
+"start": 393.86,
+"end": 394.6
+},
+{
+"word": "çok",
+"start": 394.6,
+"end": 394.793
+},
+{
+"word": "kaybedenler",
+"start": 394.793,
+"end": 395.396
+},
+{
+"word": "var.",
+"start": 395.396,
+"end": 395.588
+},
+{
+"word": "Bu",
+"start": 395.848,
+"end": 395.992
+},
+{
+"word": "video",
+"start": 395.992,
+"end": 396.341
+},
+{
+"word": "bilet",
+"start": 396.341,
+"end": 396.587
+},
+{
+"word": "almaya",
+"start": 396.587,
+"end": 396.936
+},
+{
+"word": "teşvik",
+"start": 396.936,
+"end": 397.182
+},
+{
+"word": "değil,",
+"start": 397.182,
+"end": 397.428
+},
+{
+"word": "sadece",
+"start": 397.658,
+"end": 398.006
+},
+{
+"word": "bir",
+"start": 398.006,
+"end": 398.15
+},
+{
+"word": "düşünce",
+"start": 398.15,
+"end": 398.498
+},
+{
+"word": "deneyi.",
+"start": 398.498,
+"end": 398.846
+},
+{
+"word": "Şimdi",
+"start": 399.106,
+"end": 399.359
+},
+{
+"word": "salona",
+"start": 399.359,
+"end": 399.718
+},
+{
+"word": "geri",
+"start": 399.718,
+"end": 399.971
+},
+{
+"word": "dön.",
+"start": 399.971,
+"end": 400.118
+},
+{
+"word": "Saat",
+"start": 401.778,
+"end": 402.02
+},
+{
+"word": "gece",
+"start": 402.02,
+"end": 402.262
+},
+{
+"word": "yarısına",
+"start": 402.262,
+"end": 402.705
+},
+{
+"word": "yaklaşıyor,",
+"start": 402.705,
+"end": 403.148
+},
+{
+"word": "dışarıda",
+"start": 403.418,
+"end": 403.875
+},
+{
+"word": "havai",
+"start": 403.875,
+"end": 404.228
+},
+{
+"word": "fişekler",
+"start": 404.228,
+"end": 404.581
+},
+{
+"word": "patlıyor.",
+"start": 404.581,
+"end": 404.934
+},
+{
+"word": "Elinde",
+"start": 405.194,
+"end": 405.617
+},
+{
+"word": "1",
+"start": 405.617,
+"end": 405.792
+},
+{
+"word": "milyar",
+"start": 405.792,
+"end": 406.091
+},
+{
+"word": "liralık",
+"start": 406.091,
+"end": 406.514
+},
+{
+"word": "bir",
+"start": 406.514,
+"end": 406.688
+},
+{
+"word": "bilet",
+"start": 406.688,
+"end": 406.987
+},
+{
+"word": "var.",
+"start": 406.987,
+"end": 407.162
+},
+{
+"word": "Belki",
+"start": 407.422,
+"end": 407.702
+},
+{
+"word": "ertesi",
+"start": 407.702,
+"end": 408.1
+},
+{
+"word": "sabah",
+"start": 408.1,
+"end": 408.381
+},
+{
+"word": "her",
+"start": 408.381,
+"end": 408.544
+},
+{
+"word": "şey",
+"start": 408.544,
+"end": 408.708
+},
+{
+"word": "değişecek.",
+"start": 408.708,
+"end": 409.223
+},
+{
+"word": "Ama",
+"start": 409.483,
+"end": 409.818
+},
+{
+"word": "belki",
+"start": 409.818,
+"end": 410.153
+},
+{
+"word": "de",
+"start": 410.153,
+"end": 410.348
+},
+{
+"word": "en",
+"start": 410.348,
+"end": 410.543
+},
+{
+"word": "çok",
+"start": 410.543,
+"end": 410.739
+},
+{
+"word": "değişmeyecek",
+"start": 410.739,
+"end": 411.492
+},
+{
+"word": "olan",
+"start": 411.492,
+"end": 411.827
+},
+{
+"word": "şey,",
+"start": 411.827,
+"end": 412.023
+},
+{
+"word": "sen",
+"start": 412.343,
+"end": 412.51
+},
+{
+"word": "olacaksın.",
+"start": 412.51,
+"end": 413.038
+},
+{
+"word": "Bu",
+"start": 413.298,
+"end": 413.465
+},
+{
+"word": "hikâyede",
+"start": 413.465,
+"end": 413.992
+},
+{
+"word": "biletin",
+"start": 413.992,
+"end": 414.398
+},
+{
+"word": "sana",
+"start": 414.398,
+"end": 414.685
+},
+{
+"word": "çıkması",
+"start": 414.685,
+"end": 415.092
+},
+{
+"word": "varsayımdı,",
+"start": 415.092,
+"end": 415.618
+},
+{
+"word": "ama",
+"start": 415.868,
+"end": 416.152
+},
+{
+"word": "anlatılan",
+"start": 416.152,
+"end": 416.674
+},
+{
+"word": "araştırmalar",
+"start": 416.674,
+"end": 417.314
+},
+{
+"word": "gerçek.",
+"start": 417.314,
+"end": 417.598
+},
+{
+"word": "Sen",
+"start": 417.858,
+"end": 418.042
+},
+{
+"word": "olsan",
+"start": 418.042,
+"end": 418.356
+},
+{
+"word": "ikramiyeyle",
+"start": 418.356,
+"end": 419.065
+},
+{
+"word": "ilk",
+"start": 419.065,
+"end": 419.248
+},
+{
+"word": "ne",
+"start": 419.248,
+"end": 419.432
+},
+{
+"word": "yapardın?",
+"start": 419.432,
+"end": 419.878
+},
+{
+"word": "Yorumlara",
+"start": 420.138,
+"end": 420.655
+},
+{
+"word": "yaz.",
+"start": 420.655,
+"end": 420.82
+},
+{
+"word": "Bir",
+"start": 421.08,
+"end": 421.215
+},
+{
+"word": "sonraki",
+"start": 421.215,
+"end": 421.543
+},
+{
+"word": "videoda",
+"start": 421.543,
+"end": 421.968
+},
+{
+"word": "görüşmek",
+"start": 421.968,
+"end": 422.297
+},
+{
+"word": "üzere!",
+"start": 422.297,
+"end": 422.625
+}
+],
+"lines": [
+{
+"text": "Yılbaşı biletine 1 milyar lira çıktı.",
+"start": 0.05,
+"end": 1.363
+},
+{
+"text": "Saat 23.15, televizyonda çekiliş başladı.",
+"start": 1.623,
+"end": 4.542
+},
+{
+"text": "Elinde bir bilet var, ekranda numaralar tek tek düşüyor.",
+"start": 4.802,
+"end": 7.915
+},
+{
+"text": "Birinci rakam tutuyor, ikinci rakam tutuyor, son rakam da tutuyor.",
+"start": 8.175,
+"end": 11.852
+},
+{
+"text": "Bu yılbaşında Milli Piyango'nun büyük ikramiyesi ilk kez 1 milyar lira.",
+"start": 12.112,
+"end": 15.988
+},
+{
+"text": "Geçen yıl 800 milyon liraydı.",
+"start": 16.248,
+"end": 17.768
+},
+{
+"text": "Tabii bu bir varsayım, biletin sana çıkma ihtimali son derece düşük.",
+"start": 18.028,
+"end": 21.385
+},
+{
+"text": "Ama bu düşünce deneyi bize para ve mutluluk hakkında şaşırtıcı şeyler gösteriyor.",
+"start": 21.645,
+"end": 25.746
+},
+{
+"text": "Çünkü bilim insanları, büyük ikramiye kazanan binlerce insanı yıllarca takip etti.",
+"start": 26.006,
+"end": 30.476
+},
+{
+"text": "Ve sonuçlar, çoğumuzun tahmin ettiğinden çok farklı.",
+"start": 30.736,
+"end": 33.506
+},
+{
+"text": "İlk dakika.",
+"start": 33.766,
+"end": 34.335
+},
+{
+"text": "Kalbin küt küt atıyor, ellerin titriyor.",
+"start": 35.995,
+"end": 38.672
+},
+{
+"text": "Bileti beş kere kontrol ediyorsun, sonra bir kere daha.",
+"start": 38.932,
+"end": 41.314
+},
+{
+"text": "Telefonu açıp sonuçlara bakıyorsun, rakamlar yine aynı.",
+"start": 41.574,
+"end": 44.595
+},
+{
+"text": "Kimseye söylemeli misin, yoksa sessiz mi kalmalısın, onu bile düşünemiyorsun.",
+"start": 44.855,
+"end": 48.39
+},
+{
+"text": "Bu çok normal, çünkü beynin az önce imkânsız sandığı bir şeyle karşılaştı.",
+"start": 48.65,
+"end": 52.742
+},
+{
+"text": "Peki gerçekten ne kadar imkânsızdı?",
+"start": 53.002,
+"end": 55.426
+},
+{
+"text": "Türkiye'deki çekilişin tam ihtimali her yıl basılan bilet sayısına göre değişiyor.",
+"start": 55.686,
+"end": 59.627
+},
+{
+"text": "Ama dünyanın en ünlü piyangolarından biri olan Amerika'daki Powerball'un ihtimali açıkça yazıyor.",
+"start": 59.887,
+"end": 64.599
+},
+{
+"text": "Büyük ikramiye ihtimali, 292 milyonda bir.",
+"start": 64.859,
+"end": 68.149
+},
+{
+"text": "Bunu şöyle düşün.",
+"start": 68.409,
+"end": 69.44
+},
+{
+"text": "Türkiye'nin bütün nüfusunu, yaklaşık 86 milyon kişiyi, dev bir stadyuma doldurdun.",
+"start": 69.7,
+"end": 74.471
+},
+{
+"text": "Sonra bunu üç kere daha yaptın, ama sonuncusunu yarısında durdurdun.",
+"start": 74.731,
+"end": 78.115
+},
+{
+"text": "Yani yaklaşık üç buçuk Türkiye dolusu insan aynı tribünde oturuyor.",
+"start": 78.375,
+"end": 81.758
+},
+{
+"text": "Ve bu kalabalığın içinden sadece tek bir kişi seçiliyor.",
+"start": 82.018,
+"end": 84.85
+},
+{
+"text": "O kişi sensin.",
+"start": 85.11,
+"end": 85.948
+},
+{
+"text": "Peki madem ihtimal bu kadar küçük, neden milyonlarca insan yine de bilet alıyor?",
+"start": 86.208,
+"end": 90.62
+},
+{
+"text": "Psikologlar Daniel Kahneman ve Amos Tversky bunun bir açıklamasını buldu.",
+"start": 90.88,
+"end": 95.501
+},
+{
+"text": "İnsanlar çok küçük ihtimallere, gerçekte olduğundan daha fazla ağırlık veriyor.",
+"start": 95.761,
+"end": 99.407
+},
+{
+"text": "Binde bir ile milyarda bir, kafamızın içinde neredeyse aynı yere düşüyor: \"belki\".",
+"start": 99.667,
+"end": 104.857
+},
+{
+"text": "Ve o \"belki\", bir biletin fiyatına satın alınabilen bir hayal gibi geliyor.",
+"start": 105.117,
+"end": 109.224
+},
+{
+"text": "Beynimiz bu kadar büyük sayıları hissetmekte çok kötü.",
+"start": 109.484,
+"end": 111.785
+},
+{
+"text": "Bir milyonla bir milyar arasındaki farkı kâğıt üzerinde biliriz, ama içimizde hissetmeyiz.",
+"start": 112.045,
+"end": 117.145
+},
+{
+"text": "O yüzden 1 milyar liranın ne kadar büyük olduğuna bir bakalım.",
+"start": 117.405,
+"end": 121.212
+},
+{
+"text": "1 milyar ne kadar?",
+"start": 121.472,
+"end": 122.55
+},
+{
+"text": "Diyelim ki her gün 100 bin lira harcadın.",
+"start": 124.21,
+"end": 126.453
+},
+{
+"text": "Her gün yeni bir araba peşinatı, her gün lüks bir tatil.",
+"start": 126.713,
+"end": 129.81
+},
+{
+"text": "1 milyar lirayı bu hızla bitirmen yaklaşık 27 yıl sürerdi.",
+"start": 130.07,
+"end": 133.916
+},
+{
+"text": "Ya da parayı 200 liralık banknotlarla aldın.",
+"start": 134.176,
+"end": 136.529
+},
+{
+"text": "Tam 5 milyon banknot eder.",
+"start": 136.789,
+"end": 138.602
+},
+{
+"text": "Bir banknot yaklaşık onda bir milimetre kalınlığında.",
+"start": 138.862,
+"end": 141.929
+},
+{
+"text": "Hepsini üst üste dizseydin, yaklaşık 500 metrelik bir kule olurdu.",
+"start": 142.189,
+"end": 146.002
+},
+{
+"text": "Bu, İstanbul'daki en yüksek gökdelenlerden bile daha yüksek.",
+"start": 146.262,
+"end": 149.497
+},
+{
+"text": "Tepesine çıkmak için asansör lazım olan bir para kulesi.",
+"start": 149.757,
+"end": 152.565
+},
+{
+"text": "Yani rakam kâğıt üzerinde küçük duruyor, ama gerçek hayatta bir şehrin silüetini değiştirecek kadar büyük.",
+"start": 152.825,
+"end": 158.94
+},
+{
+"text": "Ve şimdi asıl soru geliyor.",
+"start": 159.2,
+"end": 161.518
+},
+{
+"text": "Bu para seni mutlu eder mi?",
+"start": 161.778,
+"end": 163.194
+},
+{
+"text": "Mutluluk deneyi.",
+"start": 163.454,
+"end": 164.238
+},
+{
+"text": "1978'de Amerikalı psikologlar, piyango kazanan 22 kişiyle konuştu.",
+"start": 165.898,
+"end": 170.881
+},
+{
+"text": "Sonuç herkesi şaşırttı.",
+"start": 171.141,
+"end": 173.023
+},
+{
+"text": "Kazananlar, kazanmayanlardan belirgin şekilde daha mutlu değildi.",
+"start": 173.283,
+"end": 177.028
+},
+{
+"text": "Üstelik arkadaşla sohbet etmek, güzel bir kahvaltı gibi küçük günlük zevklerden daha az keyif aldıklarını söylediler.",
+"start": 177.288,
+"end": 183.533
+},
+{
+"text": "Aynı araştırmada, ağır bir kaza geçirmiş insanlarla da konuşuldu.",
+"start": 183.793,
+"end": 187.417
+},
+{
+"text": "Onlar da zamanla, beklenenden çok daha fazla yeni hayatlarına alışmıştı.",
+"start": 187.677,
+"end": 191.435
+},
+{
+"text": "Psikologlar buna sonradan hedonik uyum dedi.",
+"start": 191.695,
+"end": 194.588
+},
+{
+"text": "Yani insan, iyi ya da kötü, yeni durumuna zamanla alışıyor.",
+"start": 194.848,
+"end": 198.152
+},
+{
+"text": "Yeni araba ilk hafta heyecan verir, bir yıl sonra sadece bir araba olur.",
+"start": 198.412,
+"end": 202.277
+},
+{
+"text": "Bu araştırma yıllarca \"para mutluluk getirmez\" diye anlatıldı.",
+"start": 202.537,
+"end": 205.871
+},
+{
+"text": "Ama bir sorun vardı: sadece 22 kişiydi.",
+"start": 206.131,
+"end": 208.712
+},
+{
+"text": "İsveç'ten gelen cevap.",
+"start": 208.972,
+"end": 210.308
+},
+{
+"text": "2020'de İsveçli araştırmacılar çok daha büyük bir çalışma yayımladı.",
+"start": 211.968,
+"end": 215.564
+},
+{
+"text": "İsveç'te devlet kayıtları çok düzenli tutuluyor, bu da araştırmacılara büyük bir fırsat veriyor.",
+"start": 215.824,
+"end": 220.351
+},
+{
+"text": "Binlerce piyango kazananını, yıllarca takip ettiler.",
+"start": 220.611,
+"end": 224.161
+},
+{
+"text": "Onları, daha küçük ikramiye kazanan ya da hiç kazanmayan benzer insanlarla karşılaştırdılar.",
+"start": 224.421,
+"end": 229.853
+},
+{
+"text": "Böylece paranın etkisini, şanstan ayırabildiler.",
+"start": 230.113,
+"end": 233.516
+},
+{
+"text": "Ve bu kez sonuç farklıydı.",
+"start": 233.776,
+"end": 235.446
+},
+{
+"text": "Büyük ikramiye kazananların hayat memnuniyeti belirgin şekilde arttı.",
+"start": 235.706,
+"end": 239.126
+},
+{
+"text": "Üstelik bu artış, on yıldan uzun süre devam etti ve kaybolmadı.",
+"start": 239.386,
+"end": 242.751
+},
+{
+"text": "Peki bu iki araştırma nasıl bu kadar farklı çıkabilir?",
+"start": 243.011,
+"end": 246.075
+},
+{
+"text": "Sırrı sorulan sorudaydı.",
+"start": 246.335,
+"end": 247.942
+},
+{
+"text": "Kazananlara hayatından ne kadar memnun olduklarını sorunca, memnuniyet artmıştı.",
+"start": 248.202,
+"end": 252.606
+},
+{
+"text": "Ama gün içinde ne kadar neşeli ya da kaygılı hissettiklerine bakınca, fark çok daha küçüktü.",
+"start": 252.866,
+"end": 258.096
+},
+{
+"text": "Yani para, hayatına dışarıdan baktığında seni daha memnun ediyor.",
+"start": 258.356,
+"end": 261.941
+},
+{
+"text": "Ama sabah kahveni içerken hissettiğin neşeyi pek değiştirmiyor.",
+"start": 262.201,
+"end": 265.484
+},
+{
+"text": "Araştırmacılara göre bu memnuniyetin önemli bir kısmı, para derdinin azalmasından geliyor.",
+"start": 265.744,
+"end": 270.93
+},
+{
+"text": "Para nereye gider?",
+"start": 271.19,
+"end": 272.294
+},
+{
+"text": "Şimdi işin karanlık tarafına bakalım.",
+"start": 273.954,
+"end": 276.066
+},
+{
+"text": "Herkes piyango kazanıp birkaç yıl içinde her şeyini kaybeden insanların hikâyesini duymuştur.",
+"start": 276.326,
+"end": 281.283
+},
+{
+"text": "Bu gerçekten oluyor mu?",
+"start": 281.543,
+"end": 282.6
+},
+{
+"text": "Amerikalı ekonomistler, Florida'da yaklaşık 35 bin piyango kazananının kayıtlarını inceledi.",
+"start": 282.86,
+"end": 288.258
+},
+{
+"text": "Bazıları birkaç bin dolar, bazıları 50 bin ile 150 bin dolar arası kazanmıştı.",
+"start": 288.518,
+"end": 293.405
+},
+{
+"text": "Büyük kazananlar, ilk yıllarda iflastan daha uzak duruyordu.",
+"start": 293.665,
+"end": 297.17
+},
+{
+"text": "Ama 3 ila 5 yıl sonra, iflas etme ihtimalleri küçük kazananlara göre yaklaşık %50 daha yüksekti.",
+"start": 297.43,
+"end": 304.125
+},
+{
+"text": "Araştırmacılara göre para borçları kapatmak yerine harcanıyordu.",
+"start": 304.385,
+"end": 308.039
+},
+{
+"text": "Yani ikramiye, iflası çoğu zaman önlemedi, sadece birkaç yıl erteledi.",
+"start": 308.299,
+"end": 312.942
+},
+{
+"text": "Burada önemli bir ayrıntı var.",
+"start": 313.202,
+"end": 314.64
+},
+{
+"text": "Bu kişiler 1 milyar lira değil, çok daha küçük paralar kazanmıştı.",
+"start": 314.9,
+"end": 318.601
+},
+{
+"text": "Ama ders aynı: para hızlı gelince, hızlı da gidebiliyor.",
+"start": 318.861,
+"end": 322.552
+},
+{
+"text": "Çünkü harcamak birkaç dakika sürüyor, ama alışkanlıkları değiştirmek yıllar alıyor.",
+"start": 322.812,
+"end": 327.761
+},
+{
+"text": "Komşular.",
+"start": 328.021,
+"end": 328.599
+},
+{
+"text": "Hikâyenin belki de en tuhaf kısmı, kazanmayan insanlarla ilgili.",
+"start": 330.259,
+"end": 333.93
+},
+{
+"text": "Kanada'da araştırmacılar, piyango kazananların hemen yanındaki komşularına baktı.",
+"start": 334.19,
+"end": 338.45
+},
+{
+"text": "Aynı posta kodunda, yani aynı birkaç sokakta yaşayan insanlara.",
+"start": 338.71,
+"end": 342.403
+},
+{
+"text": "Ve şunu buldular: ikramiye ne kadar büyükse, sonraki iki yılda yakın komşuların iflas etme ihtimali o kadar artıyordu.",
+"start": 342.663,
+"end": 350.176
+},
+{
+"text": "Üstelik iflas eden komşuların borçları, daha çok ev ve araba gibi dışarıdan görünen şeylerdendi.",
+"start": 350.436,
+"end": 356.439
+},
+{
+"text": "Araştırmacılara göre komşular, kazananla aynı hayatı yaşamaya çalışıyordu.",
+"start": 356.699,
+"end": 360.65
+},
+{
+"text": "Yani 1 milyar lira sadece senin hayatını değil, sokağındaki hayatı da değiştirebilir.",
+"start": 360.91,
+"end": 365.511
+},
+{
+"text": "Sen yeni bir araba aldığında, yan komşun da yeni bir araba almak isteyebilir.",
+"start": 365.771,
+"end": 369.712
+},
+{
+"text": "Ama onun bileti tutmadı.",
+"start": 369.972,
+"end": 371.446
+},
+{
+"text": "Ve bu görünmez yarış, bütün sokağa pahalıya patlayabiliyor.",
+"start": 371.706,
+"end": 375.389
+},
+{
+"text": "Peki ne öğrendik?",
+"start": 375.649,
+"end": 376.523
+},
+{
+"text": "Para hayat memnuniyetini artırabiliyor, bu doğru.",
+"start": 378.183,
+"end": 380.546
+},
+{
+"text": "Özellikle kira, fatura ve borç kaygısını hafiflettiğinde.",
+"start": 380.806,
+"end": 384.102
+},
+{
+"text": "Ama günlük neşen büyük ölçüde senin alışkanlıklarına bağlı kalıyor.",
+"start": 384.362,
+"end": 388.044
+},
+{
+"text": "Ve para hızlı geldiğinde, onu korumak kazanmaktan çok daha zor olabiliyor.",
+"start": 388.304,
+"end": 392.136
+},
+{
+"text": "Bir de unutma: piyangoda kazananlardan çok kaybedenler var.",
+"start": 392.396,
+"end": 395.588
+},
+{
+"text": "Bu video bilet almaya teşvik değil, sadece bir düşünce deneyi.",
+"start": 395.848,
+"end": 398.846
+},
+{
+"text": "Şimdi salona geri dön.",
+"start": 399.106,
+"end": 400.118
+},
+{
+"text": "Saat gece yarısına yaklaşıyor, dışarıda havai fişekler patlıyor.",
+"start": 401.778,
+"end": 404.934
+},
+{
+"text": "Elinde 1 milyar liralık bir bilet var.",
+"start": 405.194,
+"end": 407.162
+},
+{
+"text": "Belki ertesi sabah her şey değişecek.",
+"start": 407.422,
+"end": 409.223
+},
+{
+"text": "Ama belki de en çok değişmeyecek olan şey, sen olacaksın.",
+"start": 409.483,
+"end": 413.038
+},
+{
+"text": "Bu hikâyede biletin sana çıkması varsayımdı, ama anlatılan araştırmalar gerçek.",
+"start": 413.298,
+"end": 417.598
+},
+{
+"text": "Sen olsan ikramiyeyle ilk ne yapardın?",
+"start": 417.858,
+"end": 419.878
+},
+{
+"text": "Yorumlara yaz.",
+"start": 420.138,
+"end": 420.82
+},
+{
+"text": "Bir sonraki videoda görüşmek üzere!",
+"start": 421.08,
+"end": 422.625
+}
+],
+"duration": 422.885
+}

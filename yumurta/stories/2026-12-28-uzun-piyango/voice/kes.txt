@@ -1,0 +1,116 @@
+000 tamam 0.83 1.79 sn | Yılbaşı biletine bir milyar lira çıktı.
+001 tamam 0.89 3.23 sn | Saat yirmi üçü on beş geçiyor, televizyonda çekiliş başladı.
+002 tamam 1.00 3.24 sn | Elinde bir bilet var, ekranda numaralar tek tek düşüyor.
+003 tamam 1.00 3.93 sn | Birinci rakam tutuyor, ikinci rakam tutuyor, son rakam da tutuyor.
+004 tamam 1.00 4.11 sn | Bu yılbaşında Milli Piyango'nun büyük ikramiyesi ilk kez bir milyar lira.
+005 tamam 1.00 1.78 sn | Geçen yıl sekiz yüz milyon liraydı.
+006 tamam 0.91 3.63 sn | Tabii bu bir varsayım, biletin sana çıkma ihtimali son derece düşük.
+007 tamam 1.00 4.40 sn | Ama bu düşünce deneyi bize para ve mutluluk hakkında şaşırtıcı şeyler gösteriyor.
+008 tamam 1.00 4.62 sn | Çünkü bilim insanları, büyük ikramiye kazanan binlerce insanı yıllarca takip etti.
+009 tamam 1.00 3.09 sn | Ve sonuçlar, çoğumuzun tahmin ettiğinden çok farklı.
+010 tamam 1.00 0.71 sn | İlk dakika.
+011 tamam 1.00 2.69 sn | Kalbin küt küt atıyor, ellerin titriyor.
+012 tamam 1.00 2.38 sn | Bileti beş kere kontrol ediyorsun, sonra bir kere daha.
+013 tamam 1.00 3.10 sn | Telefonu açıp sonuçlara bakıyorsun, rakamlar yine aynı.
+014 tamam 0.90 3.76 sn | Kimseye söylemeli misin, yoksa sessiz mi kalmalısın, onu bile düşünemiyorsun.
+015 tamam 0.92 4.42 sn | Bu çok normal, çünkü beynin az önce imkânsız sandığı bir şeyle karşılaştı.
+016 tamam 0.80 2.70 sn | Peki gerçekten ne kadar imkânsızdı?
+017 tamam 1.00 4.20 sn | Türkiye'deki çekilişin tam ihtimali her yıl basılan bilet sayısına göre değişiyor.
+018 tamam 0.93 4.94 sn | Ama dünyanın en ünlü piyangolarından biri olan Amerika'daki Powerball'un ihtimali açıkça yazıyor.
+019 tamam 0.89 3.29 sn | Büyük ikramiye ihtimali, iki yüz doksan iki milyonda bir.
+020 tamam 1.00 1.11 sn | Bunu şöyle düşün.
+021 tamam 1.00 5.06 sn | Türkiye'nin bütün nüfusunu, yaklaşık seksen altı milyon kişiyi, dev bir stadyuma doldurdun.
+022 tamam 0.80 3.54 sn | Sonra bunu üç kere daha yaptın, ama sonuncusunu yarısında durdurdun.
+023 tamam 0.90 3.71 sn | Yani yaklaşık üç buçuk Türkiye dolusu insan aynı tribünde oturuyor.
+024 tamam 1.00 2.83 sn | Ve bu kalabalığın içinden sadece tek bir kişi seçiliyor.
+025 ZAYIF 0.67 1.09 sn | O kişi sensin.
+026 tamam 1.00 4.88 sn | Peki madem ihtimal bu kadar küçük, neden milyonlarca insan yine de bilet alıyor?
+027 tamam 1.00 4.95 sn | Psikologlar Daniel Kahneman ve Amos Tversky bunun bir açıklamasını buldu.
+028 tamam 0.80 3.83 sn | İnsanlar çok küçük ihtimallere, gerçekte olduğundan daha fazla ağırlık veriyor.
+029 tamam 1.00 5.19 sn | Binde bir ile milyarda bir, kafamızın içinde neredeyse aynı yere düşüyor: "belki".
+030 tamam 1.00 4.12 sn | Ve o "belki", bir biletin fiyatına satın alınabilen bir hayal gibi geliyor.
+031 tamam 1.00 2.93 sn | Beynimiz bu kadar büyük sayıları hissetmekte çok kötü.
+032 tamam 0.92 5.11 sn | Bir milyonla bir milyar arasındaki farkı kâğıt üzerinde biliriz, ama içimizde hissetmeyiz.
+033 tamam 1.00 4.05 sn | O yüzden bir milyar liranın ne kadar büyük olduğuna bir bakalım.
+034 tamam 1.00 1.64 sn | Bir milyar ne kadar?
+035 tamam 1.00 2.57 sn | Diyelim ki her gün yüz bin lira harcadın.
+036 tamam 1.00 3.50 sn | Her gün yeni bir araba peşinatı, her gün lüks bir tatil.
+037 tamam 1.00 4.17 sn | Bir milyar lirayı bu hızla bitirmen yaklaşık yirmi yedi yıl sürerdi.
+038 tamam 1.00 2.97 sn | Ya da parayı iki yüz liralık banknotlarla aldın.
+039 tamam 1.00 2.33 sn | Tam beş milyon banknot eder.
+040 tamam 1.00 3.31 sn | Bir banknot yaklaşık onda bir milimetre kalınlığında.
+041 tamam 1.00 4.22 sn | Hepsini üst üste dizseydin, yaklaşık beş yüz metrelik bir kule olurdu.
+042 tamam 0.89 3.47 sn | Bu, İstanbul'daki en yüksek gökdelenlerden bile daha yüksek.
+043 tamam 1.00 3.05 sn | Tepesine çıkmak için asansör lazım olan bir para kulesi.
+044 tamam 0.87 6.12 sn | Yani rakam kâğıt üzerinde küçük duruyor, ama gerçek hayatta bir şehrin silüetini değiştirecek kadar büyük.
+045 tamam 1.00 2.33 sn | Ve şimdi asıl soru geliyor.
+046 tamam 1.00 1.88 sn | Bu para seni mutlu eder mi?
+047 tamam 1.00 1.85 sn | Mutluluk deneyi.
+048 tamam 0.92 5.09 sn | Bin dokuz yüz yetmiş sekizde Amerikalı psikologlar, piyango kazanan yirmi iki kişiyle konuştu.
+049 tamam 1.00 1.88 sn | Sonuç herkesi şaşırttı.
+050 tamam 1.00 3.92 sn | Kazananlar, kazanmayanlardan belirgin şekilde daha mutlu değildi.
+051 tamam 1.00 6.53 sn | Üstelik arkadaşla sohbet etmek, güzel bir kahvaltı gibi küçük günlük zevklerden daha az keyif aldıklarını söylediler.
+052 tamam 1.00 3.89 sn | Aynı araştırmada, ağır bir kaza geçirmiş insanlarla da konuşuldu.
+053 tamam 1.00 4.28 sn | Onlar da zamanla, beklenenden çok daha fazla yeni hayatlarına alışmıştı.
+054 tamam 1.00 3.42 sn | Psikologlar buna sonradan hedonik uyum dedi.
+055 tamam 1.00 3.79 sn | Yani insan, iyi ya da kötü, yeni durumuna zamanla alışıyor.
+056 tamam 1.00 4.45 sn | Yeni araba ilk hafta heyecan verir, bir yıl sonra sadece bir araba olur.
+057 tamam 1.00 3.80 sn | Bu araştırma yıllarca "para mutluluk getirmez" diye anlatıldı.
+058 tamam 1.00 3.10 sn | Ama bir sorun vardı: sadece yirmi iki kişiydi.
+059 tamam 1.00 2.00 sn | İsveç'ten gelen cevap.
+060 tamam 0.91 3.97 sn | İki bin yirmide İsveçli araştırmacılar çok daha büyük bir çalışma yayımladı.
+061 tamam 1.00 4.53 sn | İsveç'te devlet kayıtları çok düzenli tutuluyor, bu da araştırmacılara büyük bir fırsat veriyor.
+062 tamam 1.00 3.55 sn | Binlerce piyango kazananını, yıllarca takip ettiler.
+063 tamam 0.92 5.45 sn | Onları, daha küçük ikramiye kazanan ya da hiç kazanmayan benzer insanlarla karşılaştırdılar.
+064 tamam 1.00 3.84 sn | Böylece paranın etkisini, şanstan ayırabildiler.
+065 tamam 1.00 2.35 sn | Ve bu kez sonuç farklıydı.
+066 tamam 1.00 3.83 sn | Büyük ikramiye kazananların hayat memnuniyeti belirgin şekilde arttı.
+067 tamam 1.00 4.00 sn | Üstelik bu artış, on yıldan uzun süre devam etti ve kaybolmadı.
+068 tamam 1.00 3.82 sn | Peki bu iki araştırma nasıl bu kadar farklı çıkabilir?
+069 tamam 1.00 2.17 sn | Sırrı sorulan sorudaydı.
+070 tamam 1.00 4.64 sn | Kazananlara hayatından ne kadar memnun olduklarını sorunca, memnuniyet artmıştı.
+071 tamam 1.00 5.71 sn | Ama gün içinde ne kadar neşeli ya da kaygılı hissettiklerine bakınca, fark çok daha küçüktü.
+072 tamam 1.00 4.05 sn | Yani para, hayatına dışarıdan baktığında seni daha memnun ediyor.
+073 tamam 1.00 3.66 sn | Ama sabah kahveni içerken hissettiğin neşeyi pek değiştirmiyor.
+074 tamam 1.00 5.28 sn | Araştırmacılara göre bu memnuniyetin önemli bir kısmı, para derdinin azalmasından geliyor.
+075 tamam 1.00 1.57 sn | Para nereye gider?
+076 tamam 1.00 2.39 sn | Şimdi işin karanlık tarafına bakalım.
+077 tamam 0.92 5.25 sn | Herkes piyango kazanıp birkaç yıl içinde her şeyini kaybeden insanların hikâyesini duymuştur.
+078 tamam 1.00 1.77 sn | Bu gerçekten oluyor mu?
+079 tamam 1.00 5.60 sn | Amerikalı ekonomistler, Florida'da yaklaşık otuz beş bin piyango kazananının kayıtlarını inceledi.
+080 tamam 1.00 5.11 sn | Bazıları birkaç bin dolar, bazıları elli bin ile yüz elli bin dolar arası kazanmıştı.
+081 tamam 1.00 3.80 sn | Büyük kazananlar, ilk yıllarda iflastan daha uzak duruyordu.
+082 tamam 1.00 7.27 sn | Ama üç ila beş yıl sonra, iflas etme ihtimalleri küçük kazananlara göre yaklaşık yüzde elli daha yüksekti.
+083 tamam 1.00 4.23 sn | Araştırmacılara göre para borçları kapatmak yerine harcanıyordu.
+084 tamam 1.00 5.05 sn | Yani ikramiye, iflası çoğu zaman önlemedi, sadece birkaç yıl erteledi.
+085 tamam 1.00 1.96 sn | Burada önemli bir ayrıntı var.
+086 tamam 1.00 3.94 sn | Bu kişiler bir milyar lira değil, çok daha küçük paralar kazanmıştı.
+087 tamam 1.00 4.03 sn | Ama ders aynı: para hızlı gelince, hızlı da gidebiliyor.
+088 tamam 1.00 5.33 sn | Çünkü harcamak birkaç dakika sürüyor, ama alışkanlıkları değiştirmek yıllar alıyor.
+089 tamam 1.00 1.33 sn | Komşular.
+090 tamam 0.89 4.05 sn | Hikâyenin belki de en tuhaf kısmı, kazanmayan insanlarla ilgili.
+091 tamam 1.00 4.82 sn | Kanada'da araştırmacılar, piyango kazananların hemen yanındaki komşularına baktı.
+092 tamam 1.00 4.11 sn | Aynı posta kodunda, yani aynı birkaç sokakta yaşayan insanlara.
+093 tamam 1.00 7.75 sn | Ve şunu buldular: ikramiye ne kadar büyükse, sonraki iki yılda yakın komşuların iflas etme ihtimali o kadar artıyordu.
+094 tamam 1.00 6.34 sn | Üstelik iflas eden komşuların borçları, daha çok ev ve araba gibi dışarıdan görünen şeylerdendi.
+095 tamam 1.00 4.43 sn | Araştırmacılara göre komşular, kazananla aynı hayatı yaşamaya çalışıyordu.
+096 tamam 1.00 4.98 sn | Yani bir milyar lira sadece senin hayatını değil, sokağındaki hayatı da değiştirebilir.
+097 tamam 1.00 4.13 sn | Sen yeni bir araba aldığında, yan komşun da yeni bir araba almak isteyebilir.
+098 tamam 1.00 1.87 sn | Ama onun bileti tutmadı.
+099 tamam 0.88 3.96 sn | Ve bu görünmez yarış, bütün sokağa pahalıya patlayabiliyor.
+100 tamam 1.00 1.04 sn | Peki ne öğrendik?
+101 tamam 0.83 2.67 sn | Para hayat memnuniyetini artırabiliyor, bu doğru.
+102 tamam 1.00 3.52 sn | Özellikle kira, fatura ve borç kaygısını hafiflettiğinde.
+103 tamam 1.00 3.89 sn | Ama günlük neşen büyük ölçüde senin alışkanlıklarına bağlı kalıyor.
+104 tamam 1.00 4.18 sn | Ve para hızlı geldiğinde, onu korumak kazanmaktan çok daha zor olabiliyor.
+105 tamam 1.00 3.38 sn | Bir de unutma: piyangoda kazananlardan çok kaybedenler var.
+106 tamam 1.00 3.26 sn | Bu video bilet almaya teşvik değil, sadece bir düşünce deneyi.
+107 tamam 1.00 1.40 sn | Şimdi salona geri dön.
+108 tamam 1.00 3.47 sn | Saat gece yarısına yaklaşıyor, dışarıda havai fişekler patlıyor.
+109 tamam 1.00 2.38 sn | Elinde bir milyar liralık bir bilet var.
+110 tamam 1.00 2.17 sn | Belki ertesi sabah her şey değişecek.
+111 tamam 1.00 3.92 sn | Ama belki de en çok değişmeyecek olan şey, sen olacaksın.
+112 tamam 0.90 4.40 sn | Bu hikâyede biletin sana çıkması varsayımdı, ama anlatılan araştırmalar gerçek.
+113 tamam 0.83 2.09 sn | Sen olsan ikramiyeyle ilk ne yapardın?
+114 tamam 1.00 0.88 sn | Yorumlara yaz.
+115 tamam 1.00 1.66 sn | Bir sonraki videoda görüşmek üzere!

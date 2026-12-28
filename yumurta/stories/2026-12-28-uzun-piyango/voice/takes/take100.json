@@ -1,0 +1,684 @@
+{
+"text": "Peki ne öğrendik? Para hayat memnuniyetini arttırabiliyor. Bu doğru. Özellikle kira, fatura ve borç kaygısını hafiflettiğinde. Ama günlük neşen büyük ölçüde senin alışkanlıklarına bağlı kalıyor. Ve para hızlı geldiğinde onu korumak kazanmaktan çok daha zor olabiliyor. Bir de unutma, piyangoda kazananlardan çok kaybedenler var. Bu video bilet almaya teşvik değil, sadece bir düşünce deneyi. Şimdi salona geri dön. Saat gece yarısına yaklaşıyor, dışarıda havai fişekler patlıyor. Elinde 1 milyar liralık bir bilet var. Belki ertesi sabah her şey değişecek. Ama belki de en çok değişmeyecek olan şey sen olacaksın. Bu hikayede biletin sana çıkması varsayımdı. Ama anlatılan araştırmalar gerçek. Sen olsan ikramiye ile ilk ne yapardın? Yorumlara yaz. Bir sonraki videoda görüşmek üzere.",
+"words": [
+{
+"word": "Peki",
+"start": 0.031,
+"end": 0.211,
+"score": 0.598
+},
+{
+"word": "ne",
+"start": 0.231,
+"end": 0.331,
+"score": 0.794
+},
+{
+"word": "öğrendik?",
+"start": 0.371,
+"end": 0.811,
+"score": 0.953
+},
+{
+"word": "Para",
+"start": 1.272,
+"end": 1.492,
+"score": 0.97
+},
+{
+"word": "hayat",
+"start": 1.532,
+"end": 1.792,
+"score": 0.873
+},
+{
+"word": "memnuniyetini",
+"start": 1.852,
+"end": 2.452,
+"score": 0.825
+},
+{
+"word": "arttırabiliyor.",
+"start": 2.492,
+"end": 3.033,
+"score": 0.846
+},
+{
+"word": "Bu",
+"start": 3.233,
+"end": 3.293,
+"score": 0.847
+},
+{
+"word": "doğru.",
+"start": 3.313,
+"end": 3.573,
+"score": 0.898
+},
+{
+"word": "Özellikle",
+"start": 3.893,
+"end": 4.353,
+"score": 0.818
+},
+{
+"word": "kira,",
+"start": 4.413,
+"end": 4.854,
+"score": 0.886
+},
+{
+"word": "fatura",
+"start": 4.994,
+"end": 5.454,
+"score": 0.929
+},
+{
+"word": "ve",
+"start": 5.514,
+"end": 5.634,
+"score": 0.996
+},
+{
+"word": "borç",
+"start": 5.714,
+"end": 5.934,
+"score": 0.919
+},
+{
+"word": "kaygısını",
+"start": 5.974,
+"end": 6.354,
+"score": 0.881
+},
+{
+"word": "hafiflettiğinde.",
+"start": 6.374,
+"end": 7.095,
+"score": 0.893
+},
+{
+"word": "Ama",
+"start": 7.575,
+"end": 7.735,
+"score": 0.847
+},
+{
+"word": "günlük",
+"start": 7.775,
+"end": 8.135,
+"score": 0.929
+},
+{
+"word": "neşen",
+"start": 8.195,
+"end": 8.576,
+"score": 0.859
+},
+{
+"word": "büyük",
+"start": 8.636,
+"end": 8.876,
+"score": 0.945
+},
+{
+"word": "ölçüde",
+"start": 8.956,
+"end": 9.256,
+"score": 0.906
+},
+{
+"word": "senin",
+"start": 9.296,
+"end": 9.576,
+"score": 0.896
+},
+{
+"word": "alışkanlıklarına",
+"start": 9.636,
+"end": 10.357,
+"score": 0.947
+},
+{
+"word": "bağlı",
+"start": 10.397,
+"end": 10.617,
+"score": 0.81
+},
+{
+"word": "kalıyor.",
+"start": 10.637,
+"end": 10.937,
+"score": 0.986
+},
+{
+"word": "Ve",
+"start": 11.357,
+"end": 11.437,
+"score": 0.738
+},
+{
+"word": "para",
+"start": 11.457,
+"end": 11.657,
+"score": 0.897
+},
+{
+"word": "hızlı",
+"start": 11.677,
+"end": 11.957,
+"score": 0.84
+},
+{
+"word": "geldiğinde",
+"start": 11.977,
+"end": 12.538,
+"score": 0.992
+},
+{
+"word": "onu",
+"start": 12.838,
+"end": 12.978,
+"score": 0.861
+},
+{
+"word": "korumak",
+"start": 13.018,
+"end": 13.378,
+"score": 0.974
+},
+{
+"word": "kazanmaktan",
+"start": 13.458,
+"end": 14.059,
+"score": 0.892
+},
+{
+"word": "çok",
+"start": 14.119,
+"end": 14.359,
+"score": 0.859
+},
+{
+"word": "daha",
+"start": 14.379,
+"end": 14.539,
+"score": 0.748
+},
+{
+"word": "zor",
+"start": 14.579,
+"end": 14.719,
+"score": 0.985
+},
+{
+"word": "olabiliyor.",
+"start": 14.759,
+"end": 15.119,
+"score": 0.856
+},
+{
+"word": "Bir",
+"start": 15.519,
+"end": 15.579,
+"score": 0.993
+},
+{
+"word": "de",
+"start": 15.599,
+"end": 15.659,
+"score": 0.993
+},
+{
+"word": "unutma,",
+"start": 15.7,
+"end": 16.02,
+"score": 1.0
+},
+{
+"word": "piyangoda",
+"start": 16.34,
+"end": 16.78,
+"score": 0.851
+},
+{
+"word": "kazananlardan",
+"start": 16.82,
+"end": 17.5,
+"score": 0.933
+},
+{
+"word": "çok",
+"start": 17.541,
+"end": 17.681,
+"score": 0.998
+},
+{
+"word": "kaybedenler",
+"start": 17.721,
+"end": 18.321,
+"score": 0.922
+},
+{
+"word": "var.",
+"start": 18.361,
+"end": 18.521,
+"score": 0.878
+},
+{
+"word": "Bu",
+"start": 18.881,
+"end": 18.981,
+"score": 0.872
+},
+{
+"word": "video",
+"start": 19.001,
+"end": 19.221,
+"score": 0.921
+},
+{
+"word": "bilet",
+"start": 19.241,
+"end": 19.482,
+"score": 0.837
+},
+{
+"word": "almaya",
+"start": 19.502,
+"end": 19.742,
+"score": 0.886
+},
+{
+"word": "teşvik",
+"start": 19.782,
+"end": 20.122,
+"score": 0.864
+},
+{
+"word": "değil,",
+"start": 20.142,
+"end": 20.362,
+"score": 0.942
+},
+{
+"word": "sadece",
+"start": 20.542,
+"end": 20.942,
+"score": 0.97
+},
+{
+"word": "bir",
+"start": 20.962,
+"end": 21.042,
+"score": 0.927
+},
+{
+"word": "düşünce",
+"start": 21.082,
+"end": 21.383,
+"score": 0.998
+},
+{
+"word": "deneyi.",
+"start": 21.423,
+"end": 21.703,
+"score": 0.633
+},
+{
+"word": "Şimdi",
+"start": 22.283,
+"end": 22.504,
+"score": 0.9
+},
+{
+"word": "salona",
+"start": 22.544,
+"end": 22.845,
+"score": 0.936
+},
+{
+"word": "geri",
+"start": 22.865,
+"end": 23.045,
+"score": 0.872
+},
+{
+"word": "dön.",
+"start": 23.065,
+"end": 23.225,
+"score": 0.858
+},
+{
+"word": "Saat",
+"start": 23.546,
+"end": 23.786,
+"score": 0.766
+},
+{
+"word": "gece",
+"start": 23.806,
+"end": 23.987,
+"score": 0.95
+},
+{
+"word": "yarısına",
+"start": 24.007,
+"end": 24.328,
+"score": 0.895
+},
+{
+"word": "yaklaşıyor,",
+"start": 24.348,
+"end": 24.869,
+"score": 0.929
+},
+{
+"word": "dışarıda",
+"start": 25.129,
+"end": 25.51,
+"score": 0.848
+},
+{
+"word": "havai",
+"start": 25.53,
+"end": 25.79,
+"score": 0.808
+},
+{
+"word": "fişekler",
+"start": 25.811,
+"end": 26.171,
+"score": 0.912
+},
+{
+"word": "patlıyor.",
+"start": 26.211,
+"end": 26.592,
+"score": 0.878
+},
+{
+"word": "Elinde",
+"start": 27.073,
+"end": 27.414,
+"score": 0.919
+},
+{
+"word": "1",
+"start": 27.654,
+"end": 27.714,
+"score": 0.41
+},
+{
+"word": "milyar",
+"start": 27.754,
+"end": 28.035,
+"score": 0.853
+},
+{
+"word": "liralık",
+"start": 28.055,
+"end": 28.356,
+"score": 0.864
+},
+{
+"word": "bir",
+"start": 28.396,
+"end": 28.476,
+"score": 0.839
+},
+{
+"word": "bilet",
+"start": 28.516,
+"end": 28.716,
+"score": 0.994
+},
+{
+"word": "var.",
+"start": 28.756,
+"end": 28.937,
+"score": 0.974
+},
+{
+"word": "Belki",
+"start": 29.438,
+"end": 29.698,
+"score": 0.85
+},
+{
+"word": "ertesi",
+"start": 29.738,
+"end": 30.019,
+"score": 0.899
+},
+{
+"word": "sabah",
+"start": 30.059,
+"end": 30.3,
+"score": 0.893
+},
+{
+"word": "her",
+"start": 30.34,
+"end": 30.5,
+"score": 0.878
+},
+{
+"word": "şey",
+"start": 30.54,
+"end": 30.7,
+"score": 0.82
+},
+{
+"word": "değişecek.",
+"start": 30.72,
+"end": 31.201,
+"score": 0.922
+},
+{
+"word": "Ama",
+"start": 31.883,
+"end": 32.023,
+"score": 0.996
+},
+{
+"word": "belki",
+"start": 32.063,
+"end": 32.344,
+"score": 0.93
+},
+{
+"word": "de",
+"start": 32.384,
+"end": 32.484,
+"score": 0.965
+},
+{
+"word": "en",
+"start": 32.704,
+"end": 32.805,
+"score": 1.0
+},
+{
+"word": "çok",
+"start": 32.845,
+"end": 33.025,
+"score": 1.0
+},
+{
+"word": "değişmeyecek",
+"start": 33.065,
+"end": 33.606,
+"score": 0.924
+},
+{
+"word": "olan",
+"start": 33.646,
+"end": 33.847,
+"score": 0.874
+},
+{
+"word": "şey",
+"start": 33.867,
+"end": 34.107,
+"score": 0.911
+},
+{
+"word": "sen",
+"start": 34.428,
+"end": 34.588,
+"score": 0.998
+},
+{
+"word": "olacaksın.",
+"start": 34.628,
+"end": 35.089,
+"score": 0.917
+},
+{
+"word": "Bu",
+"start": 35.731,
+"end": 35.791,
+"score": 1.0
+},
+{
+"word": "hikayede",
+"start": 35.831,
+"end": 36.212,
+"score": 0.886
+},
+{
+"word": "biletin",
+"start": 36.252,
+"end": 36.532,
+"score": 0.794
+},
+{
+"word": "sana",
+"start": 36.572,
+"end": 36.753,
+"score": 0.797
+},
+{
+"word": "çıkması",
+"start": 36.773,
+"end": 37.093,
+"score": 0.997
+},
+{
+"word": "varsayımdı.",
+"start": 37.133,
+"end": 37.715,
+"score": 0.843
+},
+{
+"word": "Ama",
+"start": 37.975,
+"end": 38.095,
+"score": 0.89
+},
+{
+"word": "anlatılan",
+"start": 38.156,
+"end": 38.556,
+"score": 0.914
+},
+{
+"word": "araştırmalar",
+"start": 38.576,
+"end": 39.158,
+"score": 0.929
+},
+{
+"word": "gerçek.",
+"start": 39.178,
+"end": 39.578,
+"score": 0.952
+},
+{
+"word": "Sen",
+"start": 39.879,
+"end": 40.039,
+"score": 0.912
+},
+{
+"word": "olsan",
+"start": 40.059,
+"end": 40.28,
+"score": 0.899
+},
+{
+"word": "ikramiye",
+"start": 40.32,
+"end": 40.701,
+"score": 0.937
+},
+{
+"word": "ile",
+"start": 40.721,
+"end": 40.841,
+"score": 0.808
+},
+{
+"word": "ilk",
+"start": 40.901,
+"end": 41.041,
+"score": 0.892
+},
+{
+"word": "ne",
+"start": 41.081,
+"end": 41.182,
+"score": 0.839
+},
+{
+"word": "yapardın?",
+"start": 41.202,
+"end": 41.663,
+"score": 0.832
+},
+{
+"word": "Yorumlara",
+"start": 41.943,
+"end": 42.324,
+"score": 0.895
+},
+{
+"word": "yaz.",
+"start": 42.344,
+"end": 42.564,
+"score": 0.826
+},
+{
+"word": "Bir",
+"start": 42.825,
+"end": 42.905,
+"score": 0.941
+},
+{
+"word": "sonraki",
+"start": 42.925,
+"end": 43.206,
+"score": 0.915
+},
+{
+"word": "videoda",
+"start": 43.226,
+"end": 43.526,
+"score": 0.669
+},
+{
+"word": "görüşmek",
+"start": 43.546,
+"end": 43.867,
+"score": 0.993
+},
+{
+"word": "üzere.",
+"start": 43.907,
+"end": 44.168,
+"score": 0.784
+}
+],
+"duration": 44.3016875
+}
