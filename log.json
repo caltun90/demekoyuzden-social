@@ -2123,5 +2123,24 @@
   "stil": "cizgi",
   "muzik": "Creepy Halloween (Antenalosmusic, CC0)",
   "not": "Günlük görev üretti. Zeminler kodla çizildi (yeni ChatGPT görseli yok)."
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "ic-ses",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Okurken kafanın içinde neden bir ses duyarsın? (Grenoble'daki çalışmada beyninde elektrot bulunan hastalar sessizce kelime okurken sesi işleyen şakak bölgeleri biri konuşuyormuş gibi çalıştı; beyin okunan kelimeyi kendi kendine seslendirir; izleyici cümleyi kızgın öğretmen sesiyle okuyarak sesi değiştirir; tırnak içi konuşmada ses daha güçlü canlanır; bazı insanlar çok az iç ses bildirir). Çizgi stili, kalıp A (izleyici dener); kitap, beyin, elektrot, düşünce balonu, ses çubukları kodla çizildi; zeminler kadrodan (salon-aksam, defter-zemin). Tavsiye yok.",
+  "baslik": "Okurken kafanın içindeki ses kimin? Kimse konuşmuyor, sesi beynin üretiyor",
+  "kaynaklar": [
+   "Perrone-Bertolotti ve ark. 2012, Journal of Neuroscience 32(49):17554-17562",
+   "Yao, Belin ve Scheepers 2011, Journal of Cognitive Neuroscience 23(10):3146-3152",
+   "Nedergaard ve Lupyan 2024, Psychological Science",
+   "Lind 2025, Psychological Science yorumu"
+  ],
+  "sure_sn": 38.5,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Em Pentatonic Pads 80bpm (BuytheField, CC0)",
+  "not": "Günlük görev üretti."
  }
 ]
