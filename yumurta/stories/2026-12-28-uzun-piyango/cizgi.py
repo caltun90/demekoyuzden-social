@@ -13,12 +13,12 @@ KOMSU, YSALON = 'komsu-kanada.png', 'yilbasi-salon.png'
 LAB, SALON = 'lab-masa.png', 'salon-aksam.png'
 YER = 1800
 # Görsellere göre noktalar (dünya pikseli; 1536x1024 görsel = 2880x1920 dünya; lab-masa dikey: 1280x1920)
-YUZ, BILET, TVK, PENCERE = (1740, 570), (1770, 1080), (2580, 1140), (2580, 300)
+YUZ, BILET, TVK, PENCERE = (1790, 600), (1670, 1080), (2580, 1140), (2580, 300)
 TAMBUR, TOPCIK, MASA = (1260, 840), (1800, 1500), (2340, 1020)
 SECILEN, SAHA = (1410, 1320), (1440, 480)
 KULE_UST, KULE_ALT, GOKDELEN, ADAM, GUNES = (1830, 200), (1830, 1700), (1350, 1080), (2280, 1680), (330, 1260)
 TAKV, ARABA, CANTA, BAVUL, HEDIYE, KANEPE = (360, 480), (1530, 600), (1320, 240), (2250, 240), (1980, 1020), (660, 1380)
-TEYP, PANO, KOLTUK, OPENCERE, LAMBA = (900, 1140), (1920, 1200), (1530, 600), (2160, 300), (360, 660)
+TEYP, PANO, KOLTUK, OPENCERE, LAMBA = (900, 1450), (1920, 1500), (1530, 600), (2160, 300), (360, 660)
 KILISE, KIRMIZIEV, GOL = (1980, 600), (420, 720), (1440, 1380)
 FARABA, TEKNE, POSTA, UCAN = (1050, 840), (1650, 750), (360, 1380), (2280, 1020)
 SOLARABA, KUTU_P, FATURA, BULUT, SAGARABA, SOLEV, SAGEV = (1050, 1170), (1740, 1140), (1920, 1530), (2130, 150), (2460, 1140), (600, 540), (2160, 600)
@@ -104,7 +104,7 @@ def kur(s):
 
     # ---------------------------------------------------------------- GİRİŞ (0-9)
     b0 = WL(0, 'milyar')
-    P.append(Plan(0, c[1], KAPAK, [(0, 1440, 820, 1.25), (b0, 1480, 840, 1.32), (c[1], 1540, 860, 1.2)],
+    P.append(Plan(0, c[1], KAPAK, [(0, 1250, 780, 1.2), (b0, 1280, 800, 1.26), (c[1], 1330, 820, 1.2)],
                   efektler=[vurgu(0, kutu(BILET, 240, 130), SARI, t0=b0)]))
     cues.append({'t': round(b0, 3), 'type': 'boom'})
     plan(1, YSALON, gen(1440, 900, 1.0, 1.07), [], [et(1, (1440, 1150), '31 Aralık, 23.15', size=72)])
@@ -143,7 +143,7 @@ def kur(s):
     plan(25, STAD, lambda a, b: [(a, SECILEN[0], SECILEN[1], 1.6), (b, SECILEN[0], SECILEN[1], 2.2)], [], [vurgu(25, kutu(SECILEN, 120, 120), SARI, t0=s25)])
     cues.append({'t': round(s25, 3), 'type': 'boom'})
     plan(26, STUDYO, gen(1440, 960, 1.0, 1.06), [], [et(26, (1440, 300), 'neden yine de?', size=90)])
-    plan(27, OFIS, gen(1440, 960, 1.0, 1.05), [], [et(27, (1440, 250), 'Kahneman ve Tversky', size=72)])
+    plan(27, OFIS, gen(1440, 960, 1.0, 1.05))
     kaynak(27, 'Kahneman ve Tversky, 1979', 'Beklenti Kuramı, Econometrica')
     plan(28, LAB, gen(640, 960, 1.0, 1.06), [], [et(28, LABX, 'küçük ihtimal = büyük ağırlık', size=54)])
     plan(29, LAB, gen(640, 960, 1.06, 1.12), [], [et(29, LABX, '"belki"', t0=WL(29, 'belki'), size=110)])
@@ -171,10 +171,10 @@ def kur(s):
     # ---------------------------------------------------------------- MUTLULUK DENEYİ (47-58)
     baslik(47, 'MUTLULUK DENEYİ', '1978')
     plan(47, OFIS, gen(1440, 960, 1.0, 1.05))
-    plan(48, OFIS, yak(TEYP, 1.4, 1.6, -200), [], [et(48, (TEYP[0] + 800, TEYP[1] - 500), '22 kazanan', size=80)])
+    plan(48, OFIS, yak(TEYP, 1.4, 1.6, -200), [], [et(48, (TEYP[0] + 450, TEYP[1] - 450), '22 kazanan', size=80)])
     kaynak(48, 'Brickman, Coates ve Janoff-Bulman, 1978', 'Journal of Personality and Social Psychology')
     plan(49, OFIS, yak(PANO, 1.4, 1.6, -150))
-    plan(50, OFIS, yak(PANO, 1.6, 1.8, -150), [], [et(50, (PANO[0] - 700, PANO[1] - 600), 'daha mutlu değil', t0=WL(50, 'belirgin'), size=70)])
+    plan(50, OFIS, yak(PANO, 1.6, 1.8, -150), [], [et(50, (PANO[0] - 260, PANO[1] - 450), 'daha mutlu değil', t0=WL(50, 'belirgin'), size=70)])
     plan(51, SALON, gen(1440, 960, 1.0, 1.06), [emre('bardak', x=1100, h=1100)], [et(51, (2000, 600), 'küçük zevkler azaldı', size=60)])
     plan(52, OFIS, kay(KOLTUK, OPENCERE, 1.3))
     plan(53, OFIS, gen(1440, 960, 1.06, 1.0))
@@ -182,7 +182,7 @@ def kur(s):
     plan(55, SALON, gen(1440, 960, 1.06, 1.12), [emre('serin', x=1100, h=1100)])
     plan(56, FLORIDA, yak(FARABA, 1.5, 1.7), [], [et(56, (FARABA[0] + 200, FARABA[1] - 500), '1 hafta: heyecan', size=64)])
     plan(57, OFIS, gen(1440, 960, 1.0, 1.06), [], [et(57, (1440, 250), '"para mutluluk getirmez"', size=66)])
-    plan(58, OFIS, yak(PANO, 1.5, 1.7, -150), [], [et(58, (PANO[0] - 700, PANO[1] - 600), 'sadece 22 kişi', t0=WL(58, 'sadece'), size=72)])
+    plan(58, OFIS, yak(PANO, 1.5, 1.7, -150), [], [et(58, (PANO[0] - 260, PANO[1] - 450), 'sadece 22 kişi', t0=WL(58, 'sadece'), size=72)])
 
     # ---------------------------------------------------------------- İSVEÇ (59-74)
     baslik(59, 'İSVEÇ\'TEN GELEN CEVAP', '2020')
