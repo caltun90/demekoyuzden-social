@@ -2122,7 +2122,13 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Creepy Halloween (Antenalosmusic, CC0)",
-  "not": "Günlük görev üretti. Zeminler kodla çizildi (yeni ChatGPT görseli yok)."
+  "not": "Günlük görev üretti. Zeminler kodla çizildi (yeni ChatGPT görseli yok). Buffer YouTube, TikTok ve Instagram 12:00 (üçünde de isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 video denendi, yanıt true ama okuyunca boş).",
+  "youtube": "Buffer 2026-12-28 12:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b32173af9cc51f51ebf78cb",
+   "tiktok": "6b32173a566862e1b5b2d5b2",
+   "instagram": "6b32173b5e47106afe522087"
+  }
  },
  {
   "date": "2026-12-28",
@@ -2141,6 +2147,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Em Pentatonic Pads 80bpm (BuytheField, CC0)",
-  "not": "Günlük görev üretti."
+  "not": "Günlük görev üretti. Buffer'ın YouTube sınırı (günde 1) 12:00 ayna Short'uyla doldu; bu Short yt_upload.py ile 19:00'a doğrudan yüklendi, TikTok ve Instagram Buffer'dan 19:00 (isAiGenerated true).",
+  "youtube": "h5kSh60hzZM (yt_upload.py, 2026-12-28 19:00)",
+  "buffer": {
+   "tiktok": "6b321814db0813d082b6a7c9",
+   "instagram": "6b321814292e10551fc2a172"
+  }
  }
 ]
