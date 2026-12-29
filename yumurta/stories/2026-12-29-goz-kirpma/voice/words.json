@@ -1,0 +1,557 @@
+{
+"words": [
+{
+"word": "Gözünü",
+"start": 0.039,
+"end": 0.363
+},
+{
+"word": "kırp:",
+"start": 0.363,
+"end": 0.496
+},
+{
+"word": "dünya",
+"start": 0.819,
+"end": 1.056
+},
+{
+"word": "neden",
+"start": 1.056,
+"end": 1.293
+},
+{
+"word": "kararmadı?",
+"start": 1.293,
+"end": 1.727
+},
+{
+"word": "Oysa",
+"start": 1.932,
+"end": 2.218
+},
+{
+"word": "göz",
+"start": 2.218,
+"end": 2.385
+},
+{
+"word": "kapağın",
+"start": 2.385,
+"end": 2.791
+},
+{
+"word": "kapandığı",
+"start": 2.791,
+"end": 3.316
+},
+{
+"word": "an,",
+"start": 3.316,
+"end": 3.483
+},
+{
+"word": "gözüne",
+"start": 3.727,
+"end": 4.094
+},
+{
+"word": "giren",
+"start": 4.094,
+"end": 4.353
+},
+{
+"word": "ışık",
+"start": 4.353,
+"end": 4.612
+},
+{
+"word": "büyük",
+"start": 4.612,
+"end": 4.871
+},
+{
+"word": "ölçüde",
+"start": 4.871,
+"end": 5.238
+},
+{
+"word": "kesilir.",
+"start": 5.238,
+"end": 5.605
+},
+{
+"word": "Uyanıkken",
+"start": 5.81,
+"end": 6.373
+},
+{
+"word": "zamanın",
+"start": 6.373,
+"end": 6.809
+},
+{
+"word": "yüzde",
+"start": 6.809,
+"end": 7.116
+},
+{
+"word": "üç",
+"start": 7.116,
+"end": 7.296
+},
+{
+"word": "ila",
+"start": 7.296,
+"end": 7.603
+},
+{
+"word": "sekizi",
+"start": 7.603,
+"end": 8.038
+},
+{
+"word": "kapalı",
+"start": 8.038,
+"end": 8.474
+},
+{
+"word": "gözle",
+"start": 8.474,
+"end": 8.781
+},
+{
+"word": "geçer.",
+"start": 8.781,
+"end": 9.089
+},
+{
+"word": "Yani",
+"start": 9.293,
+"end": 9.584
+},
+{
+"word": "her",
+"start": 9.584,
+"end": 9.754
+},
+{
+"word": "gün",
+"start": 9.754,
+"end": 9.923
+},
+{
+"word": "dakikalarca",
+"start": 9.923,
+"end": 10.577
+},
+{
+"word": "karanlıkta",
+"start": 10.577,
+"end": 11.11
+},
+{
+"word": "kalıyorsun.",
+"start": 11.11,
+"end": 11.643
+},
+{
+"word": "Peki",
+"start": 11.848,
+"end": 12.095
+},
+{
+"word": "neden",
+"start": 12.095,
+"end": 12.342
+},
+{
+"word": "hiç",
+"start": 12.342,
+"end": 12.486
+},
+{
+"word": "fark",
+"start": 12.486,
+"end": 12.629
+},
+{
+"word": "etmiyorsun?",
+"start": 12.629,
+"end": 13.082
+},
+{
+"word": "Londra'da",
+"start": 13.287,
+"end": 13.762
+},
+{
+"word": "araştırmacılar,",
+"start": 13.762,
+"end": 14.657
+},
+{
+"word": "gönüllülerin",
+"start": 14.783,
+"end": 15.368
+},
+{
+"word": "ağzına",
+"start": 15.368,
+"end": 15.737
+},
+{
+"word": "ışık",
+"start": 15.737,
+"end": 15.997
+},
+{
+"word": "veren",
+"start": 15.997,
+"end": 16.257
+},
+{
+"word": "bir",
+"start": 16.257,
+"end": 16.409
+},
+{
+"word": "fiber",
+"start": 16.409,
+"end": 16.669
+},
+{
+"word": "koydu.",
+"start": 16.669,
+"end": 16.929
+},
+{
+"word": "Böylece",
+"start": 17.134,
+"end": 17.547
+},
+{
+"word": "göz",
+"start": 17.547,
+"end": 17.717
+},
+{
+"word": "kırpılsa",
+"start": 17.717,
+"end": 18.129
+},
+{
+"word": "da",
+"start": 18.129,
+"end": 18.299
+},
+{
+"word": "gözün",
+"start": 18.299,
+"end": 18.591
+},
+{
+"word": "içine",
+"start": 18.591,
+"end": 19.004
+},
+{
+"word": "ışık",
+"start": 19.004,
+"end": 19.295
+},
+{
+"word": "gitmeye",
+"start": 19.295,
+"end": 19.708
+},
+{
+"word": "devam",
+"start": 19.708,
+"end": 19.999
+},
+{
+"word": "etti.",
+"start": 19.999,
+"end": 20.291
+},
+{
+"word": "Ama",
+"start": 20.495,
+"end": 20.795
+},
+{
+"word": "beyin",
+"start": 20.795,
+"end": 21.096
+},
+{
+"word": "taramasında,",
+"start": 21.096,
+"end": 21.771
+},
+{
+"word": "her",
+"start": 22.078,
+"end": 22.259
+},
+{
+"word": "kırpışta",
+"start": 22.259,
+"end": 22.7
+},
+{
+"word": "görme",
+"start": 22.7,
+"end": 23.011
+},
+{
+"word": "bölgelerinin",
+"start": 23.011,
+"end": 23.71
+},
+{
+"word": "sustuğu",
+"start": 23.71,
+"end": 24.151
+},
+{
+"word": "görüldü.",
+"start": 24.151,
+"end": 24.591
+},
+{
+"word": "Yani",
+"start": 24.796,
+"end": 25.121
+},
+{
+"word": "kararmayı",
+"start": 25.121,
+"end": 25.718
+},
+{
+"word": "saklayan",
+"start": 25.718,
+"end": 26.178
+},
+{
+"word": "göz",
+"start": 26.178,
+"end": 26.368
+},
+{
+"word": "değil,",
+"start": 26.368,
+"end": 26.693
+},
+{
+"word": "beynin",
+"start": 27.04,
+"end": 27.343
+},
+{
+"word": "kendisi.",
+"start": 27.343,
+"end": 27.773
+},
+{
+"word": "Beyin",
+"start": 27.978,
+"end": 28.309
+},
+{
+"word": "kırpışı",
+"start": 28.309,
+"end": 28.779
+},
+{
+"word": "haber",
+"start": 28.779,
+"end": 29.111
+},
+{
+"word": "vermez;",
+"start": 29.111,
+"end": 29.442
+},
+{
+"word": "o",
+"start": 29.741,
+"end": 29.911
+},
+{
+"word": "kısa",
+"start": 29.911,
+"end": 30.202
+},
+{
+"word": "karanlık",
+"start": 30.202,
+"end": 30.615
+},
+{
+"word": "sana",
+"start": 30.615,
+"end": 30.906
+},
+{
+"word": "hiç",
+"start": 30.906,
+"end": 31.076
+},
+{
+"word": "ulaşmaz.",
+"start": 31.076,
+"end": 31.489
+},
+{
+"word": "Tıpkı",
+"start": 31.693,
+"end": 31.948
+},
+{
+"word": "sinemada",
+"start": 31.948,
+"end": 32.415
+},
+{
+"word": "kareler",
+"start": 32.415,
+"end": 32.775
+},
+{
+"word": "arasındaki",
+"start": 32.775,
+"end": 33.348
+},
+{
+"word": "karanlığı",
+"start": 33.348,
+"end": 33.815
+},
+{
+"word": "fark",
+"start": 33.815,
+"end": 33.963
+},
+{
+"word": "etmemen",
+"start": 33.963,
+"end": 34.324
+},
+{
+"word": "gibi.",
+"start": 34.324,
+"end": 34.578
+},
+{
+"word": "Şimdi",
+"start": 34.783,
+"end": 35.035
+},
+{
+"word": "bir",
+"start": 35.035,
+"end": 35.182
+},
+{
+"word": "kez",
+"start": 35.182,
+"end": 35.329
+},
+{
+"word": "daha",
+"start": 35.329,
+"end": 35.581
+},
+{
+"word": "kırp;",
+"start": 35.581,
+"end": 35.728
+},
+{
+"word": "karanlık",
+"start": 36.46,
+"end": 36.827
+},
+{
+"word": "oradaydı,",
+"start": 36.827,
+"end": 37.303
+},
+{
+"word": "beyin",
+"start": 37.688,
+"end": 37.959
+},
+{
+"word": "göstermedi.",
+"start": 37.959,
+"end": 38.455
+}
+],
+"lines": [
+{
+"text": "Gözünü kırp: dünya neden kararmadı?",
+"start": 0.039,
+"end": 1.727
+},
+{
+"text": "Oysa göz kapağın kapandığı an, gözüne giren ışık büyük ölçüde kesilir.",
+"start": 1.932,
+"end": 5.605
+},
+{
+"text": "Uyanıkken zamanın yüzde üç ila sekizi kapalı gözle geçer.",
+"start": 5.81,
+"end": 9.089
+},
+{
+"text": "Yani her gün dakikalarca karanlıkta kalıyorsun.",
+"start": 9.293,
+"end": 11.643
+},
+{
+"text": "Peki neden hiç fark etmiyorsun?",
+"start": 11.848,
+"end": 13.082
+},
+{
+"text": "Londra'da araştırmacılar, gönüllülerin ağzına ışık veren bir fiber koydu.",
+"start": 13.287,
+"end": 16.929
+},
+{
+"text": "Böylece göz kırpılsa da gözün içine ışık gitmeye devam etti.",
+"start": 17.134,
+"end": 20.291
+},
+{
+"text": "Ama beyin taramasında, her kırpışta görme bölgelerinin sustuğu görüldü.",
+"start": 20.495,
+"end": 24.591
+},
+{
+"text": "Yani kararmayı saklayan göz değil, beynin kendisi.",
+"start": 24.796,
+"end": 27.773
+},
+{
+"text": "Beyin kırpışı haber vermez; o kısa karanlık sana hiç ulaşmaz.",
+"start": 27.978,
+"end": 31.489
+},
+{
+"text": "Tıpkı sinemada kareler arasındaki karanlığı fark etmemen gibi.",
+"start": 31.693,
+"end": 34.578
+},
+{
+"text": "Şimdi bir kez daha kırp; karanlık oradaydı, beyin göstermedi.",
+"start": 34.783,
+"end": 38.455
+}
+],
+"duration": 38.659
+}

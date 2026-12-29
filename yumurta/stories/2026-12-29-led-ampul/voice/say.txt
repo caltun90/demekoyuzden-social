@@ -1,0 +1,11 @@
+Aynı ışık, ama biri elini yakıyor.
+Eski ampulün içinde incecik bir tel kıpkırmızı kızarır.
+Ama o kızgın tel, enerjinin yaklaşık onda dokuzunu ısı olarak saçar.
+Işık diye ödediğin elektrik, aslında küçük bir soba yakıyor.
+Peki led neden serin kalıyor?
+Aslında kalmıyor: o da ısınıyor, ama ısısını ışığa karıştırmıyor.
+Led'de kızan tel yok; minik bir çip, elektriği doğrudan ışığa çevirir.
+Bu yüzden önden gelen ışıkla sıcaklık gelmez.
+Çipte oluşan ısı ise arkaya, tabandaki metal kanatlara akar.
+Tıpkı mutfağı arkada olan bir lokanta gibi: ocak yanar, salona sıcak gelmez.
+Yani aynı ışık; biri ısısını önüne saçıyor, öteki arkasına saklıyor.
