@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 97 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.10 sn, en büyük 0.61 sn
+00 tamam  skor 0.93  ort. fark 0.03 sn  en büyük 0.09 sn | Aynı ışık, ama biri elini yakıyor.
+01 tamam  skor 0.85  ort. fark 0.06 sn  en büyük 0.16 sn | Eski ampulün içinde incecik bir tel kıpkırmızı kızarır.
+02 tamam  skor 0.92  ort. fark 0.07 sn  en büyük 0.16 sn | Ama o kızgın tel, enerjinin yaklaşık onda dokuzunu ısı olarak saçar.
+03 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.07 sn | Işık diye ödediğin elektrik, aslında küçük bir soba yakıyor.
+04 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.21 sn | Peki LED neden serin kalıyor?
+05 tamam  skor 0.86  ort. fark 0.02 sn  en büyük 0.08 sn | Aslında kalmıyor: o da ısınıyor, ama ısısını ışığa karıştırmıyor.
+06 tamam  skor 0.86  ort. fark 0.05 sn  en büyük 0.15 sn | LED'de kızan tel yok; minik bir çip, elektriği doğrudan ışığa çevirir.
+07 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.08 sn | Bu yüzden önden gelen ışıkla sıcaklık gelmez.
+08 tamam  skor 0.88  ort. fark 0.38 sn  en büyük 0.61 sn | Çipte oluşan ısı ise arkaya, tabandaki metal kanatlara akar.
+09 tamam  skor 0.85  ort. fark 0.14 sn  en büyük 0.30 sn | Tıpkı mutfağı arkada olan bir lokanta gibi: ocak yanar, salona sıcak gelmez.
+10 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.23 sn | Yani aynı ışık; biri ısısını önüne saçıyor, öteki arkasına saklıyor.

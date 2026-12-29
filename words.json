@@ -1,0 +1,548 @@
+{
+"words": [
+{
+"word": "Aynı",
+"start": 0.06,
+"end": 0.282
+},
+{
+"word": "ışık,",
+"start": 0.323,
+"end": 0.585
+},
+{
+"word": "ama",
+"start": 0.806,
+"end": 0.927
+},
+{
+"word": "biri",
+"start": 0.988,
+"end": 1.23
+},
+{
+"word": "elini",
+"start": 1.31,
+"end": 1.512
+},
+{
+"word": "yakıyor.",
+"start": 1.532,
+"end": 1.834
+},
+{
+"word": "Eski",
+"start": 2.072,
+"end": 2.293
+},
+{
+"word": "ampulün",
+"start": 2.353,
+"end": 2.654
+},
+{
+"word": "içinde",
+"start": 2.694,
+"end": 3.015
+},
+{
+"word": "incecik",
+"start": 3.176,
+"end": 3.537
+},
+{
+"word": "bir",
+"start": 3.597,
+"end": 3.657
+},
+{
+"word": "tel",
+"start": 3.697,
+"end": 3.938
+},
+{
+"word": "kıpkırmızı",
+"start": 4.079,
+"end": 4.6
+},
+{
+"word": "kızarır.",
+"start": 4.64,
+"end": 4.941
+},
+{
+"word": "Ama",
+"start": 5.28,
+"end": 5.441
+},
+{
+"word": "o",
+"start": 5.501,
+"end": 5.541
+},
+{
+"word": "kızgın",
+"start": 5.581,
+"end": 5.964
+},
+{
+"word": "tel,",
+"start": 6.004,
+"end": 6.245
+},
+{
+"word": "enerjinin",
+"start": 6.487,
+"end": 6.949
+},
+{
+"word": "yaklaşık",
+"start": 6.99,
+"end": 7.392
+},
+{
+"word": "onda",
+"start": 7.513,
+"end": 7.754
+},
+{
+"word": "dokuzunu",
+"start": 7.794,
+"end": 8.217
+},
+{
+"word": "ısı",
+"start": 8.378,
+"end": 8.599
+},
+{
+"word": "olarak",
+"start": 8.619,
+"end": 8.881
+},
+{
+"word": "saçar.",
+"start": 8.901,
+"end": 9.182
+},
+{
+"word": "Işık",
+"start": 9.5,
+"end": 9.701
+},
+{
+"word": "diye",
+"start": 9.761,
+"end": 9.921
+},
+{
+"word": "ödediğin",
+"start": 9.961,
+"end": 10.282
+},
+{
+"word": "elektrik,",
+"start": 10.342,
+"end": 10.762
+},
+{
+"word": "aslında",
+"start": 11.003,
+"end": 11.283
+},
+{
+"word": "küçük",
+"start": 11.323,
+"end": 11.584
+},
+{
+"word": "bir",
+"start": 11.624,
+"end": 11.724
+},
+{
+"word": "soba",
+"start": 11.744,
+"end": 11.984
+},
+{
+"word": "yakıyor.",
+"start": 12.004,
+"end": 12.285
+},
+{
+"word": "Peki",
+"start": 12.523,
+"end": 12.765
+},
+{
+"word": "LED",
+"start": 12.987,
+"end": 13.209
+},
+{
+"word": "neden",
+"start": 13.249,
+"end": 13.491
+},
+{
+"word": "serin",
+"start": 13.532,
+"end": 13.754
+},
+{
+"word": "kalıyor?",
+"start": 13.774,
+"end": 14.097
+},
+{
+"word": "Aslında",
+"start": 14.335,
+"end": 14.615
+},
+{
+"word": "kalmıyor:",
+"start": 14.676,
+"end": 15.096
+},
+{
+"word": "o",
+"start": 15.336,
+"end": 15.376
+},
+{
+"word": "da",
+"start": 15.417,
+"end": 15.497
+},
+{
+"word": "ısınıyor,",
+"start": 15.537,
+"end": 15.937
+},
+{
+"word": "ama",
+"start": 16.178,
+"end": 16.298
+},
+{
+"word": "ısısını",
+"start": 16.438,
+"end": 16.879
+},
+{
+"word": "ışığa",
+"start": 17.019,
+"end": 17.299
+},
+{
+"word": "karıştırmıyor.",
+"start": 17.319,
+"end": 17.88
+},
+{
+"word": "LED'de",
+"start": 18.177,
+"end": 18.458
+},
+{
+"word": "kızan",
+"start": 18.538,
+"end": 18.839
+},
+{
+"word": "tel",
+"start": 18.859,
+"end": 19.08
+},
+{
+"word": "yok;",
+"start": 19.12,
+"end": 19.301
+},
+{
+"word": "minik",
+"start": 19.641,
+"end": 19.882
+},
+{
+"word": "bir",
+"start": 19.922,
+"end": 20.002
+},
+{
+"word": "çip,",
+"start": 20.043,
+"end": 20.303
+},
+{
+"word": "elektriği",
+"start": 20.484,
+"end": 20.945
+},
+{
+"word": "doğrudan",
+"start": 21.005,
+"end": 21.467
+},
+{
+"word": "ışığa",
+"start": 21.567,
+"end": 21.828
+},
+{
+"word": "çevirir.",
+"start": 21.868,
+"end": 22.149
+},
+{
+"word": "Bu",
+"start": 22.446,
+"end": 22.527
+},
+{
+"word": "yüzden",
+"start": 22.547,
+"end": 22.828
+},
+{
+"word": "önden",
+"start": 22.948,
+"end": 23.209
+},
+{
+"word": "gelen",
+"start": 23.25,
+"end": 23.471
+},
+{
+"word": "ışıkla",
+"start": 23.551,
+"end": 23.872
+},
+{
+"word": "sıcaklık",
+"start": 23.912,
+"end": 24.314
+},
+{
+"word": "gelmez.",
+"start": 24.354,
+"end": 24.716
+},
+{
+"word": "Çipte",
+"start": 25.195,
+"end": 25.476
+},
+{
+"word": "oluşan",
+"start": 25.496,
+"end": 25.798
+},
+{
+"word": "ısı",
+"start": 25.879,
+"end": 26.06
+},
+{
+"word": "ise",
+"start": 26.08,
+"end": 26.281
+},
+{
+"word": "arkaya,",
+"start": 26.562,
+"end": 26.944
+},
+{
+"word": "tabandaki",
+"start": 27.145,
+"end": 27.608
+},
+{
+"word": "metal",
+"start": 27.668,
+"end": 27.93
+},
+{
+"word": "kanatlara",
+"start": 27.95,
+"end": 28.332
+},
+{
+"word": "akar.",
+"start": 28.352,
+"end": 28.573
+},
+{
+"word": "Tıpkı",
+"start": 28.992,
+"end": 29.254
+},
+{
+"word": "mutfağı",
+"start": 29.334,
+"end": 29.676
+},
+{
+"word": "arkada",
+"start": 29.776,
+"end": 30.098
+},
+{
+"word": "olan",
+"start": 30.118,
+"end": 30.319
+},
+{
+"word": "bir",
+"start": 30.339,
+"end": 30.42
+},
+{
+"word": "lokanta",
+"start": 30.44,
+"end": 30.782
+},
+{
+"word": "gibi:",
+"start": 30.802,
+"end": 30.962
+},
+{
+"word": "ocak",
+"start": 31.324,
+"end": 31.566
+},
+{
+"word": "yanar,",
+"start": 31.626,
+"end": 31.907
+},
+{
+"word": "salona",
+"start": 32.128,
+"end": 32.45
+},
+{
+"word": "sıcak",
+"start": 32.47,
+"end": 32.732
+},
+{
+"word": "gelmez.",
+"start": 32.752,
+"end": 33.134
+},
+{
+"word": "Yani",
+"start": 33.511,
+"end": 33.752
+},
+{
+"word": "aynı",
+"start": 33.952,
+"end": 34.193
+},
+{
+"word": "ışık;",
+"start": 34.253,
+"end": 34.513
+},
+{
+"word": "biri",
+"start": 34.793,
+"end": 34.954
+},
+{
+"word": "ısısını",
+"start": 35.094,
+"end": 35.475
+},
+{
+"word": "önüne",
+"start": 35.575,
+"end": 35.835
+},
+{
+"word": "saçıyor,",
+"start": 35.855,
+"end": 36.236
+},
+{
+"word": "öteki",
+"start": 36.516,
+"end": 36.757
+},
+{
+"word": "arkasına",
+"start": 36.837,
+"end": 37.177
+},
+{
+"word": "saklıyor.",
+"start": 37.217,
+"end": 37.558
+}
+],
+"lines": [
+{
+"text": "Aynı ışık, ama biri elini yakıyor.",
+"start": 0.042,
+"end": 1.835
+},
+{
+"text": "Eski ampulün içinde incecik bir tel kıpkırmızı kızarır.",
+"start": 2.052,
+"end": 5.042
+},
+{
+"text": "Ama o kızgın tel, enerjinin yaklaşık onda dokuzunu ısı olarak saçar.",
+"start": 5.259,
+"end": 9.223
+},
+{
+"text": "Işık diye ödediğin elektrik, aslında küçük bir soba yakıyor.",
+"start": 9.44,
+"end": 12.325
+},
+{
+"text": "Peki LED neden serin kalıyor?",
+"start": 12.542,
+"end": 14.118
+},
+{
+"text": "Aslında kalmıyor: o da ısınıyor, ama ısısını ışığa karıştırmıyor.",
+"start": 14.335,
+"end": 17.92
+},
+{
+"text": "LED'de kızan tel yok; minik bir çip, elektriği doğrudan ışığa çevirir.",
+"start": 18.137,
+"end": 22.229
+},
+{
+"text": "Bu yüzden önden gelen ışıkla sıcaklık gelmez.",
+"start": 22.446,
+"end": 24.736
+},
+{
+"text": "Çipte oluşan ısı ise arkaya, tabandaki metal kanatlara akar.",
+"start": 24.953,
+"end": 28.614
+},
+{
+"text": "Tıpkı mutfağı arkada olan bir lokanta gibi: ocak yanar, salona sıcak gelmez.",
+"start": 28.831,
+"end": 33.114
+},
+{
+"text": "Yani aynı ışık; biri ısısını önüne saçıyor, öteki arkasına saklıyor.",
+"start": 33.331,
+"end": 37.498
+}
+],
+"duration": 37.715,
+"hizalama": "whisperx-tr"
+}
