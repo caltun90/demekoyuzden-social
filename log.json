@@ -2195,6 +2195,12 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "gentle music box (Yuval, CC0)",
-  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok)."
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Buffer YouTube, TikTok ve Instagram 19:00 (üçünde de isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 video denendi, yanıt true ama okuyunca boş).",
+  "youtube": "Buffer 2026-12-29 19:00 (isAiGenerated: true)",
+  "buffer": {
+   "youtube": "6b3368cc7cf40506c8876a01",
+   "tiktok": "6b3368cd28d8733306f3ae22",
+   "instagram": "6b3368ce7cf40506c8876bad"
+  }
  }
 ]
