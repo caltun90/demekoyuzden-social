@@ -2171,6 +2171,30 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Bright Horizon 110 D (BaDoink, CC0)",
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Buffer'ın YouTube sınırı bugün 0 göründü (LimitReachedError); Short yt_upload.py ile 12:00'ye doğrudan yüklendi, TikTok ve Instagram Buffer'dan 12:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "HnULswghtj8 (yt_upload.py, 2026-12-29 12:00)",
+  "buffer": {
+   "tiktok": "6b3367ee540cfa94438ecfa8",
+   "instagram": "6b3367ef540cfa94438ecfaa"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "goz-kirpma",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Gözünü kırpınca dünya neden bir an kararmaz? (kapak kapanınca göze giren ışık büyük ölçüde kesilir; uyanık zamanın yüzde 3-8'i kapalı gözle geçer; UCL 2005 çalışmasında gönüllülere ışık geçirmez gözlük takılıp ışık ağızdan verildi, retina kırpışta da aydınlık kaldı, ama fMRI'da her kırpışta görme bölgeleri sustu; karanlığı saklayan beyin; sinemada kareler arası karanlık benzetmesi). Çizgi stili, kalıp A (izleyici göz kırpar), göz ve görme; göz, kapak, gözlük, ışık lifi, beyin, film şeridi kodla çizildi; zeminler kadrodan, kişi emre.",
+  "baslik": "Göz kırptığında karanlık nereye gidiyor? Beyin sana göstermiyor",
+  "kaynaklar": [
+   "Bristow, Haynes, Sylvester, Frith, Rees: Blinking suppresses the neural response to unchanging retinal stimulation, Current Biology 15:1296-1300 (2005)",
+   "UCL basın bülteni (EurekAlert, 2005) / Scientific American",
+   "Rochester Üniversitesi: Why do we blink so much? (2024)",
+   "Live Science: Why we blink without noticing"
+  ],
+  "sure_sn": 39.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "gentle music box (Yuval, CC0)",
   "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok)."
  }
 ]
