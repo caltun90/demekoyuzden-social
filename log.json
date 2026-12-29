@@ -2153,5 +2153,24 @@
    "tiktok": "6b321814db0813d082b6a7c9",
    "instagram": "6b321814292e10551fc2a172"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "led-ampul",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "LED ampul neden eski ampul kadar ısınmaz? (akkor ampulün kızgın teli enerjinin yaklaşık yüzde 90'ını ısı olarak saçar; LED'de kızan tel yok, çip elektriği doğrudan ışığa çevirir, önden gelen ışıkla ısı gelmez; LED de ısınır ama ısı arkadaki metal kanatlara, ısı emiciye akar; mutfağı arkada olan lokanta benzetmesi). Çizgi stili, kalıp B; ampuller, kesitler, ısı dalgaları ve lokanta kodla çizildi; zeminler kadrodan, kişi emre.",
+  "baslik": "LED ampul neden elini yakmaz? Isınıyor, ama ısıyı arkasına saklıyor",
+  "kaynaklar": [
+   "ABD Enerji Bakanlığı (energy.gov), Energy Saver: LED Lighting",
+   "ENERGY STAR (EPA): Learn about LED lighting",
+   "Penn State, EGEE 102: Types of Lighting, Incandescent Bulbs",
+   "ABD Enerji Bakanlığı, Thermal Management of White LEDs"
+  ],
+  "sure_sn": 38.1,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Bright Horizon 110 D (BaDoink, CC0)",
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok)."
  }
 ]
