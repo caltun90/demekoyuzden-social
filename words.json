@@ -1,0 +1,523 @@
+{
+"words": [
+{
+"word": "Heyecanlanınca",
+"start": 0.02,
+"end": 0.624
+},
+{
+"word": "midende",
+"start": 0.665,
+"end": 0.987
+},
+{
+"word": "bir",
+"start": 1.007,
+"end": 1.088
+},
+{
+"word": "şey",
+"start": 1.108,
+"end": 1.188
+},
+{
+"word": "kıpırdıyor,",
+"start": 1.229,
+"end": 1.531
+},
+{
+"word": "değil",
+"start": 1.551,
+"end": 1.652
+},
+{
+"word": "mi?",
+"start": 1.672,
+"end": 1.732
+},
+{
+"word": "Sahneye",
+"start": 2.09,
+"end": 2.411
+},
+{
+"word": "çıkmadan",
+"start": 2.451,
+"end": 2.832
+},
+{
+"word": "hemen",
+"start": 2.912,
+"end": 3.213
+},
+{
+"word": "önce,",
+"start": 3.253,
+"end": 3.514
+},
+{
+"word": "o",
+"start": 3.775,
+"end": 3.815
+},
+{
+"word": "tuhaf",
+"start": 3.915,
+"end": 4.237
+},
+{
+"word": "kıpırtı",
+"start": 4.277,
+"end": 4.578
+},
+{
+"word": "başlar.",
+"start": 4.598,
+"end": 4.899
+},
+{
+"word": "Midende",
+"start": 5.197,
+"end": 5.52
+},
+{
+"word": "kelebek",
+"start": 5.54,
+"end": 5.883
+},
+{
+"word": "yok",
+"start": 5.903,
+"end": 6.024
+},
+{
+"word": "tabii,",
+"start": 6.044,
+"end": 6.286
+},
+{
+"word": "ama",
+"start": 6.468,
+"end": 6.588
+},
+{
+"word": "bir",
+"start": 6.71,
+"end": 6.81
+},
+{
+"word": "şey",
+"start": 6.831,
+"end": 6.992
+},
+{
+"word": "gerçekten",
+"start": 7.032,
+"end": 7.496
+},
+{
+"word": "değişiyor.",
+"start": 7.516,
+"end": 7.879
+},
+{
+"word": "Heyecanlanınca",
+"start": 8.096,
+"end": 8.779
+},
+{
+"word": "beynin",
+"start": 8.82,
+"end": 9.161
+},
+{
+"word": "alarm",
+"start": 9.282,
+"end": 9.523
+},
+{
+"word": "verir",
+"start": 9.583,
+"end": 9.824
+},
+{
+"word": "ve",
+"start": 9.945,
+"end": 10.025
+},
+{
+"word": "kana",
+"start": 10.146,
+"end": 10.367
+},
+{
+"word": "adrenalin",
+"start": 10.467,
+"end": 10.869
+},
+{
+"word": "karışır.",
+"start": 10.889,
+"end": 11.19
+},
+{
+"word": "Vücut,",
+"start": 11.71,
+"end": 11.971
+},
+{
+"word": "kaçmaya",
+"start": 12.072,
+"end": 12.555
+},
+{
+"word": "ya",
+"start": 12.595,
+"end": 12.675
+},
+{
+"word": "da",
+"start": 12.696,
+"end": 12.776
+},
+{
+"word": "savaşmaya",
+"start": 12.796,
+"end": 13.259
+},
+{
+"word": "hazırlanır.",
+"start": 13.279,
+"end": 13.661
+},
+{
+"word": "Kalp",
+"start": 14.161,
+"end": 14.382
+},
+{
+"word": "hızlanır,",
+"start": 14.423,
+"end": 14.906
+},
+{
+"word": "kan",
+"start": 15.087,
+"end": 15.288
+},
+{
+"word": "kaslara",
+"start": 15.369,
+"end": 15.751
+},
+{
+"word": "koşar;",
+"start": 15.771,
+"end": 16.073
+},
+{
+"word": "sindirim",
+"start": 16.395,
+"end": 16.717
+},
+{
+"word": "bekleyebilir.",
+"start": 16.737,
+"end": 17.2
+},
+{
+"word": "Mideye",
+"start": 17.498,
+"end": 17.819
+},
+{
+"word": "giden",
+"start": 17.84,
+"end": 18.061
+},
+{
+"word": "kan",
+"start": 18.121,
+"end": 18.322
+},
+{
+"word": "azalır,",
+"start": 18.423,
+"end": 18.725
+},
+{
+"word": "bağırsağın",
+"start": 19.046,
+"end": 19.469
+},
+{
+"word": "düzenli",
+"start": 19.489,
+"end": 19.791
+},
+{
+"word": "kasılması",
+"start": 19.811,
+"end": 20.193
+},
+{
+"word": "aksar.",
+"start": 20.253,
+"end": 20.474
+},
+{
+"word": "Midenin",
+"start": 21.013,
+"end": 21.353
+},
+{
+"word": "kendi",
+"start": 21.393,
+"end": 21.713
+},
+{
+"word": "sinirleri",
+"start": 21.734,
+"end": 22.194
+},
+{
+"word": "bu",
+"start": 22.294,
+"end": 22.374
+},
+{
+"word": "ani",
+"start": 22.535,
+"end": 22.795
+},
+{
+"word": "değişimi",
+"start": 22.835,
+"end": 23.176
+},
+{
+"word": "beyne",
+"start": 23.236,
+"end": 23.496
+},
+{
+"word": "bildirir.",
+"start": 23.516,
+"end": 23.816
+},
+{
+"word": "Bilim",
+"start": 24.675,
+"end": 24.855
+},
+{
+"word": "insanlarına",
+"start": 24.895,
+"end": 25.316
+},
+{
+"word": "göre",
+"start": 25.357,
+"end": 25.557
+},
+{
+"word": "kelebek",
+"start": 25.637,
+"end": 25.958
+},
+{
+"word": "dediğin",
+"start": 25.978,
+"end": 26.219
+},
+{
+"word": "kıpırtı,",
+"start": 26.259,
+"end": 26.66
+},
+{
+"word": "büyük",
+"start": 26.88,
+"end": 27.101
+},
+{
+"word": "ihtimalle",
+"start": 27.141,
+"end": 27.522
+},
+{
+"word": "bu",
+"start": 27.582,
+"end": 27.662
+},
+{
+"word": "haber.",
+"start": 27.682,
+"end": 27.963
+},
+{
+"word": "Tıpkı",
+"start": 28.461,
+"end": 28.682
+},
+{
+"word": "alarm",
+"start": 28.802,
+"end": 29.043
+},
+{
+"word": "çalınca",
+"start": 29.063,
+"end": 29.405
+},
+{
+"word": "bantları",
+"start": 29.465,
+"end": 29.846
+},
+{
+"word": "duran",
+"start": 29.866,
+"end": 30.047
+},
+{
+"word": "bir",
+"start": 30.067,
+"end": 30.147
+},
+{
+"word": "fabrika",
+"start": 30.167,
+"end": 30.529
+},
+{
+"word": "gibi:",
+"start": 30.549,
+"end": 30.729
+},
+{
+"word": "herkes",
+"start": 31.01,
+"end": 31.352
+},
+{
+"word": "kapıya",
+"start": 31.392,
+"end": 31.633
+},
+{
+"word": "koşar.",
+"start": 31.653,
+"end": 31.914
+},
+{
+"word": "Yani",
+"start": 32.432,
+"end": 32.653
+},
+{
+"word": "o",
+"start": 32.814,
+"end": 32.854
+},
+{
+"word": "kıpırtı",
+"start": 32.894,
+"end": 33.255
+},
+{
+"word": "kelebek",
+"start": 33.275,
+"end": 33.656
+},
+{
+"word": "değil;",
+"start": 33.697,
+"end": 33.937
+},
+{
+"word": "midene",
+"start": 34.259,
+"end": 34.58
+},
+{
+"word": "kadar",
+"start": 34.6,
+"end": 34.82
+},
+{
+"word": "ulaşan",
+"start": 34.921,
+"end": 35.262
+},
+{
+"word": "bir",
+"start": 35.302,
+"end": 35.402
+},
+{
+"word": "alarm.",
+"start": 35.523,
+"end": 35.784
+}
+],
+"lines": [
+{
+"text": "Heyecanlanınca midende bir şey kıpırdıyor, değil mi?",
+"start": 0.042,
+"end": 1.753
+},
+{
+"text": "Sahneye çıkmadan hemen önce, o tuhaf kıpırtı başlar.",
+"start": 1.969,
+"end": 4.939
+},
+{
+"text": "Midende kelebek yok tabii, ama bir şey gerçekten değişiyor.",
+"start": 5.156,
+"end": 7.9
+},
+{
+"text": "Heyecanlanınca beynin alarm verir ve kana adrenalin karışır.",
+"start": 8.116,
+"end": 11.251
+},
+{
+"text": "Vücut, kaçmaya ya da savaşmaya hazırlanır.",
+"start": 11.468,
+"end": 13.722
+},
+{
+"text": "Kalp hızlanır, kan kaslara koşar; sindirim bekleyebilir.",
+"start": 13.939,
+"end": 17.241
+},
+{
+"text": "Mideye giden kan azalır, bağırsağın düzenli kasılması aksar.",
+"start": 17.457,
+"end": 20.515
+},
+{
+"text": "Midenin kendi sinirleri bu ani değişimi beyne bildirir.",
+"start": 20.732,
+"end": 24.137
+},
+{
+"text": "Bilim insanlarına göre kelebek dediğin kıpırtı, büyük ihtimalle bu haber.",
+"start": 24.354,
+"end": 27.983
+},
+{
+"text": "Tıpkı alarm çalınca bantları duran bir fabrika gibi: herkes kapıya koşar.",
+"start": 28.2,
+"end": 31.954
+},
+{
+"text": "Yani o kıpırtı kelebek değil; midene kadar ulaşan bir alarm.",
+"start": 32.171,
+"end": 35.764
+}
+],
+"duration": 35.981,
+"hizalama": "whisperx-tr"
+}
