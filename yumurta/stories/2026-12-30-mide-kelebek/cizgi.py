@@ -290,7 +290,7 @@ def kur(s):
         ef_yol_akis(o, t, t_bi, c[8] + .1, yol, cam, n=4, hiz=.8, renk=SARI, r=20)
     PL.append(Plan(c[7], c[8], GOVDE, [(c[7], 1440, 700, 1.35), (c[8], 1440, 560, 1.45)],
         efektler=[ef7,
-                  lambda o, t, cam: ef_etiket(o, t, t_bi + .3, c[8] + .1, (930, 760), 'mide sinirleri', kx(cam), (200, 150, 20), 48),
+                  lambda o, t, cam: ef_etiket(o, t, t_bi + .3, c[8] + .1, (800, 860), 'mide sinirleri', kx(cam), (200, 150, 20), 48),
                   lambda o, t, cam: ef_etiket(o, t, W('beyne') - .2, c[8] + .1, (900, 200), 'beyne haber', kx(cam), KOYU, 48)]))
 
     # 8) Kelebek dediğin kıpırtı büyük ihtimalle bu haber: sinyaller kelebeğe dönüşür
