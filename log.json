@@ -2202,5 +2202,23 @@
    "tiktok": "6b3368cd28d8733306f3ae22",
    "instagram": "6b3368ce7cf40506c8876bad"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "gokdelen-temel",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Gökdelen yumuşak toprakta neden batmaz? (yumuşak toprak ağır binayı tek başına taşıyamaz; bina beton bir tablaya ve toprağın derinine inen kazıklara oturur; kaya yakınsa kazık kayaya dayanır (uç direnci), kaya derindeyse yükü yan yüzündeki sürtünmeyle taşır; ıslak kuma sokulan parmak benzetmesi; Burj Halife 3,7 m tabla ve yaklaşık 50 m kazıklar). Çizgi stili, kalıp B, büyük yapı; kule, toprak kesiti, kazıklar, sürtünme okları, kum ve parmak kodla çizildi; zemin beyaz ve gokdelen-sehir, kişi emre.",
+  "baslik": "Gökdelen yumuşak toprakta neden batmaz? Toprak onu yanlarından tutuyor",
+  "kaynaklar": [
+   "Poulos ve Bunce: Foundation design for the Burj Dubai, 6th Int. Conf. on Case Histories in Geotechnical Engineering (2008)",
+   "Kouretzis, Fundamentals of Foundation Engineering, Newcastle Üniversitesi, 6.5 Load transfer mechanisms",
+   "Russo, Abagnara, Poulos, Small: Re-assessment of foundation settlements for the Burj Khalifa (2013)"
+  ],
+  "sure_sn": 36.2,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Sample 90 Bpm (deleted_user_4397472, CC0)",
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen topu Short'una gönderme yapar (ANALIZ 2. karar)."
  }
 ]
