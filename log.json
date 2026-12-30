@@ -2219,7 +2219,12 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Sample 90 Bpm (deleted_user_4397472, CC0)",
-  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen topu Short'una gönderme yapar (ANALIZ 2. karar)."
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen topu Short'una gönderme yapar (ANALIZ 2. karar). Buffer'ın YouTube sınırı 0 göründü; Short yt_upload.py ile 12:00'ye yüklendi, TikTok ve Instagram Buffer'dan 12:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "KvfwaqRNHPo (yt_upload.py, 2026-12-30 12:00)",
+  "buffer": {
+   "tiktok": "6b34b7e6f825697b22a74782",
+   "instagram": "6b34b7e683506ddadd26ab9f"
+  }
  },
  {
   "date": "2026-12-30",
@@ -2237,6 +2242,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Celestial Journey Of Phaethon (younoise, CC0)",
-  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). 19:00 listesinde 1, 2 ve 4 kaynak yüzünden ertelenmişti; 3 ayak-6 videosuna bir hafta dolmadığı için, 5 ve 6 göz konusu olduğu ve dün göz videosu çıktığı için (ANALIZ 3. karar: art arda iki gün değil) atlandı."
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). 19:00 listesinde 1, 2 ve 4 kaynak yüzünden ertelenmişti; 3 ayak-6 videosuna bir hafta dolmadığı için, 5 ve 6 göz konusu olduğu ve dün göz videosu çıktığı için (ANALIZ 3. karar: art arda iki gün değil) atlandı. Buffer YouTube gönderisini reddetti: 'Automatic publishing to YouTube is not available on the Free plan right now'. Short yt_upload.py ile 19:00'a yüklendi; TikTok ve Instagram Buffer'dan 19:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 video denendi).",
+  "youtube": "3zROT4xB9S8 (yt_upload.py, 2026-12-30 19:00)",
+  "buffer": {
+   "tiktok": "6b34ba4bea7c68aecb045a43",
+   "instagram": "6b34ba4b131484acae649d10"
+  }
  }
 ]
