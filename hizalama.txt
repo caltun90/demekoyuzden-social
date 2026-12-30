@@ -1,0 +1,11 @@
+WhisperX hizalama (tr, ses: voice.ogg): 87 kelime, 10/10 satır ölçüldü, tahminle ortalama fark 0.23 sn, en büyük 1.08 sn
+00 tamam  skor 0.86  ort. fark 0.04 sn  en büyük 0.08 sn | Gökdelen çamura basıyor, ama batmıyor.
+01 tamam  skor 0.88  ort. fark 0.03 sn  en büyük 0.07 sn | Yumuşak toprak, ağır bir binayı tek başına taşıyamaz.
+02 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.10 sn | Kuleyi doğrudan çamura koyarsan, kumdaki ayak gibi gömülür.
+03 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.08 sn | Peki nasıl duruyor?
+04 tamam  skor 0.98  ort. fark 0.08 sn  en büyük 0.26 sn | Çözüm, toprağın derinine inen beton kazıklar.
+05 tamam  skor 0.87  ort. fark 0.54 sn  en büyük 1.08 sn | Sert kaya yakınsa, kazık ona kadar iner ve masa ayağı gibi dayanır.
+06 tamam  skor 0.95  ort. fark 0.08 sn  en büyük 0.22 sn | Kaya çok derindeyse, kazık yükü yan yüzündeki sürtünmeyle taşır.
+07 tamam  skor 0.88  ort. fark 0.15 sn  en büyük 0.31 sn | Tıpkı ıslak kuma soktuğun parmak gibi: toprak onu her yandan sıkıca tutar.
+08 tamam  skor 0.92  ort. fark 0.54 sn  en büyük 0.92 sn | Burj Halife bile 3,7 metre kalın bir beton tablaya ve 50 metre inen kazıklara oturur.
+09 tamam  skor 0.83  ort. fark 0.15 sn  en büyük 0.33 sn | Yani gökdelen çamura basmıyor; çamurun içindeki yüzlerce kazığa tutunuyor.
