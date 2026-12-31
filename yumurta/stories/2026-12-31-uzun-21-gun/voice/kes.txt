@@ -1,0 +1,117 @@
+000 tamam 1.00 2.14 sn | Yeni yılda spora başlamaya karar verdin.
+001 tamam 1.00 4.65 sn | Saat gece yarısı, dışarıda havai fişekler patlıyor ve sen kendine söz veriyorsun.
+002 tamam 1.00 5.34 sn | Bu yıl her sabah koşacaksın, şekeri bırakacaksın, telefona daha az bakacaksın.
+003 tamam 1.00 3.26 sn | Bir de şunu duymuşsun: bir alışkanlık yirmi bir günde oturur.
+004 tamam 1.00 3.22 sn | Yani üç hafta dayanırsan, gerisi kendiliğinden gelecek.
+005 tamam 1.00 4.62 sn | Ama bilim insanları bu yirmi bir gün kuralını test ettiğinde, bambaşka bir sayı buldu.
+006 tamam 1.00 3.52 sn | Bu videoda sen, yeni yıl kararını tutmaya çalışan biri olacaksın.
+007 tamam 0.86 3.18 sn | Hikâye bir varsayım, ama anlatılan araştırmalar gerçek.
+008 tamam 0.83 2.37 sn | Bakalım bu kararın kaç gün yaşayacak.
+009 tamam 1.00 1.07 sn | Birinci gün.
+010 tamam 0.88 3.41 sn | Ocak sabahı, alarm çalıyor ve sen gerçekten kalkıyorsun.
+011 tamam 1.00 2.14 sn | Spor salonuna gidiyorsun ve şaşırıyorsun.
+012 tamam 1.00 3.70 sn | Salon tıklım tıklım, koşu bantlarının önünde sıra var.
+013 tamam 0.92 4.40 sn | Çünkü yeni yıla girerken sadece sen değil, milyonlarca insan aynı kararı verdi.
+014 tamam 1.00 2.97 sn | Psikologlar buna taze başlangıç etkisi diyor.
+015 tamam 0.92 4.40 sn | İki bin on dörtte Amerikalı araştırmacılar, bir üniversitenin spor salonu kayıtlarına baktı.
+016 tamam 1.00 5.26 sn | Haftanın, ayın ve yılın başında spor salonuna gidenlerin sayısı belirgin şekilde artıyordu.
+017 tamam 1.00 1.90 sn | Doğum günlerinden sonra da artıyordu.
+018 tamam 1.00 4.29 sn | İnternette "diyet" aramaları da aynı şekilde, her yeni başlangıçta zirve yapıyordu.
+019 tamam 1.00 4.27 sn | Sanki takvimdeki bir çizgi, eski seni geride bırakmana izin veriyor.
+020 tamam 1.00 2.53 sn | "O geçen yılın bendi, bu yıl yeni biriyim."
+021 tamam 1.00 3.05 sn | Bu his gerçekten işe yarıyor, ama sadece başlangıçta.
+022 tamam 1.00 2.06 sn | Yirmi bir gün efsanesi.
+023 tamam 0.75 2.77 sn | Peki o meşhur yirmi bir gün nereden çıktı?
+024 tamam 0.93 4.81 sn | Bin dokuz yüz altmışta Amerikalı bir estetik cerrah, kişisel gelişim üzerine bir kitap yazdı.
+025 tamam 1.00 4.92 sn | Kitabında, ameliyat olan hastalarının yeni yüzlerine yaklaşık yirmi bir günde alıştığını anlattı.
+026 tamam 0.90 3.51 sn | Yeni bir eve alışmanın da yaklaşık üç hafta sürdüğünü söyledi.
+027 tamam 1.00 2.96 sn | Ama bunlar ölçüm değil, kendi gözlemleriydi.
+028 tamam 1.00 2.51 sn | Üstelik "en az yirmi bir gün" diyordu.
+029 tamam 1.00 4.89 sn | Yıllar içinde "en az" kısmı kayboldu ve geriye akılda kalan o sayı kaldı.
+030 tamam 1.00 0.64 sn | Yirmi bir gün.
+031 tamam 1.00 2.72 sn | Kısa, net ve kulağa çok iyi geliyor.
+032 tamam 1.00 4.07 sn | Tek sorun, bir alışkanlık hakkında hiç test edilmemiş olmasıydı.
+033 tamam 1.00 1.25 sn | Gerçek sayı.
+034 tamam 0.93 5.19 sn | Londra'daki University College London'da psikolog Phillippa Lally ve ekibi bunu test etti.
+035 ZAYIF 0.60 2.02 sn | Sonuçları iki bin onda yayımlandı.
+036 tamam 1.00 4.80 sn | Yüze yakın gönüllüye, her gün yapacakları yeni bir sağlıklı davranış seçtirdiler.
+037 tamam 0.88 2.55 sn | Biri her öğle yemeğinde bir meyve yemeyi seçti.
+038 tamam 1.00 2.67 sn | Biri kahvaltıdan sonra bir şişe su içmeyi seçti.
+039 tamam 1.00 2.63 sn | Biri de her akşam yemekten önce koşmayı seçti.
+040 tamam 1.00 5.40 sn | Gönüllüler her gün, bu davranışı ne kadar düşünmeden, kendiliğinden yaptıklarını puanladı.
+041 tamam 1.00 4.36 sn | Araştırmacılar bu puanların ne zaman artmayı bırakıp düzleştiğine baktı.
+042 tamam 1.00 2.52 sn | Sonuç: ortalama altmış altı gün.
+043 tamam 1.00 2.79 sn | Yani yirmi bir günün üç katından fazla.
+044 tamam 1.00 3.19 sn | Ama asıl ilginç olan ortalama değil, aradaki fark.
+045 tamam 1.00 2.08 sn | Bir kişi on sekiz günde alışmıştı.
+046 tamam 1.00 3.96 sn | Başka birinin ise hesaplamalara göre iki yüz elli dört gün sürecekti.
+047 tamam 1.00 4.70 sn | Yani aynı deneyde, birinin üç haftası diğerinin sekiz ayıydı.
+048 tamam 1.00 1.17 sn | Fark neredeydi?
+049 tamam 1.00 4.27 sn | Bir bardak su içmek gibi basit davranışlar, çok daha çabuk otomatikleşiyordu.
+050 tamam 0.82 3.54 sn | Elli mekik çekmek gibi zor davranışlar ise çok daha uzun sürüyordu.
+051 tamam 1.00 3.16 sn | Senin sabah koşun, ne yazık ki ikinci gruba giriyor.
+052 tamam 1.00 6.30 sn | Ayakkabı, kıyafet, soğuk hava, yorgunluk; her biri patikanın üstünde ayrı bir taş.
+053 tamam 1.00 2.22 sn | Ve şimdi seni rahatlatacak bir şey.
+054 tamam 0.89 3.79 sn | Lally'nin gönüllüleri arada bir gün kaçırdığında, alışkanlık bozulmamıştı.
+055 tamam 0.80 2.22 sn | Bir günü atlamak süreci sıfırlamıyordu.
+056 tamam 1.00 4.73 sn | Ama sık sık atlayan, düzensiz olan gönüllülerde alışkanlık hiç oluşmadı.
+057 tamam 1.00 1.98 sn | Beyindeki patika.
+058 tamam 1.00 3.36 sn | Peki altmış altı gün boyunca kafanın içinde ne oluyor?
+059 tamam 1.00 2.05 sn | Beyni yemyeşil bir çayır gibi düşün.
+060 tamam 1.00 3.66 sn | Yeni bir davranış, uzun otların arasından ilk kez geçmek gibidir.
+061 tamam 1.00 2.91 sn | Her adımı düşünmen, iterek ilerlemen gerekir.
+062 tamam 1.00 4.55 sn | Ama aynı yoldan her gün geçersen, otlar ezilir ve bir patika açılır.
+063 tamam 1.00 3.29 sn | Bir süre sonra ayakların seni oraya kendiliğinden götürür.
+064 tamam 1.00 8.28 sn | Araştırmacılar bu geçişi, kararlarımızı veren ön beyinden, alışkanlıkları yürüten daha derin yapılara doğru bir kayma olarak anlatıyor.
+065 tamam 1.00 3.79 sn | Eski alışkanlıkların neden bu kadar güçlü olduğunu da bu açıklıyor.
+066 tamam 1.00 3.74 sn | Onlar yıllardır kullanılan geniş, düzgün yollar.
+067 tamam 1.00 3.73 sn | Üstelik bu yollar sandığından çok daha fazla.
+068 tamam 1.00 5.76 sn | Amerikalı psikolog Wendy Wood ve ekibi, öğrencilere her saat başı titreşen saatler taktı.
+069 tamam 1.00 4.37 sn | Saat her titreştiğinde öğrenciler o an ne yaptıklarını not etti.
+070 tamam 0.92 6.45 sn | Günlük davranışların yaklaşık yüzde kırkı, her gün aynı yerde, neredeyse düşünmeden yapılıyordu.
+071 tamam 0.89 5.30 sn | Yani gününün neredeyse yarısını, açılmış patikalarda otomatik pilotta geçiriyorsun.
+072 tamam 1.00 3.24 sn | Yeni karar ise henüz otların arasında bir iz.
+073 tamam 1.00 4.09 sn | Yorgun olduğun bir akşam, beynin doğal olarak geniş yolu seçiyor.
+074 tamam 1.00 1.23 sn | Çıkış günü.
+075 tamam 1.00 1.21 sn | Şimdi takvime dönelim.
+076 tamam 1.00 1.93 sn | Ocak ayının ikinci haftası geldi.
+077 tamam 1.00 4.42 sn | Hava soğuk, yatak sıcak ve alarm her zamankinden daha erken çalıyor gibi.
+078 tamam 1.00 6.83 sn | Spor uygulaması Strava, milyonlarca kullanıcısının verisine bakarak bu döneme bir isim verdi: bırakanlar günü.
+079 tamam 1.00 3.34 sn | Şirketin hesabına göre bu yıl o gün, on iki Ocak.
+080 tamam 1.00 3.77 sn | Yani birçok yeni yıl kararı, ilk iki haftayı bile göremiyor.
+081 tamam 1.00 5.96 sn | Strava'nın verisine göre Ocak başında açık bir hedef koyanlar, bu haftayı daha fazla atlatıyordu.
+082 tamam 1.00 3.70 sn | Belli bir yarışa bağlanan koşu planları da çok daha fazla tamamlanıyordu.
+083 tamam 1.00 5.27 sn | Yani belirsiz bir "spor yapacağım" değil, net bir hedef daha uzun yaşıyor.
+084 tamam 1.00 1.44 sn | Pahalı üyelik.
+085 tamam 1.00 3.55 sn | Belki de kendini zorlamak için pahalı bir yıllık üyelik aldın.
+086 tamam 1.00 1.82 sn | "Para verdim, mecburen giderim."
+087 tamam 0.80 5.13 sn | Ekonomistler Stefano DellaVigna ve Ulrike Malmendier tam olarak bunu inceledi.
+088 tamam 1.00 4.07 sn | Amerika'da üç spor salonunun binlerce üyesinin kayıtlarına baktılar.
+089 tamam 1.00 5.29 sn | Aylık yetmiş dolardan fazla ödeyen üyeler, ayda ortalama dört kereden biraz fazla gidiyordu.
+090 tamam 1.00 4.08 sn | Yani her ziyaret, onlara on yedi dolardan fazlaya patlıyordu.
+091 tamam 0.91 4.82 sn | Oysa aynı salonda on girişlik kart alsalar, girişi on dolara gelecekti.
+092 tamam 1.00 5.86 sn | Araştırmacılara göre insanlar, gelecekteki kendilerinin ne kadar kararlı olacağını abartıyordu.
+093 tamam 0.78 3.12 sn | Ocak'taki sen, Şubat'taki seni çok fazla tanımıyor.
+094 tamam 0.71 2.72 sn | Ocak'taki sen her sabah kalkacağını düşünüyor.
+095 tamam 1.00 3.58 sn | Şubat'taki sen ise yağmurlu bir sabah yorganı başına çekiyor.
+096 tamam 1.00 1.56 sn | Patikayı açmak.
+097 tamam 1.00 3.91 sn | Peki bilim, bu karara daha uzun bir ömür için ne öneriyor?
+098 tamam 1.00 2.02 sn | Birincisi, küçük başla.
+099 tamam 1.00 4.25 sn | Bir saatlik koşu yerine on dakikalık yürüyüş, patikayı daha hızlı açar.
+100 tamam 1.00 3.00 sn | İkincisi, davranışı her gün aynı işarete bağla.
+101 tamam 0.94 8.00 sn | Lally'nin gönüllüleri de davranışlarını hep bir günlük işaretin ardından yapıyordu: kahvaltıdan sonra, öğle yemeğinde, akşam yemeğinden önce.
+102 tamam 1.00 6.20 sn | Psikologlar buna "eğer, o zaman" planı diyor: eğer kahvemi bitirirsem, o zaman ayakkabılarımı giyerim.
+103 tamam 1.00 4.88 sn | Üçüncüsü, bir gün kaçırırsan dert etme, ama iki gün üst üste kaçırmamaya çalış.
+104 tamam 1.00 2.71 sn | Ve dördüncüsü, yirmi bir günde bitmedi diye pes etme.
+105 tamam 1.00 4.25 sn | Senin patikan belki altmış altı günde, belki daha geç açılacak.
+106 tamam 1.00 1.63 sn | Şimdi tekrar o geceye dön.
+107 tamam 1.00 2.77 sn | Havai fişekler patlıyor, takvim değişiyor.
+108 tamam 1.00 1.66 sn | Kendine yine söz veriyorsun.
+109 tamam 1.00 5.17 sn | Ama bu kez biliyorsun: asıl zor kısım ilk gün değil, ikinci haftanın soğuk sabahı.
+110 tamam 1.00 3.55 sn | Ve biliyorsun ki o sabah, sadece bir adım daha atman yetiyor.
+111 tamam 0.92 5.43 sn | Bu hikâyede yeni yıl kararını tutmaya çalışan kişi varsayımdı, ama anlatılan araştırmalar gerçek.
+112 tamam 1.00 5.24 sn | Bu video sağlık tavsiyesi değil; yeni bir egzersize başlamadan önce kendi durumunu bir uzmana danışabilirsin.
+113 tamam 1.00 2.56 sn | Sen bu yıl hangi alışkanlığı kazanmak istiyorsun?
+114 tamam 1.00 0.98 sn | Yorumlara yaz.
+115 tamam 1.00 0.77 sn | İyi seneler!
+116 tamam 1.00 1.84 sn | Bir sonraki videoda görüşmek üzere!
