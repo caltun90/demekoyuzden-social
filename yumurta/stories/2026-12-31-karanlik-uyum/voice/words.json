@@ -1,0 +1,552 @@
+{
+"words": [
+{
+"word": "Işığı",
+"start": 0.042,
+"end": 0.419
+},
+{
+"word": "kapattın",
+"start": 0.419,
+"end": 0.796
+},
+{
+"word": "ve",
+"start": 0.796,
+"end": 0.951
+},
+{
+"word": "bir",
+"start": 0.951,
+"end": 1.107
+},
+{
+"word": "an",
+"start": 1.107,
+"end": 1.262
+},
+{
+"word": "kör",
+"start": 1.262,
+"end": 1.417
+},
+{
+"word": "oldun.",
+"start": 1.417,
+"end": 1.684
+},
+{
+"word": "Odandasın,",
+"start": 1.9,
+"end": 2.5
+},
+{
+"word": "lambayı",
+"start": 2.759,
+"end": 3.272
+},
+{
+"word": "söndürüyorsun",
+"start": 3.272,
+"end": 4.087
+},
+{
+"word": "ve",
+"start": 4.087,
+"end": 4.299
+},
+{
+"word": "her",
+"start": 4.299,
+"end": 4.51
+},
+{
+"word": "yer",
+"start": 4.51,
+"end": 4.721
+},
+{
+"word": "simsiyah.",
+"start": 4.721,
+"end": 5.235
+},
+{
+"word": "Biraz",
+"start": 5.451,
+"end": 5.727
+},
+{
+"word": "sonra",
+"start": 5.727,
+"end": 6.002
+},
+{
+"word": "kapıyı,",
+"start": 6.002,
+"end": 6.393
+},
+{
+"word": "sonra",
+"start": 6.593,
+"end": 6.931
+},
+{
+"word": "eşyaları,",
+"start": 6.931,
+"end": 7.551
+},
+{
+"word": "yarım",
+"start": 7.851,
+"end": 8.116
+},
+{
+"word": "saat",
+"start": 8.116,
+"end": 8.382
+},
+{
+"word": "sonra",
+"start": 8.382,
+"end": 8.647
+},
+{
+"word": "halının",
+"start": 8.647,
+"end": 9.023
+},
+{
+"word": "desenini",
+"start": 9.023,
+"end": 9.509
+},
+{
+"word": "seçiyorsun.",
+"start": 9.509,
+"end": 9.995
+},
+{
+"word": "Sırrı,",
+"start": 10.212,
+"end": 10.695
+},
+{
+"word": "gözünün",
+"start": 10.954,
+"end": 11.396
+},
+{
+"word": "arkasındaki",
+"start": 11.396,
+"end": 12.099
+},
+{
+"word": "iki",
+"start": 12.099,
+"end": 12.411
+},
+{
+"word": "tür",
+"start": 12.411,
+"end": 12.594
+},
+{
+"word": "hücrede.",
+"start": 12.594,
+"end": 13.036
+},
+{
+"word": "Koni",
+"start": 13.253,
+"end": 13.535
+},
+{
+"word": "hücreleri",
+"start": 13.535,
+"end": 14.053
+},
+{
+"word": "renkleri",
+"start": 14.053,
+"end": 14.454
+},
+{
+"word": "görür,",
+"start": 14.454,
+"end": 14.736
+},
+{
+"word": "ama",
+"start": 15.061,
+"end": 15.345
+},
+{
+"word": "loşta",
+"start": 15.345,
+"end": 15.628
+},
+{
+"word": "pek",
+"start": 15.628,
+"end": 15.794
+},
+{
+"word": "işe",
+"start": 15.794,
+"end": 16.078
+},
+{
+"word": "yaramaz.",
+"start": 16.078,
+"end": 16.48
+},
+{
+"word": "Çubuk",
+"start": 16.696,
+"end": 16.995
+},
+{
+"word": "hücreler",
+"start": 16.995,
+"end": 17.418
+},
+{
+"word": "ise",
+"start": 17.418,
+"end": 17.717
+},
+{
+"word": "loş",
+"start": 17.717,
+"end": 17.892
+},
+{
+"word": "ışığın",
+"start": 17.892,
+"end": 18.315
+},
+{
+"word": "uzmanıdır;",
+"start": 18.315,
+"end": 18.863
+},
+{
+"word": "içlerinde",
+"start": 19.255,
+"end": 19.818
+},
+{
+"word": "rodopsin",
+"start": 19.818,
+"end": 20.253
+},
+{
+"word": "denen",
+"start": 20.253,
+"end": 20.561
+},
+{
+"word": "bir",
+"start": 20.561,
+"end": 20.74
+},
+{
+"word": "boya",
+"start": 20.74,
+"end": 21.047
+},
+{
+"word": "var.",
+"start": 21.047,
+"end": 21.226
+},
+{
+"word": "Parlak",
+"start": 21.443,
+"end": 21.767
+},
+{
+"word": "ışık",
+"start": 21.767,
+"end": 22.091
+},
+{
+"word": "bu",
+"start": 22.091,
+"end": 22.28
+},
+{
+"word": "boyayı",
+"start": 22.28,
+"end": 22.74
+},
+{
+"word": "ağartır",
+"start": 22.74,
+"end": 23.199
+},
+{
+"word": "ve",
+"start": 23.199,
+"end": 23.388
+},
+{
+"word": "çubuklar",
+"start": 23.388,
+"end": 23.847
+},
+{
+"word": "susar.",
+"start": 23.847,
+"end": 24.171
+},
+{
+"word": "Işık",
+"start": 24.388,
+"end": 24.64
+},
+{
+"word": "sönünce",
+"start": 24.64,
+"end": 24.997
+},
+{
+"word": "boya",
+"start": 24.997,
+"end": 25.249
+},
+{
+"word": "yeniden",
+"start": 25.249,
+"end": 25.606
+},
+{
+"word": "yapılır,",
+"start": 25.606,
+"end": 25.963
+},
+{
+"word": "ama",
+"start": 26.238,
+"end": 26.525
+},
+{
+"word": "bu",
+"start": 26.525,
+"end": 26.693
+},
+{
+"word": "yaklaşık",
+"start": 26.693,
+"end": 27.1
+},
+{
+"word": "yarım",
+"start": 27.1,
+"end": 27.388
+},
+{
+"word": "saat",
+"start": 27.388,
+"end": 27.675
+},
+{
+"word": "sürer.",
+"start": 27.675,
+"end": 27.963
+},
+{
+"word": "Tıpkı",
+"start": 28.179,
+"end": 28.428
+},
+{
+"word": "şarjı",
+"start": 28.428,
+"end": 28.676
+},
+{
+"word": "biten",
+"start": 28.676,
+"end": 28.925
+},
+{
+"word": "bir",
+"start": 28.925,
+"end": 29.07
+},
+{
+"word": "telefon",
+"start": 29.07,
+"end": 29.422
+},
+{
+"word": "gibi:",
+"start": 29.422,
+"end": 29.671
+},
+{
+"word": "prize",
+"start": 30.021,
+"end": 30.315
+},
+{
+"word": "takınca",
+"start": 30.315,
+"end": 30.731
+},
+{
+"word": "hemen",
+"start": 30.731,
+"end": 31.026
+},
+{
+"word": "açılmaz.",
+"start": 31.026,
+"end": 31.442
+},
+{
+"word": "Tam",
+"start": 31.659,
+"end": 31.842
+},
+{
+"word": "dolduğunda",
+"start": 31.842,
+"end": 32.419
+},
+{
+"word": "bile,",
+"start": 32.419,
+"end": 32.734
+},
+{
+"word": "bir",
+"start": 33.059,
+"end": 33.225
+},
+{
+"word": "an",
+"start": 33.225,
+"end": 33.391
+},
+{
+"word": "yanan",
+"start": 33.391,
+"end": 33.676
+},
+{
+"word": "parlak",
+"start": 33.676,
+"end": 33.961
+},
+{
+"word": "ışık",
+"start": 33.961,
+"end": 34.246
+},
+{
+"word": "boyayı",
+"start": 34.246,
+"end": 34.649
+},
+{
+"word": "yeniden",
+"start": 34.649,
+"end": 35.053
+},
+{
+"word": "ağartır.",
+"start": 35.053,
+"end": 35.457
+},
+{
+"word": "Yani",
+"start": 35.673,
+"end": 35.934
+},
+{
+"word": "kör",
+"start": 35.934,
+"end": 36.087
+},
+{
+"word": "olmadın;",
+"start": 36.087,
+"end": 36.457
+},
+{
+"word": "gözün",
+"start": 36.907,
+"end": 37.164
+},
+{
+"word": "karanlığa",
+"start": 37.164,
+"end": 37.635
+},
+{
+"word": "hazırlanıyor.",
+"start": 37.635,
+"end": 38.214
+}
+],
+"lines": [
+{
+"text": "Işığı kapattın ve bir an kör oldun.",
+"start": 0.042,
+"end": 1.684
+},
+{
+"text": "Odandasın, lambayı söndürüyorsun ve her yer simsiyah.",
+"start": 1.9,
+"end": 5.235
+},
+{
+"text": "Biraz sonra kapıyı, sonra eşyaları, yarım saat sonra halının desenini seçiyorsun.",
+"start": 5.451,
+"end": 9.995
+},
+{
+"text": "Sırrı, gözünün arkasındaki iki tür hücrede.",
+"start": 10.212,
+"end": 13.036
+},
+{
+"text": "Koni hücreleri renkleri görür, ama loşta pek işe yaramaz.",
+"start": 13.253,
+"end": 16.48
+},
+{
+"text": "Çubuk hücreler ise loş ışığın uzmanıdır; içlerinde rodopsin denen bir boya var.",
+"start": 16.696,
+"end": 21.226
+},
+{
+"text": "Parlak ışık bu boyayı ağartır ve çubuklar susar.",
+"start": 21.443,
+"end": 24.171
+},
+{
+"text": "Işık sönünce boya yeniden yapılır, ama bu yaklaşık yarım saat sürer.",
+"start": 24.388,
+"end": 27.963
+},
+{
+"text": "Tıpkı şarjı biten bir telefon gibi: prize takınca hemen açılmaz.",
+"start": 28.179,
+"end": 31.442
+},
+{
+"text": "Tam dolduğunda bile, bir an yanan parlak ışık boyayı yeniden ağartır.",
+"start": 31.659,
+"end": 35.457
+},
+{
+"text": "Yani kör olmadın; gözün karanlığa hazırlanıyor.",
+"start": 35.673,
+"end": 38.214
+}
+],
+"duration": 38.431
+}

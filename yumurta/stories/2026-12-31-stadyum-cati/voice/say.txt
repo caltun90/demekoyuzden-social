@@ -1,0 +1,10 @@
+Bu çatının ucunu hiçbir direk tutmuyor.
+Tribündesin ve sahayla arana tek bir direk girmiyor.
+Çatıyı yalnızca kenarından tutturursan, ucu ağırlıkla aşağı sarkar.
+Kirişi kalınlaştırırsan, bu kez çatı kendi ağırlığıyla boğuşur.
+İşin sırrı, bir bisiklet tekerleğinde saklı.
+Tekerlekte jant sıkışır, ortadaki göbek çekilir, teller ikisini gergin tutar.
+Stadyum çatısı da aynısı: dışta sıkışan dev bir halka, içte çekilen bir halka.
+Aradaki çelik halatlar, çatıyı davul derisi gibi gergin taşır.
+Ştutgart'taki stadyumda kırk halat, içteki halkayı havada tutar.
+Yani çatının ucunu direk değil, halatların çekişmesi tutuyor.
