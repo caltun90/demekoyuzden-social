@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 98 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.08 sn, en büyük 0.37 sn
+00 tamam  skor 0.83  ort. fark 0.04 sn  en büyük 0.11 sn | Işığı kapattın ve bir an kör oldun.
+01 tamam  skor 0.86  ort. fark 0.23 sn  en büyük 0.37 sn | Odandasın, lambayı söndürüyorsun ve her yer simsiyah.
+02 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.20 sn | Biraz sonra kapıyı, sonra eşyaları, yarım saat sonra halının desenini seçiyorsun.
+03 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.18 sn | Sırrı, gözünün arkasındaki iki tür hücrede.
+04 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.10 sn | Koni hücreleri renkleri görür, ama loşta pek işe yaramaz.
+05 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Çubuk hücreler ise loş ışığın uzmanıdır; içlerinde rodopsin denen bir boya var.
+06 tamam  skor 0.87  ort. fark 0.13 sn  en büyük 0.25 sn | Parlak ışık bu boyayı ağartır ve çubuklar susar.
+07 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.09 sn | Işık sönünce boya yeniden yapılır, ama bu yaklaşık yarım saat sürer.
+08 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.15 sn | Tıpkı şarjı biten bir telefon gibi: prize takınca hemen açılmaz.
+09 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.18 sn | Tam dolduğunda bile, bir an yanan parlak ışık boyayı yeniden ağartır.
+10 tamam  skor 0.90  ort. fark 0.08 sn  en büyük 0.15 sn | Yani kör olmadın; gözün karanlığa hazırlanıyor.
