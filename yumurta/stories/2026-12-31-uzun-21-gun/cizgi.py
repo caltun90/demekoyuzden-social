@@ -102,7 +102,7 @@ def kur(s):
 
     # ---------------------------------------------------------------- GİRİŞ (0-8)
     b0 = WL(0, 'spora')
-    P.append(Plan(0, c[1], KAPAK, [(0, 1700, 880, 1.25), (b0, 1680, 900, 1.32), (c[1], 1640, 920, 1.22)],
+    P.append(Plan(0, c[1], KAPAK, [(0, 1300, 640, 1.3), (b0, 1280, 650, 1.36), (c[1], 1260, 660, 1.3)],
                   efektler=[vurgu(0, kutu(YUZ, 260, 220), SARI, t0=b0)]))
     cues.append({'t': round(b0, 3), 'type': 'boom'})
     p1 = WL(1, 'havai')
@@ -266,7 +266,7 @@ def kur(s):
         'aspect': ASPECT,
         'planlar': P,
         'sure': son,
-        'kapak': {'dev': '21 gün değil!', 'alt': 'peki kaç gün?', 'until': 1.9, 'y': .10},
+        'kapak': {'dev': '21 gün?', 'alt': 'yanlış sayı', 'until': 1.9, 'y': .10},
         'sarsinti': sars,
         'kartlar': kartlar,
         'altyazi_y': .86,
