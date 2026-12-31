@@ -1,0 +1,478 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.081,
+"end": 0.161
+},
+{
+"word": "çatının",
+"start": 0.182,
+"end": 0.464
+},
+{
+"word": "ucunu",
+"start": 0.525,
+"end": 0.767
+},
+{
+"word": "hiçbir",
+"start": 0.807,
+"end": 1.13
+},
+{
+"word": "direk",
+"start": 1.15,
+"end": 1.352
+},
+{
+"word": "tutmuyor.",
+"start": 1.392,
+"end": 1.695
+},
+{
+"word": "Tribündesin",
+"start": 1.933,
+"end": 2.477
+},
+{
+"word": "ve",
+"start": 2.577,
+"end": 2.658
+},
+{
+"word": "sahayla",
+"start": 2.698,
+"end": 3.101
+},
+{
+"word": "arana",
+"start": 3.161,
+"end": 3.382
+},
+{
+"word": "tek",
+"start": 3.503,
+"end": 3.684
+},
+{
+"word": "bir",
+"start": 3.724,
+"end": 3.805
+},
+{
+"word": "direk",
+"start": 3.825,
+"end": 4.006
+},
+{
+"word": "girmiyor.",
+"start": 4.066,
+"end": 4.408
+},
+{
+"word": "Çatıyı",
+"start": 4.846,
+"end": 5.167
+},
+{
+"word": "yalnızca",
+"start": 5.207,
+"end": 5.608
+},
+{
+"word": "kenarından",
+"start": 5.648,
+"end": 6.089
+},
+{
+"word": "tutturursan,",
+"start": 6.11,
+"end": 6.651
+},
+{
+"word": "ucu",
+"start": 6.872,
+"end": 7.052
+},
+{
+"word": "ağırlıkla",
+"start": 7.173,
+"end": 7.594
+},
+{
+"word": "aşağı",
+"start": 7.634,
+"end": 7.855
+},
+{
+"word": "sarkar.",
+"start": 7.875,
+"end": 8.156
+},
+{
+"word": "Kirişi",
+"start": 8.674,
+"end": 8.915
+},
+{
+"word": "kalınlaştırırsan,",
+"start": 8.935,
+"end": 9.637
+},
+{
+"word": "bu",
+"start": 9.818,
+"end": 9.878
+},
+{
+"word": "kez",
+"start": 9.898,
+"end": 10.099
+},
+{
+"word": "çatı",
+"start": 10.139,
+"end": 10.4
+},
+{
+"word": "kendi",
+"start": 10.42,
+"end": 10.681
+},
+{
+"word": "ağırlığıyla",
+"start": 10.782,
+"end": 11.263
+},
+{
+"word": "boğuşur.",
+"start": 11.303,
+"end": 11.604
+},
+{
+"word": "İşin",
+"start": 12.163,
+"end": 12.363
+},
+{
+"word": "sırrı,",
+"start": 12.403,
+"end": 12.844
+},
+{
+"word": "bir",
+"start": 12.864,
+"end": 13.005
+},
+{
+"word": "bisiklet",
+"start": 13.045,
+"end": 13.466
+},
+{
+"word": "tekerleğinde",
+"start": 13.486,
+"end": 13.967
+},
+{
+"word": "saklı.",
+"start": 13.987,
+"end": 14.248
+},
+{
+"word": "Tekerlekte",
+"start": 14.726,
+"end": 15.168
+},
+{
+"word": "jant",
+"start": 15.229,
+"end": 15.45
+},
+{
+"word": "sıkışır,",
+"start": 15.49,
+"end": 15.871
+},
+{
+"word": "ortadaki",
+"start": 16.092,
+"end": 16.434
+},
+{
+"word": "göbek",
+"start": 16.474,
+"end": 16.715
+},
+{
+"word": "çekilir,",
+"start": 16.735,
+"end": 17.137
+},
+{
+"word": "teller",
+"start": 17.358,
+"end": 17.7
+},
+{
+"word": "ikisini",
+"start": 17.8,
+"end": 18.122
+},
+{
+"word": "gergin",
+"start": 18.142,
+"end": 18.443
+},
+{
+"word": "tutar.",
+"start": 18.483,
+"end": 18.704
+},
+{
+"word": "Stadyum",
+"start": 19.203,
+"end": 19.503
+},
+{
+"word": "çatısı",
+"start": 19.523,
+"end": 19.784
+},
+{
+"word": "da",
+"start": 19.804,
+"end": 19.884
+},
+{
+"word": "aynısı:",
+"start": 19.924,
+"end": 20.245
+},
+{
+"word": "dışta",
+"start": 20.606,
+"end": 20.866
+},
+{
+"word": "sıkışan",
+"start": 20.906,
+"end": 21.267
+},
+{
+"word": "dev",
+"start": 21.347,
+"end": 21.588
+},
+{
+"word": "bir",
+"start": 21.628,
+"end": 21.728
+},
+{
+"word": "halka,",
+"start": 21.768,
+"end": 22.109
+},
+{
+"word": "içte",
+"start": 22.369,
+"end": 22.63
+},
+{
+"word": "çekilen",
+"start": 22.67,
+"end": 23.051
+},
+{
+"word": "bir",
+"start": 23.091,
+"end": 23.171
+},
+{
+"word": "halka.",
+"start": 23.191,
+"end": 23.412
+},
+{
+"word": "Aradaki",
+"start": 23.93,
+"end": 24.211
+},
+{
+"word": "çelik",
+"start": 24.251,
+"end": 24.472
+},
+{
+"word": "halatlar,",
+"start": 24.512,
+"end": 24.914
+},
+{
+"word": "çatıyı",
+"start": 25.074,
+"end": 25.375
+},
+{
+"word": "davul",
+"start": 25.476,
+"end": 25.716
+},
+{
+"word": "derisi",
+"start": 25.757,
+"end": 26.018
+},
+{
+"word": "gibi",
+"start": 26.038,
+"end": 26.198
+},
+{
+"word": "gergin",
+"start": 26.258,
+"end": 26.559
+},
+{
+"word": "taşır.",
+"start": 26.6,
+"end": 26.84
+},
+{
+"word": "Stuttgart'taki",
+"start": 27.339,
+"end": 27.822
+},
+{
+"word": "stadyumda",
+"start": 27.862,
+"end": 28.284
+},
+{
+"word": "40",
+"start": 28.385,
+"end": 28.626
+},
+{
+"word": "halat,",
+"start": 28.687,
+"end": 28.988
+},
+{
+"word": "içteki",
+"start": 29.169,
+"end": 29.491
+},
+{
+"word": "halkayı",
+"start": 29.511,
+"end": 29.833
+},
+{
+"word": "havada",
+"start": 29.873,
+"end": 30.115
+},
+{
+"word": "tutar.",
+"start": 30.135,
+"end": 30.356
+},
+{
+"word": "Yani",
+"start": 30.815,
+"end": 31.035
+},
+{
+"word": "çatının",
+"start": 31.095,
+"end": 31.416
+},
+{
+"word": "ucunu",
+"start": 31.496,
+"end": 31.737
+},
+{
+"word": "direk",
+"start": 31.837,
+"end": 32.078
+},
+{
+"word": "değil,",
+"start": 32.098,
+"end": 32.338
+},
+{
+"word": "halatların",
+"start": 32.579,
+"end": 33.0
+},
+{
+"word": "çekişmesi",
+"start": 33.04,
+"end": 33.521
+},
+{
+"word": "tutuyor.",
+"start": 33.541,
+"end": 33.822
+}
+],
+"lines": [
+{
+"text": "Bu çatının ucunu hiçbir direk tutmuyor.",
+"start": 0.042,
+"end": 1.716
+},
+{
+"text": "Tribündesin ve sahayla arana tek bir direk girmiyor.",
+"start": 1.933,
+"end": 4.429
+},
+{
+"text": "Çatıyı yalnızca kenarından tutturursan, ucu ağırlıkla aşağı sarkar.",
+"start": 4.645,
+"end": 8.236
+},
+{
+"text": "Kirişi kalınlaştırırsan, bu kez çatı kendi ağırlığıyla boğuşur.",
+"start": 8.453,
+"end": 11.685
+},
+{
+"text": "İşin sırrı, bir bisiklet tekerleğinde saklı.",
+"start": 11.902,
+"end": 14.308
+},
+{
+"text": "Tekerlekte jant sıkışır, ortadaki göbek çekilir, teller ikisini gergin tutar.",
+"start": 14.525,
+"end": 18.765
+},
+{
+"text": "Stadyum çatısı da aynısı: dışta sıkışan dev bir halka, içte çekilen bir halka.",
+"start": 18.982,
+"end": 23.472
+},
+{
+"text": "Aradaki çelik halatlar, çatıyı davul derisi gibi gergin taşır.",
+"start": 23.689,
+"end": 26.901
+},
+{
+"text": "Stuttgart'taki stadyumda 40 halat, içteki halkayı havada tutar.",
+"start": 27.117,
+"end": 30.417
+},
+{
+"text": "Yani çatının ucunu direk değil, halatların çekişmesi tutuyor.",
+"start": 30.634,
+"end": 33.802
+}
+],
+"duration": 34.018,
+"hizalama": "whisperx-tr"
+}
