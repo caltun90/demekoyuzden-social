@@ -234,7 +234,7 @@ def kur(s):
                   lambda o, t, cam: ef_etiket(o, t, W('açılmaz') - .2, c[9] + .1, (640, 300), 'hemen açılmaz', cam, KIRMIZI, 56)]))
 
     # 9) KOMİK AN: tam dolmuşken bir an parlak ışık, boya yeniden ağarır
-    t_pa = W('parlak') - .2
+    t_pa = W('parlak', 2) - .2
     def ef9(o, t, cam):
         u = 1 - yuk(t, t_pa + .15, t_pa + .45)
         hucreler(o, cam, t, boya=u, koni_renk=.15, isik=_fade(t, t_pa, t_pa + .6, .1))
