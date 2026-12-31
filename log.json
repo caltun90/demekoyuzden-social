@@ -2298,6 +2298,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Mysterious spanish-ish music (Victor_Natas, CC0)",
-  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). 19:00 listesinde 1, 2 ve 4 kaynak yüzünden ertelenmişti; 3 (başını okşarken) ayak-6 videosuna yakın olduğu için ertelendi; 5 göz ve görme konusu olduğu için öne alındı (ANALIZ 3. karar: bu hafta ikinci göz videosu, art arda değil). Açıklamanın son cümlesi göz kırpma Short'una gönderme yapar."
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). 19:00 listesinde 1, 2 ve 4 kaynak yüzünden ertelenmişti; 3 (başını okşarken) ayak-6 videosuna yakın olduğu için ertelendi; 5 göz ve görme konusu olduğu için öne alındı (ANALIZ 3. karar: bu hafta ikinci göz videosu, art arda değil). Açıklamanın son cümlesi göz kırpma Short'una gönderme yapar. Buffer'ın ücretsiz planı YouTube'a otomatik yayını kapattığı için Short yt_upload.py ile 19:00'a yüklendi; TikTok ve Instagram Buffer'dan 19:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (13 güncelleme, yanıt true, okuyunca boş).",
+  "youtube": "NacsMbdsHOg (yt_upload.py, 2026-12-31 19:00)",
+  "buffer": {
+   "tiktok": "6b360bc70ddb17bb3e4dc443",
+   "instagram": "6b360bc8066df54c82f30664"
+  }
  }
 ]
