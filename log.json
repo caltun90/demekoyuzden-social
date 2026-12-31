@@ -2256,5 +2256,24 @@
   "baslik": "Yeni Yıl Kararın Kaç Gün Yaşar? 21 Gün Kuralının Gerçeği",
   "yatay_youtube": "PRaxzULQxb0",
   "stil": "cizgi"
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "stadyum-cati",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Stadyumun çatısı ortada direk yokken neden çökmez? (yalnızca kenarından tutturulan konsol çatının ucu sarkar, kalın kiriş kendi ağırlığıyla boğuşur; çözüm bisiklet tekerleği ilkesi: dışta sıkışan basınç halkası, içte çekilen çekme halkası, aradaki gergin radyal halatlar; Stuttgart Gottlieb-Daimler Stadyumu 40 halat). Çizgi stili, kalıp B, büyük yapı; tribün kesiti, çatı, kiriş, tekerlek, halkalar ve halatlar kodla çizildi; zemin beyaz, kişi emre.",
+  "baslik": "Stadyumun çatısını direk tutmuyorsa ne tutuyor? Bisiklet tekerleği gibi gergin",
+  "kaynaklar": [
+   "MIT DSpace: Structural performance of spoke wheel roof systems (tez)",
+   "TU Delft repository: Tensile-compression ring",
+   "schlaich bergermann partner: Gottlieb-Daimler-Stadium, Stuttgart (40 radyal halat)",
+   "Wikipedia: Tensile structure"
+  ],
+  "sure_sn": 34.5,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Street Museum (Dark Ambient BGM) (ChristmasKrumble666, CC0)",
+  "not": "Günlük görev üretti. Zemin kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen temeli Short'una gönderme yapar."
  }
 ]
