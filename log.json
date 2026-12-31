@@ -2274,6 +2274,11 @@
   "iskelet": "v1",
   "stil": "cizgi",
   "muzik": "Street Museum (Dark Ambient BGM) (ChristmasKrumble666, CC0)",
-  "not": "Günlük görev üretti. Zemin kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen temeli Short'una gönderme yapar."
+  "not": "Günlük görev üretti. Zemin kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi gökdelen temeli Short'una gönderme yapar. Buffer YouTube gönderisini reddetti ('Automatic publishing to YouTube is not available on the Free plan'); Short yt_upload.py ile 12:00'ye yüklendi, TikTok ve Instagram Buffer'dan 12:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "aHgwsTmdT6c (yt_upload.py, 2026-12-31 12:00)",
+  "buffer": {
+   "tiktok": "6b3609e4bb0f54f22dbd9b76",
+   "instagram": "6b3609e4897ea29066f1ec8d"
+  }
  }
 ]
