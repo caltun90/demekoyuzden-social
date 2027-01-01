@@ -2328,5 +2328,29 @@
    "tiktok": "6b375c6257624d7ef79edaaf",
    "instagram": "6b375c621ce30ac4b7e77303"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "iki-el",
+  "dilim": "19:00",
+  "konu_turu": "beden",
+  "konu": "Başını okşarken karnını neden daire çizerek ovamazsın? (her beyin yarısı karşı eli yönetir; iki yarıyı bağlayan sinir köprüsü, corpus callosum, bir elin planını öbürüne taşır ve hareketler birbirine karışır; köprüsü ameliyatla ayrılmış hastalarda bu uzaysal karışma görülmez, iki elle iki farklı şekli çizebilirler; ince duvarlı komşu benzetmesi). Çizgi stili, kalıp A (izleyici dener); eldivenli eller, beyin yarıları, köprü, sinyaller, iki şekil ve iki oda kodla çizildi; zeminler beyaz, oturma-odasi; kişi emre. Tavsiye yok.",
+  "baslik": "Başını okşa, karnını çevir: olmuyor mu? Suçlu elin değil, beyin köprün",
+  "kaynaklar": [
+   "Franz, Eliassen, Ivry, Gazzaniga (1996): Dissociation of spatial and temporal coupling in the bimanual movements of callosotomy patients, Psychological Science 7: 306-310",
+   "Kennerley ve ark. (2002): Callosotomy patients exhibit temporal uncoupling during continuous bimanual movements, Nature Neuroscience",
+   "Diedrichsen ve ark. (2003), Journal of Neuroscience",
+   "Swinnen (2002): Intermanual coordination, Nature Reviews Neuroscience"
+  ],
+  "sure_sn": 39.2,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Indoor Playground Ambience (Nielsvdb, CC0)",
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). 19:00 listesinin 3. konusu; ayak-6 videosundan 8 gün sonra. Göz ve görme bu hafta 2 kez yapıldığı için göz konusu seçilmedi. Açıklamanın son cümlesi ayak-6 Short'una gönderme yapar. Buffer YouTube gönderisini reddetti (Free plan); Short yt_upload.py ile 19:00'a yüklendi, TikTok ve Instagram Buffer'dan 19:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (12 güncelleme, yanıt true, okuyunca boş).",
+  "youtube": "zCaDTdMKcEY (yt_upload.py, 2027-01-01 19:00)",
+  "buffer": {
+   "tiktok": "6b375d677dc5efb2731b0999",
+   "instagram": "6b375d677dc5efb2731b09cd"
+  }
  }
 ]
