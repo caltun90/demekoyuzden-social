@@ -2304,5 +2304,29 @@
    "tiktok": "6b360bc70ddb17bb3e4dc443",
    "instagram": "6b360bc8066df54c82f30664"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "asma-kopru-kablo",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Asma köprünün kalın halatı neden tek parça değil? (Golden Gate'in her ana halatı 92 cm, 27.572 ince telden oluşur; tek parça çelik binlerce ton olur ve tek çatlakla kopar; teller makaralı tekerlekle tek tek karşıya taşınarak yaklaşık 6 ayda döşendi; bir tel koparsa yükü komşuları paylaşır; çubuk demeti benzetmesi). Çizgi stili, kalıp B, büyük yapı; köprü, halat kesiti, vinç, çatlayan çubuk, tekerlek ve çubuk demeti kodla çizildi; zemin beyaz, kişi emre.",
+  "baslik": "Köprünün kalın halatı tek parça mı? Aslında 27 bin ince tel",
+  "kaynaklar": [
+   "Golden Gate Bridge resmî sitesi: Design & Construction Stats (27.572 tel, 36 3/8 inç)",
+   "goldengate.org: Spinning the Main Cables",
+   "PBS American Experience: Spinning the Cables",
+   "NCHRP Report 534: Guidelines for Inspection and Strength Evaluation of Suspension Bridge Parallel Wire Cables"
+  ],
+  "sure_sn": 38.9,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Japan_Koto_My_Amateur_Improv_Session_1 (RutgerMuller, CC0)",
+  "not": "Günlük görev üretti. Zemin kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi stadyum çatısı Short'una gönderme yapar. Buffer YouTube gönderisini yine reddetti ('Automatic publishing to YouTube is not available on the Free plan'); Short yt_upload.py ile 12:00'ye yüklendi, TikTok ve Instagram Buffer'dan 12:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "20gXXg7uFKM (yt_upload.py, 2027-01-01 12:00)",
+  "buffer": {
+   "tiktok": "6b375c6257624d7ef79edaaf",
+   "instagram": "6b375c621ce30ac4b7e77303"
+  }
  }
 ]
