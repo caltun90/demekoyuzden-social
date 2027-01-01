@@ -1,0 +1,573 @@
+{
+"words": [
+{
+"word": "Başını",
+"start": 0.081,
+"end": 0.343
+},
+{
+"word": "okşarken",
+"start": 0.363,
+"end": 0.767
+},
+{
+"word": "karnını",
+"start": 0.868,
+"end": 1.15
+},
+{
+"word": "çevirebiliyor",
+"start": 1.17,
+"end": 1.533
+},
+{
+"word": "musun?",
+"start": 1.554,
+"end": 1.755
+},
+{
+"word": "Koltuktasın:",
+"start": 1.969,
+"end": 2.491
+},
+{
+"word": "bir",
+"start": 2.732,
+"end": 2.832
+},
+{
+"word": "elin",
+"start": 2.872,
+"end": 3.053
+},
+{
+"word": "başında",
+"start": 3.073,
+"end": 3.434
+},
+{
+"word": "pat",
+"start": 3.494,
+"end": 3.675
+},
+{
+"word": "pat,",
+"start": 3.715,
+"end": 4.016
+},
+{
+"word": "öbürü",
+"start": 4.197,
+"end": 4.437
+},
+{
+"word": "karnında",
+"start": 4.477,
+"end": 4.859
+},
+{
+"word": "daire",
+"start": 4.879,
+"end": 5.14
+},
+{
+"word": "çiziyor.",
+"start": 5.18,
+"end": 5.481
+},
+{
+"word": "Birkaç",
+"start": 5.715,
+"end": 5.977
+},
+{
+"word": "saniye",
+"start": 5.997,
+"end": 6.3
+},
+{
+"word": "sonra",
+"start": 6.32,
+"end": 6.623
+},
+{
+"word": "iki",
+"start": 6.784,
+"end": 6.986
+},
+{
+"word": "el",
+"start": 7.046,
+"end": 7.107
+},
+{
+"word": "de",
+"start": 7.167,
+"end": 7.228
+},
+{
+"word": "daire",
+"start": 7.268,
+"end": 7.531
+},
+{
+"word": "çizmeye",
+"start": 7.551,
+"end": 7.853
+},
+{
+"word": "başlar.",
+"start": 7.894,
+"end": 8.156
+},
+{
+"word": "Düzeltirsin,",
+"start": 8.471,
+"end": 9.016
+},
+{
+"word": "bu",
+"start": 9.238,
+"end": 9.298
+},
+{
+"word": "kez",
+"start": 9.318,
+"end": 9.5
+},
+{
+"word": "ikisi",
+"start": 9.56,
+"end": 9.802
+},
+{
+"word": "birden",
+"start": 9.822,
+"end": 10.085
+},
+{
+"word": "pat",
+"start": 10.105,
+"end": 10.266
+},
+{
+"word": "pat",
+"start": 10.286,
+"end": 10.407
+},
+{
+"word": "vurur.",
+"start": 10.447,
+"end": 10.609
+},
+{
+"word": "Hızlandıkça",
+"start": 10.904,
+"end": 11.569
+},
+{
+"word": "eller",
+"start": 11.71,
+"end": 12.013
+},
+{
+"word": "iyice",
+"start": 12.134,
+"end": 12.456
+},
+{
+"word": "birbirine",
+"start": 12.476,
+"end": 12.839
+},
+{
+"word": "karışır.",
+"start": 12.859,
+"end": 13.162
+},
+{
+"word": "Peki",
+"start": 13.416,
+"end": 13.638
+},
+{
+"word": "neden?",
+"start": 13.759,
+"end": 14.041
+},
+{
+"word": "Sağ",
+"start": 15.019,
+"end": 15.259
+},
+{
+"word": "elini",
+"start": 15.32,
+"end": 15.601
+},
+{
+"word": "beyninin",
+"start": 15.681,
+"end": 16.062
+},
+{
+"word": "sol",
+"start": 16.102,
+"end": 16.303
+},
+{
+"word": "yarısı,",
+"start": 16.323,
+"end": 16.664
+},
+{
+"word": "sol",
+"start": 16.905,
+"end": 17.106
+},
+{
+"word": "elini",
+"start": 17.146,
+"end": 17.367
+},
+{
+"word": "sağ",
+"start": 17.387,
+"end": 17.588
+},
+{
+"word": "yarısı",
+"start": 17.628,
+"end": 17.848
+},
+{
+"word": "yönetir.",
+"start": 17.869,
+"end": 18.15
+},
+{
+"word": "İki",
+"start": 18.724,
+"end": 18.865
+},
+{
+"word": "yarıyı",
+"start": 18.905,
+"end": 19.186
+},
+{
+"word": "kalın",
+"start": 19.246,
+"end": 19.568
+},
+{
+"word": "bir",
+"start": 19.608,
+"end": 19.708
+},
+{
+"word": "sinir",
+"start": 19.728,
+"end": 19.969
+},
+{
+"word": "köprüsü",
+"start": 19.989,
+"end": 20.371
+},
+{
+"word": "durmadan",
+"start": 20.411,
+"end": 20.873
+},
+{
+"word": "konuşturur.",
+"start": 20.913,
+"end": 21.314
+},
+{
+"word": "Bir",
+"start": 21.689,
+"end": 21.789
+},
+{
+"word": "elin",
+"start": 21.829,
+"end": 22.03
+},
+{
+"word": "planı",
+"start": 22.07,
+"end": 22.391
+},
+{
+"word": "köprüden",
+"start": 22.512,
+"end": 22.913
+},
+{
+"word": "geçip",
+"start": 22.953,
+"end": 23.194
+},
+{
+"word": "öbür",
+"start": 23.335,
+"end": 23.535
+},
+{
+"word": "elin",
+"start": 23.556,
+"end": 23.716
+},
+{
+"word": "planına",
+"start": 23.756,
+"end": 24.037
+},
+{
+"word": "karışır.",
+"start": 24.077,
+"end": 24.358
+},
+{
+"word": "Bu",
+"start": 24.672,
+"end": 24.732
+},
+{
+"word": "köprüsü",
+"start": 24.772,
+"end": 25.173
+},
+{
+"word": "ameliyatla",
+"start": 25.273,
+"end": 25.773
+},
+{
+"word": "ayrılmış",
+"start": 25.833,
+"end": 26.174
+},
+{
+"word": "hastalar",
+"start": 26.194,
+"end": 26.554
+},
+{
+"word": "ise",
+"start": 26.574,
+"end": 26.774
+},
+{
+"word": "iki",
+"start": 27.055,
+"end": 27.235
+},
+{
+"word": "elle",
+"start": 27.295,
+"end": 27.515
+},
+{
+"word": "iki",
+"start": 27.595,
+"end": 27.755
+},
+{
+"word": "farklı",
+"start": 27.795,
+"end": 28.076
+},
+{
+"word": "şekli",
+"start": 28.096,
+"end": 28.376
+},
+{
+"word": "rahatça",
+"start": 28.416,
+"end": 28.796
+},
+{
+"word": "çizebildi.",
+"start": 28.816,
+"end": 29.217
+},
+{
+"word": "Tıpkı",
+"start": 29.772,
+"end": 30.053
+},
+{
+"word": "ince",
+"start": 30.174,
+"end": 30.435
+},
+{
+"word": "duvarlı",
+"start": 30.455,
+"end": 30.777
+},
+{
+"word": "iki",
+"start": 30.797,
+"end": 30.938
+},
+{
+"word": "komşu",
+"start": 30.958,
+"end": 31.239
+},
+{
+"word": "gibi:",
+"start": 31.259,
+"end": 31.42
+},
+{
+"word": "biri",
+"start": 31.782,
+"end": 31.942
+},
+{
+"word": "şarkı",
+"start": 31.983,
+"end": 32.244
+},
+{
+"word": "söyleyince",
+"start": 32.264,
+"end": 32.746
+},
+{
+"word": "öbürü",
+"start": 32.967,
+"end": 33.189
+},
+{
+"word": "de",
+"start": 33.209,
+"end": 33.269
+},
+{
+"word": "mırıldanır.",
+"start": 33.309,
+"end": 33.691
+},
+{
+"word": "Yani",
+"start": 34.568,
+"end": 34.829
+},
+{
+"word": "ellerin",
+"start": 34.99,
+"end": 35.331
+},
+{
+"word": "beceriksiz",
+"start": 35.391,
+"end": 35.873
+},
+{
+"word": "değil,",
+"start": 35.893,
+"end": 36.134
+},
+{
+"word": "beyninin",
+"start": 36.396,
+"end": 36.817
+},
+{
+"word": "iki",
+"start": 36.938,
+"end": 37.099
+},
+{
+"word": "yarısı",
+"start": 37.139,
+"end": 37.46
+},
+{
+"word": "fazla",
+"start": 37.581,
+"end": 37.922
+},
+{
+"word": "iyi",
+"start": 38.002,
+"end": 38.143
+},
+{
+"word": "anlaşıyor.",
+"start": 38.183,
+"end": 38.585
+}
+],
+"lines": [
+{
+"text": "Başını okşarken karnını çevirebiliyor musun?",
+"start": 0.041,
+"end": 1.756
+},
+{
+"text": "Koltuktasın: bir elin başında pat pat, öbürü karnında daire çiziyor.",
+"start": 1.969,
+"end": 5.481
+},
+{
+"text": "Birkaç saniye sonra iki el de daire çizmeye başlar.",
+"start": 5.694,
+"end": 8.197
+},
+{
+"text": "Düzeltirsin, bu kez ikisi birden pat pat vurur.",
+"start": 8.41,
+"end": 10.67
+},
+{
+"text": "Hızlandıkça eller iyice birbirine karışır.",
+"start": 10.883,
+"end": 13.223
+},
+{
+"text": "Peki neden?",
+"start": 13.436,
+"end": 14.444
+},
+{
+"text": "Sağ elini beyninin sol yarısı, sol elini sağ yarısı yönetir.",
+"start": 14.657,
+"end": 18.21
+},
+{
+"text": "İki yarıyı kalın bir sinir köprüsü durmadan konuşturur.",
+"start": 18.423,
+"end": 21.395
+},
+{
+"text": "Bir elin planı köprüden geçip öbür elin planına karışır.",
+"start": 21.608,
+"end": 24.419
+},
+{
+"text": "Bu köprüsü ameliyatla ayrılmış hastalar ise iki elle iki farklı şekli rahatça çizebildi.",
+"start": 24.632,
+"end": 29.257
+},
+{
+"text": "Tıpkı ince duvarlı iki komşu gibi: biri şarkı söyleyince öbürü de mırıldanır.",
+"start": 29.47,
+"end": 34.013
+},
+{
+"text": "Yani ellerin beceriksiz değil, beyninin iki yarısı fazla iyi anlaşıyor.",
+"start": 34.226,
+"end": 38.545
+}
+],
+"duration": 38.759,
+"hizalama": "whisperx-tr"
+}

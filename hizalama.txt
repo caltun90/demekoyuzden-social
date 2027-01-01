@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 101 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.45 sn
+00 tamam  skor 0.85  ort. fark 0.10 sn  en büyük 0.21 sn | Başını okşarken karnını çevirebiliyor musun?
+01 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.14 sn | Koltuktasın: bir elin başında pat pat, öbürü karnında daire çiziyor.
+02 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.18 sn | Birkaç saniye sonra iki el de daire çizmeye başlar.
+03 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.06 sn | Düzeltirsin, bu kez ikisi birden pat pat vurur.
+04 tamam  skor 0.89  ort. fark 0.20 sn  en büyük 0.37 sn | Hızlandıkça eller iyice birbirine karışır.
+05 tamam  skor 0.93  ort. fark 0.10 sn  en büyük 0.18 sn | Peki neden?
+06 tamam  skor 0.87  ort. fark 0.18 sn  en büyük 0.45 sn | Sağ elini beyninin sol yarısı, sol elini sağ yarısı yönetir.
+07 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.30 sn | İki yarıyı kalın bir sinir köprüsü durmadan konuşturur.
+08 tamam  skor 0.93  ort. fark 0.14 sn  en büyük 0.30 sn | Bir elin planı köprüden geçip öbür elin planına karışır.
+09 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.13 sn | Bu köprüsü ameliyatla ayrılmış hastalar ise iki elle iki farklı şekli rahatça çizebildi.
+10 tamam  skor 0.90  ort. fark 0.19 sn  en büyük 0.40 sn | Tıpkı ince duvarlı iki komşu gibi: biri şarkı söyleyince öbürü de mırıldanır.
+11 tamam  skor 0.90  ort. fark 0.21 sn  en büyük 0.42 sn | Yani ellerin beceriksiz değil, beyninin iki yarısı fazla iyi anlaşıyor.
