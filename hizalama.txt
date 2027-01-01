@@ -1,0 +1,12 @@
+WhisperX hizalama (tr, ses: voice.ogg): 100 kelime, 11/11 satır ölçüldü, tahminle ortalama fark 0.28 sn, en büyük 1.77 sn
+00 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.10 sn | Bu kalın halat aslında tek parça değil.
+01 tamam  skor 0.92  ort. fark 0.69 sn  en büyük 1.27 sn | Köprüdesin ve yanındaki halat, boyunun yarısı kadar kalın.
+02 tamam  skor 0.93  ort. fark 0.14 sn  en büyük 0.32 sn | Onu tek parça çelikten yapsan, binlerce tonluk bir çubuğu havaya kaldırman gerekirdi.
+03 tamam  skor 0.92  ort. fark 0.07 sn  en büyük 0.18 sn | Hem de içinde tek bir çatlak olsa, bütün halat onunla birlikte kopardı.
+04 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.31 sn | İşin sırrı, beş milimetrelik ince teller.
+05 tamam  skor 0.88  ort. fark 1.06 sn  en büyük 1.77 sn | Bir tekerlek tek bir teli alıp karşı kıyıya taşır, sonra geri döner.
+06 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.26 sn | Bu gidip gelme aylarca sürer.
+07 tamam  skor 0.86  ort. fark 0.25 sn  en büyük 0.46 sn | Golden Gate'in her halatında 27 bin 572 tel var.
+08 tamam  skor 0.87  ort. fark 0.03 sn  en büyük 0.05 sn | Biri koparsa, yükü komşu teller paylaşır.
+09 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.30 sn | Tıpkı tek çubuğu kırmanın kolay, bir demet çubuğu kırmanın zor olması gibi.
+10 tamam  skor 0.92  ort. fark 0.17 sn  en büyük 0.30 sn | Yani o kalın halat, aslında binlerce ince telin el ele tutuşması.

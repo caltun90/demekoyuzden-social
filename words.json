@@ -1,0 +1,563 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.06,
+"end": 0.14
+},
+{
+"word": "kalın",
+"start": 0.201,
+"end": 0.421
+},
+{
+"word": "halat",
+"start": 0.441,
+"end": 0.682
+},
+{
+"word": "aslında",
+"start": 0.822,
+"end": 1.123
+},
+{
+"word": "tek",
+"start": 1.163,
+"end": 1.304
+},
+{
+"word": "parça",
+"start": 1.344,
+"end": 1.544
+},
+{
+"word": "değil.",
+"start": 1.564,
+"end": 1.705
+},
+{
+"word": "Köprüdesin",
+"start": 1.979,
+"end": 2.521
+},
+{
+"word": "ve",
+"start": 2.782,
+"end": 2.883
+},
+{
+"word": "yanındaki",
+"start": 2.923,
+"end": 3.365
+},
+{
+"word": "halat,",
+"start": 3.405,
+"end": 3.726
+},
+{
+"word": "boyunun",
+"start": 3.927,
+"end": 4.288
+},
+{
+"word": "yarısı",
+"start": 4.369,
+"end": 4.69
+},
+{
+"word": "kadar",
+"start": 4.73,
+"end": 4.951
+},
+{
+"word": "kalın.",
+"start": 4.991,
+"end": 5.272
+},
+{
+"word": "Onu",
+"start": 5.726,
+"end": 5.867
+},
+{
+"word": "tek",
+"start": 5.967,
+"end": 6.128
+},
+{
+"word": "parça",
+"start": 6.168,
+"end": 6.409
+},
+{
+"word": "çelikten",
+"start": 6.449,
+"end": 6.83
+},
+{
+"word": "yapsan,",
+"start": 6.85,
+"end": 7.212
+},
+{
+"word": "binlerce",
+"start": 7.533,
+"end": 8.055
+},
+{
+"word": "tonluk",
+"start": 8.075,
+"end": 8.356
+},
+{
+"word": "bir",
+"start": 8.396,
+"end": 8.496
+},
+{
+"word": "çubuğu",
+"start": 8.536,
+"end": 8.817
+},
+{
+"word": "havaya",
+"start": 8.838,
+"end": 9.098
+},
+{
+"word": "kaldırman",
+"start": 9.139,
+"end": 9.54
+},
+{
+"word": "gerekirdi.",
+"start": 9.58,
+"end": 9.962
+},
+{
+"word": "Hem",
+"start": 10.395,
+"end": 10.515
+},
+{
+"word": "de",
+"start": 10.536,
+"end": 10.636
+},
+{
+"word": "içinde",
+"start": 10.716,
+"end": 11.016
+},
+{
+"word": "tek",
+"start": 11.096,
+"end": 11.276
+},
+{
+"word": "bir",
+"start": 11.296,
+"end": 11.377
+},
+{
+"word": "çatlak",
+"start": 11.397,
+"end": 11.737
+},
+{
+"word": "olsa,",
+"start": 11.777,
+"end": 12.077
+},
+{
+"word": "bütün",
+"start": 12.338,
+"end": 12.598
+},
+{
+"word": "halat",
+"start": 12.638,
+"end": 12.878
+},
+{
+"word": "onunla",
+"start": 12.979,
+"end": 13.219
+},
+{
+"word": "birlikte",
+"start": 13.259,
+"end": 13.579
+},
+{
+"word": "kopardı.",
+"start": 13.599,
+"end": 13.96
+},
+{
+"word": "İşin",
+"start": 14.233,
+"end": 14.434
+},
+{
+"word": "sırrı,",
+"start": 14.474,
+"end": 14.935
+},
+{
+"word": "beş",
+"start": 14.955,
+"end": 15.417
+},
+{
+"word": "milimetrelik",
+"start": 15.477,
+"end": 16.038
+},
+{
+"word": "ince",
+"start": 16.078,
+"end": 16.419
+},
+{
+"word": "teller.",
+"start": 16.439,
+"end": 16.82
+},
+{
+"word": "Bir",
+"start": 17.436,
+"end": 17.536
+},
+{
+"word": "tekerlek",
+"start": 17.556,
+"end": 18.018
+},
+{
+"word": "tek",
+"start": 18.199,
+"end": 18.359
+},
+{
+"word": "bir",
+"start": 18.399,
+"end": 18.48
+},
+{
+"word": "teli",
+"start": 18.5,
+"end": 18.681
+},
+{
+"word": "alıp",
+"start": 18.721,
+"end": 18.881
+},
+{
+"word": "karşı",
+"start": 18.922,
+"end": 19.183
+},
+{
+"word": "kıyıya",
+"start": 19.203,
+"end": 19.424
+},
+{
+"word": "taşır,",
+"start": 19.464,
+"end": 19.725
+},
+{
+"word": "sonra",
+"start": 19.986,
+"end": 20.227
+},
+{
+"word": "geri",
+"start": 20.247,
+"end": 20.407
+},
+{
+"word": "döner.",
+"start": 20.448,
+"end": 20.648
+},
+{
+"word": "Bu",
+"start": 21.186,
+"end": 21.266
+},
+{
+"word": "gidip",
+"start": 21.307,
+"end": 21.549
+},
+{
+"word": "gelme",
+"start": 21.59,
+"end": 21.913
+},
+{
+"word": "aylarca",
+"start": 22.054,
+"end": 22.519
+},
+{
+"word": "sürer.",
+"start": 22.56,
+"end": 22.782
+},
+{
+"word": "Golden",
+"start": 23.661,
+"end": 23.942
+},
+{
+"word": "Gate'in",
+"start": 23.962,
+"end": 24.264
+},
+{
+"word": "her",
+"start": 24.364,
+"end": 24.565
+},
+{
+"word": "halatında",
+"start": 24.605,
+"end": 25.128
+},
+{
+"word": "27",
+"start": 25.369,
+"end": 25.891
+},
+{
+"word": "bin",
+"start": 25.911,
+"end": 26.052
+},
+{
+"word": "572",
+"start": 26.152,
+"end": 26.936
+},
+{
+"word": "tel",
+"start": 26.956,
+"end": 27.157
+},
+{
+"word": "var.",
+"start": 27.177,
+"end": 27.297
+},
+{
+"word": "Biri",
+"start": 27.593,
+"end": 27.754
+},
+{
+"word": "koparsa,",
+"start": 27.815,
+"end": 28.279
+},
+{
+"word": "yükü",
+"start": 28.541,
+"end": 28.742
+},
+{
+"word": "komşu",
+"start": 28.783,
+"end": 29.065
+},
+{
+"word": "teller",
+"start": 29.085,
+"end": 29.368
+},
+{
+"word": "paylaşır.",
+"start": 29.408,
+"end": 29.771
+},
+{
+"word": "Tıpkı",
+"start": 30.286,
+"end": 30.627
+},
+{
+"word": "tek",
+"start": 30.687,
+"end": 30.848
+},
+{
+"word": "çubuğu",
+"start": 30.888,
+"end": 31.148
+},
+{
+"word": "kırmanın",
+"start": 31.168,
+"end": 31.55
+},
+{
+"word": "kolay,",
+"start": 31.59,
+"end": 31.911
+},
+{
+"word": "bir",
+"start": 32.252,
+"end": 32.332
+},
+{
+"word": "demet",
+"start": 32.372,
+"end": 32.613
+},
+{
+"word": "çubuğu",
+"start": 32.673,
+"end": 32.914
+},
+{
+"word": "kırmanın",
+"start": 32.954,
+"end": 33.315
+},
+{
+"word": "zor",
+"start": 33.355,
+"end": 33.515
+},
+{
+"word": "olması",
+"start": 33.555,
+"end": 33.836
+},
+{
+"word": "gibi.",
+"start": 33.856,
+"end": 33.997
+},
+{
+"word": "Yani",
+"start": 34.551,
+"end": 34.772
+},
+{
+"word": "o",
+"start": 34.873,
+"end": 34.913
+},
+{
+"word": "kalın",
+"start": 34.993,
+"end": 35.254
+},
+{
+"word": "halat,",
+"start": 35.294,
+"end": 35.595
+},
+{
+"word": "aslında",
+"start": 35.876,
+"end": 36.217
+},
+{
+"word": "binlerce",
+"start": 36.298,
+"end": 36.82
+},
+{
+"word": "ince",
+"start": 36.92,
+"end": 37.141
+},
+{
+"word": "telin",
+"start": 37.161,
+"end": 37.422
+},
+{
+"word": "el",
+"start": 37.542,
+"end": 37.622
+},
+{
+"word": "ele",
+"start": 37.643,
+"end": 37.783
+},
+{
+"word": "tutuşması.",
+"start": 37.803,
+"end": 38.285
+}
+],
+"lines": [
+{
+"text": "Bu kalın halat aslında tek parça değil.",
+"start": 0.041,
+"end": 1.765
+},
+{
+"text": "Köprüdesin ve yanındaki halat, boyunun yarısı kadar kalın.",
+"start": 1.979,
+"end": 5.192
+},
+{
+"text": "Onu tek parça çelikten yapsan, binlerce tonluk bir çubuğu havaya kaldırman gerekirdi.",
+"start": 5.405,
+"end": 10.002
+},
+{
+"text": "Hem de içinde tek bir çatlak olsa, bütün halat onunla birlikte kopardı.",
+"start": 10.215,
+"end": 14.0
+},
+{
+"text": "İşin sırrı, beş milimetrelik ince teller.",
+"start": 14.213,
+"end": 16.921
+},
+{
+"text": "Bir tekerlek tek bir teli alıp karşı kıyıya taşır, sonra geri döner.",
+"start": 17.134,
+"end": 20.709
+},
+{
+"text": "Bu gidip gelme aylarca sürer.",
+"start": 20.922,
+"end": 23.106
+},
+{
+"text": "Golden Gate'in her halatında 27 bin 572 tel var.",
+"start": 23.319,
+"end": 27.338
+},
+{
+"text": "Biri koparsa, yükü komşu teller paylaşır.",
+"start": 27.552,
+"end": 29.832
+},
+{
+"text": "Tıpkı tek çubuğu kırmanın kolay, bir demet çubuğu kırmanın zor olması gibi.",
+"start": 30.045,
+"end": 34.037
+},
+{
+"text": "Yani o kalın halat, aslında binlerce ince telin el ele tutuşması.",
+"start": 34.25,
+"end": 38.245
+}
+],
+"duration": 38.458,
+"hizalama": "whisperx-tr"
+}
