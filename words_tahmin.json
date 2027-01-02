@@ -1,0 +1,5752 @@
+{
+"words": [
+{
+"word": "Menüde",
+"start": 0.05,
+"end": 0.402
+},
+{
+"word": "dürümün",
+"start": 0.402,
+"end": 0.754
+},
+{
+"word": "yanında",
+"start": 0.754,
+"end": 1.107
+},
+{
+"word": "1200",
+"start": 1.107,
+"end": 1.252
+},
+{
+"word": "yazıyordu.",
+"start": 1.252,
+"end": 1.707
+},
+{
+"word": "Yeni",
+"start": 1.967,
+"end": 2.205
+},
+{
+"word": "yılın",
+"start": 2.205,
+"end": 2.443
+},
+{
+"word": "ikinci",
+"start": 2.443,
+"end": 2.78
+},
+{
+"word": "günü,",
+"start": 2.78,
+"end": 3.017
+},
+{
+"word": "arkadaşlarınla",
+"start": 3.287,
+"end": 4.092
+},
+{
+"word": "her",
+"start": 4.092,
+"end": 4.268
+},
+{
+"word": "zaman",
+"start": 4.268,
+"end": 4.57
+},
+{
+"word": "gittiğin",
+"start": 4.57,
+"end": 4.998
+},
+{
+"word": "restorana",
+"start": 4.998,
+"end": 5.551
+},
+{
+"word": "girdin.",
+"start": 5.551,
+"end": 5.853
+},
+{
+"word": "Garson",
+"start": 6.113,
+"end": 6.421
+},
+{
+"word": "menüyü",
+"start": 6.421,
+"end": 6.857
+},
+{
+"word": "bıraktı",
+"start": 6.857,
+"end": 7.294
+},
+{
+"word": "ve",
+"start": 7.294,
+"end": 7.474
+},
+{
+"word": "sen",
+"start": 7.474,
+"end": 7.654
+},
+{
+"word": "bir",
+"start": 7.654,
+"end": 7.833
+},
+{
+"word": "şeyin",
+"start": 7.833,
+"end": 8.142
+},
+{
+"word": "değiştiğini",
+"start": 8.142,
+"end": 8.835
+},
+{
+"word": "hemen",
+"start": 8.835,
+"end": 9.143
+},
+{
+"word": "fark",
+"start": 9.143,
+"end": 9.323
+},
+{
+"word": "ettin.",
+"start": 9.323,
+"end": 9.631
+},
+{
+"word": "Her",
+"start": 9.891,
+"end": 10.051
+},
+{
+"word": "yemeğin",
+"start": 10.051,
+"end": 10.441
+},
+{
+"word": "yanında",
+"start": 10.441,
+"end": 10.831
+},
+{
+"word": "bir",
+"start": 10.831,
+"end": 10.991
+},
+{
+"word": "rakam",
+"start": 10.991,
+"end": 11.266
+},
+{
+"word": "vardı.",
+"start": 11.266,
+"end": 11.541
+},
+{
+"word": "Dürüm",
+"start": 11.801,
+"end": 12.502
+},
+{
+"word": "1200,",
+"start": 12.502,
+"end": 12.911
+},
+{
+"word": "ızgara",
+"start": 13.331,
+"end": 14.059
+},
+{
+"word": "tabak",
+"start": 14.059,
+"end": 14.572
+},
+{
+"word": "850,",
+"start": 14.572,
+"end": 14.871
+},
+{
+"word": "çoban",
+"start": 15.211,
+"end": 15.701
+},
+{
+"word": "salata",
+"start": 15.701,
+"end": 16.396
+},
+{
+"word": "450,",
+"start": 16.396,
+"end": 16.681
+},
+{
+"word": "mercimek",
+"start": 16.981,
+"end": 17.72
+},
+{
+"word": "çorbası",
+"start": 17.72,
+"end": 18.458
+},
+{
+"word": "180.",
+"start": 18.458,
+"end": 18.762
+},
+{
+"word": "En",
+"start": 19.022,
+"end": 19.206
+},
+{
+"word": "sonda",
+"start": 19.206,
+"end": 19.522
+},
+{
+"word": "küçücük",
+"start": 19.522,
+"end": 19.971
+},
+{
+"word": "bir",
+"start": 19.971,
+"end": 20.155
+},
+{
+"word": "ayran:",
+"start": 20.155,
+"end": 20.472
+},
+{
+"word": "110.",
+"start": 20.902,
+"end": 21.284
+},
+{
+"word": "Bu",
+"start": 21.544,
+"end": 21.791
+},
+{
+"word": "rakamlar",
+"start": 21.791,
+"end": 22.391
+},
+{
+"word": "hikâyemiz",
+"start": 22.391,
+"end": 23.166
+},
+{
+"word": "için",
+"start": 23.166,
+"end": 23.589
+},
+{
+"word": "seçtiğimiz",
+"start": 23.589,
+"end": 24.365
+},
+{
+"word": "örnekler,",
+"start": 24.365,
+"end": 24.964
+},
+{
+"word": "ama",
+"start": 25.204,
+"end": 25.326
+},
+{
+"word": "menüdeki",
+"start": 25.326,
+"end": 25.548
+},
+{
+"word": "kalori",
+"start": 25.548,
+"end": 25.72
+},
+{
+"word": "artık",
+"start": 25.72,
+"end": 25.842
+},
+{
+"word": "gerçek.",
+"start": 25.842,
+"end": 25.963
+},
+{
+"word": "Sen",
+"start": 26.223,
+"end": 26.394
+},
+{
+"word": "de",
+"start": 26.394,
+"end": 26.565
+},
+{
+"word": "elinde",
+"start": 26.565,
+"end": 26.981
+},
+{
+"word": "menüyle",
+"start": 26.981,
+"end": 27.396
+},
+{
+"word": "donup",
+"start": 27.396,
+"end": 27.69
+},
+{
+"word": "kaldın.",
+"start": 27.69,
+"end": 27.983
+},
+{
+"word": "Bu",
+"start": 28.243,
+"end": 28.52
+},
+{
+"word": "1200",
+"start": 28.52,
+"end": 28.797
+},
+{
+"word": "nereden",
+"start": 28.797,
+"end": 29.469
+},
+{
+"word": "çıktı?",
+"start": 29.469,
+"end": 29.944
+},
+{
+"word": "Birisi",
+"start": 30.204,
+"end": 30.616
+},
+{
+"word": "gerçekten",
+"start": 30.616,
+"end": 31.028
+},
+{
+"word": "bu",
+"start": 31.028,
+"end": 31.197
+},
+{
+"word": "dürümü",
+"start": 31.197,
+"end": 31.609
+},
+{
+"word": "ölçtü",
+"start": 31.609,
+"end": 31.9
+},
+{
+"word": "mü?",
+"start": 31.9,
+"end": 32.07
+},
+{
+"word": "Ve",
+"start": 32.33,
+"end": 32.518
+},
+{
+"word": "en",
+"start": 32.518,
+"end": 32.707
+},
+{
+"word": "önemlisi,",
+"start": 32.707,
+"end": 33.3
+},
+{
+"word": "yersen",
+"start": 33.6,
+"end": 34.056
+},
+{
+"word": "o",
+"start": 34.056,
+"end": 34.323
+},
+{
+"word": "1200'ün",
+"start": 34.323,
+"end": 34.589
+},
+{
+"word": "hepsi",
+"start": 34.589,
+"end": 35.046
+},
+{
+"word": "sana",
+"start": 35.046,
+"end": 35.503
+},
+{
+"word": "mı",
+"start": 35.503,
+"end": 35.769
+},
+{
+"word": "geçer?",
+"start": 35.769,
+"end": 36.226
+},
+{
+"word": "Bu",
+"start": 36.486,
+"end": 36.641
+},
+{
+"word": "videoda",
+"start": 36.641,
+"end": 37.13
+},
+{
+"word": "üç",
+"start": 37.13,
+"end": 37.285
+},
+{
+"word": "sorunun",
+"start": 37.285,
+"end": 37.663
+},
+{
+"word": "da",
+"start": 37.663,
+"end": 37.818
+},
+{
+"word": "cevabını",
+"start": 37.818,
+"end": 38.307
+},
+{
+"word": "bulacağız",
+"start": 38.307,
+"end": 38.795
+},
+{
+"word": "ve",
+"start": 38.795,
+"end": 38.951
+},
+{
+"word": "sonuncusu",
+"start": 38.951,
+"end": 39.439
+},
+{
+"word": "seni",
+"start": 39.439,
+"end": 39.705
+},
+{
+"word": "şaşırtacak.",
+"start": 39.705,
+"end": 40.194
+},
+{
+"word": "Önce,",
+"start": 41.854,
+"end": 42.254
+},
+{
+"word": "neden",
+"start": 42.324,
+"end": 42.559
+},
+{
+"word": "birden",
+"start": 42.559,
+"end": 42.795
+},
+{
+"word": "bu",
+"start": 42.795,
+"end": 42.932
+},
+{
+"word": "rakamları",
+"start": 42.932,
+"end": 43.363
+},
+{
+"word": "görmeye",
+"start": 43.363,
+"end": 43.697
+},
+{
+"word": "başladığına",
+"start": 43.697,
+"end": 44.226
+},
+{
+"word": "bakalım.",
+"start": 44.226,
+"end": 44.56
+},
+{
+"word": "Tarım",
+"start": 44.82,
+"end": 45.096
+},
+{
+"word": "ve",
+"start": 45.096,
+"end": 45.258
+},
+{
+"word": "Orman",
+"start": 45.258,
+"end": 45.534
+},
+{
+"word": "Bakanlığı'nın",
+"start": 45.534,
+"end": 46.156
+},
+{
+"word": "yeni",
+"start": 46.156,
+"end": 46.432
+},
+{
+"word": "kurallarına",
+"start": 46.432,
+"end": 47.054
+},
+{
+"word": "göre",
+"start": 47.054,
+"end": 47.331
+},
+{
+"word": "restoran",
+"start": 47.331,
+"end": 47.723
+},
+{
+"word": "ve",
+"start": 47.723,
+"end": 47.884
+},
+{
+"word": "kafeler",
+"start": 47.884,
+"end": 48.275
+},
+{
+"word": "yemeklerin",
+"start": 48.275,
+"end": 48.782
+},
+{
+"word": "içeriğini",
+"start": 48.782,
+"end": 49.404
+},
+{
+"word": "müşteriye",
+"start": 49.404,
+"end": 49.911
+},
+{
+"word": "göstermek",
+"start": 49.911,
+"end": 50.303
+},
+{
+"word": "zorunda.",
+"start": 50.303,
+"end": 50.694
+},
+{
+"word": "Ulusal",
+"start": 50.954,
+"end": 51.518
+},
+{
+"word": "zincirler",
+"start": 51.518,
+"end": 52.082
+},
+{
+"word": "için",
+"start": 52.082,
+"end": 52.48
+},
+{
+"word": "süre",
+"start": 52.48,
+"end": 52.878
+},
+{
+"word": "2026",
+"start": 52.878,
+"end": 53.11
+},
+{
+"word": "yazında",
+"start": 53.11,
+"end": 53.674
+},
+{
+"word": "doldu.",
+"start": 53.674,
+"end": 54.072
+},
+{
+"word": "Aynı",
+"start": 54.332,
+"end": 54.633
+},
+{
+"word": "ilde",
+"start": 54.633,
+"end": 54.934
+},
+{
+"word": "3",
+"start": 54.934,
+"end": 55.11
+},
+{
+"word": "ya",
+"start": 55.11,
+"end": 55.286
+},
+{
+"word": "da",
+"start": 55.286,
+"end": 55.461
+},
+{
+"word": "daha",
+"start": 55.461,
+"end": 55.762
+},
+{
+"word": "fazla",
+"start": 55.762,
+"end": 56.063
+},
+{
+"word": "şubesi",
+"start": 56.063,
+"end": 56.49
+},
+{
+"word": "olan",
+"start": 56.49,
+"end": 56.791
+},
+{
+"word": "işletmelerin",
+"start": 56.791,
+"end": 57.468
+},
+{
+"word": "süresi",
+"start": 57.468,
+"end": 57.895
+},
+{
+"word": "de",
+"start": 57.895,
+"end": 58.07
+},
+{
+"word": "31",
+"start": 58.07,
+"end": 58.246
+},
+{
+"word": "Aralık'ta",
+"start": 58.246,
+"end": 58.798
+},
+{
+"word": "bitti.",
+"start": 58.798,
+"end": 59.099
+},
+{
+"word": "Yani",
+"start": 59.359,
+"end": 59.669
+},
+{
+"word": "yeni",
+"start": 59.669,
+"end": 59.978
+},
+{
+"word": "yılla",
+"start": 59.978,
+"end": 60.288
+},
+{
+"word": "birlikte",
+"start": 60.288,
+"end": 60.727
+},
+{
+"word": "pek",
+"start": 60.727,
+"end": 60.907
+},
+{
+"word": "çok",
+"start": 60.907,
+"end": 61.088
+},
+{
+"word": "menüde",
+"start": 61.088,
+"end": 61.527
+},
+{
+"word": "kalori",
+"start": 61.527,
+"end": 61.966
+},
+{
+"word": "yazmaya",
+"start": 61.966,
+"end": 62.404
+},
+{
+"word": "başladı.",
+"start": 62.404,
+"end": 62.843
+},
+{
+"word": "Tek",
+"start": 63.103,
+"end": 63.296
+},
+{
+"word": "şubeli",
+"start": 63.296,
+"end": 63.763
+},
+{
+"word": "küçük",
+"start": 63.763,
+"end": 64.093
+},
+{
+"word": "esnafın",
+"start": 64.093,
+"end": 64.561
+},
+{
+"word": "kalori",
+"start": 64.561,
+"end": 65.029
+},
+{
+"word": "için",
+"start": 65.029,
+"end": 65.359
+},
+{
+"word": "2027'nin",
+"start": 65.359,
+"end": 65.552
+},
+{
+"word": "sonuna",
+"start": 65.552,
+"end": 66.019
+},
+{
+"word": "kadar",
+"start": 66.019,
+"end": 66.349
+},
+{
+"word": "zamanı",
+"start": 66.349,
+"end": 66.817
+},
+{
+"word": "var.",
+"start": 66.817,
+"end": 67.01
+},
+{
+"word": "Bilgi",
+"start": 67.27,
+"end": 67.606
+},
+{
+"word": "basılı",
+"start": 67.606,
+"end": 68.083
+},
+{
+"word": "menüde,",
+"start": 68.083,
+"end": 68.56
+},
+{
+"word": "bir",
+"start": 68.82,
+"end": 68.987
+},
+{
+"word": "panoda",
+"start": 68.987,
+"end": 69.392
+},
+{
+"word": "ya",
+"start": 69.392,
+"end": 69.559
+},
+{
+"word": "da",
+"start": 69.559,
+"end": 69.726
+},
+{
+"word": "bir",
+"start": 69.726,
+"end": 69.893
+},
+{
+"word": "karekodla",
+"start": 69.893,
+"end": 70.418
+},
+{
+"word": "verilebiliyor.",
+"start": 70.418,
+"end": 71.181
+},
+{
+"word": "Aynı",
+"start": 71.441,
+"end": 71.733
+},
+{
+"word": "düzenlemede",
+"start": 71.733,
+"end": 72.392
+},
+{
+"word": "alerjenler",
+"start": 72.392,
+"end": 72.928
+},
+{
+"word": "ve",
+"start": 72.928,
+"end": 73.099
+},
+{
+"word": "temel",
+"start": 73.099,
+"end": 73.391
+},
+{
+"word": "içerik",
+"start": 73.391,
+"end": 73.806
+},
+{
+"word": "bilgisi",
+"start": 73.806,
+"end": 74.22
+},
+{
+"word": "de",
+"start": 74.22,
+"end": 74.391
+},
+{
+"word": "var.",
+"start": 74.391,
+"end": 74.561
+},
+{
+"word": "Tamam,",
+"start": 74.821,
+"end": 75.101
+},
+{
+"word": "rakam",
+"start": 75.291,
+"end": 75.593
+},
+{
+"word": "menüde.",
+"start": 75.593,
+"end": 76.019
+},
+{
+"word": "Peki",
+"start": 76.279,
+"end": 76.547
+},
+{
+"word": "o",
+"start": 76.547,
+"end": 76.704
+},
+{
+"word": "rakam",
+"start": 76.704,
+"end": 76.972
+},
+{
+"word": "tam",
+"start": 76.972,
+"end": 77.128
+},
+{
+"word": "olarak",
+"start": 77.128,
+"end": 77.508
+},
+{
+"word": "neyi",
+"start": 77.508,
+"end": 77.776
+},
+{
+"word": "anlatıyor?",
+"start": 77.776,
+"end": 78.267
+},
+{
+"word": "Kalori",
+"start": 79.927,
+"end": 80.349
+},
+{
+"word": "aslında",
+"start": 80.349,
+"end": 80.771
+},
+{
+"word": "bir",
+"start": 80.771,
+"end": 80.945
+},
+{
+"word": "enerji",
+"start": 80.945,
+"end": 81.367
+},
+{
+"word": "birimi.",
+"start": 81.367,
+"end": 81.789
+},
+{
+"word": "Yemek",
+"start": 82.049,
+"end": 82.318
+},
+{
+"word": "paketlerinde",
+"start": 82.318,
+"end": 82.925
+},
+{
+"word": "gördüğün",
+"start": 82.925,
+"end": 83.307
+},
+{
+"word": "kalori,",
+"start": 83.307,
+"end": 83.689
+},
+{
+"word": "bilimdeki",
+"start": 83.949,
+"end": 84.531
+},
+{
+"word": "adıyla",
+"start": 84.531,
+"end": 84.981
+},
+{
+"word": "kilokalori.",
+"start": 84.981,
+"end": 85.695
+},
+{
+"word": "Bu",
+"start": 85.955,
+"end": 86.129
+},
+{
+"word": "arada",
+"start": 86.129,
+"end": 86.552
+},
+{
+"word": "paketlerdeki",
+"start": 86.552,
+"end": 87.224
+},
+{
+"word": "günlük",
+"start": 87.224,
+"end": 87.523
+},
+{
+"word": "2000",
+"start": 87.523,
+"end": 87.697
+},
+{
+"word": "kalori",
+"start": 87.697,
+"end": 88.12
+},
+{
+"word": "de",
+"start": 88.12,
+"end": 88.294
+},
+{
+"word": "herkes",
+"start": 88.294,
+"end": 88.593
+},
+{
+"word": "için",
+"start": 88.593,
+"end": 88.891
+},
+{
+"word": "kesin",
+"start": 88.891,
+"end": 89.19
+},
+{
+"word": "bir",
+"start": 89.19,
+"end": 89.364
+},
+{
+"word": "ihtiyaç",
+"start": 89.364,
+"end": 89.787
+},
+{
+"word": "değil,",
+"start": 89.787,
+"end": 90.085
+},
+{
+"word": "yuvarlanmış",
+"start": 90.485,
+"end": 91.066
+},
+{
+"word": "bir",
+"start": 91.066,
+"end": 91.251
+},
+{
+"word": "referans",
+"start": 91.251,
+"end": 91.7
+},
+{
+"word": "sayısı.",
+"start": 91.7,
+"end": 92.149
+},
+{
+"word": "Bir",
+"start": 92.409,
+"end": 92.615
+},
+{
+"word": "kilokalori,",
+"start": 92.615,
+"end": 93.409
+},
+{
+"word": "bir",
+"start": 93.539,
+"end": 93.726
+},
+{
+"word": "litre",
+"start": 93.726,
+"end": 94.046
+},
+{
+"word": "suyu",
+"start": 94.046,
+"end": 94.367
+},
+{
+"word": "bir",
+"start": 94.367,
+"end": 94.553
+},
+{
+"word": "derece",
+"start": 94.553,
+"end": 95.007
+},
+{
+"word": "ısıtmaya",
+"start": 95.007,
+"end": 95.594
+},
+{
+"word": "yeten",
+"start": 95.594,
+"end": 95.914
+},
+{
+"word": "enerji.",
+"start": 95.914,
+"end": 96.368
+},
+{
+"word": "Şimdi",
+"start": 96.628,
+"end": 96.883
+},
+{
+"word": "elindeki",
+"start": 96.883,
+"end": 97.35
+},
+{
+"word": "dürümü",
+"start": 97.35,
+"end": 97.71
+},
+{
+"word": "düşün.",
+"start": 97.71,
+"end": 97.965
+},
+{
+"word": "1200",
+"start": 98.225,
+"end": 98.476
+},
+{
+"word": "kilokalori,",
+"start": 98.476,
+"end": 99.445
+},
+{
+"word": "buz",
+"start": 99.775,
+"end": 99.954
+},
+{
+"word": "gibi",
+"start": 99.954,
+"end": 100.262
+},
+{
+"word": "12",
+"start": 100.262,
+"end": 100.441
+},
+{
+"word": "litre",
+"start": 100.441,
+"end": 100.749
+},
+{
+"word": "suyu",
+"start": 100.749,
+"end": 101.056
+},
+{
+"word": "kaynama",
+"start": 101.056,
+"end": 101.492
+},
+{
+"word": "noktasına",
+"start": 101.492,
+"end": 102.055
+},
+{
+"word": "getirmeye",
+"start": 102.055,
+"end": 102.619
+},
+{
+"word": "yetecek",
+"start": 102.619,
+"end": 103.054
+},
+{
+"word": "kadar",
+"start": 103.054,
+"end": 103.362
+},
+{
+"word": "enerji",
+"start": 103.362,
+"end": 103.797
+},
+{
+"word": "demek.",
+"start": 103.797,
+"end": 104.105
+},
+{
+"word": "Yani",
+"start": 104.365,
+"end": 104.694
+},
+{
+"word": "tek",
+"start": 104.694,
+"end": 104.887
+},
+{
+"word": "bir",
+"start": 104.887,
+"end": 105.079
+},
+{
+"word": "dürümde",
+"start": 105.079,
+"end": 105.547
+},
+{
+"word": "12",
+"start": 105.547,
+"end": 105.739
+},
+{
+"word": "şişe",
+"start": 105.739,
+"end": 106.069
+},
+{
+"word": "suyu",
+"start": 106.069,
+"end": 106.399
+},
+{
+"word": "kaynatacak",
+"start": 106.399,
+"end": 107.004
+},
+{
+"word": "kadar",
+"start": 107.004,
+"end": 107.333
+},
+{
+"word": "enerji",
+"start": 107.333,
+"end": 107.801
+},
+{
+"word": "var.",
+"start": 107.801,
+"end": 107.993
+},
+{
+"word": "Tabii",
+"start": 108.253,
+"end": 108.607
+},
+{
+"word": "sen",
+"start": 108.607,
+"end": 108.752
+},
+{
+"word": "kaynamıyorsun.",
+"start": 108.752,
+"end": 109.314
+},
+{
+"word": "Vücudun",
+"start": 109.574,
+"end": 109.965
+},
+{
+"word": "bu",
+"start": 109.965,
+"end": 110.126
+},
+{
+"word": "enerjiyi",
+"start": 110.126,
+"end": 110.632
+},
+{
+"word": "yavaş",
+"start": 110.632,
+"end": 110.907
+},
+{
+"word": "yavaş",
+"start": 110.907,
+"end": 111.183
+},
+{
+"word": "harcıyor:",
+"start": 111.183,
+"end": 111.574
+},
+{
+"word": "kalbin",
+"start": 111.874,
+"end": 112.189
+},
+{
+"word": "atıyor,",
+"start": 112.189,
+"end": 112.634
+},
+{
+"word": "beynin",
+"start": 112.744,
+"end": 113.051
+},
+{
+"word": "düşünüyor,",
+"start": 113.051,
+"end": 113.614
+},
+{
+"word": "vücudun",
+"start": 113.704,
+"end": 114.068
+},
+{
+"word": "sıcak",
+"start": 114.068,
+"end": 114.326
+},
+{
+"word": "kalıyor.",
+"start": 114.326,
+"end": 114.69
+},
+{
+"word": "Ama",
+"start": 114.95,
+"end": 115.264
+},
+{
+"word": "bu",
+"start": 115.264,
+"end": 115.447
+},
+{
+"word": "rakamı",
+"start": 115.447,
+"end": 115.892
+},
+{
+"word": "ilk",
+"start": 115.892,
+"end": 116.075
+},
+{
+"word": "bulanlar,",
+"start": 116.075,
+"end": 116.52
+},
+{
+"word": "yemeği",
+"start": 116.73,
+"end": 117.105
+},
+{
+"word": "gerçekten",
+"start": 117.105,
+"end": 117.481
+},
+{
+"word": "yakıyordu.",
+"start": 117.481,
+"end": 117.966
+},
+{
+"word": "1800'lerin",
+"start": 119.626,
+"end": 120.015
+},
+{
+"word": "sonunda",
+"start": 120.015,
+"end": 120.566
+},
+{
+"word": "Amerika'da",
+"start": 120.566,
+"end": 121.441
+},
+{
+"word": "Wilbur",
+"start": 121.441,
+"end": 121.83
+},
+{
+"word": "Atwater",
+"start": 121.83,
+"end": 122.381
+},
+{
+"word": "adında",
+"start": 122.381,
+"end": 122.931
+},
+{
+"word": "bir",
+"start": 122.931,
+"end": 123.158
+},
+{
+"word": "kimyager",
+"start": 123.158,
+"end": 123.709
+},
+{
+"word": "vardı.",
+"start": 123.709,
+"end": 124.098
+},
+{
+"word": "Onun",
+"start": 124.358,
+"end": 124.626
+},
+{
+"word": "laboratuvarında",
+"start": 124.626,
+"end": 125.453
+},
+{
+"word": "yemek",
+"start": 125.453,
+"end": 125.721
+},
+{
+"word": "ölçmenin",
+"start": 125.721,
+"end": 126.101
+},
+{
+"word": "yolu",
+"start": 126.101,
+"end": 126.37
+},
+{
+"word": "şuydu:",
+"start": 126.37,
+"end": 126.638
+},
+{
+"word": "yiyeceği",
+"start": 127.108,
+"end": 127.639
+},
+{
+"word": "kurut,",
+"start": 127.639,
+"end": 127.928
+},
+{
+"word": "çelik",
+"start": 128.208,
+"end": 128.505
+},
+{
+"word": "bir",
+"start": 128.505,
+"end": 128.678
+},
+{
+"word": "kaba",
+"start": 128.678,
+"end": 128.975
+},
+{
+"word": "koy,",
+"start": 128.975,
+"end": 129.148
+},
+{
+"word": "kabı",
+"start": 129.438,
+"end": 129.74
+},
+{
+"word": "suya",
+"start": 129.74,
+"end": 130.042
+},
+{
+"word": "batır",
+"start": 130.042,
+"end": 130.344
+},
+{
+"word": "ve",
+"start": 130.344,
+"end": 130.52
+},
+{
+"word": "içeride",
+"start": 130.52,
+"end": 131.073
+},
+{
+"word": "yak.",
+"start": 131.073,
+"end": 131.249
+},
+{
+"word": "Bu",
+"start": 131.509,
+"end": 131.698
+},
+{
+"word": "düzeneğin",
+"start": 131.698,
+"end": 132.29
+},
+{
+"word": "adı",
+"start": 132.29,
+"end": 132.612
+},
+{
+"word": "bomba",
+"start": 132.612,
+"end": 132.935
+},
+{
+"word": "kalorimetresi.",
+"start": 132.935,
+"end": 133.796
+},
+{
+"word": "Adı",
+"start": 134.056,
+"end": 134.321
+},
+{
+"word": "korkutucu,",
+"start": 134.321,
+"end": 134.806
+},
+{
+"word": "ama",
+"start": 134.956,
+"end": 135.237
+},
+{
+"word": "aslında",
+"start": 135.237,
+"end": 135.635
+},
+{
+"word": "içi",
+"start": 135.635,
+"end": 135.916
+},
+{
+"word": "oksijen",
+"start": 135.916,
+"end": 136.314
+},
+{
+"word": "dolu,",
+"start": 136.314,
+"end": 136.595
+},
+{
+"word": "sıkıca",
+"start": 136.595,
+"end": 136.994
+},
+{
+"word": "kapatılmış",
+"start": 136.994,
+"end": 137.509
+},
+{
+"word": "bir",
+"start": 137.509,
+"end": 137.673
+},
+{
+"word": "kap.",
+"start": 137.673,
+"end": 137.837
+},
+{
+"word": "Yemek",
+"start": 138.097,
+"end": 138.443
+},
+{
+"word": "yandıkça",
+"start": 138.443,
+"end": 138.934
+},
+{
+"word": "etrafındaki",
+"start": 138.934,
+"end": 139.714
+},
+{
+"word": "su",
+"start": 139.714,
+"end": 139.916
+},
+{
+"word": "ısınır",
+"start": 139.916,
+"end": 140.407
+},
+{
+"word": "ve",
+"start": 140.407,
+"end": 140.609
+},
+{
+"word": "termometre",
+"start": 140.609,
+"end": 141.244
+},
+{
+"word": "yükselir.",
+"start": 141.244,
+"end": 141.735
+},
+{
+"word": "Su",
+"start": 141.995,
+"end": 142.186
+},
+{
+"word": "ne",
+"start": 142.186,
+"end": 142.377
+},
+{
+"word": "kadar",
+"start": 142.377,
+"end": 142.704
+},
+{
+"word": "ısındıysa,",
+"start": 142.704,
+"end": 143.305
+},
+{
+"word": "yemekte",
+"start": 143.545,
+"end": 143.908
+},
+{
+"word": "o",
+"start": 143.908,
+"end": 144.057
+},
+{
+"word": "kadar",
+"start": 144.057,
+"end": 144.314
+},
+{
+"word": "enerji",
+"start": 144.314,
+"end": 144.677
+},
+{
+"word": "vardır.",
+"start": 144.677,
+"end": 144.933
+},
+{
+"word": "Ama",
+"start": 145.193,
+"end": 145.5
+},
+{
+"word": "Atwater",
+"start": 145.5,
+"end": 145.935
+},
+{
+"word": "bir",
+"start": 145.935,
+"end": 146.115
+},
+{
+"word": "sorunu",
+"start": 146.115,
+"end": 146.55
+},
+{
+"word": "fark",
+"start": 146.55,
+"end": 146.729
+},
+{
+"word": "etti.",
+"start": 146.729,
+"end": 147.037
+},
+{
+"word": "İnsan",
+"start": 147.297,
+"end": 147.543
+},
+{
+"word": "bir",
+"start": 147.543,
+"end": 147.686
+},
+{
+"word": "soba",
+"start": 147.686,
+"end": 147.932
+},
+{
+"word": "değil.",
+"start": 147.932,
+"end": 148.178
+},
+{
+"word": "Bomba",
+"start": 148.438,
+"end": 148.913
+},
+{
+"word": "her",
+"start": 148.913,
+"end": 149.19
+},
+{
+"word": "şeyi",
+"start": 149.19,
+"end": 149.664
+},
+{
+"word": "yakar,",
+"start": 149.664,
+"end": 150.138
+},
+{
+"word": "ama",
+"start": 150.198,
+"end": 150.418
+},
+{
+"word": "bağırsakların",
+"start": 150.418,
+"end": 150.913
+},
+{
+"word": "her",
+"start": 150.913,
+"end": 151.042
+},
+{
+"word": "şeyi",
+"start": 151.042,
+"end": 151.262
+},
+{
+"word": "sindiremez.",
+"start": 151.262,
+"end": 151.665
+},
+{
+"word": "Mesela",
+"start": 151.925,
+"end": 152.459
+},
+{
+"word": "lif",
+"start": 152.459,
+"end": 152.679
+},
+{
+"word": "bombada",
+"start": 152.679,
+"end": 153.213
+},
+{
+"word": "güzelce",
+"start": 153.213,
+"end": 153.748
+},
+{
+"word": "yanar,",
+"start": 153.748,
+"end": 154.125
+},
+{
+"word": "ama",
+"start": 154.405,
+"end": 154.663
+},
+{
+"word": "vücudun",
+"start": 154.663,
+"end": 155.028
+},
+{
+"word": "onu",
+"start": 155.028,
+"end": 155.287
+},
+{
+"word": "neredeyse",
+"start": 155.287,
+"end": 155.76
+},
+{
+"word": "hiç",
+"start": 155.76,
+"end": 155.91
+},
+{
+"word": "enerjiye",
+"start": 155.91,
+"end": 156.383
+},
+{
+"word": "çeviremez.",
+"start": 156.383,
+"end": 156.857
+},
+{
+"word": "Bu",
+"start": 157.117,
+"end": 157.303
+},
+{
+"word": "yüzden",
+"start": 157.303,
+"end": 157.622
+},
+{
+"word": "daha",
+"start": 157.622,
+"end": 157.941
+},
+{
+"word": "çılgın",
+"start": 157.941,
+"end": 158.261
+},
+{
+"word": "bir",
+"start": 158.261,
+"end": 158.447
+},
+{
+"word": "şey",
+"start": 158.447,
+"end": 158.633
+},
+{
+"word": "yaptı.",
+"start": 158.633,
+"end": 158.952
+},
+{
+"word": "Arkadaşlarıyla",
+"start": 159.212,
+"end": 160.107
+},
+{
+"word": "birlikte,",
+"start": 160.107,
+"end": 160.582
+},
+{
+"word": "içine",
+"start": 160.752,
+"end": 161.119
+},
+{
+"word": "bir",
+"start": 161.119,
+"end": 161.271
+},
+{
+"word": "insanın",
+"start": 161.271,
+"end": 161.638
+},
+{
+"word": "sığabileceği",
+"start": 161.638,
+"end": 162.329
+},
+{
+"word": "bakır",
+"start": 162.329,
+"end": 162.588
+},
+{
+"word": "bir",
+"start": 162.588,
+"end": 162.739
+},
+{
+"word": "oda",
+"start": 162.739,
+"end": 162.998
+},
+{
+"word": "kurdu.",
+"start": 162.998,
+"end": 163.257
+},
+{
+"word": "Oda",
+"start": 163.517,
+"end": 163.838
+},
+{
+"word": "yaklaşık",
+"start": 163.838,
+"end": 164.294
+},
+{
+"word": "2",
+"start": 164.294,
+"end": 164.482
+},
+{
+"word": "metre",
+"start": 164.482,
+"end": 164.803
+},
+{
+"word": "yüksekliğindeydi",
+"start": 164.803,
+"end": 165.661
+},
+{
+"word": "ve",
+"start": 165.661,
+"end": 165.848
+},
+{
+"word": "dış",
+"start": 165.848,
+"end": 166.036
+},
+{
+"word": "dünyadan",
+"start": 166.036,
+"end": 166.491
+},
+{
+"word": "yalıtılmıştı.",
+"start": 166.491,
+"end": 167.215
+},
+{
+"word": "Gönüllüler",
+"start": 167.475,
+"end": 168.095
+},
+{
+"word": "bu",
+"start": 168.095,
+"end": 168.292
+},
+{
+"word": "odada",
+"start": 168.292,
+"end": 168.771
+},
+{
+"word": "12",
+"start": 168.771,
+"end": 168.969
+},
+{
+"word": "güne",
+"start": 168.969,
+"end": 169.307
+},
+{
+"word": "kadar",
+"start": 169.307,
+"end": 169.645
+},
+{
+"word": "kaldı.",
+"start": 169.645,
+"end": 169.983
+},
+{
+"word": "İçeride",
+"start": 170.243,
+"end": 170.793
+},
+{
+"word": "dinlendiler,",
+"start": 170.793,
+"end": 171.343
+},
+{
+"word": "çalıştılar,",
+"start": 171.413,
+"end": 172.333
+},
+{
+"word": "bisiklet",
+"start": 172.393,
+"end": 172.705
+},
+{
+"word": "çevirdiler.",
+"start": 172.705,
+"end": 173.108
+},
+{
+"word": "Yedikleri",
+"start": 173.368,
+"end": 174.716
+},
+{
+"word": "tartıldı,",
+"start": 174.716,
+"end": 175.758
+},
+{
+"word": "nefesleri",
+"start": 176.028,
+"end": 176.891
+},
+{
+"word": "ölçüldü,",
+"start": 176.891,
+"end": 177.558
+},
+{
+"word": "odanın",
+"start": 177.658,
+"end": 177.7
+},
+{
+"word": "sıcaklığı",
+"start": 177.7,
+"end": 177.755
+},
+{
+"word": "dakika",
+"start": 177.755,
+"end": 177.796
+},
+{
+"word": "dakika",
+"start": 177.796,
+"end": 177.838
+},
+{
+"word": "takip",
+"start": 177.838,
+"end": 177.868
+},
+{
+"word": "edildi.",
+"start": 177.868,
+"end": 177.91
+},
+{
+"word": "Evet,",
+"start": 178.17,
+"end": 178.63
+},
+{
+"word": "tuvalete",
+"start": 178.98,
+"end": 179.523
+},
+{
+"word": "çıkardıkları",
+"start": 179.523,
+"end": 180.188
+},
+{
+"word": "da",
+"start": 180.188,
+"end": 180.361
+},
+{
+"word": "incelendi.",
+"start": 180.361,
+"end": 180.904
+},
+{
+"word": "Sen",
+"start": 181.164,
+"end": 181.324
+},
+{
+"word": "bu",
+"start": 181.324,
+"end": 181.484
+},
+{
+"word": "odada",
+"start": 181.484,
+"end": 181.874
+},
+{
+"word": "olsaydın,",
+"start": 181.874,
+"end": 182.264
+},
+{
+"word": "ağzına",
+"start": 182.604,
+"end": 183.041
+},
+{
+"word": "giren",
+"start": 183.041,
+"end": 183.35
+},
+{
+"word": "her",
+"start": 183.35,
+"end": 183.531
+},
+{
+"word": "lokmanın",
+"start": 183.531,
+"end": 183.969
+},
+{
+"word": "hesabı",
+"start": 183.969,
+"end": 184.406
+},
+{
+"word": "tutulacaktı.",
+"start": 184.406,
+"end": 185.102
+},
+{
+"word": "Bu",
+"start": 185.362,
+"end": 185.567
+},
+{
+"word": "deneylerden,",
+"start": 185.567,
+"end": 186.212
+},
+{
+"word": "bugün",
+"start": 186.352,
+"end": 186.674
+},
+{
+"word": "hâlâ",
+"start": 186.674,
+"end": 186.996
+},
+{
+"word": "kullandığımız",
+"start": 186.996,
+"end": 187.72
+},
+{
+"word": "basit",
+"start": 187.72,
+"end": 188.042
+},
+{
+"word": "bir",
+"start": 188.042,
+"end": 188.23
+},
+{
+"word": "kural",
+"start": 188.23,
+"end": 188.552
+},
+{
+"word": "çıktı.",
+"start": 188.552,
+"end": 188.874
+},
+{
+"word": "Proteinin",
+"start": 190.534,
+"end": 191.172
+},
+{
+"word": "her",
+"start": 191.172,
+"end": 191.375
+},
+{
+"word": "gramı",
+"start": 191.375,
+"end": 191.723
+},
+{
+"word": "yaklaşık",
+"start": 191.723,
+"end": 192.215
+},
+{
+"word": "4",
+"start": 192.215,
+"end": 192.418
+},
+{
+"word": "kalori.",
+"start": 192.418,
+"end": 192.911
+},
+{
+"word": "Karbonhidratın",
+"start": 193.171,
+"end": 193.895
+},
+{
+"word": "her",
+"start": 193.895,
+"end": 194.082
+},
+{
+"word": "gramı",
+"start": 194.082,
+"end": 194.404
+},
+{
+"word": "da",
+"start": 194.404,
+"end": 194.592
+},
+{
+"word": "yaklaşık",
+"start": 194.592,
+"end": 195.048
+},
+{
+"word": "4",
+"start": 195.048,
+"end": 195.235
+},
+{
+"word": "kalori.",
+"start": 195.235,
+"end": 195.691
+},
+{
+"word": "Yağın",
+"start": 195.951,
+"end": 196.352
+},
+{
+"word": "her",
+"start": 196.352,
+"end": 196.585
+},
+{
+"word": "gramı",
+"start": 196.585,
+"end": 196.986
+},
+{
+"word": "ise",
+"start": 196.986,
+"end": 197.386
+},
+{
+"word": "yaklaşık",
+"start": 197.386,
+"end": 197.954
+},
+{
+"word": "9",
+"start": 197.954,
+"end": 198.187
+},
+{
+"word": "kalori.",
+"start": 198.187,
+"end": 198.755
+},
+{
+"word": "Alkolde",
+"start": 199.015,
+"end": 199.474
+},
+{
+"word": "bu",
+"start": 199.474,
+"end": 199.663
+},
+{
+"word": "sayı",
+"start": 199.663,
+"end": 199.987
+},
+{
+"word": "7.",
+"start": 199.987,
+"end": 200.175
+},
+{
+"word": "İşte",
+"start": 200.435,
+"end": 200.84
+},
+{
+"word": "menüdeki",
+"start": 200.84,
+"end": 201.582
+},
+{
+"word": "1200'ün",
+"start": 201.582,
+"end": 201.819
+},
+{
+"word": "sırrı",
+"start": 201.819,
+"end": 202.223
+},
+{
+"word": "bu.",
+"start": 202.223,
+"end": 202.459
+},
+{
+"word": "Bugün",
+"start": 202.719,
+"end": 203.062
+},
+{
+"word": "neredeyse",
+"start": 203.062,
+"end": 203.691
+},
+{
+"word": "kimse",
+"start": 203.691,
+"end": 204.034
+},
+{
+"word": "dürümü",
+"start": 204.034,
+"end": 204.52
+},
+{
+"word": "yakmıyor.",
+"start": 204.52,
+"end": 205.005
+},
+{
+"word": "Bunun",
+"start": 205.265,
+"end": 205.304
+},
+{
+"word": "yerine",
+"start": 205.304,
+"end": 205.358
+},
+{
+"word": "tarif",
+"start": 205.358,
+"end": 205.396
+},
+{
+"word": "tartılıyor:",
+"start": 205.396,
+"end": 205.465
+},
+{
+"word": "şu",
+"start": 205.775,
+"end": 206.177
+},
+{
+"word": "kadar",
+"start": 206.177,
+"end": 206.864
+},
+{
+"word": "et,",
+"start": 206.864,
+"end": 207.265
+},
+{
+"word": "şu",
+"start": 207.685,
+"end": 207.864
+},
+{
+"word": "kadar",
+"start": 207.864,
+"end": 208.17
+},
+{
+"word": "lavaş,",
+"start": 208.17,
+"end": 208.475
+},
+{
+"word": "şu",
+"start": 208.645,
+"end": 209.103
+},
+{
+"word": "kadar",
+"start": 209.103,
+"end": 209.888
+},
+{
+"word": "yağ.",
+"start": 209.888,
+"end": 210.345
+},
+{
+"word": "Her",
+"start": 210.605,
+"end": 210.755
+},
+{
+"word": "malzemenin",
+"start": 210.755,
+"end": 211.225
+},
+{
+"word": "proteini,",
+"start": 211.225,
+"end": 211.695
+},
+{
+"word": "karbonhidratı",
+"start": 211.795,
+"end": 212.687
+},
+{
+"word": "ve",
+"start": 212.687,
+"end": 212.918
+},
+{
+"word": "yağı",
+"start": 212.918,
+"end": 213.314
+},
+{
+"word": "4,",
+"start": 213.314,
+"end": 213.545
+},
+{
+"word": "4",
+"start": 213.695,
+"end": 213.929
+},
+{
+"word": "ve",
+"start": 213.929,
+"end": 214.162
+},
+{
+"word": "9",
+"start": 214.162,
+"end": 214.395
+},
+{
+"word": "ile",
+"start": 214.395,
+"end": 214.795
+},
+{
+"word": "çarpılıp",
+"start": 214.795,
+"end": 215.362
+},
+{
+"word": "toplanıyor.",
+"start": 215.362,
+"end": 216.095
+},
+{
+"word": "Yani",
+"start": 216.355,
+"end": 216.687
+},
+{
+"word": "menüdeki",
+"start": 216.687,
+"end": 217.296
+},
+{
+"word": "rakam",
+"start": 217.296,
+"end": 217.627
+},
+{
+"word": "bir",
+"start": 217.627,
+"end": 217.821
+},
+{
+"word": "ölçüm",
+"start": 217.821,
+"end": 218.153
+},
+{
+"word": "değil,",
+"start": 218.153,
+"end": 218.485
+},
+{
+"word": "bir",
+"start": 218.845,
+"end": 219.088
+},
+{
+"word": "hesap.",
+"start": 219.088,
+"end": 219.504
+},
+{
+"word": "Bu",
+"start": 219.764,
+"end": 219.921
+},
+{
+"word": "da",
+"start": 219.921,
+"end": 220.077
+},
+{
+"word": "ilk",
+"start": 220.077,
+"end": 220.234
+},
+{
+"word": "sorunun",
+"start": 220.234,
+"end": 220.614
+},
+{
+"word": "cevabı:",
+"start": 220.614,
+"end": 220.994
+},
+{
+"word": "kimse",
+"start": 221.374,
+"end": 221.634
+},
+{
+"word": "senin",
+"start": 221.634,
+"end": 221.894
+},
+{
+"word": "dürümünü",
+"start": 221.894,
+"end": 222.37
+},
+{
+"word": "laboratuvarda",
+"start": 222.37,
+"end": 223.062
+},
+{
+"word": "ölçmedi.",
+"start": 223.062,
+"end": 223.43
+},
+{
+"word": "Peki",
+"start": 223.69,
+"end": 223.961
+},
+{
+"word": "bu",
+"start": 223.961,
+"end": 224.119
+},
+{
+"word": "hesap",
+"start": 224.119,
+"end": 224.39
+},
+{
+"word": "ne",
+"start": 224.39,
+"end": 224.548
+},
+{
+"word": "kadar",
+"start": 224.548,
+"end": 224.82
+},
+{
+"word": "doğru?",
+"start": 224.82,
+"end": 225.091
+},
+{
+"word": "Cevap,",
+"start": 225.351,
+"end": 225.618
+},
+{
+"word": "hangi",
+"start": 225.618,
+"end": 225.885
+},
+{
+"word": "yemeği",
+"start": 225.885,
+"end": 226.264
+},
+{
+"word": "yediğine",
+"start": 226.264,
+"end": 226.754
+},
+{
+"word": "göre",
+"start": 226.754,
+"end": 227.021
+},
+{
+"word": "değişiyor.",
+"start": 227.021,
+"end": 227.512
+},
+{
+"word": "Burada",
+"start": 229.172,
+"end": 229.628
+},
+{
+"word": "işler",
+"start": 229.628,
+"end": 229.951
+},
+{
+"word": "ilginçleşiyor.",
+"start": 229.951,
+"end": 230.676
+},
+{
+"word": "Amerika",
+"start": 230.936,
+"end": 231.49
+},
+{
+"word": "Tarım",
+"start": 231.49,
+"end": 231.792
+},
+{
+"word": "Bakanlığı'ndaki",
+"start": 231.792,
+"end": 232.599
+},
+{
+"word": "araştırmacılar",
+"start": 232.599,
+"end": 233.405
+},
+{
+"word": "gönüllülere",
+"start": 233.405,
+"end": 234.085
+},
+{
+"word": "badem",
+"start": 234.085,
+"end": 234.388
+},
+{
+"word": "yedirip,",
+"start": 234.388,
+"end": 234.816
+},
+{
+"word": "vücudun",
+"start": 235.106,
+"end": 235.49
+},
+{
+"word": "gerçekte",
+"start": 235.49,
+"end": 235.875
+},
+{
+"word": "ne",
+"start": 235.875,
+"end": 236.033
+},
+{
+"word": "kadarını",
+"start": 236.033,
+"end": 236.531
+},
+{
+"word": "kullandığını",
+"start": 236.531,
+"end": 237.142
+},
+{
+"word": "ölçtü.",
+"start": 237.142,
+"end": 237.413
+},
+{
+"word": "Etikete",
+"start": 237.673,
+"end": 238.4
+},
+{
+"word": "göre",
+"start": 238.4,
+"end": 238.797
+},
+{
+"word": "28",
+"start": 238.797,
+"end": 239.028
+},
+{
+"word": "gram",
+"start": 239.028,
+"end": 239.259
+},
+{
+"word": "badem",
+"start": 239.259,
+"end": 239.656
+},
+{
+"word": "yaklaşık",
+"start": 239.656,
+"end": 240.217
+},
+{
+"word": "170",
+"start": 240.217,
+"end": 240.448
+},
+{
+"word": "kalori.",
+"start": 240.448,
+"end": 241.01
+},
+{
+"word": "Ölçülen",
+"start": 241.27,
+"end": 241.864
+},
+{
+"word": "değer",
+"start": 241.864,
+"end": 242.283
+},
+{
+"word": "ise",
+"start": 242.283,
+"end": 242.702
+},
+{
+"word": "129",
+"start": 242.702,
+"end": 242.947
+},
+{
+"word": "kaloriydi.",
+"start": 242.947,
+"end": 243.715
+},
+{
+"word": "Yani",
+"start": 243.975,
+"end": 244.356
+},
+{
+"word": "yaklaşık",
+"start": 244.356,
+"end": 244.896
+},
+{
+"word": "yüzde",
+"start": 244.896,
+"end": 245.277
+},
+{
+"word": "32",
+"start": 245.277,
+"end": 245.499
+},
+{
+"word": "daha",
+"start": 245.499,
+"end": 245.88
+},
+{
+"word": "az.",
+"start": 245.88,
+"end": 246.102
+},
+{
+"word": "Cevizde",
+"start": 246.362,
+"end": 246.937
+},
+{
+"word": "de",
+"start": 246.937,
+"end": 247.174
+},
+{
+"word": "fark",
+"start": 247.174,
+"end": 247.41
+},
+{
+"word": "yüzde",
+"start": 247.41,
+"end": 247.816
+},
+{
+"word": "21",
+"start": 247.816,
+"end": 248.053
+},
+{
+"word": "çıktı.",
+"start": 248.053,
+"end": 248.459
+},
+{
+"word": "Neden",
+"start": 248.719,
+"end": 249.139
+},
+{
+"word": "böyle?",
+"start": 249.139,
+"end": 249.559
+},
+{
+"word": "Çünkü",
+"start": 249.819,
+"end": 250.138
+},
+{
+"word": "badem",
+"start": 250.138,
+"end": 250.458
+},
+{
+"word": "hücrelerinin",
+"start": 250.458,
+"end": 251.177
+},
+{
+"word": "sert",
+"start": 251.177,
+"end": 251.363
+},
+{
+"word": "duvarları",
+"start": 251.363,
+"end": 251.949
+},
+{
+"word": "var.",
+"start": 251.949,
+"end": 252.135
+},
+{
+"word": "İyi",
+"start": 252.395,
+"end": 252.7
+},
+{
+"word": "çiğnenmemiş",
+"start": 252.7,
+"end": 253.26
+},
+{
+"word": "parçalar",
+"start": 253.26,
+"end": 253.693
+},
+{
+"word": "bağırsakta",
+"start": 253.693,
+"end": 254.253
+},
+{
+"word": "açılmadan",
+"start": 254.253,
+"end": 254.813
+},
+{
+"word": "yoluna",
+"start": 254.813,
+"end": 255.246
+},
+{
+"word": "devam",
+"start": 255.246,
+"end": 255.551
+},
+{
+"word": "ediyor.",
+"start": 255.551,
+"end": 255.984
+},
+{
+"word": "İçlerindeki",
+"start": 256.244,
+"end": 256.858
+},
+{
+"word": "yağın",
+"start": 256.858,
+"end": 257.131
+},
+{
+"word": "bir",
+"start": 257.131,
+"end": 257.29
+},
+{
+"word": "kısmı",
+"start": 257.29,
+"end": 257.563
+},
+{
+"word": "hiç",
+"start": 257.563,
+"end": 257.722
+},
+{
+"word": "kullanılmadan",
+"start": 257.722,
+"end": 258.336
+},
+{
+"word": "dışarı",
+"start": 258.336,
+"end": 258.723
+},
+{
+"word": "çıkıyor.",
+"start": 258.723,
+"end": 259.109
+},
+{
+"word": "Yani",
+"start": 259.369,
+"end": 259.395
+},
+{
+"word": "etiketteki",
+"start": 259.395,
+"end": 259.452
+},
+{
+"word": "enerji",
+"start": 259.452,
+"end": 259.488
+},
+{
+"word": "tabakta",
+"start": 259.488,
+"end": 259.524
+},
+{
+"word": "var,",
+"start": 259.524,
+"end": 259.539
+},
+{
+"word": "ama",
+"start": 260.059,
+"end": 260.868
+},
+{
+"word": "hepsi",
+"start": 260.868,
+"end": 261.677
+},
+{
+"word": "sana",
+"start": 261.677,
+"end": 262.486
+},
+{
+"word": "geçmiyor.",
+"start": 262.486,
+"end": 263.632
+},
+{
+"word": "Bu",
+"start": 263.892,
+"end": 264.062
+},
+{
+"word": "da",
+"start": 264.062,
+"end": 264.231
+},
+{
+"word": "üçüncü",
+"start": 264.231,
+"end": 264.644
+},
+{
+"word": "sorunun",
+"start": 264.644,
+"end": 265.056
+},
+{
+"word": "şaşırtıcı",
+"start": 265.056,
+"end": 265.589
+},
+{
+"word": "cevabı:",
+"start": 265.589,
+"end": 266.002
+},
+{
+"word": "yediğin",
+"start": 266.402,
+"end": 266.875
+},
+{
+"word": "her",
+"start": 266.875,
+"end": 267.07
+},
+{
+"word": "kalori",
+"start": 267.07,
+"end": 267.543
+},
+{
+"word": "vücuduna",
+"start": 267.543,
+"end": 268.155
+},
+{
+"word": "girmiş",
+"start": 268.155,
+"end": 268.489
+},
+{
+"word": "sayılmaz.",
+"start": 268.489,
+"end": 268.962
+},
+{
+"word": "Ama",
+"start": 269.222,
+"end": 269.515
+},
+{
+"word": "hemen",
+"start": 269.515,
+"end": 269.808
+},
+{
+"word": "sevinme.",
+"start": 269.808,
+"end": 270.223
+},
+{
+"word": "Çünkü",
+"start": 270.483,
+"end": 270.922
+},
+{
+"word": "hata",
+"start": 270.922,
+"end": 271.36
+},
+{
+"word": "her",
+"start": 271.36,
+"end": 271.616
+},
+{
+"word": "zaman",
+"start": 271.616,
+"end": 272.055
+},
+{
+"word": "senin",
+"start": 272.055,
+"end": 272.493
+},
+{
+"word": "lehine",
+"start": 272.493,
+"end": 273.114
+},
+{
+"word": "olmuyor.",
+"start": 273.114,
+"end": 273.735
+},
+{
+"word": "2011'de",
+"start": 275.395,
+"end": 275.629
+},
+{
+"word": "Amerika'da",
+"start": 275.629,
+"end": 276.528
+},
+{
+"word": "Tufts",
+"start": 276.528,
+"end": 276.761
+},
+{
+"word": "Üniversitesi'nden",
+"start": 276.761,
+"end": 277.994
+},
+{
+"word": "araştırmacılar",
+"start": 277.994,
+"end": 279.06
+},
+{
+"word": "42",
+"start": 279.06,
+"end": 279.293
+},
+{
+"word": "restorandan",
+"start": 279.293,
+"end": 280.026
+},
+{
+"word": "269",
+"start": 280.026,
+"end": 280.26
+},
+{
+"word": "yemek",
+"start": 280.26,
+"end": 280.659
+},
+{
+"word": "topladı.",
+"start": 280.659,
+"end": 281.226
+},
+{
+"word": "Her",
+"start": 281.486,
+"end": 281.648
+},
+{
+"word": "yemeği",
+"start": 281.648,
+"end": 282.042
+},
+{
+"word": "laboratuvarda",
+"start": 282.042,
+"end": 282.784
+},
+{
+"word": "ölçüp",
+"start": 282.784,
+"end": 283.062
+},
+{
+"word": "menüdeki",
+"start": 283.062,
+"end": 283.572
+},
+{
+"word": "kaloriyle",
+"start": 283.572,
+"end": 284.081
+},
+{
+"word": "karşılaştırdılar.",
+"start": 284.081,
+"end": 284.823
+},
+{
+"word": "Ortalamada",
+"start": 285.083,
+"end": 285.73
+},
+{
+"word": "fark",
+"start": 285.73,
+"end": 285.898
+},
+{
+"word": "çok",
+"start": 285.898,
+"end": 286.066
+},
+{
+"word": "küçüktü,",
+"start": 286.066,
+"end": 286.473
+},
+{
+"word": "yalnızca",
+"start": 286.713,
+"end": 287.16
+},
+{
+"word": "10",
+"start": 287.16,
+"end": 287.344
+},
+{
+"word": "kalori",
+"start": 287.344,
+"end": 287.79
+},
+{
+"word": "kadar.",
+"start": 287.79,
+"end": 288.106
+},
+{
+"word": "Ama",
+"start": 288.366,
+"end": 288.662
+},
+{
+"word": "ortalama,",
+"start": 288.662,
+"end": 289.206
+},
+{
+"word": "işin",
+"start": 289.326,
+"end": 289.666
+},
+{
+"word": "tamamını",
+"start": 289.666,
+"end": 290.289
+},
+{
+"word": "anlatmıyordu.",
+"start": 290.289,
+"end": 291.054
+},
+{
+"word": "Yemeklerin",
+"start": 291.314,
+"end": 291.969
+},
+{
+"word": "yaklaşık",
+"start": 291.969,
+"end": 292.475
+},
+{
+"word": "beşte",
+"start": 292.475,
+"end": 292.833
+},
+{
+"word": "birinde",
+"start": 292.833,
+"end": 293.339
+},
+{
+"word": "menüde",
+"start": 293.339,
+"end": 293.846
+},
+{
+"word": "yazandan",
+"start": 293.846,
+"end": 294.352
+},
+{
+"word": "en",
+"start": 294.352,
+"end": 294.561
+},
+{
+"word": "az",
+"start": 294.561,
+"end": 294.769
+},
+{
+"word": "100",
+"start": 294.769,
+"end": 294.978
+},
+{
+"word": "kalori",
+"start": 294.978,
+"end": 295.484
+},
+{
+"word": "fazla",
+"start": 295.484,
+"end": 295.841
+},
+{
+"word": "vardı.",
+"start": 295.841,
+"end": 296.199
+},
+{
+"word": "Bir",
+"start": 296.459,
+"end": 296.675
+},
+{
+"word": "yemek",
+"start": 296.675,
+"end": 297.044
+},
+{
+"word": "ise",
+"start": 297.044,
+"end": 297.414
+},
+{
+"word": "yazandan",
+"start": 297.414,
+"end": 297.938
+},
+{
+"word": "tam",
+"start": 297.938,
+"end": 298.154
+},
+{
+"word": "1000",
+"start": 298.154,
+"end": 298.37
+},
+{
+"word": "kalori",
+"start": 298.37,
+"end": 298.894
+},
+{
+"word": "fazla",
+"start": 298.894,
+"end": 299.264
+},
+{
+"word": "çıktı.",
+"start": 299.264,
+"end": 299.634
+},
+{
+"word": "En",
+"start": 299.894,
+"end": 300.06
+},
+{
+"word": "büyük",
+"start": 300.06,
+"end": 300.344
+},
+{
+"word": "sürprizler",
+"start": 300.344,
+"end": 300.747
+},
+{
+"word": "hafif",
+"start": 300.747,
+"end": 301.032
+},
+{
+"word": "görünen",
+"start": 301.032,
+"end": 301.435
+},
+{
+"word": "yemeklerdeydi.",
+"start": 301.435,
+"end": 302.075
+},
+{
+"word": "Salatalar",
+"start": 302.335,
+"end": 303.134
+},
+{
+"word": "ve",
+"start": 303.134,
+"end": 303.388
+},
+{
+"word": "çorbalar,",
+"start": 303.388,
+"end": 304.005
+},
+{
+"word": "rakamı",
+"start": 304.115,
+"end": 304.492
+},
+{
+"word": "en",
+"start": 304.492,
+"end": 304.647
+},
+{
+"word": "çok",
+"start": 304.647,
+"end": 304.802
+},
+{
+"word": "tutmayan",
+"start": 304.802,
+"end": 305.179
+},
+{
+"word": "yemekler",
+"start": 305.179,
+"end": 305.555
+},
+{
+"word": "arasındaydı.",
+"start": 305.555,
+"end": 306.153
+},
+{
+"word": "Tatlıların",
+"start": 306.413,
+"end": 306.93
+},
+{
+"word": "ise",
+"start": 306.93,
+"end": 307.212
+},
+{
+"word": "hepsi",
+"start": 307.212,
+"end": 307.494
+},
+{
+"word": "yazandan",
+"start": 307.494,
+"end": 307.893
+},
+{
+"word": "fazla",
+"start": 307.893,
+"end": 308.175
+},
+{
+"word": "kalori",
+"start": 308.175,
+"end": 308.574
+},
+{
+"word": "çıktı.",
+"start": 308.574,
+"end": 308.855
+},
+{
+"word": "Neden",
+"start": 309.115,
+"end": 309.418
+},
+{
+"word": "mi?",
+"start": 309.418,
+"end": 309.594
+},
+{
+"word": "Mutfağa",
+"start": 309.854,
+"end": 310.225
+},
+{
+"word": "bir",
+"start": 310.225,
+"end": 310.378
+},
+{
+"word": "bak.",
+"start": 310.378,
+"end": 310.53
+},
+{
+"word": "Aynı",
+"start": 310.79,
+"end": 311.066
+},
+{
+"word": "dürümü",
+"start": 311.066,
+"end": 311.457
+},
+{
+"word": "üç",
+"start": 311.457,
+"end": 311.618
+},
+{
+"word": "farklı",
+"start": 311.618,
+"end": 311.894
+},
+{
+"word": "usta",
+"start": 311.894,
+"end": 312.17
+},
+{
+"word": "yapıyor.",
+"start": 312.17,
+"end": 312.562
+},
+{
+"word": "Biri",
+"start": 312.822,
+"end": 313.374
+},
+{
+"word": "yağı",
+"start": 313.374,
+"end": 313.927
+},
+{
+"word": "bol",
+"start": 313.927,
+"end": 314.249
+},
+{
+"word": "koyuyor,",
+"start": 314.249,
+"end": 315.032
+},
+{
+"word": "biri",
+"start": 315.342,
+"end": 315.536
+},
+{
+"word": "ölçülü,",
+"start": 315.536,
+"end": 315.812
+},
+{
+"word": "biri",
+"start": 315.812,
+"end": 316.007
+},
+{
+"word": "de",
+"start": 316.007,
+"end": 316.12
+},
+{
+"word": "eti",
+"start": 316.12,
+"end": 316.315
+},
+{
+"word": "dağ",
+"start": 316.315,
+"end": 316.428
+},
+{
+"word": "gibi",
+"start": 316.428,
+"end": 316.623
+},
+{
+"word": "yığıyor.",
+"start": 316.623,
+"end": 316.899
+},
+{
+"word": "Menüdeki",
+"start": 317.159,
+"end": 317.661
+},
+{
+"word": "hesap",
+"start": 317.661,
+"end": 317.936
+},
+{
+"word": "ise",
+"start": 317.936,
+"end": 318.21
+},
+{
+"word": "tek",
+"start": 318.21,
+"end": 318.37
+},
+{
+"word": "bir",
+"start": 318.37,
+"end": 318.529
+},
+{
+"word": "ideal",
+"start": 318.529,
+"end": 318.918
+},
+{
+"word": "tarif",
+"start": 318.918,
+"end": 319.192
+},
+{
+"word": "üzerinden",
+"start": 319.192,
+"end": 319.694
+},
+{
+"word": "yapılıyor.",
+"start": 319.694,
+"end": 320.197
+},
+{
+"word": "Tabağına",
+"start": 320.457,
+"end": 321.375
+},
+{
+"word": "gelen",
+"start": 321.375,
+"end": 321.876
+},
+{
+"word": "dürüm,",
+"start": 321.876,
+"end": 322.377
+},
+{
+"word": "o",
+"start": 322.497,
+"end": 322.573
+},
+{
+"word": "hesaptaki",
+"start": 322.573,
+"end": 322.81
+},
+{
+"word": "dürümün",
+"start": 322.81,
+"end": 322.994
+},
+{
+"word": "ikizi",
+"start": 322.994,
+"end": 323.177
+},
+{
+"word": "değil,",
+"start": 323.177,
+"end": 323.307
+},
+{
+"word": "kardeşi.",
+"start": 323.577,
+"end": 324.118
+},
+{
+"word": "Yani",
+"start": 324.378,
+"end": 324.848
+},
+{
+"word": "ikinci",
+"start": 324.848,
+"end": 325.515
+},
+{
+"word": "sorunun",
+"start": 325.515,
+"end": 326.181
+},
+{
+"word": "cevabı:",
+"start": 326.181,
+"end": 326.848
+},
+{
+"word": "rakam",
+"start": 327.288,
+"end": 327.521
+},
+{
+"word": "bir",
+"start": 327.521,
+"end": 327.658
+},
+{
+"word": "tahmin",
+"start": 327.658,
+"end": 327.891
+},
+{
+"word": "ve",
+"start": 327.891,
+"end": 328.028
+},
+{
+"word": "bazen",
+"start": 328.028,
+"end": 328.261
+},
+{
+"word": "epey",
+"start": 328.261,
+"end": 328.495
+},
+{
+"word": "kayabiliyor.",
+"start": 328.495,
+"end": 329.021
+},
+{
+"word": "Peki",
+"start": 330.681,
+"end": 330.915
+},
+{
+"word": "bu",
+"start": 330.915,
+"end": 331.052
+},
+{
+"word": "rakamı",
+"start": 331.052,
+"end": 331.384
+},
+{
+"word": "görmek",
+"start": 331.384,
+"end": 331.618
+},
+{
+"word": "senin",
+"start": 331.618,
+"end": 331.852
+},
+{
+"word": "seçimini",
+"start": 331.852,
+"end": 332.282
+},
+{
+"word": "değiştirir",
+"start": 332.282,
+"end": 332.712
+},
+{
+"word": "mi?",
+"start": 332.712,
+"end": 332.849
+},
+{
+"word": "Bilim",
+"start": 333.109,
+"end": 333.473
+},
+{
+"word": "insanları",
+"start": 333.473,
+"end": 334.14
+},
+{
+"word": "bunu",
+"start": 334.14,
+"end": 334.505
+},
+{
+"word": "da",
+"start": 334.505,
+"end": 334.717
+},
+{
+"word": "merak",
+"start": 334.717,
+"end": 335.081
+},
+{
+"word": "etti.",
+"start": 335.081,
+"end": 335.446
+},
+{
+"word": "2015'te",
+"start": 335.706,
+"end": 335.913
+},
+{
+"word": "yayımlanan",
+"start": 335.913,
+"end": 336.565
+},
+{
+"word": "bir",
+"start": 336.565,
+"end": 336.772
+},
+{
+"word": "analiz,",
+"start": 336.772,
+"end": 337.276
+},
+{
+"word": "menüde",
+"start": 337.396,
+"end": 337.784
+},
+{
+"word": "kalori",
+"start": 337.784,
+"end": 338.173
+},
+{
+"word": "yazmanın",
+"start": 338.173,
+"end": 338.561
+},
+{
+"word": "etkisini",
+"start": 338.561,
+"end": 339.064
+},
+{
+"word": "inceleyen",
+"start": 339.064,
+"end": 339.567
+},
+{
+"word": "19",
+"start": 339.567,
+"end": 339.727
+},
+{
+"word": "çalışmayı",
+"start": 339.727,
+"end": 340.23
+},
+{
+"word": "bir",
+"start": 340.23,
+"end": 340.39
+},
+{
+"word": "araya",
+"start": 340.39,
+"end": 340.778
+},
+{
+"word": "getirdi.",
+"start": 340.778,
+"end": 341.167
+},
+{
+"word": "Ortalama",
+"start": 341.427,
+"end": 341.802
+},
+{
+"word": "etki,",
+"start": 341.802,
+"end": 342.007
+},
+{
+"word": "öğün",
+"start": 342.087,
+"end": 342.42
+},
+{
+"word": "başına",
+"start": 342.42,
+"end": 342.891
+},
+{
+"word": "yaklaşık",
+"start": 342.891,
+"end": 343.363
+},
+{
+"word": "18",
+"start": 343.363,
+"end": 343.557
+},
+{
+"word": "kalori",
+"start": 343.557,
+"end": 344.029
+},
+{
+"word": "daha",
+"start": 344.029,
+"end": 344.362
+},
+{
+"word": "az",
+"start": 344.362,
+"end": 344.556
+},
+{
+"word": "sipariş",
+"start": 344.556,
+"end": 345.028
+},
+{
+"word": "çıktı.",
+"start": 345.028,
+"end": 345.361
+},
+{
+"word": "Gerçek",
+"start": 345.621,
+"end": 345.949
+},
+{
+"word": "restoranlardaki",
+"start": 345.949,
+"end": 346.825
+},
+{
+"word": "kontrollü",
+"start": 346.825,
+"end": 347.291
+},
+{
+"word": "çalışmalarda",
+"start": 347.291,
+"end": 348.03
+},
+{
+"word": "bu",
+"start": 348.03,
+"end": 348.221
+},
+{
+"word": "sayı",
+"start": 348.221,
+"end": 348.55
+},
+{
+"word": "8",
+"start": 348.55,
+"end": 348.741
+},
+{
+"word": "kaloriye",
+"start": 348.741,
+"end": 349.344
+},
+{
+"word": "indi",
+"start": 349.344,
+"end": 349.672
+},
+{
+"word": "ve",
+"start": 349.672,
+"end": 349.864
+},
+{
+"word": "anlamlı",
+"start": 349.864,
+"end": 350.329
+},
+{
+"word": "bulunmadı.",
+"start": 350.329,
+"end": 350.931
+},
+{
+"word": "Yani",
+"start": 351.191,
+"end": 351.474
+},
+{
+"word": "çoğu",
+"start": 351.474,
+"end": 351.757
+},
+{
+"word": "insan",
+"start": 351.757,
+"end": 352.04
+},
+{
+"word": "rakama",
+"start": 352.04,
+"end": 352.441
+},
+{
+"word": "bakıyor,",
+"start": 352.441,
+"end": 352.841
+},
+{
+"word": "sonra",
+"start": 353.011,
+"end": 353.283
+},
+{
+"word": "yine",
+"start": 353.283,
+"end": 353.554
+},
+{
+"word": "dürümü",
+"start": 353.554,
+"end": 353.938
+},
+{
+"word": "seçiyor.",
+"start": 353.938,
+"end": 354.323
+},
+{
+"word": "Belki",
+"start": 354.583,
+"end": 354.829
+},
+{
+"word": "sen",
+"start": 354.829,
+"end": 354.973
+},
+{
+"word": "de.",
+"start": 354.973,
+"end": 355.117
+},
+{
+"word": "Bunun",
+"start": 355.377,
+"end": 355.595
+},
+{
+"word": "bir",
+"start": 355.595,
+"end": 355.722
+},
+{
+"word": "nedeni",
+"start": 355.722,
+"end": 356.03
+},
+{
+"word": "var:",
+"start": 356.03,
+"end": 356.157
+},
+{
+"word": "1200",
+"start": 356.507,
+"end": 356.703
+},
+{
+"word": "kalori",
+"start": 356.703,
+"end": 357.179
+},
+{
+"word": "çoğumuz",
+"start": 357.179,
+"end": 357.655
+},
+{
+"word": "için",
+"start": 357.655,
+"end": 357.992
+},
+{
+"word": "soyut",
+"start": 357.992,
+"end": 358.328
+},
+{
+"word": "bir",
+"start": 358.328,
+"end": 358.524
+},
+{
+"word": "sayı.",
+"start": 358.524,
+"end": 358.86
+},
+{
+"word": "Kafanda",
+"start": 359.12,
+"end": 359.51
+},
+{
+"word": "bir",
+"start": 359.51,
+"end": 359.67
+},
+{
+"word": "karşılığı",
+"start": 359.67,
+"end": 360.175
+},
+{
+"word": "yok.",
+"start": 360.175,
+"end": 360.335
+},
+{
+"word": "Ama",
+"start": 360.595,
+"end": 360.943
+},
+{
+"word": "bir",
+"start": 360.943,
+"end": 361.146
+},
+{
+"word": "yöntem",
+"start": 361.146,
+"end": 361.494
+},
+{
+"word": "daha",
+"start": 361.494,
+"end": 361.842
+},
+{
+"word": "var.",
+"start": 361.842,
+"end": 362.045
+},
+{
+"word": "Rakam",
+"start": 362.305,
+"end": 362.628
+},
+{
+"word": "yerine,",
+"start": 362.628,
+"end": 363.085
+},
+{
+"word": "o",
+"start": 363.215,
+"end": 363.374
+},
+{
+"word": "yemeği",
+"start": 363.374,
+"end": 363.761
+},
+{
+"word": "yakmak",
+"start": 363.761,
+"end": 364.034
+},
+{
+"word": "için",
+"start": 364.034,
+"end": 364.307
+},
+{
+"word": "ne",
+"start": 364.307,
+"end": 364.467
+},
+{
+"word": "kadar",
+"start": 364.467,
+"end": 364.74
+},
+{
+"word": "yürümen",
+"start": 364.74,
+"end": 365.127
+},
+{
+"word": "gerektiğini",
+"start": 365.127,
+"end": 365.741
+},
+{
+"word": "yazmak.",
+"start": 365.741,
+"end": 366.014
+},
+{
+"word": "İngiltere'de",
+"start": 366.274,
+"end": 367.034
+},
+{
+"word": "araştırmacılar",
+"start": 367.034,
+"end": 367.935
+},
+{
+"word": "bu",
+"start": 367.935,
+"end": 368.132
+},
+{
+"word": "tür",
+"start": 368.132,
+"end": 368.329
+},
+{
+"word": "etiketleri",
+"start": 368.329,
+"end": 369.089
+},
+{
+"word": "deneyen",
+"start": 369.089,
+"end": 369.568
+},
+{
+"word": "14",
+"start": 369.568,
+"end": 369.765
+},
+{
+"word": "çalışmayı",
+"start": 369.765,
+"end": 370.384
+},
+{
+"word": "birleştirdi.",
+"start": 370.384,
+"end": 371.004
+},
+{
+"word": "Bu",
+"start": 371.264,
+"end": 371.455
+},
+{
+"word": "etiketi",
+"start": 371.455,
+"end": 372.056
+},
+{
+"word": "görenler",
+"start": 372.056,
+"end": 372.52
+},
+{
+"word": "öğün",
+"start": 372.52,
+"end": 372.848
+},
+{
+"word": "başına",
+"start": 372.848,
+"end": 373.312
+},
+{
+"word": "ortalama",
+"start": 373.312,
+"end": 373.913
+},
+{
+"word": "65",
+"start": 373.913,
+"end": 374.104
+},
+{
+"word": "kalori",
+"start": 374.104,
+"end": 374.568
+},
+{
+"word": "daha",
+"start": 374.568,
+"end": 374.896
+},
+{
+"word": "az",
+"start": 374.896,
+"end": 375.087
+},
+{
+"word": "yiyecek",
+"start": 375.087,
+"end": 375.552
+},
+{
+"word": "seçti.",
+"start": 375.552,
+"end": 375.879
+},
+{
+"word": "Araştırmacılar",
+"start": 376.139,
+"end": 376.965
+},
+{
+"word": "çalışmaların",
+"start": 376.965,
+"end": 377.661
+},
+{
+"word": "az",
+"start": 377.661,
+"end": 377.842
+},
+{
+"word": "olduğunu",
+"start": 377.842,
+"end": 378.409
+},
+{
+"word": "ve",
+"start": 378.409,
+"end": 378.59
+},
+{
+"word": "çoğunun",
+"start": 378.59,
+"end": 379.028
+},
+{
+"word": "gerçek",
+"start": 379.028,
+"end": 379.337
+},
+{
+"word": "restoranlarda",
+"start": 379.337,
+"end": 380.034
+},
+{
+"word": "yapılmadığını",
+"start": 380.034,
+"end": 380.859
+},
+{
+"word": "da",
+"start": 380.859,
+"end": 381.04
+},
+{
+"word": "not",
+"start": 381.04,
+"end": 381.22
+},
+{
+"word": "ediyor.",
+"start": 381.22,
+"end": 381.659
+},
+{
+"word": "Örneğin",
+"start": 381.919,
+"end": 382.421
+},
+{
+"word": "229",
+"start": 382.421,
+"end": 382.628
+},
+{
+"word": "kalorilik",
+"start": 382.628,
+"end": 383.278
+},
+{
+"word": "küçük",
+"start": 383.278,
+"end": 383.632
+},
+{
+"word": "bir",
+"start": 383.632,
+"end": 383.839
+},
+{
+"word": "çikolata,",
+"start": 383.839,
+"end": 384.489
+},
+{
+"word": "yaklaşık",
+"start": 384.639,
+"end": 385.117
+},
+{
+"word": "42",
+"start": 385.117,
+"end": 385.314
+},
+{
+"word": "dakika",
+"start": 385.314,
+"end": 385.792
+},
+{
+"word": "yürüyüş",
+"start": 385.792,
+"end": 386.27
+},
+{
+"word": "demek.",
+"start": 386.27,
+"end": 386.607
+},
+{
+"word": "Aynı",
+"start": 386.867,
+"end": 387.239
+},
+{
+"word": "oranla",
+"start": 387.239,
+"end": 387.766
+},
+{
+"word": "hesaplarsak,",
+"start": 387.766,
+"end": 388.447
+},
+{
+"word": "senin",
+"start": 388.787,
+"end": 389.188
+},
+{
+"word": "1200'lük",
+"start": 389.188,
+"end": 389.422
+},
+{
+"word": "dürümün",
+"start": 389.422,
+"end": 389.99
+},
+{
+"word": "kabaca",
+"start": 389.99,
+"end": 390.559
+},
+{
+"word": "3,5",
+"start": 390.559,
+"end": 390.793
+},
+{
+"word": "saat",
+"start": 390.793,
+"end": 391.194
+},
+{
+"word": "yürüyüşe",
+"start": 391.194,
+"end": 391.929
+},
+{
+"word": "denk",
+"start": 391.929,
+"end": 392.163
+},
+{
+"word": "geliyor.",
+"start": 392.163,
+"end": 392.731
+},
+{
+"word": "Bu",
+"start": 392.991,
+"end": 393.143
+},
+{
+"word": "kaba",
+"start": 393.143,
+"end": 393.405
+},
+{
+"word": "bir",
+"start": 393.405,
+"end": 393.557
+},
+{
+"word": "hesap",
+"start": 393.557,
+"end": 393.818
+},
+{
+"word": "ve",
+"start": 393.818,
+"end": 393.971
+},
+{
+"word": "kişiden",
+"start": 393.971,
+"end": 394.341
+},
+{
+"word": "kişiye",
+"start": 394.341,
+"end": 394.711
+},
+{
+"word": "değişir,",
+"start": 394.711,
+"end": 395.081
+},
+{
+"word": "ama",
+"start": 395.381,
+"end": 395.658
+},
+{
+"word": "sahilde",
+"start": 395.658,
+"end": 396.051
+},
+{
+"word": "üç",
+"start": 396.051,
+"end": 396.213
+},
+{
+"word": "buçuk",
+"start": 396.213,
+"end": 396.49
+},
+{
+"word": "saat",
+"start": 396.49,
+"end": 396.767
+},
+{
+"word": "yürüdüğünü",
+"start": 396.767,
+"end": 397.391
+},
+{
+"word": "bir",
+"start": 397.391,
+"end": 397.552
+},
+{
+"word": "düşün.",
+"start": 397.552,
+"end": 397.83
+},
+{
+"word": "Birden",
+"start": 398.09,
+"end": 398.453
+},
+{
+"word": "ayran",
+"start": 398.453,
+"end": 398.817
+},
+{
+"word": "sana",
+"start": 398.817,
+"end": 399.181
+},
+{
+"word": "çok",
+"start": 399.181,
+"end": 399.394
+},
+{
+"word": "daha",
+"start": 399.394,
+"end": 399.757
+},
+{
+"word": "cazip",
+"start": 399.757,
+"end": 400.121
+},
+{
+"word": "gelebilir.",
+"start": 400.121,
+"end": 400.789
+},
+{
+"word": "Şimdi",
+"start": 402.449,
+"end": 402.683
+},
+{
+"word": "menüye",
+"start": 402.683,
+"end": 403.015
+},
+{
+"word": "geri",
+"start": 403.015,
+"end": 403.25
+},
+{
+"word": "dönelim.",
+"start": 403.25,
+"end": 403.582
+},
+{
+"word": "1200",
+"start": 403.842,
+"end": 404.059
+},
+{
+"word": "nereden",
+"start": 404.059,
+"end": 404.585
+},
+{
+"word": "çıktı?",
+"start": 404.585,
+"end": 404.956
+},
+{
+"word": "Birinin",
+"start": 405.216,
+"end": 405.637
+},
+{
+"word": "tarife",
+"start": 405.637,
+"end": 406.057
+},
+{
+"word": "bakıp",
+"start": 406.057,
+"end": 406.353
+},
+{
+"word": "4,",
+"start": 406.353,
+"end": 406.526
+},
+{
+"word": "4",
+"start": 406.786,
+"end": 406.997
+},
+{
+"word": "ve",
+"start": 406.997,
+"end": 407.208
+},
+{
+"word": "9",
+"start": 407.208,
+"end": 407.419
+},
+{
+"word": "ile",
+"start": 407.419,
+"end": 407.78
+},
+{
+"word": "yaptığı",
+"start": 407.78,
+"end": 408.292
+},
+{
+"word": "bir",
+"start": 408.292,
+"end": 408.503
+},
+{
+"word": "hesaptan.",
+"start": 408.503,
+"end": 409.015
+},
+{
+"word": "Doğru",
+"start": 409.275,
+"end": 409.662
+},
+{
+"word": "mu?",
+"start": 409.662,
+"end": 409.887
+},
+{
+"word": "Yaklaşık",
+"start": 410.147,
+"end": 410.497
+},
+{
+"word": "olarak,",
+"start": 410.497,
+"end": 410.847
+},
+{
+"word": "ama",
+"start": 411.277,
+"end": 411.541
+},
+{
+"word": "tabağındaki",
+"start": 411.541,
+"end": 412.135
+},
+{
+"word": "dürüm",
+"start": 412.135,
+"end": 412.399
+},
+{
+"word": "ustanın",
+"start": 412.399,
+"end": 412.773
+},
+{
+"word": "eline",
+"start": 412.773,
+"end": 413.147
+},
+{
+"word": "göre",
+"start": 413.147,
+"end": 413.411
+},
+{
+"word": "değişebilir.",
+"start": 413.411,
+"end": 414.006
+},
+{
+"word": "Hepsi",
+"start": 414.266,
+"end": 414.594
+},
+{
+"word": "sana",
+"start": 414.594,
+"end": 414.923
+},
+{
+"word": "geçer",
+"start": 414.923,
+"end": 415.252
+},
+{
+"word": "mi?",
+"start": 415.252,
+"end": 415.443
+},
+{
+"word": "Her",
+"start": 415.703,
+"end": 415.846
+},
+{
+"word": "zaman",
+"start": 415.846,
+"end": 416.09
+},
+{
+"word": "değil,",
+"start": 416.09,
+"end": 416.333
+},
+{
+"word": "çünkü",
+"start": 416.673,
+"end": 416.955
+},
+{
+"word": "vücudun",
+"start": 416.955,
+"end": 417.355
+},
+{
+"word": "bir",
+"start": 417.355,
+"end": 417.519
+},
+{
+"word": "soba",
+"start": 417.519,
+"end": 417.801
+},
+{
+"word": "değil.",
+"start": 417.801,
+"end": 418.083
+},
+{
+"word": "Yani",
+"start": 418.343,
+"end": 418.721
+},
+{
+"word": "bu",
+"start": 418.721,
+"end": 418.942
+},
+{
+"word": "rakam",
+"start": 418.942,
+"end": 419.32
+},
+{
+"word": "bir",
+"start": 419.32,
+"end": 419.54
+},
+{
+"word": "terazi",
+"start": 419.54,
+"end": 420.076
+},
+{
+"word": "değil,",
+"start": 420.076,
+"end": 420.453
+},
+{
+"word": "bir",
+"start": 420.553,
+"end": 420.704
+},
+{
+"word": "pusula.",
+"start": 420.704,
+"end": 421.07
+},
+{
+"word": "Tek",
+"start": 421.33,
+"end": 421.484
+},
+{
+"word": "bir",
+"start": 421.484,
+"end": 421.639
+},
+{
+"word": "yemeğin",
+"start": 421.639,
+"end": 422.014
+},
+{
+"word": "tam",
+"start": 422.014,
+"end": 422.169
+},
+{
+"word": "enerjisini",
+"start": 422.169,
+"end": 422.765
+},
+{
+"word": "söylemez,",
+"start": 422.765,
+"end": 423.14
+},
+{
+"word": "ama",
+"start": 423.57,
+"end": 423.872
+},
+{
+"word": "dürümle",
+"start": 423.872,
+"end": 424.301
+},
+{
+"word": "salata",
+"start": 424.301,
+"end": 424.73
+},
+{
+"word": "arasındaki",
+"start": 424.73,
+"end": 425.411
+},
+{
+"word": "farkı",
+"start": 425.411,
+"end": 425.714
+},
+{
+"word": "gösterir.",
+"start": 425.714,
+"end": 426.143
+},
+{
+"word": "Bu",
+"start": 426.403,
+"end": 426.579
+},
+{
+"word": "videoda",
+"start": 426.579,
+"end": 427.134
+},
+{
+"word": "anlattıklarımız",
+"start": 427.134,
+"end": 427.941
+},
+{
+"word": "genel",
+"start": 427.941,
+"end": 428.244
+},
+{
+"word": "bilgidir,",
+"start": 428.244,
+"end": 428.673
+},
+{
+"word": "bir",
+"start": 428.933,
+"end": 429.123
+},
+{
+"word": "diyet",
+"start": 429.123,
+"end": 429.45
+},
+{
+"word": "tavsiyesi",
+"start": 429.45,
+"end": 430.049
+},
+{
+"word": "değildir.",
+"start": 430.049,
+"end": 430.512
+},
+{
+"word": "Şimdi",
+"start": 430.772,
+"end": 431.191
+},
+{
+"word": "sen",
+"start": 431.191,
+"end": 431.434
+},
+{
+"word": "söyle:",
+"start": 431.434,
+"end": 431.852
+},
+{
+"word": "menüde",
+"start": 432.102,
+"end": 432.564
+},
+{
+"word": "1200'ü",
+"start": 432.564,
+"end": 432.754
+},
+{
+"word": "görünce",
+"start": 432.754,
+"end": 433.216
+},
+{
+"word": "ne",
+"start": 433.216,
+"end": 433.406
+},
+{
+"word": "yapardın?",
+"start": 433.406,
+"end": 433.868
+},
+{
+"word": "Dürümü",
+"start": 434.128,
+"end": 434.539
+},
+{
+"word": "mü",
+"start": 434.539,
+"end": 434.708
+},
+{
+"word": "alırdın,",
+"start": 434.708,
+"end": 435.118
+},
+{
+"word": "yoksa",
+"start": 435.298,
+"end": 435.557
+},
+{
+"word": "salatayla",
+"start": 435.557,
+"end": 436.033
+},
+{
+"word": "ayranı",
+"start": 436.033,
+"end": 436.4
+},
+{
+"word": "mı?",
+"start": 436.4,
+"end": 436.551
+},
+{
+"word": "Cevabını",
+"start": 436.811,
+"end": 437.285
+},
+{
+"word": "yorumlara",
+"start": 437.285,
+"end": 437.759
+},
+{
+"word": "yaz.",
+"start": 437.759,
+"end": 437.91
+},
+{
+"word": "Bir",
+"start": 438.17,
+"end": 438.333
+},
+{
+"word": "sonraki",
+"start": 438.333,
+"end": 438.727
+},
+{
+"word": "videoda",
+"start": 438.727,
+"end": 439.238
+},
+{
+"word": "görüşmek",
+"start": 439.238,
+"end": 439.632
+},
+{
+"word": "üzere!",
+"start": 439.632,
+"end": 440.027
+}
+],
+"lines": [
+{
+"text": "Menüde dürümün yanında 1200 yazıyordu.",
+"start": 0.05,
+"end": 1.707
+},
+{
+"text": "Yeni yılın ikinci günü, arkadaşlarınla her zaman gittiğin restorana girdin.",
+"start": 1.967,
+"end": 5.853
+},
+{
+"text": "Garson menüyü bıraktı ve sen bir şeyin değiştiğini hemen fark ettin.",
+"start": 6.113,
+"end": 9.631
+},
+{
+"text": "Her yemeğin yanında bir rakam vardı.",
+"start": 9.891,
+"end": 11.541
+},
+{
+"text": "Dürüm 1200, ızgara tabak 850, çoban salata 450, mercimek çorbası 180.",
+"start": 11.801,
+"end": 18.762
+},
+{
+"text": "En sonda küçücük bir ayran: 110.",
+"start": 19.022,
+"end": 21.284
+},
+{
+"text": "Bu rakamlar hikâyemiz için seçtiğimiz örnekler, ama menüdeki kalori artık gerçek.",
+"start": 21.544,
+"end": 25.963
+},
+{
+"text": "Sen de elinde menüyle donup kaldın.",
+"start": 26.223,
+"end": 27.983
+},
+{
+"text": "Bu 1200 nereden çıktı?",
+"start": 28.243,
+"end": 29.944
+},
+{
+"text": "Birisi gerçekten bu dürümü ölçtü mü?",
+"start": 30.204,
+"end": 32.07
+},
+{
+"text": "Ve en önemlisi, yersen o 1200'ün hepsi sana mı geçer?",
+"start": 32.33,
+"end": 36.226
+},
+{
+"text": "Bu videoda üç sorunun da cevabını bulacağız ve sonuncusu seni şaşırtacak.",
+"start": 36.486,
+"end": 40.194
+},
+{
+"text": "Önce, neden birden bu rakamları görmeye başladığına bakalım.",
+"start": 41.854,
+"end": 44.56
+},
+{
+"text": "Tarım ve Orman Bakanlığı'nın yeni kurallarına göre restoran ve kafeler yemeklerin içeriğini müşteriye göstermek zorunda.",
+"start": 44.82,
+"end": 50.694
+},
+{
+"text": "Ulusal zincirler için süre 2026 yazında doldu.",
+"start": 50.954,
+"end": 54.072
+},
+{
+"text": "Aynı ilde 3 ya da daha fazla şubesi olan işletmelerin süresi de 31 Aralık'ta bitti.",
+"start": 54.332,
+"end": 59.099
+},
+{
+"text": "Yani yeni yılla birlikte pek çok menüde kalori yazmaya başladı.",
+"start": 59.359,
+"end": 62.843
+},
+{
+"text": "Tek şubeli küçük esnafın kalori için 2027'nin sonuna kadar zamanı var.",
+"start": 63.103,
+"end": 67.01
+},
+{
+"text": "Bilgi basılı menüde, bir panoda ya da bir karekodla verilebiliyor.",
+"start": 67.27,
+"end": 71.181
+},
+{
+"text": "Aynı düzenlemede alerjenler ve temel içerik bilgisi de var.",
+"start": 71.441,
+"end": 74.561
+},
+{
+"text": "Tamam, rakam menüde.",
+"start": 74.821,
+"end": 76.019
+},
+{
+"text": "Peki o rakam tam olarak neyi anlatıyor?",
+"start": 76.279,
+"end": 78.267
+},
+{
+"text": "Kalori aslında bir enerji birimi.",
+"start": 79.927,
+"end": 81.789
+},
+{
+"text": "Yemek paketlerinde gördüğün kalori, bilimdeki adıyla kilokalori.",
+"start": 82.049,
+"end": 85.695
+},
+{
+"text": "Bu arada paketlerdeki günlük 2000 kalori de herkes için kesin bir ihtiyaç değil, yuvarlanmış bir referans sayısı.",
+"start": 85.955,
+"end": 92.149
+},
+{
+"text": "Bir kilokalori, bir litre suyu bir derece ısıtmaya yeten enerji.",
+"start": 92.409,
+"end": 96.368
+},
+{
+"text": "Şimdi elindeki dürümü düşün.",
+"start": 96.628,
+"end": 97.965
+},
+{
+"text": "1200 kilokalori, buz gibi 12 litre suyu kaynama noktasına getirmeye yetecek kadar enerji demek.",
+"start": 98.225,
+"end": 104.105
+},
+{
+"text": "Yani tek bir dürümde 12 şişe suyu kaynatacak kadar enerji var.",
+"start": 104.365,
+"end": 107.993
+},
+{
+"text": "Tabii sen kaynamıyorsun.",
+"start": 108.253,
+"end": 109.314
+},
+{
+"text": "Vücudun bu enerjiyi yavaş yavaş harcıyor: kalbin atıyor, beynin düşünüyor, vücudun sıcak kalıyor.",
+"start": 109.574,
+"end": 114.69
+},
+{
+"text": "Ama bu rakamı ilk bulanlar, yemeği gerçekten yakıyordu.",
+"start": 114.95,
+"end": 117.966
+},
+{
+"text": "1800'lerin sonunda Amerika'da Wilbur Atwater adında bir kimyager vardı.",
+"start": 119.626,
+"end": 124.098
+},
+{
+"text": "Onun laboratuvarında yemek ölçmenin yolu şuydu: yiyeceği kurut, çelik bir kaba koy, kabı suya batır ve içeride yak.",
+"start": 124.358,
+"end": 131.249
+},
+{
+"text": "Bu düzeneğin adı bomba kalorimetresi.",
+"start": 131.509,
+"end": 133.796
+},
+{
+"text": "Adı korkutucu, ama aslında içi oksijen dolu, sıkıca kapatılmış bir kap.",
+"start": 134.056,
+"end": 137.837
+},
+{
+"text": "Yemek yandıkça etrafındaki su ısınır ve termometre yükselir.",
+"start": 138.097,
+"end": 141.735
+},
+{
+"text": "Su ne kadar ısındıysa, yemekte o kadar enerji vardır.",
+"start": 141.995,
+"end": 144.933
+},
+{
+"text": "Ama Atwater bir sorunu fark etti.",
+"start": 145.193,
+"end": 147.037
+},
+{
+"text": "İnsan bir soba değil.",
+"start": 147.297,
+"end": 148.178
+},
+{
+"text": "Bomba her şeyi yakar, ama bağırsakların her şeyi sindiremez.",
+"start": 148.438,
+"end": 151.665
+},
+{
+"text": "Mesela lif bombada güzelce yanar, ama vücudun onu neredeyse hiç enerjiye çeviremez.",
+"start": 151.925,
+"end": 156.857
+},
+{
+"text": "Bu yüzden daha çılgın bir şey yaptı.",
+"start": 157.117,
+"end": 158.952
+},
+{
+"text": "Arkadaşlarıyla birlikte, içine bir insanın sığabileceği bakır bir oda kurdu.",
+"start": 159.212,
+"end": 163.257
+},
+{
+"text": "Oda yaklaşık 2 metre yüksekliğindeydi ve dış dünyadan yalıtılmıştı.",
+"start": 163.517,
+"end": 167.215
+},
+{
+"text": "Gönüllüler bu odada 12 güne kadar kaldı.",
+"start": 167.475,
+"end": 169.983
+},
+{
+"text": "İçeride dinlendiler, çalıştılar, bisiklet çevirdiler.",
+"start": 170.243,
+"end": 173.108
+},
+{
+"text": "Yedikleri tartıldı, nefesleri ölçüldü, odanın sıcaklığı dakika dakika takip edildi.",
+"start": 173.368,
+"end": 177.91
+},
+{
+"text": "Evet, tuvalete çıkardıkları da incelendi.",
+"start": 178.17,
+"end": 180.904
+},
+{
+"text": "Sen bu odada olsaydın, ağzına giren her lokmanın hesabı tutulacaktı.",
+"start": 181.164,
+"end": 185.102
+},
+{
+"text": "Bu deneylerden, bugün hâlâ kullandığımız basit bir kural çıktı.",
+"start": 185.362,
+"end": 188.874
+},
+{
+"text": "Proteinin her gramı yaklaşık 4 kalori.",
+"start": 190.534,
+"end": 192.911
+},
+{
+"text": "Karbonhidratın her gramı da yaklaşık 4 kalori.",
+"start": 193.171,
+"end": 195.691
+},
+{
+"text": "Yağın her gramı ise yaklaşık 9 kalori.",
+"start": 195.951,
+"end": 198.755
+},
+{
+"text": "Alkolde bu sayı 7.",
+"start": 199.015,
+"end": 200.175
+},
+{
+"text": "İşte menüdeki 1200'ün sırrı bu.",
+"start": 200.435,
+"end": 202.459
+},
+{
+"text": "Bugün neredeyse kimse dürümü yakmıyor.",
+"start": 202.719,
+"end": 205.005
+},
+{
+"text": "Bunun yerine tarif tartılıyor: şu kadar et, şu kadar lavaş, şu kadar yağ.",
+"start": 205.265,
+"end": 210.345
+},
+{
+"text": "Her malzemenin proteini, karbonhidratı ve yağı 4, 4 ve 9 ile çarpılıp toplanıyor.",
+"start": 210.605,
+"end": 216.095
+},
+{
+"text": "Yani menüdeki rakam bir ölçüm değil, bir hesap.",
+"start": 216.355,
+"end": 219.504
+},
+{
+"text": "Bu da ilk sorunun cevabı: kimse senin dürümünü laboratuvarda ölçmedi.",
+"start": 219.764,
+"end": 223.43
+},
+{
+"text": "Peki bu hesap ne kadar doğru?",
+"start": 223.69,
+"end": 225.091
+},
+{
+"text": "Cevap, hangi yemeği yediğine göre değişiyor.",
+"start": 225.351,
+"end": 227.512
+},
+{
+"text": "Burada işler ilginçleşiyor.",
+"start": 229.172,
+"end": 230.676
+},
+{
+"text": "Amerika Tarım Bakanlığı'ndaki araştırmacılar gönüllülere badem yedirip, vücudun gerçekte ne kadarını kullandığını ölçtü.",
+"start": 230.936,
+"end": 237.413
+},
+{
+"text": "Etikete göre 28 gram badem yaklaşık 170 kalori.",
+"start": 237.673,
+"end": 241.01
+},
+{
+"text": "Ölçülen değer ise 129 kaloriydi.",
+"start": 241.27,
+"end": 243.715
+},
+{
+"text": "Yani yaklaşık yüzde 32 daha az.",
+"start": 243.975,
+"end": 246.102
+},
+{
+"text": "Cevizde de fark yüzde 21 çıktı.",
+"start": 246.362,
+"end": 248.459
+},
+{
+"text": "Neden böyle?",
+"start": 248.719,
+"end": 249.559
+},
+{
+"text": "Çünkü badem hücrelerinin sert duvarları var.",
+"start": 249.819,
+"end": 252.135
+},
+{
+"text": "İyi çiğnenmemiş parçalar bağırsakta açılmadan yoluna devam ediyor.",
+"start": 252.395,
+"end": 255.984
+},
+{
+"text": "İçlerindeki yağın bir kısmı hiç kullanılmadan dışarı çıkıyor.",
+"start": 256.244,
+"end": 259.109
+},
+{
+"text": "Yani etiketteki enerji tabakta var, ama hepsi sana geçmiyor.",
+"start": 259.369,
+"end": 263.632
+},
+{
+"text": "Bu da üçüncü sorunun şaşırtıcı cevabı: yediğin her kalori vücuduna girmiş sayılmaz.",
+"start": 263.892,
+"end": 268.962
+},
+{
+"text": "Ama hemen sevinme.",
+"start": 269.222,
+"end": 270.223
+},
+{
+"text": "Çünkü hata her zaman senin lehine olmuyor.",
+"start": 270.483,
+"end": 273.735
+},
+{
+"text": "2011'de Amerika'da Tufts Üniversitesi'nden araştırmacılar 42 restorandan 269 yemek topladı.",
+"start": 275.395,
+"end": 281.226
+},
+{
+"text": "Her yemeği laboratuvarda ölçüp menüdeki kaloriyle karşılaştırdılar.",
+"start": 281.486,
+"end": 284.823
+},
+{
+"text": "Ortalamada fark çok küçüktü, yalnızca 10 kalori kadar.",
+"start": 285.083,
+"end": 288.106
+},
+{
+"text": "Ama ortalama, işin tamamını anlatmıyordu.",
+"start": 288.366,
+"end": 291.054
+},
+{
+"text": "Yemeklerin yaklaşık beşte birinde menüde yazandan en az 100 kalori fazla vardı.",
+"start": 291.314,
+"end": 296.199
+},
+{
+"text": "Bir yemek ise yazandan tam 1000 kalori fazla çıktı.",
+"start": 296.459,
+"end": 299.634
+},
+{
+"text": "En büyük sürprizler hafif görünen yemeklerdeydi.",
+"start": 299.894,
+"end": 302.075
+},
+{
+"text": "Salatalar ve çorbalar, rakamı en çok tutmayan yemekler arasındaydı.",
+"start": 302.335,
+"end": 306.153
+},
+{
+"text": "Tatlıların ise hepsi yazandan fazla kalori çıktı.",
+"start": 306.413,
+"end": 308.855
+},
+{
+"text": "Neden mi?",
+"start": 309.115,
+"end": 309.594
+},
+{
+"text": "Mutfağa bir bak.",
+"start": 309.854,
+"end": 310.53
+},
+{
+"text": "Aynı dürümü üç farklı usta yapıyor.",
+"start": 310.79,
+"end": 312.562
+},
+{
+"text": "Biri yağı bol koyuyor, biri ölçülü, biri de eti dağ gibi yığıyor.",
+"start": 312.822,
+"end": 316.899
+},
+{
+"text": "Menüdeki hesap ise tek bir ideal tarif üzerinden yapılıyor.",
+"start": 317.159,
+"end": 320.197
+},
+{
+"text": "Tabağına gelen dürüm, o hesaptaki dürümün ikizi değil, kardeşi.",
+"start": 320.457,
+"end": 324.118
+},
+{
+"text": "Yani ikinci sorunun cevabı: rakam bir tahmin ve bazen epey kayabiliyor.",
+"start": 324.378,
+"end": 329.021
+},
+{
+"text": "Peki bu rakamı görmek senin seçimini değiştirir mi?",
+"start": 330.681,
+"end": 332.849
+},
+{
+"text": "Bilim insanları bunu da merak etti.",
+"start": 333.109,
+"end": 335.446
+},
+{
+"text": "2015'te yayımlanan bir analiz, menüde kalori yazmanın etkisini inceleyen 19 çalışmayı bir araya getirdi.",
+"start": 335.706,
+"end": 341.167
+},
+{
+"text": "Ortalama etki, öğün başına yaklaşık 18 kalori daha az sipariş çıktı.",
+"start": 341.427,
+"end": 345.361
+},
+{
+"text": "Gerçek restoranlardaki kontrollü çalışmalarda bu sayı 8 kaloriye indi ve anlamlı bulunmadı.",
+"start": 345.621,
+"end": 350.931
+},
+{
+"text": "Yani çoğu insan rakama bakıyor, sonra yine dürümü seçiyor.",
+"start": 351.191,
+"end": 354.323
+},
+{
+"text": "Belki sen de.",
+"start": 354.583,
+"end": 355.117
+},
+{
+"text": "Bunun bir nedeni var: 1200 kalori çoğumuz için soyut bir sayı.",
+"start": 355.377,
+"end": 358.86
+},
+{
+"text": "Kafanda bir karşılığı yok.",
+"start": 359.12,
+"end": 360.335
+},
+{
+"text": "Ama bir yöntem daha var.",
+"start": 360.595,
+"end": 362.045
+},
+{
+"text": "Rakam yerine, o yemeği yakmak için ne kadar yürümen gerektiğini yazmak.",
+"start": 362.305,
+"end": 366.014
+},
+{
+"text": "İngiltere'de araştırmacılar bu tür etiketleri deneyen 14 çalışmayı birleştirdi.",
+"start": 366.274,
+"end": 371.004
+},
+{
+"text": "Bu etiketi görenler öğün başına ortalama 65 kalori daha az yiyecek seçti.",
+"start": 371.264,
+"end": 375.879
+},
+{
+"text": "Araştırmacılar çalışmaların az olduğunu ve çoğunun gerçek restoranlarda yapılmadığını da not ediyor.",
+"start": 376.139,
+"end": 381.659
+},
+{
+"text": "Örneğin 229 kalorilik küçük bir çikolata, yaklaşık 42 dakika yürüyüş demek.",
+"start": 381.919,
+"end": 386.607
+},
+{
+"text": "Aynı oranla hesaplarsak, senin 1200'lük dürümün kabaca 3,5 saat yürüyüşe denk geliyor.",
+"start": 386.867,
+"end": 392.731
+},
+{
+"text": "Bu kaba bir hesap ve kişiden kişiye değişir, ama sahilde üç buçuk saat yürüdüğünü bir düşün.",
+"start": 392.991,
+"end": 397.83
+},
+{
+"text": "Birden ayran sana çok daha cazip gelebilir.",
+"start": 398.09,
+"end": 400.789
+},
+{
+"text": "Şimdi menüye geri dönelim.",
+"start": 402.449,
+"end": 403.582
+},
+{
+"text": "1200 nereden çıktı?",
+"start": 403.842,
+"end": 404.956
+},
+{
+"text": "Birinin tarife bakıp 4, 4 ve 9 ile yaptığı bir hesaptan.",
+"start": 405.216,
+"end": 409.015
+},
+{
+"text": "Doğru mu?",
+"start": 409.275,
+"end": 409.887
+},
+{
+"text": "Yaklaşık olarak, ama tabağındaki dürüm ustanın eline göre değişebilir.",
+"start": 410.147,
+"end": 414.006
+},
+{
+"text": "Hepsi sana geçer mi?",
+"start": 414.266,
+"end": 415.443
+},
+{
+"text": "Her zaman değil, çünkü vücudun bir soba değil.",
+"start": 415.703,
+"end": 418.083
+},
+{
+"text": "Yani bu rakam bir terazi değil, bir pusula.",
+"start": 418.343,
+"end": 421.07
+},
+{
+"text": "Tek bir yemeğin tam enerjisini söylemez, ama dürümle salata arasındaki farkı gösterir.",
+"start": 421.33,
+"end": 426.143
+},
+{
+"text": "Bu videoda anlattıklarımız genel bilgidir, bir diyet tavsiyesi değildir.",
+"start": 426.403,
+"end": 430.512
+},
+{
+"text": "Şimdi sen söyle: menüde 1200'ü görünce ne yapardın?",
+"start": 430.772,
+"end": 433.868
+},
+{
+"text": "Dürümü mü alırdın, yoksa salatayla ayranı mı?",
+"start": 434.128,
+"end": 436.551
+},
+{
+"text": "Cevabını yorumlara yaz.",
+"start": 436.811,
+"end": 437.91
+},
+{
+"text": "Bir sonraki videoda görüşmek üzere!",
+"start": 438.17,
+"end": 440.027
+}
+],
+"duration": 440.287
+}
