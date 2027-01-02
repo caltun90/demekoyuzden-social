@@ -2360,5 +2360,29 @@
   "baslik": "Menüde 1200 Kalori Yazıyor: O Rakam Nereden Geliyor?",
   "yatay_youtube": "bUDuJgUwuxc",
   "stil": "cizgi"
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "sisli-inis",
+  "dilim": "12:00",
+  "konu_turu": "mühendislik",
+  "konu": "Sisli havada uçak pisti nasıl buluyor? (aletli iniş sistemi ILS: pistin öbür ucundaki yön anteni uçağa sağa mı sola mı kaydığını, pistin yanındaki süzülüş anteni yaklaşık 3 derecelik iniş rampasını radyo hüzmesiyle verir; kokpitte dikey ve yatay iki ibre; en gelişmiş kategoride otomatik pilot uçağı piste kendisi oturtur; tırabzana tutunup karanlık merdiven inmek benzetmesi). Çizgi stili, kalıp B, makine; uçak, pist, sis, antenler, hüzmeler, gösterge ve kokpit kodla çizildi; zeminler beyaz, merdiven-gece; kişi emre.",
+  "baslik": "Sisli havada pilot pisti görmüyorsa uçağı ne indiriyor? Görünmez iki hüzme",
+  "kaynaklar": [
+   "FAA: Instrument Landing System (ILS), Navigation Services",
+   "CASA (Avustralya): Instrument Landing System Operational Notes",
+   "FAA Order 6750.16E: ILS Siting Criteria",
+   "FAA: Criteria for CAT II/III ILS"
+  ],
+  "sure_sn": 37.0,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "Spooky music (Victor_Natas, CC0)",
+  "not": "Günlük görev üretti. Zeminler kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Başlık 'nasıl' ile açılmıyor (ANALIZ 2). Açıklamanın son cümlesi uçak irtifa Short'una gönderme yapar. Short yt_upload.py ile 12:00'ye yüklendi (Buffer ücretsiz planı YouTube'u kabul etmiyor), TikTok ve Instagram Buffer'dan 12:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (yanıt true, okuyunca boş).",
+  "youtube": "Sg6JsEImNJU (yt_upload.py, 2027-01-02 12:00)",
+  "buffer": {
+   "tiktok": "6b38ad225871fb99d5dd8509",
+   "instagram": "6b38ad235871fb99d5dd850c"
+  }
  }
 ]
