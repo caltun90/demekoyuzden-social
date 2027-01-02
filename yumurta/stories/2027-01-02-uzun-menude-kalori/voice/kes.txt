@@ -1,0 +1,125 @@
+000 tamam 1.00 2.37 sn | Menüde dürümün yanında bin iki yüz yazıyordu.
+001 tamam 1.00 4.34 sn | Yeni yılın ikinci günü, arkadaşlarınla her zaman gittiğin restorana girdin.
+002 tamam 1.00 3.93 sn | Garson menüyü bıraktı ve sen bir şeyin değiştiğini hemen fark ettin.
+003 tamam 1.00 2.02 sn | Her yemeğin yanında bir rakam vardı.
+004 tamam 1.00 7.30 sn | Dürüm bin iki yüz, ızgara tabak sekiz yüz elli, çoban salata dört yüz elli, mercimek çorbası yüz seksen.
+005 tamam 1.00 2.81 sn | En sonda küçücük bir ayran: yüz on.
+006 tamam 0.91 5.05 sn | Bu rakamlar hikâyemiz için seçtiğimiz örnekler, ama menüdeki kalori artık gerçek.
+007 tamam 1.00 2.25 sn | Sen de elinde menüyle donup kaldın.
+008 tamam 1.00 2.14 sn | Bu bin iki yüz nereden çıktı?
+009 tamam 1.00 2.26 sn | Birisi gerçekten bu dürümü ölçtü mü?
+010 tamam 0.92 4.38 sn | Ve en önemlisi, yersen o bin iki yüzün hepsi sana mı geçer?
+011 tamam 1.00 4.36 sn | Bu videoda üç sorunun da cevabını bulacağız ve sonuncusu seni şaşırtacak.
+012 tamam 1.00 3.47 sn | Önce, neden birden bu rakamları görmeye başladığına bakalım.
+013 tamam 1.00 6.55 sn | Tarım ve Orman Bakanlığı'nın yeni kurallarına göre restoran ve kafeler yemeklerin içeriğini müşteriye göstermek zorunda.
+014 tamam 1.00 3.60 sn | Ulusal zincirler için süre iki bin yirmi altı yazında doldu.
+015 tamam 1.00 5.23 sn | Aynı ilde üç ya da daha fazla şubesi olan işletmelerin süresi de otuz bir Aralık'ta bitti.
+016 tamam 1.00 4.08 sn | Yani yeni yılla birlikte pek çok menüde kalori yazmaya başladı.
+017 tamam 0.93 4.52 sn | Tek şubeli küçük esnafın kalori için iki bin yirmi yedinin sonuna kadar zamanı var.
+018 tamam 0.90 4.59 sn | Bilgi basılı menüde, bir panoda ya da bir karekodla verilebiliyor.
+019 tamam 1.00 3.80 sn | Aynı düzenlemede alerjenler ve temel içerik bilgisi de var.
+020 tamam 1.00 1.65 sn | Tamam, rakam menüde.
+021 tamam 0.86 2.37 sn | Peki o rakam tam olarak neyi anlatıyor?
+022 tamam 1.00 2.18 sn | Kalori aslında bir enerji birimi.
+023 tamam 1.00 4.08 sn | Yemek paketlerinde gördüğün kalori, bilimdeki adıyla kilokalori.
+024 tamam 1.00 6.45 sn | Bu arada paketlerdeki günlük iki bin kalori de herkes için kesin bir ihtiyaç değil, yuvarlanmış bir referans sayısı.
+025 tamam 1.00 4.16 sn | Bir kilokalori, bir litre suyu bir derece ısıtmaya yeten enerji.
+026 tamam 1.00 1.50 sn | Şimdi elindeki dürümü düşün.
+027 tamam 1.00 6.03 sn | Bin iki yüz kilokalori, buz gibi on iki litre suyu kaynama noktasına getirmeye yetecek kadar enerji demek.
+028 tamam 1.00 3.83 sn | Yani tek bir dürümde on iki şişe suyu kaynatacak kadar enerji var.
+029 ZAYIF 0.67 1.28 sn | Tabii sen kaynamıyorsun.
+030 tamam 1.00 5.34 sn | Vücudun bu enerjiyi yavaş yavaş harcıyor: kalbin atıyor, beynin düşünüyor, vücudun sıcak kalıyor.
+031 tamam 1.00 3.21 sn | Ama bu rakamı ilk bulanlar, yemeği gerçekten yakıyordu.
+032 tamam 0.92 4.64 sn | Bin sekiz yüzlerin sonunda Amerika'da Wilbur Atwater adında bir kimyager vardı.
+033 tamam 1.00 7.11 sn | Onun laboratuvarında yemek ölçmenin yolu şuydu: yiyeceği kurut, çelik bir kaba koy, kabı suya batır ve içeride yak.
+034 tamam 1.00 2.47 sn | Bu düzeneğin adı bomba kalorimetresi.
+035 tamam 0.91 4.07 sn | Adı korkutucu, ama aslında içi oksijen dolu, sıkıca kapatılmış bir kap.
+036 tamam 1.00 3.78 sn | Yemek yandıkça etrafındaki su ısınır ve termometre yükselir.
+037 tamam 1.00 3.16 sn | Su ne kadar ısındıysa, yemekte o kadar enerji vardır.
+038 tamam 0.83 2.06 sn | Ama Atwater bir sorunu fark etti.
+039 tamam 1.00 1.08 sn | İnsan bir soba değil.
+040 tamam 1.00 3.42 sn | Bomba her şeyi yakar, ama bağırsakların her şeyi sindiremez.
+041 tamam 1.00 5.17 sn | Mesela lif bombada güzelce yanar, ama vücudun onu neredeyse hiç enerjiye çeviremez.
+042 tamam 1.00 2.03 sn | Bu yüzden daha çılgın bir şey yaptı.
+043 tamam 1.00 4.24 sn | Arkadaşlarıyla birlikte, içine bir insanın sığabileceği bakır bir oda kurdu.
+044 tamam 1.00 4.08 sn | Oda yaklaşık iki metre yüksekliğindeydi ve dış dünyadan yalıtılmıştı.
+045 tamam 1.00 2.67 sn | Gönüllüler bu odada on iki güne kadar kaldı.
+046 tamam 1.00 3.01 sn | İçeride dinlendiler, çalıştılar, bisiklet çevirdiler.
+047 tamam 1.00 4.81 sn | Yedikleri tartıldı, nefesleri ölçüldü, odanın sıcaklığı dakika dakika takip edildi.
+048 tamam 1.00 2.74 sn | Evet, tuvalete çıkardıkları da incelendi.
+049 tamam 1.00 4.32 sn | Sen bu odada olsaydın, ağzına giren her lokmanın hesabı tutulacaktı.
+050 tamam 0.89 3.71 sn | Bu deneylerden, bugün hâlâ kullandığımız basit bir kural çıktı.
+051 tamam 1.00 2.81 sn | Proteinin her gramı yaklaşık dört kalori.
+052 tamam 1.00 2.94 sn | Karbonhidratın her gramı da yaklaşık dört kalori.
+053 tamam 1.00 2.94 sn | Yağın her gramı ise yaklaşık dokuz kalori.
+054 tamam 0.75 1.46 sn | Alkolde bu sayı yedi.
+055 tamam 0.86 2.16 sn | İşte menüdeki bin iki yüzün sırrı bu.
+056 tamam 1.00 2.29 sn | Bugün neredeyse kimse dürümü yakmıyor.
+057 tamam 1.00 5.08 sn | Bunun yerine tarif tartılıyor: şu kadar et, şu kadar lavaş, şu kadar yağ.
+058 tamam 1.00 5.89 sn | Her malzemenin proteini, karbonhidratı ve yağı dört, dört ve dokuz ile çarpılıp toplanıyor.
+059 tamam 1.00 3.42 sn | Yani menüdeki rakam bir ölçüm değil, bir hesap.
+060 tamam 1.00 4.24 sn | Bu da ilk sorunun cevabı: kimse senin dürümünü laboratuvarda ölçmedi.
+061 tamam 1.00 1.96 sn | Peki bu hesap ne kadar doğru?
+062 tamam 1.00 2.55 sn | Cevap, hangi yemeği yediğine göre değişiyor.
+063 tamam 1.00 1.76 sn | Burada işler ilginçleşiyor.
+064 tamam 0.86 6.70 sn | Amerika Tarım Bakanlığı'ndaki araştırmacılar gönüllülere badem yedirip, vücudun gerçekte ne kadarını kullandığını ölçtü.
+065 tamam 1.00 3.56 sn | Etikete göre yirmi sekiz gram badem yaklaşık yüz yetmiş kalori.
+066 tamam 1.00 2.76 sn | Ölçülen değer ise yüz yirmi dokuz kaloriydi.
+067 tamam 1.00 2.48 sn | Yani yaklaşık yüzde otuz iki daha az.
+068 tamam 1.00 2.29 sn | Cevizde de fark yüzde yirmi bir çıktı.
+069 tamam 1.00 1.16 sn | Neden böyle?
+070 tamam 1.00 2.69 sn | Çünkü badem hücrelerinin sert duvarları var.
+071 tamam 1.00 3.59 sn | İyi çiğnenmemiş parçalar bağırsakta açılmadan yoluna devam ediyor.
+072 tamam 1.00 3.14 sn | İçlerindeki yağın bir kısmı hiç kullanılmadan dışarı çıkıyor.
+073 tamam 0.89 4.45 sn | Yani etiketteki enerji tabakta var, ama hepsi sana geçmiyor.
+074 tamam 1.00 5.28 sn | Bu da üçüncü sorunun şaşırtıcı cevabı: yediğin her kalori vücuduna girmiş sayılmaz.
+075 tamam 1.00 1.15 sn | Ama hemen sevinme.
+076 tamam 0.86 3.43 sn | Çünkü hata her zaman senin lehine olmuyor.
+077 tamam 0.95 6.16 sn | İki bin on birde Amerika'da Tufts Üniversitesi'nden araştırmacılar kırk iki restorandan iki yüz altmış dokuz yemek topladı.
+078 tamam 1.00 3.94 sn | Her yemeği laboratuvarda ölçüp menüdeki kaloriyle karşılaştırdılar.
+079 tamam 1.00 3.61 sn | Ortalamada fark çok küçüktü, yalnızca on kalori kadar.
+080 tamam 1.00 3.04 sn | Ama ortalama, işin tamamını anlatmıyordu.
+081 tamam 1.00 4.89 sn | Yemeklerin yaklaşık beşte birinde menüde yazandan en az yüz kalori fazla vardı.
+082 tamam 0.78 3.84 sn | Bir yemek ise yazandan tam bin kalori fazla çıktı.
+083 tamam 1.00 2.96 sn | En büyük sürprizler hafif görünen yemeklerdeydi.
+084 tamam 1.00 4.42 sn | Salatalar ve çorbalar, rakamı en çok tutmayan yemekler arasındaydı.
+085 tamam 0.71 3.12 sn | Tatlıların ise hepsi yazandan fazla kalori çıktı.
+086 tamam 1.00 1.08 sn | Neden mi?
+087 tamam 1.00 1.34 sn | Mutfağa bir bak.
+088 tamam 1.00 2.38 sn | Aynı dürümü üç farklı usta yapıyor.
+089 tamam 1.00 4.52 sn | Biri yağı bol koyuyor, biri ölçülü, biri de eti dağ gibi yığıyor.
+090 tamam 0.78 3.59 sn | Menüdeki hesap ise tek bir ideal tarif üzerinden yapılıyor.
+091 tamam 1.00 4.31 sn | Tabağına gelen dürüm, o hesaptaki dürümün ikizi değil, kardeşi.
+092 tamam 1.00 5.36 sn | Yani ikinci sorunun cevabı: rakam bir tahmin ve bazen epey kayabiliyor.
+093 tamam 1.00 2.72 sn | Peki bu rakamı görmek senin seçimini değiştirir mi?
+094 tamam 1.00 2.61 sn | Bilim insanları bunu da merak etti.
+095 tamam 0.89 5.78 sn | İki bin on beşte yayımlanan bir analiz, menüde kalori yazmanın etkisini inceleyen on dokuz çalışmayı bir araya getirdi.
+096 tamam 1.00 4.64 sn | Ortalama etki, öğün başına yaklaşık on sekiz kalori daha az sipariş çıktı.
+097 tamam 0.83 5.87 sn | Gerçek restoranlardaki kontrollü çalışmalarda bu sayı sekiz kaloriye indi ve anlamlı bulunmadı.
+098 tamam 1.00 3.52 sn | Yani çoğu insan rakama bakıyor, sonra yine dürümü seçiyor.
+099 ZAYIF 0.33 0.77 sn | Belki sen de.
+100 tamam 1.00 3.53 sn | Bunun bir nedeni var: bin iki yüz kalori çoğumuz için soyut bir sayı.
+101 tamam 1.00 1.48 sn | Kafanda bir karşılığı yok.
+102 tamam 1.00 1.54 sn | Ama bir yöntem daha var.
+103 tamam 1.00 4.10 sn | Rakam yerine, o yemeği yakmak için ne kadar yürümen gerektiğini yazmak.
+104 tamam 1.00 4.79 sn | İngiltere'de araştırmacılar bu tür etiketleri deneyen on dört çalışmayı birleştirdi.
+105 tamam 1.00 4.71 sn | Bu etiketi görenler öğün başına ortalama altmış beş kalori daha az yiyecek seçti.
+106 tamam 1.00 5.74 sn | Araştırmacılar çalışmaların az olduğunu ve çoğunun gerçek restoranlarda yapılmadığını da not ediyor.
+107 tamam 1.00 4.83 sn | Örneğin iki yüz yirmi dokuz kalorilik küçük bir çikolata, yaklaşık kırk iki dakika yürüyüş demek.
+108 tamam 0.87 5.87 sn | Aynı oranla hesaplarsak, senin bin iki yüzlük dürümün kabaca üç buçuk saat yürüyüşe denk geliyor.
+109 tamam 0.94 5.23 sn | Bu kaba bir hesap ve kişiden kişiye değişir, ama sahilde üç buçuk saat yürüdüğünü bir düşün.
+110 tamam 1.00 3.09 sn | Birden ayran sana çok daha cazip gelebilir.
+111 tamam 1.00 1.70 sn | Şimdi menüye geri dönelim.
+112 tamam 1.00 1.48 sn | Bin iki yüz nereden çıktı?
+113 tamam 1.00 4.04 sn | Birinin tarife bakıp dört, dört ve dokuz ile yaptığı bir hesaptan.
+114 tamam 1.00 0.90 sn | Doğru mu?
+115 tamam 1.00 4.00 sn | Yaklaşık olarak, ama tabağındaki dürüm ustanın eline göre değişebilir.
+116 tamam 1.00 1.39 sn | Hepsi sana geçer mi?
+117 tamam 1.00 2.67 sn | Her zaman değil, çünkü vücudun bir soba değil.
+118 tamam 1.00 2.87 sn | Yani bu rakam bir terazi değil, bir pusula.
+119 tamam 1.00 5.01 sn | Tek bir yemeğin tam enerjisini söylemez, ama dürümle salata arasındaki farkı gösterir.
+120 tamam 1.00 4.13 sn | Bu videoda anlattıklarımız genel bilgidir, bir diyet tavsiyesi değildir.
+121 tamam 0.90 3.20 sn | Şimdi sen söyle: menüde bin iki yüzü görünce ne yapardın?
+122 tamam 1.00 2.69 sn | Dürümü mü alırdın, yoksa salatayla ayranı mı?
+123 tamam 1.00 1.48 sn | Cevabını yorumlara yaz.
+124 tamam 1.00 1.86 sn | Bir sonraki videoda görüşmek üzere!
