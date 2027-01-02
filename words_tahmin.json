@@ -1,0 +1,512 @@
+{
+"words": [
+{
+"word": "Pilot",
+"start": 0.042,
+"end": 0.293
+},
+{
+"word": "bu",
+"start": 0.293,
+"end": 0.44
+},
+{
+"word": "sisin",
+"start": 0.44,
+"end": 0.692
+},
+{
+"word": "içinde",
+"start": 0.692,
+"end": 1.049
+},
+{
+"word": "pisti",
+"start": 1.049,
+"end": 1.3
+},
+{
+"word": "hiç",
+"start": 1.3,
+"end": 1.447
+},
+{
+"word": "görmüyor.",
+"start": 1.447,
+"end": 1.804
+},
+{
+"word": "Gece",
+"start": 2.02,
+"end": 2.307
+},
+{
+"word": "iniş",
+"start": 2.307,
+"end": 2.593
+},
+{
+"word": "yapan",
+"start": 2.593,
+"end": 2.879
+},
+{
+"word": "bir",
+"start": 2.879,
+"end": 3.046
+},
+{
+"word": "uçaktasın,",
+"start": 3.046,
+"end": 3.57
+},
+{
+"word": "camın",
+"start": 3.837,
+"end": 4.231
+},
+{
+"word": "dışı",
+"start": 4.231,
+"end": 4.625
+},
+{
+"word": "bembeyaz.",
+"start": 4.625,
+"end": 5.182
+},
+{
+"word": "Pistin",
+"start": 5.399,
+"end": 5.709
+},
+{
+"word": "ışıklarını",
+"start": 5.709,
+"end": 6.406
+},
+{
+"word": "yaksan",
+"start": 6.406,
+"end": 6.715
+},
+{
+"word": "bile",
+"start": 6.715,
+"end": 7.025
+},
+{
+"word": "sis",
+"start": 7.025,
+"end": 7.206
+},
+{
+"word": "onları",
+"start": 7.206,
+"end": 7.645
+},
+{
+"word": "yutuyor.",
+"start": 7.645,
+"end": 8.083
+},
+{
+"word": "İşin",
+"start": 8.3,
+"end": 8.783
+},
+{
+"word": "sırrı,",
+"start": 8.783,
+"end": 9.267
+},
+{
+"word": "yerden",
+"start": 9.525,
+"end": 9.823
+},
+{
+"word": "gönderilen",
+"start": 9.823,
+"end": 10.369
+},
+{
+"word": "iki",
+"start": 10.369,
+"end": 10.667
+},
+{
+"word": "görünmez",
+"start": 10.667,
+"end": 11.089
+},
+{
+"word": "radyo",
+"start": 11.089,
+"end": 11.387
+},
+{
+"word": "hüzmesi.",
+"start": 11.387,
+"end": 11.809
+},
+{
+"word": "Pistin",
+"start": 12.026,
+"end": 12.352
+},
+{
+"word": "ucundaki",
+"start": 12.352,
+"end": 12.95
+},
+{
+"word": "anten,",
+"start": 12.95,
+"end": 13.276
+},
+{
+"word": "uçağa",
+"start": 13.468,
+"end": 13.829
+},
+{
+"word": "sağa",
+"start": 13.829,
+"end": 14.084
+},
+{
+"word": "mı",
+"start": 14.084,
+"end": 14.233
+},
+{
+"word": "sola",
+"start": 14.233,
+"end": 14.488
+},
+{
+"word": "mı",
+"start": 14.488,
+"end": 14.636
+},
+{
+"word": "kaydığını",
+"start": 14.636,
+"end": 15.104
+},
+{
+"word": "söyler.",
+"start": 15.104,
+"end": 15.359
+},
+{
+"word": "Pistin",
+"start": 15.575,
+"end": 15.879
+},
+{
+"word": "yanındaki",
+"start": 15.879,
+"end": 16.435
+},
+{
+"word": "anten",
+"start": 16.435,
+"end": 16.738
+},
+{
+"word": "ise",
+"start": 16.738,
+"end": 17.041
+},
+{
+"word": "üç",
+"start": 17.041,
+"end": 17.218
+},
+{
+"word": "derecelik",
+"start": 17.218,
+"end": 17.774
+},
+{
+"word": "bir",
+"start": 17.774,
+"end": 17.951
+},
+{
+"word": "iniş",
+"start": 17.951,
+"end": 18.255
+},
+{
+"word": "rampası",
+"start": 18.255,
+"end": 18.684
+},
+{
+"word": "çizer.",
+"start": 18.684,
+"end": 18.988
+},
+{
+"word": "Kokpitte",
+"start": 19.204,
+"end": 19.681
+},
+{
+"word": "iki",
+"start": 19.681,
+"end": 20.017
+},
+{
+"word": "ibre",
+"start": 20.017,
+"end": 20.353
+},
+{
+"word": "belirir:",
+"start": 20.353,
+"end": 20.829
+},
+{
+"word": "biri",
+"start": 21.071,
+"end": 21.338
+},
+{
+"word": "dikey,",
+"start": 21.338,
+"end": 21.604
+},
+{
+"word": "biri",
+"start": 21.813,
+"end": 22.053
+},
+{
+"word": "yatay.",
+"start": 22.053,
+"end": 22.293
+},
+{
+"word": "Pilot",
+"start": 22.51,
+"end": 22.844
+},
+{
+"word": "ikisini",
+"start": 22.844,
+"end": 23.458
+},
+{
+"word": "ortada",
+"start": 23.458,
+"end": 23.932
+},
+{
+"word": "tuttukça",
+"start": 23.932,
+"end": 24.406
+},
+{
+"word": "uçak",
+"start": 24.406,
+"end": 24.741
+},
+{
+"word": "görünmez",
+"start": 24.741,
+"end": 25.215
+},
+{
+"word": "rampadan",
+"start": 25.215,
+"end": 25.689
+},
+{
+"word": "kayar.",
+"start": 25.689,
+"end": 26.024
+},
+{
+"word": "Tıpkı",
+"start": 26.24,
+"end": 26.531
+},
+{
+"word": "karanlıkta",
+"start": 26.531,
+"end": 27.065
+},
+{
+"word": "tırabzana",
+"start": 27.065,
+"end": 27.598
+},
+{
+"word": "tutunup",
+"start": 27.598,
+"end": 28.01
+},
+{
+"word": "merdiven",
+"start": 28.01,
+"end": 28.422
+},
+{
+"word": "inmek",
+"start": 28.422,
+"end": 28.713
+},
+{
+"word": "gibi.",
+"start": 28.713,
+"end": 29.004
+},
+{
+"word": "En",
+"start": 29.22,
+"end": 29.229
+},
+{
+"word": "gelişmiş",
+"start": 29.229,
+"end": 29.25
+},
+{
+"word": "sistemde",
+"start": 29.25,
+"end": 29.27
+},
+{
+"word": "otomatik",
+"start": 29.27,
+"end": 29.297
+},
+{
+"word": "pilot,",
+"start": 29.297,
+"end": 29.312
+},
+{
+"word": "uçağı",
+"start": 29.595,
+"end": 30.51
+},
+{
+"word": "piste",
+"start": 30.51,
+"end": 31.156
+},
+{
+"word": "kendisi",
+"start": 31.156,
+"end": 32.07
+},
+{
+"word": "oturtur.",
+"start": 32.07,
+"end": 32.985
+},
+{
+"word": "Yani",
+"start": 33.202,
+"end": 33.573
+},
+{
+"word": "pilot",
+"start": 33.573,
+"end": 33.945
+},
+{
+"word": "pisti",
+"start": 33.945,
+"end": 34.317
+},
+{
+"word": "görmüyor,",
+"start": 34.317,
+"end": 34.843
+},
+{
+"word": "ama",
+"start": 35.077,
+"end": 35.364
+},
+{
+"word": "uçak",
+"start": 35.364,
+"end": 35.651
+},
+{
+"word": "onu",
+"start": 35.651,
+"end": 35.939
+},
+{
+"word": "duyuyor.",
+"start": 35.939,
+"end": 36.346
+}
+],
+"lines": [
+{
+"text": "Pilot bu sisin içinde pisti hiç görmüyor.",
+"start": 0.042,
+"end": 1.804
+},
+{
+"text": "Gece iniş yapan bir uçaktasın, camın dışı bembeyaz.",
+"start": 2.02,
+"end": 5.182
+},
+{
+"text": "Pistin ışıklarını yaksan bile sis onları yutuyor.",
+"start": 5.399,
+"end": 8.083
+},
+{
+"text": "İşin sırrı, yerden gönderilen iki görünmez radyo hüzmesi.",
+"start": 8.3,
+"end": 11.809
+},
+{
+"text": "Pistin ucundaki anten, uçağa sağa mı sola mı kaydığını söyler.",
+"start": 12.026,
+"end": 15.359
+},
+{
+"text": "Pistin yanındaki anten ise üç derecelik bir iniş rampası çizer.",
+"start": 15.575,
+"end": 18.988
+},
+{
+"text": "Kokpitte iki ibre belirir: biri dikey, biri yatay.",
+"start": 19.204,
+"end": 22.293
+},
+{
+"text": "Pilot ikisini ortada tuttukça uçak görünmez rampadan kayar.",
+"start": 22.51,
+"end": 26.024
+},
+{
+"text": "Tıpkı karanlıkta tırabzana tutunup merdiven inmek gibi.",
+"start": 26.24,
+"end": 29.004
+},
+{
+"text": "En gelişmiş sistemde otomatik pilot, uçağı piste kendisi oturtur.",
+"start": 29.22,
+"end": 32.985
+},
+{
+"text": "Yani pilot pisti görmüyor, ama uçak onu duyuyor.",
+"start": 33.202,
+"end": 36.346
+}
+],
+"duration": 36.562
+}
