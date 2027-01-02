@@ -2384,5 +2384,29 @@
    "tiktok": "6b38ad225871fb99d5dd8509",
    "instagram": "6b38ad235871fb99d5dd850c"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "tebesir-gicirti",
+  "dilim": "19:00",
+  "konu_turu": "beden ve duyular",
+  "konu": "Tebeşirin gıcırtısı neden tüylerini ürpertir? (en rahatsız edici sesler, tebeşir, çatal, bıçak gıcırtısı, yaklaşık 2.000-5.000 Hz aralığında; kulak kanalı bu aralığı biraz yükseltir; amigdala işitme merkeziyle konuşur ve tepkisini artırır; sese müzik dendiğinde insanlar daha az rahatsız olur ama deri tepkisi yine gelir; hoparlörün sesini gizlice açma benzetmesi). Çizgi stili, kalıp A (izleyici kendini tanır); sınıf, tahta, tebeşir, frekans şeridi, kulak kanalı, beyin, hoparlör ve deri grafiği kodla çizildi; zemin beyaz; kişi emre. Tavsiye yok.",
+  "baslik": "Tebeşirin gıcırtısı neden tüylerini ürpertir? Beynin onu alarm sanıyor",
+  "kaynaklar": [
+   "Kumar, von Kriegstein, Friston, Griffiths (2012): Features versus Feelings, Journal of Neuroscience 32(41): 14184-14192 (PMC3505833)",
+   "Reuter ve Oehler (2011): Psychoacoustics of chalkboard squeaking, JASA 130(4): 2545",
+   "Open Neuroscience textbook (Pressbooks): Auditory System: The Ear (kulak kanalı rezonansı)",
+   "NPR (9 Kasım 2011): Why do we hate the sound of fingernails on a chalkboard?"
+  ],
+  "sure_sn": 37.7,
+  "iskelet": "v1",
+  "stil": "cizgi",
+  "muzik": "8-bit Music for GameDev - 01. Slay The Evil (HydroGene, CC0)",
+  "not": "Günlük görev üretti. 19:00 listesinin 1-4. konuları kaynak yüzünden ertelendi (Esnerken gözlerin yaşarması iki güvenilir kaynakla doğrulanamadı); eski listeden 'Çatal sesi neden gıcıklar?' kullanıldı, listeye 4 yeni konu eklendi. Kulak kanalı rezonansı neden olarak değil ayrı bilgi olarak verildi. Zemin kadrodan, nesneler kodla çizildi (yeni ChatGPT görseli yok). Açıklamanın son cümlesi iki-el Short'una gönderme yapar. Short yt_upload.py ile 19:00'a yüklendi, TikTok ve Instagram Buffer'dan 19:00 (isAiGenerated true). YouTube API yapay zeka etiketi yine kalıcı olmadı (bu çalışmada 12 güncelleme, yanıt true, okuyunca boş).",
+  "youtube": "JrEPRhPCS40 (yt_upload.py, 2027-01-02 19:00)",
+  "buffer": {
+   "tiktok": "6b38aecf57624d7ef73457ae",
+   "instagram": "6b38aed05871fb99d5de5a5f"
+  }
  }
 ]
